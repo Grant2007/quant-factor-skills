@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StandardizedQuantFactorRecord",
+  "description": "标准化量化因子提取记录 Schema (v2.4)：融合 RD-Agent(Q) 假设溯源、Qlib 自相关与 López de Prado 多重检验审计",
+  "type": "object",
+  "required": [
+    "factor_name",
+    "category",
+    "hypothesis_tag",
+    "source_title",
+    "authors_institution",
+    "source_url",
+    "access_status",
+    "evidence_level",
+    "financial_logic",
+    "definition",
+    "formula_versions",
+    "variables",
+    "required_data",
+    "frequency",
+    "market",
+    "sample_period",
+    "reported_metrics",
+    "factor_intrinsic_eval",
+    "reproducibility_eval",
+    "research_quality_eval",
+    "screening_status",
+    "open_issues"
+  ],
+  "properties": {
+    "factor_name": { "type": "string", "minLength": 2 },
+    "category": {
+      "type": "string",
+      "enum": [
+        "估值因子",
+        "盈利质量因子",
+        "成长因子",
+        "动量与反转因子",
+        "低波动因子",
+        "流动性因子",
+        "分析师预期因子",
+        "事件驱动因子",
+        "特色因子"
+      ]
+    },
+    "hypothesis_tag": {
+      "type": "string",
+      "description": "投资逻辑假设标签（参照 RD-Agent(Q) 假设-实现闭环），如：散户注意力过度反应_高换手负溢价"
+    },
+    "source_type": { "type": "string", "enum": ["高校论文", "券商研报", "公开因子库"] },
+    "source_title": { "type": "string", "minLength": 2 },
+    "authors_institution": { "type": "string", "minLength": 2 },
+    "source_url": { "type": "string", "pattern": "^https?://" },
+    "access_status": {
+      "type": "string",
+      "enum": ["open_fulltext", "public_prose_archive", "abstract_only", "paywalled_or_login"]
+    },
+    "evidence_level": {
+      "type": "string",
+      "enum": ["full_text", "key_pages", "prose_archive", "abstract", "metadata"]
+    },
+    "financial_logic": { "type": "string", "minLength": 10 },
+    "definition": { "type": "string", "minLength": 5 },
+    "formula_versions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["version_label", "raw_formula", "normalized_formula", "source_page_table"],
+        "properties": {
+          "version_label": { "type": "string" },
+          "raw_formula": { "type": "string", "minLength": 2 },
+          "normalized_formula": { "type": "string", "minLength": 2 },
+          "source_page_table": { "type": "string" }
+        }
+      }
+    },
+    "variables": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["symbol", "meaning"],
+        "properties": {
+          "symbol": { "type": "string" },
+          "meaning": { "type": "string" },
+          "lookback_or_lag": { "type": "string" }
+        }
+      }
+    },
+    "required_data": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["field", "data_category", "availability"],
+        "properties": {
+          "field": { "type": "string" },
+          "data_category": { "type": "string", "enum": ["行情量价", "财务基本面", "分析师预期", "股东持仓", "事件公告", "另类数据"] },
+          "availability": { "type": "string", "enum": ["常规公开/本地库可得", "需付费终端/另类库", "待确认"] }
+        }
+      }
+    },
+    "frequency": {
+      "type": "string",
+      "enum": ["日频", "周频", "月频", "季频", "事件驱动不定期", "高频/逐笔(不适用中低频)"]
+    },
+    "market": {
+      "type": "string",
+      "enum": ["A股", "海外(美股/欧股/全球)", "港股", "跨市场含A股"]
+    },
+    "sample_period": { "type": "string", "minLength": 4 },
+    "reported_metrics": {
+      "type": "object",
+      "required": ["is_author_claimed"],
+      "properties": {
+        "is_author_claimed": { "type": "boolean", "const": true },
+        "ic_mean": { "type": ["number", "null"] },
+        "rank_ic_mean": { "type": ["number", "null"] },
+        "icir": { "type": ["number", "null"] },
+        "t_stat": { "type": ["number", "null"] },
+        "long_short_annual_return": { "type": ["string", "null"] },
+        "turnover": { "type": ["string", "null"] },
+        "signal_autocorrelation": { "type": ["string", "null"] },
+        "neutralization": { "type": ["string", "null"] },
+        "oos_verified": { "type": ["boolean", "null"] },
+        "multiple_testing_corrected": { "type": ["boolean", "null"] },
+        "num_trials_disclosed": { "type": ["integer", "null"] },
+        "source_quote": { "type": "string" }
+      }
+    },
+    "factor_intrinsic_eval": {
+      "type": "object",
+      "required": ["reusability", "periodicity_and_stability", "capacity_and_tradability"],
+      "properties": {
+        "reusability": { "type": "string", "minLength": 4 },
+        "periodicity_and_stability": { "type": "string", "minLength": 4 },
+        "capacity_and_tradability": { "type": "string", "minLength": 4 }
+      }
+    },
+    "reproducibility_eval": {
+      "type": "object",
+      "required": ["score_100", "summary"],
+      "properties": {
+        "score_100": { "type": ["number", "null"] },
+        "summary": { "type": "string" }
+      }
+    },
+    "research_quality_eval": {
+      "type": "object",
+      "required": ["score_100", "summary"],
+      "properties": {
+        "score_100": { "type": ["number", "null"] },
+        "summary": { "type": "string" }
+      }
+    },
+    "screening_status": {
+      "type": "string",
+      "enum": ["qualified_candidate", "reference_only", "rejected", "needs_human_review"]
+    },
+    "needs_human_review_reasons": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "open_issues": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

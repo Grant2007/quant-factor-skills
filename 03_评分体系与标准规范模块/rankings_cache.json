@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "description": "机构学科排名轨迹、近3年发展加速度与量化人才/校友密度参考缓存 (v2.3)",
+    "edition": "2023-2025 Trajectory Reference Cache",
+    "note": "所有轨迹与人才密度字段均需有可查证依据；未收录字段留空并触发证据不足归一化，严禁编造"
+  },
+  "universities": {
+    "Peking University": {
+      "aliases": ["北京大学", "PKU", "光华管理学院", "汇丰商学院"],
+      "QS_Accounting_Finance": 22,
+      "QS_Economics_Econometrics": 21,
+      "QS_Mathematics": 20,
+      "QS_Statistics_OR": 18,
+      "QS_CS_IS": 12,
+      "rank_history_3yr": {
+        "QS_Mathematics": [26, 23, 20],
+        "QS_CS_IS": [19, 15, 12]
+      },
+      "quant_talent_density_10": 9.5,
+      "quant_talent_note": "国内头部买方/卖方量化核心人才主力输出高校（数学/光华/汇丰量化方向校友密集）",
+      "open_culture_10": 8.0
+    },
+    "Tsinghua University": {
+      "aliases": ["清华大学", "THU", "五道口金融学院", "经管学院"],
+      "QS_Accounting_Finance": 32,
+      "QS_Economics_Econometrics": 34,
+      "QS_Mathematics": 21,
+      "QS_Statistics_OR": 19,
+      "QS_CS_IS": 11,
+      "rank_history_3yr": {
+        "QS_Mathematics": [28, 24, 21],
+        "QS_CS_IS": [15, 13, 11]
+      },
+      "quant_talent_density_10": 9.5,
+      "quant_talent_note": "交叉信息院/数学/五道口向国内外一线量化机构输送大量核心研究员与创始人",
+      "open_culture_10": 8.5
+    },
+    "Fudan University": {
+      "aliases": ["复旦大学", "FDU"],
+      "QS_Accounting_Finance": 53,
+      "QS_Economics_Econometrics": 54,
+      "QS_Mathematics": 55,
+      "QS_Statistics_OR": 48,
+      "QS_CS_IS": 44,
+      "quant_talent_density_10": 9.0,
+      "quant_talent_note": "上海地区卖方金工与公私募量化核心人才重要来源",
+      "open_culture_10": 7.5
+    },
+    "Shanghai Jiao Tong University": {
+      "aliases": ["上海交通大学", "SJTU", "上海高级金融学院", "SAIF"],
+      "QS_Accounting_Finance": 49,
+      "QS_Economics_Econometrics": 62,
+      "QS_Mathematics": 46,
+      "QS_Statistics_OR": 45,
+      "QS_CS_IS": 29,
+      "rank_history_3yr": {
+        "QS_CS_IS": [40, 33, 29]
+      },
+      "quant_talent_density_10": 9.0,
+      "quant_talent_note": "SAIF/安泰/电院向国内量化私募与券商自营输送大量量化研究骨干",
+      "open_culture_10": 8.0
+    },
+    "NYU": {
+      "aliases": ["New York University", "纽约大学", "NYU Stern", "Courant"],
+      "QS_Accounting_Finance": 10,
+      "QS_Economics_Econometrics": 11,
+      "QS_Mathematics": 7,
+      "QS_Statistics_OR": 16,
+      "rank_history_3yr": {
+        "QS_Mathematics": [9, 8, 7]
+      },
+      "quant_talent_density_10": 9.5,
+      "quant_talent_note": "Courant数学所与Stern金融系长期为全球头部对冲基金及量化投研输送核心人才",
+      "open_culture_10": 8.5
+    },
+    "University of Chicago": {
+      "aliases": ["芝加哥大学", "Chicago Booth", "UChicago"],
+      "QS_Accounting_Finance": 7,
+      "QS_Economics_Econometrics": 3,
+      "QS_Mathematics": 15,
+      "QS_Statistics_OR": 12,
+      "quant_talent_density_10": 9.5,
+      "quant_talent_note": "实证资产定价与金融数学重镇",
+      "open_culture_10": 8.0
+    },
+    "MIT": {
+      "aliases": ["Massachusetts Institute of Technology", "麻省理工学院", "MIT Sloan"],
+      "QS_Accounting_Finance": 2,
+      "QS_Economics_Econometrics": 2,
+      "QS_Mathematics": 1,
+      "QS_Statistics_OR": 1,
+      "QS_CS_IS": 1,
+      "quant_talent_density_10": 10.0,
+      "open_culture_10": 9.5
+    }
+  },
+  "brokers_quant_teams": {
+    "华泰证券": {
+      "aliases": ["华泰金工", "华泰证券金融工程"],
+      "tier_score_10": 9.5,
+      "velocity_10": 8.5,
+      "quant_talent_density_10": 9.5,
+      "continuity_10": 9.5,
+      "note": "多因子/人工智能选股系列连续性强，团队稳定，买方/卖方量化人才输出密集"
+    },
+    "开源证券": {
+      "aliases": ["开源金工", "开源证券金融工程"],
+      "tier_score_10": 8.5,
+      "velocity_10": 9.5,
+      "quant_talent_density_10": 8.5,
+      "continuity_10": 9.0,
+      "note": "近年在A股微观结构、行为金融与选股因子领域产出增速与深度突出"
+    },
+    "广发证券": {
+      "aliases": ["广发金工", "广发证券金融工程"],
+      "tier_score_10": 9.5,
+      "velocity_10": 8.0,
+      "quant_talent_density_10": 9.0,
+      "continuity_10": 9.0,
+      "note": "新财富第一梯队，方法论体系成熟"
+    },
+    "兴业证券": {
+      "aliases": ["兴业金工", "兴业证券金融工程"],
+      "tier_score_10": 9.0,
+      "velocity_10": 8.5,
+      "quant_talent_density_10": 8.5,
+      "continuity_10": 9.0,
+      "note": "西学东渐系列扎实"
+    },
+    "国泰君安": {
+      "aliases": ["国君金工", "国泰君安金融工程", "国泰海通"],
+      "tier_score_10": 8.5,
+      "velocity_10": 8.0,
+      "quant_talent_density_10": 8.5,
+      "continuity_10": 8.0,
+      "note": "一线金工团队"
+    },
+    "海通证券": {
+      "aliases": ["海通金工", "海通证券金融工程"],
+      "tier_score_10": 8.5,
+      "velocity_10": 7.0,
+      "quant_talent_density_10": 9.0,
+      "continuity_10": 7.5,
+      "note": "老牌金工重镇，校友遍布公私募量化"
+    },
+    "方正证券": {
+      "aliases": ["方正金工", "方正证券金融工程"],
+      "tier_score_10": 7.5,
+      "velocity_10": 8.5,
+      "quant_talent_density_10": 8.0,
+      "continuity_10": 8.5,
+      "note": "高频/量价转中低频选股系列高产"
+    }
+  }
+}
