@@ -47,7 +47,9 @@ def main():
     prev = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
     payload = build_payload(recs, store.stats(), out, PAPERS)
     # keep the previous stamp when the payload is otherwise identical -> re-runs stay byte-stable
-    same = {k: v for k, v in prev.items() if k != "generated_at"} == payload
+    # (both sides must drop generated_at: payload carries it as None, prev as a string)
+    strip = lambda d: {k: v for k, v in d.items() if k != "generated_at"}
+    same = strip(prev) == strip(payload)
     payload["generated_at"] = (prev.get("generated_at") if same and prev.get("generated_at")
                                else datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
     body = json.dumps(payload, ensure_ascii=False, indent=1)

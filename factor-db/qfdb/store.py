@@ -93,16 +93,18 @@ class Store:
         fp = rec.get("_fingerprint") or fingerprint(name, calc)
         s = slug(name)
         row = self.conn.execute(
-            "SELECT id, factor_name, calc_expr FROM factors WHERE factor_slug=? OR fingerprint=?",
+            "SELECT id, factor_name, calc_expr, record_json FROM factors WHERE factor_slug=? OR fingerprint=?",
             (s, fp),
         ).fetchone()
         if row:
-            # 同指纹视为同一因子：原地刷新 record_json，让上游 bugfix / 重新校验结果能传播，
-            # 但不新增行（幂等）。
+            # 同指纹视为同一因子：记录内容变了才刷新（让上游 bugfix / 重新校验结果能传播）；
+            # 内容一致就真 no-op —— 不写 last_seen / 不记 history，保证重跑后 DB 字节不变。
+            new_json = json.dumps(rec, ensure_ascii=False)
+            if row["record_json"] == new_json:
+                return "duplicate"
             self.conn.execute(
                 "UPDATE factors SET record_json=?, category=?, screening=?, last_seen=? WHERE id=?",
-                (json.dumps(rec, ensure_ascii=False), rec.get("category"),
-                 rec.get("screening_status"), now(), row["id"]),
+                (new_json, rec.get("category"), rec.get("screening_status"), now(), row["id"]),
             )
             self.log("duplicate_refresh", f"{name} refreshed", row["id"])
             self.conn.commit()
