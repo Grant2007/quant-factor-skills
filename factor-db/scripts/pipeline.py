@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""pipeline.py — 一条命令跑完「发现 → 排序 → 下载 → 关键页 → 压缩 → 入库 → 看板」。
+
+自动化等级（越往下越少人工/token）：
+  1. arxiv_search.py            必跑：拉候选（脚本，0 token）
+  2. auto_triage.py             必跑：摘要打分为"含因子清单"的概率，省掉人读 27 条摘要
+  3. auto_harvest.py            选跑（--harvest）：下 PDF + 抽关键页 + 量因子密度
+  4. extract_candidate_blocks.py 选跑（--blocks）：关键页压成"定义块"（-83% token）
+  5. ingest_round1.py           必跑：validator → SQLite 去重 → round1_validated.json
+  6. export_all.py              必跑：CSV / FactorLab / dashboard
+
+只用已有脚本编排，不加新判断逻辑。每步失败即停并标出是哪步。
+
+用法:
+  python scripts/pipeline.py                  # 4/5/6（用已有 recorded 记录）
+  python scripts/pipeline.py --discover       # 1+2+4+5+6
+  python scripts/pipeline.py --harvest --top 8  # 1+2+3+4+5+6
+  python scripts/pipeline.py --dry-run        # 只列要跑什么
+"""
+from __future__ import annotations
+
+import argparse
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+S = ROOT / "scripts"
+
+STEPS = {
+    "discover": ("arxiv_search.py", []),
+    "triage": ("auto_triage.py", []),
+    "harvest": ("auto_harvest.py", ["--top", "8", "--skip-existing"]),
+    "blocks": ("extract_candidate_blocks.py", []),
+    "ingest": ("ingest_round1.py", []),
+    "export": ("export_all.py", []),
+}
+
+
+def run(name: str, extra: list[str] | None = None) -> int:
+    script, args = STEPS[name]
+    cmd = [sys.executable, str(S / script), *(extra if extra is not None else args)]
+    print(f"\n=== [{name}] {' '.join(cmd[1:])}")
+    t0 = time.time()
+    p = subprocess.run(cmd, capture_output=True, text=True)
+    tail = (p.stdout or "").strip().splitlines()[-8:]
+    for line in tail:
+        print("   " + line)
+    if p.returncode != 0:
+        print("   STDERR:", (p.stderr or "")[-600:])
+        print(f"   FAILED exit={p.returncode}")
+        return p.returncode
+    print(f"   ok ({(time.time()-t0):.1f}s)")
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--discover", action="store_true", help="重新跑 arXiv 检索")
+    ap.add_argument("--harvest", action="store_true", help="下 PDF + 抽关键页（慢）")
+    ap.add_argument("--top", type=int, default=8)
+    ap.add_argument("--blocks", action="store_true", help="重抽定义块")
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+
+    plan = []
+    if args.discover:
+        plan += ["discover", "triage"]
+    if args.harvest:
+        plan += ["harvest"]
+    if args.blocks or args.harvest or args.discover:
+        plan += ["blocks"]
+    plan += ["ingest", "export"]
+
+    print("plan:", " -> ".join(plan))
+    if args.dry_run:
+        return 0
+
+    for step in plan:
+        extra = None
+        if step == "harvest":
+            extra = ["--top", str(args.top), "--skip-existing"]
+        rc = run(step, extra)
+        if rc:
+            return rc
+    print("\nPIPELINE OK")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

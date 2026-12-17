@@ -1,0 +1,138 @@
+const S = { data: null, filter: { q: "", cat: "", status: "", freq: "" }, open: new Set() };
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const STATUS_CLASS = { qualified_candidate: "ok", needs_human_review: "warn", rejected: "bad", reference_only: "warn" };
+
+async function boot() {
+  // file:// friendly: data.js sets window.FACTOR_DATA; falls back to fetch when served over http
+  if (window.FACTOR_DATA) { S.data = window.FACTOR_DATA; }
+  else { S.data = await (await fetch("factors.json")).json(); }
+  renderKpis();
+  renderBars("chart-cat", S.data.dictionary.categories);
+  renderBars("chart-tier", S.data.dictionary.evidence_tiers);
+  renderBars("chart-status", S.data.dictionary.statuses);
+  fillSelect("f-cat", Object.keys(S.data.dictionary.categories));
+  fillSelect("f-status", Object.keys(S.data.dictionary.statuses));
+  fillSelect("f-freq", Object.keys(S.data.dictionary.frequencies));
+  renderTable();
+  renderReview();
+  renderPapers();
+  document.getElementById("gen").textContent = "生成于 " + (S.data.generated_at || "");
+}
+
+function fillSelect(id, vals) {
+  const el = document.getElementById(id);
+  vals.forEach(v => { const o = document.createElement("option"); o.value = v; o.textContent = v; el.appendChild(o); });
+}
+
+function renderKpis() {
+  const d = S.data.dictionary, s = S.data.stats || {};
+  const k = [
+    [d.total, "已收录因子"],
+    [Object.keys(d.categories).length, "因子分类"],
+    [S.data.papers.length, "来源论文"],
+    [d.statuses.qualified_candidate || 0, "合格候选"],
+    [d.statuses.needs_human_review || 0, "待人工复核"],
+    [s.n_review_open || 0, "复核队列条目"],
+  ];
+  document.getElementById("kpis").innerHTML = k.map(([n, l]) =>
+    `<div class="kpi"><div class="n">${esc(n)}</div><div class="l">${esc(l)}</div></div>`).join("");
+}
+
+function renderBars(id, obj) {
+  const tot = Object.values(obj).reduce((a, b) => a + b, 0) || 1;
+  const rows = Object.entries(obj).sort((a, b) => b[1] - a[1]);
+  document.getElementById(id).innerHTML = rows.map(([k, v]) => `
+    <div class="bar"><div title="${esc(k)}">${esc(k)}</div>
+      <div class="track"><div class="fill" style="width:${(v / tot * 100).toFixed(1)}%"></div></div>
+      <div class="v">${v}</div></div>`).join("");
+}
+
+function renderTable() {
+  const f = S.filter;
+  const rows = S.data.factors.filter(x => {
+    if (f.cat && x.category !== f.cat) return false;
+    if (f.status && x.screening_status !== f.status) return false;
+    if (f.freq && x.frequency !== f.freq) return false;
+    if (f.q) {
+      const blob = [x.name, x.calc_expr, x.raw_formula, x.financial_logic, x.source_title].join(" ").toLowerCase();
+      if (!blob.includes(f.q.toLowerCase())) return false;
+    }
+    return true;
+  });
+  document.getElementById("count").textContent = `${rows.length} / ${S.data.factors.length}`;
+  const head = `<tr><th style="width:200px">因子</th><th style="width:80px">分类</th><th>计算定义 (calc_expr)</th>
+    <th style="width:120px">频率/市场</th><th style="width:96px">状态</th><th style="width:120px">证据层级</th></tr>`;
+  const body = rows.map(x => {
+    const open = S.open.has(x.id);
+    const st = STATUS_CLASS[x.screening_status] || "";
+    let html = `<tr class="row" data-id="${x.id}"><td><strong>${esc(x.name)}</strong></td>
+      <td><span class="tag">${esc(x.category)}</span></td>
+      <td><code>${esc(x.calc_expr)}</code></td>
+      <td>${esc(x.frequency)}<br><span class="mono">${esc(x.market)}</span></td>
+      <td><span class="tag ${st}">${esc(x.screening_status)}</span></td>
+      <td><span class="tag">${esc(x.evidence_tier || "-")}</span></td></tr>`;
+    if (open) html += `<tr class="detail"><td colspan="6">${detail(x)}</td></tr>`;
+    return html;
+  }).join("");
+  document.getElementById("table").innerHTML = `<table>${head}${body}</table>`;
+  document.querySelectorAll("tr.row").forEach(tr => tr.onclick = () => {
+    const id = Number(tr.dataset.id);
+    S.open.has(id) ? S.open.delete(id) : S.open.add(id);
+    renderTable();
+  });
+}
+
+function detail(x) {
+  const m = x.metrics || {};
+  const metricRows = [
+    ["IC", m.ic_mean], ["RankIC", m.rank_ic_mean], ["ICIR", m.icir], ["t", m.t_stat], ["L/S 收益", m.ls_return],
+  ].filter(([, v]) => v !== null && v !== undefined && v !== "");
+  const vars = (x.variables || []).map(v => `<code>${esc(v.symbol)}</code> ${esc(v.meaning)}`).join(" · ") || "-";
+  return `<div class="kv">
+      <div class="k">原文公式</div><div class="mono">${esc(x.raw_formula)}</div>
+      <div class="k">标准化公式</div><div class="mono">${esc(x.normalized_formula)}</div>
+      <div class="k">变量</div><div>${vars}</div>
+      <div class="k">金融逻辑</div><div>${esc(x.financial_logic)}</div>
+      <div class="k">样本期</div><div>${esc(x.sample_period)}</div>
+      <div class="k">来源</div><div>${esc(x.source_title)}<br><span class="mono">${esc(x.source_url)}</span> · ${esc(x.authors_institution)}</div>
+      <div class="k">实证指标</div><div>${metricRows.length ? metricRows.map(([k, v]) => `${k}: <code>${esc(v)}</code>`).join(" · ") : "<span class='tag'>无单因子指标</span>"}</div>
+      <div class="k">口径引文</div><div>${esc(m.quote)}</div>
+      ${x.review_reasons && x.review_reasons.length ? `<div class="k">复核原因</div><div><ul class="clean">${x.review_reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul></div>` : ""}
+      ${x.open_issues && x.open_issues.length ? `<div class="k">待解问题</div><div><ul class="clean">${x.open_issues.map(r => `<li>${esc(r)}</li>`).join("")}</ul></div>` : ""}
+    </div>`;
+}
+
+function renderReview() {
+  const rows = S.data.factors.filter(x => (x.review_reasons || []).length || x.screening_status === "rejected");
+  const box = document.getElementById("review-list");
+  if (!rows.length) { box.innerHTML = "<p class='note'>队列为空。</p>"; return; }
+  box.innerHTML = `<table><tr><th style="width:200px">因子</th><th style="width:130px">状态</th><th>待复核事项</th></tr>` +
+    rows.map(x => `<tr><td><strong>${esc(x.name)}</strong></td>
+      <td><span class="tag ${STATUS_CLASS[x.screening_status] || ""}">${esc(x.screening_status)}</span></td>
+      <td><ul class="clean">${(x.review_reasons || []).map(r => `<li>${esc(r)}</li>`).join("") || "<li>缺可核对实证指标</li>"}</ul></td></tr>`).join("") +
+    "</table>";
+}
+
+function renderPapers() {
+  document.getElementById("papers").innerHTML = S.data.papers.map(p => {
+    const fs = S.data.factors.filter(f => f.source_title === p.title);
+    return `<div class="paper"><h4>${esc(p.title)}</h4>
+      <div class="meta">${esc(p.authors)} · ${esc(p.year)} · <span class="mono">${esc(p.url)}</span></div>
+      <div class="kv"><div class="k">样本</div><div>${esc(p.sample)}</div>
+        <div class="k">贡献因子</div><div>${fs.length} 条（${[...new Set(fs.map(f => f.category))].join("、")}）</div>
+        <div class="k">主要指标</div><div>${esc(p.headline_metric)}</div></div></div>`;
+  }).join("");
+}
+
+document.querySelectorAll(".tab[data-view]").forEach(t => t.onclick = () => {
+  document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
+  document.querySelectorAll(".view").forEach(x => x.classList.remove("active"));
+  t.classList.add("active");
+  document.getElementById("view-" + t.dataset.view).classList.add("active");
+});
+document.getElementById("q").oninput = e => { S.filter.q = e.target.value; renderTable(); };
+["f-cat", "f-status", "f-freq"].forEach(id => document.getElementById(id).onchange = e => {
+  S.filter[id === "f-cat" ? "cat" : id === "f-status" ? "status" : "freq"] = e.target.value; renderTable();
+});
+boot();

@@ -1,0 +1,234 @@
+[
+ {
+  "arxiv_id": "2612.23417v1",
+  "title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+  "abstract": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
+  "published": "2026-12-14T22:54:28Z",
+  "updated": "2026-12-14T22:54:28Z",
+  "authors": [
+   "Namhyoung Kim",
+   "Jiwon Park",
+   "Yosep Na",
+   "Jae Wook Song"
+  ],
+  "categories": [
+   "cs.LG",
+   "q-fin.CP",
+   "q-fin.PM",
+   "q-fin.ST"
+  ],
+  "url": "http://arxiv.org/abs/2612.23417v1",
+  "pdf": "https://arxiv.org/pdf/2612.23417v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "triage_score": 32,
+  "triage_hits": [
+   "+4×1:csi 300",
+   "+2×3:factor",
+   "+2×2:factors",
+   "+2×3:predict",
+   "+2×2:cross-section",
+   "+2×3:ic ",
+   "+2×1:rankic"
+  ],
+  "formula_lines": 1,
+  "var_defs": 16,
+  "ic_mentions": 0,
+  "perf_mentions": 19,
+  "table_rows": 0,
+  "density_score": 53,
+  "key_pages": "C:\\QuantResearch\\qfs\\factor-db\\data\\key_pages\\2612.23417v1.md",
+  "cached": true
+ },
+ {
+  "arxiv_id": "2304.04676v2",
+  "title": "Adjust factor with volatility model using MAXFLAT low-pass filter and construct portfolio in China A share market",
+  "abstract": "In the field of quantitative finance, volatility models, such as ARCH, GARCH, FIGARCH, SV, EWMA, play the key role in risk and portfolio management. Meanwhile, factor investing is more and more famous since mid of 20 century. CAPM, Fama French three factor model, Fama French five-factor model, MSCI Barra factor model are mentioned and developed during this period. In this paper, we will show why we need adjust group of factors by our MAXFLAT low-pass volatility model. All of our experiments are under China's CSI 300 and CSI 500 universe which represent China's large cap stocks and mid-small cap stocks. Our result shows adjust factors by MAXFLAT volatility model have better performance in both large cap and small cap universe than original factors or other risk adjust factors in China A share. Also the portfolio constructed by MAXFLAT risk adjust factors have continuous excess return and lower beta compare with benchmark index.",
+  "published": "2023-03-29T09:46:12Z",
+  "updated": "2023-04-24T09:47:42Z",
+  "authors": [
+   "Ke Zhang"
+  ],
+  "categories": [
+   "q-fin.RM",
+   "q-fin.ST"
+  ],
+  "url": "http://arxiv.org/abs/2304.04676v2",
+  "pdf": "https://arxiv.org/pdf/2304.04676v2",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns",
+   "all:\"factor investing\" AND all:China"
+  ],
+  "triage_score": 31,
+  "triage_hits": [
+   "+6×2:a share",
+   "+4×1:csi 300",
+   "+3×1:csi 500",
+   "+2×3:factor",
+   "+2×3:factors"
+  ],
+  "formula_lines": 1,
+  "var_defs": 9,
+  "ic_mentions": 0,
+  "perf_mentions": 14,
+  "table_rows": 0,
+  "density_score": 34,
+  "key_pages": "C:\\QuantResearch\\qfs\\factor-db\\data\\key_pages\\2304.04676v2.md",
+  "cached": true
+ },
+ {
+  "arxiv_id": "2607.20168v1",
+  "title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+  "abstract": "Do quantum kernels improve cross-sectional stock return prediction? We run a controlled horse race on the Chinese A-share market in which a quantum fidelity kernel, a projected quantum kernel, and a classical RBF control share identical training subsamples, solver, and tuning budgets, so that only the kernel is exchanged. On the main evaluation -- a point-in-time universe and 170 walk-forward windows (2012-2025) -- no quantum advantage exists: the fidelity kernel is indistinguishable from its RBF control ($Δ$IC $=+0.005$, $p=0.42$), and a $2\\times2$ design crossing kernel type with training budget (a Nystrom extension to the full ~38,000-observation windows) shows quantum kernels matching, but never beating, equal-budget linear models; after family-wise correction no pairwise difference among eleven models is significant, with point estimates favoring penalized linear regressions throughout. We then document how the opposite conclusion arises: a 60-window evaluation on a universe screened with full-sample information makes the same quantum kernel appear dominant on stability criteria and significantly better than neural baselines. Interaction characteristics from the anomalies literature help nothing, quantum or classical; a widened bandwidth grid reveals an interior optimum rather than the near-classical endpoint a coarse grid suggests; and the geometric difference, while large throughout ($g \\gg 1$), does not predict out-of-sample gains ($ρ=-0.20$). We propose protocol standards -- kernel-swap controls, budget-equalized comparisons, point-in-time universes, and multiplicity-robust inference -- for empirical claims of quantum advantage in finance.",
+  "published": "2026-07-22T14:04:12Z",
+  "updated": "2026-07-22T14:04:12Z",
+  "authors": [
+   "Junchi Shen"
+  ],
+  "categories": [
+   "q-fin.PR",
+   "quant-ph",
+   "stat.ML"
+  ],
+  "url": "http://arxiv.org/abs/2607.20168v1",
+  "pdf": "https://arxiv.org/pdf/2607.20168v1",
+  "found_by": [
+   "abs:\"anomaly\" AND abs:\"Chinese\""
+  ],
+  "triage_score": 27,
+  "triage_hits": [
+   "+6×1:a-share",
+   "+4×1:characteristic",
+   "+4×1:characteristics",
+   "+3×1:anomalies",
+   "+2×2:predict",
+   "+2×2:cross-section",
+   "+2×2:ic ",
+   "-1×2:quantum"
+  ],
+  "formula_lines": 5,
+  "var_defs": 6,
+  "ic_mentions": 3,
+  "perf_mentions": 3,
+  "table_rows": 0,
+  "density_score": 34,
+  "key_pages": "C:\\QuantResearch\\qfs\\factor-db\\data\\key_pages\\2607.20168v1.md",
+  "cached": true
+ },
+ {
+  "arxiv_id": "2606.12843v2",
+  "title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+  "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
+  "published": "2026-06-11T03:11:32Z",
+  "updated": "2026-07-20T00:49:33Z",
+  "authors": [
+   "Xiao Han",
+   "Yao Xiao",
+   "Zhen Zhang",
+   "Moxuan Zheng"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.CE"
+  ],
+  "url": "http://arxiv.org/abs/2606.12843v2",
+  "pdf": "https://arxiv.org/pdf/2606.12843v2",
+  "found_by": [
+   "all:\"China\" AND all:\"cross-section\" AND all:returns"
+  ],
+  "triage_score": 28,
+  "triage_hits": [
+   "+6×2:a-share",
+   "+2×3:factor",
+   "+2×3:predict",
+   "+2×1:cross-section",
+   "+2×1:ic "
+  ],
+  "formula_lines": 1,
+  "var_defs": 2,
+  "ic_mentions": 1,
+  "perf_mentions": 13,
+  "table_rows": 0,
+  "density_score": 22,
+  "key_pages": "C:\\QuantResearch\\qfs\\factor-db\\data\\key_pages\\2606.12843v2.md",
+  "cached": true
+ },
+ {
+  "arxiv_id": "2104.12484v1",
+  "title": "Constructing long-short stock portfolio with a new listwise learn-to-rank algorithm",
+  "abstract": "Factor strategies have gained growing popularity in industry with the fast development of machine learning. Usually, multi-factors are fed to an algorithm for some cross-sectional return predictions, which are further used to construct a long-short portfolio. Instead of predicting the value of the stock return, emerging studies predict a ranked stock list using the mature learn-to-rank technology. In this study, we propose a new listwise learn-to-rank loss function which aims to emphasize both the top and the bottom of a rank list. Our loss function, motivated by the long-short strategy, is endogenously shift-invariant and can be viewed as a direct generalization of ListMLE. Under different transformation functions, our loss can lead to consistency with binary classification loss or permutation level 0-1 loss. A probabilistic explanation for our model is also given as a generalized Plackett-Luce model. Based on a dataset of 68 factors in China A-share market from 2006 to 2019, our empirical study has demonstrated the strength of our method which achieves an out-of-sample annual return of 38% with the Sharpe ratio being 2.",
+  "published": "2021-04-26T11:33:52Z",
+  "updated": "2021-04-26T11:33:52Z",
+  "authors": [
+   "Xin Zhang",
+   "Lan Wu",
+   "Zhixue Chen"
+  ],
+  "categories": [
+   "q-fin.PM"
+  ],
+  "url": "http://arxiv.org/abs/2104.12484v1",
+  "pdf": "https://arxiv.org/pdf/2104.12484v1",
+  "found_by": [
+   "all:\"China\" AND all:\"cross-section\" AND all:returns",
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "triage_score": 33,
+  "triage_hits": [
+   "+6×1:a-share",
+   "+6×1:china a-share",
+   "+2×3:factor",
+   "+2×2:factors",
+   "+2×3:predict",
+   "+2×1:cross-section",
+   "+2×1:ic ",
+   "-1×1:dataset",
+   "+6:strong/\\b\\d+\\s*(characteristics|f",
+   "-4:method/(learn-to-rank|learning to"
+  ],
+  "formula_lines": 0,
+  "var_defs": 4,
+  "ic_mentions": 0,
+  "perf_mentions": 12,
+  "table_rows": 0,
+  "density_score": 20,
+  "key_pages": "C:\\QuantResearch\\qfs\\factor-db\\data\\key_pages\\2104.12484v1.md",
+  "cached": true
+ },
+ {
+  "arxiv_id": "2501.08668v1",
+  "title": "Empirical Study on the Factors Influencing Stock Market Volatility in China",
+  "abstract": "This paper mainly utilizes the ARDL model and principal component analysis to investigate the relationship between the volatility of China's Shanghai Composite Index returns and the variables of exchange rate and domestic and foreign bond yields in an internationally integrated stock market. This paper uses a daily data set for the period from July 1, 2010 to April 30, 2024, in which the dependent variable is the Shanghai Composite Index return, and the main independent variables are the spot exchange rate of the RMB against the US dollar, the 10-year treasury bond yields in China and the United States and their lagged variables, with the effect of the time factor added. Firstly, the development of the stock, foreign exchange and bond markets and the basic theories are reviewed, and then each variable is analyzed by descriptive statistics, the correlation between the independent variables and the dependent variable is expanded theoretically, and the corresponding empirical analyses are briefly introduced, and then the empirical analyses and modeling of the relationship between the independent variables and the dependent variable are carried out on the basis of the theoretical foundations mentioned above with the support of the daily data, and the model conclusions are analyzed economically through a large number of tests, then the model conclusions are analyzed economically. economic analysis of the model conclusions, and finally, the author proposes three suggestions to enhance the stability and return of the Chinese stock market, respectively. Key Words: Chinese Stock Market, Volatility, GARCH, ARDL Model",
+  "published": "2025-01-15T09:02:54Z",
+  "updated": "2025-01-15T09:02:54Z",
+  "authors": [
+   "Jingchu Zhang"
+  ],
+  "categories": [
+   "econ.GN",
+   "q-fin.ST"
+  ],
+  "url": "http://arxiv.org/abs/2501.08668v1",
+  "pdf": "https://arxiv.org/pdf/2501.08668v1",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "triage_score": 24,
+  "triage_hits": [
+   "+6×2:chinese stock market",
+   "+2×2:factor",
+   "+2×1:factors",
+   "+2×3:ic "
+  ],
+  "formula_lines": 0,
+  "var_defs": 1,
+  "ic_mentions": 0,
+  "perf_mentions": 1,
+  "table_rows": 0,
+  "density_score": 3,
+  "key_pages": "C:\\QuantResearch\\qfs\\factor-db\\data\\key_pages\\2501.08668v1.md",
+  "cached": true
+ }
+]

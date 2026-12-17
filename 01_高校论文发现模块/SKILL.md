@@ -1,7 +1,7 @@
 ---
 name: university-paper-discovery
 description: "Use when searching university and academic papers on equity factors, especially for A-share mid/low-frequency factor discovery."
-version: 2.4.0
+version: 2.5.1
 author: Hermes Agent (Optimized)
 license: MIT
 metadata:
@@ -44,7 +44,30 @@ A recurring weekly sweep must cover **all 5 source classes** before concluding "
 Also query **Crossref / OpenAlex / Semantic Scholar** APIs for DOI, venue, and metadata verification.
 
 ### 3. PDF Caching & Key-Page Extraction (Token Cost Reduction)
-When an open PDF is downloaded, **do not feed the entire PDF into AI context**. Run:
+
+**一键自动化（推荐，v2.5.1 新增）**：整个「发现 → 排序 → 下载 → 关键页 → 压块 → 校验 → 入库 → 看板」已经串成脚本，
+跑一条命令即可，不用逐篇手动操作、也不用把摘要/全文塞进上下文：
+
+```bash
+cd factor-db
+python scripts/pipeline.py                     # 入库+导出（用已有记录，幂等）
+python scripts/pipeline.py --discover          # 重新检索 arXiv → 摘要打分 → 压块 → 入库 → 导出
+python scripts/pipeline.py --harvest --top 8   # 再自动下 PDF + 抽关键页 + 量因子密度（慢）
+```
+
+各步脚本（都可单独跑）：
+
+| 脚本 | 作用 | 实测效果 |
+|---|---|---|
+| `factor-db/scripts/arxiv_search.py` | arXiv 6 组查询 + 关键词过滤 | 27 篇候选（已去噪） |
+| `factor-db/scripts/auto_triage.py` | 摘要打分排序（枚举句式 +6，方法论句式 -4） | 替代"人读 27 条摘要挑 5 篇" |
+| `factor-db/scripts/auto_harvest.py` | 自动下 PDF + 调 `key_page_extractor` + 量"因子密度" | 密度分可判哪篇真有因子清单 |
+| `factor-db/scripts/extract_candidate_blocks.py` | 关键页 → 只留"因子定义块"（表格/公式/逗号清单） | 199,714 → 33,284 字符（**-83%**） |
+
+> 读论文时**只读 `data/raw/blocks/<id>.md`（0.4-13KB），不要读整篇 key_pages（10-45KB）**。
+> 只有 `blocks` 里查不到某个因子时，才回退读 `data/key_pages/<id>.md` 或 `_full_*.txt`。
+
+单篇手动跑时：
 ```bash
 python3 scripts/key_page_extractor.py --input <paper.pdf> --output <paper_key_pages.json> --top-k 8
 ```

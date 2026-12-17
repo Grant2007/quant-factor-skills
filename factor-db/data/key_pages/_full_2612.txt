@@ -1,0 +1,1416 @@
+LEXICON: Making Factors Talk with Language-Grounded
+Anchors in Stock Return Prediction
+Namhyoung Kim
+Hanyang University
+Seoul, Republic of Korea
+x7jeon8gi@hanyang.ac.kr
+Jiwon Park
+Hanyang University
+Seoul, Republic of Korea
+jiwonpark@hanyang.ac.kr
+Yosep Na
+Hanyang University
+Seoul, Republic of Korea
+skdytpq@hanyang.ac.kr
+Jae Wook Song∗
+Hanyang University
+Seoul, Republic of Korea
+jwsong@hanyang.ac.kr
+Abstract
+Modern neural architectures improve cross-sectional stock-return
+prediction, but their latent representations lack stable financial
+identities across stocks and dates. We propose LEXICON, an inter-
+pretable factor model in which prediction and explanation share
+one computation path. LEXICON comprises: (i) a frozen anchor dic-
+tionary of atomic financial concepts, expressed as natural-language
+propositions tied to market states observable at prediction time
+and embedded by a frozen language model; (ii) a temporal–cross-
+sectional encoder grounded using those observed states; and (iii)
+balanced Optimal Transport that composes anchors into factors.
+Each learned factor composition defines the factor’s financial mean-
+ing and provides the weights used to compute stock-specific load-
+ings. The systematic score thus decomposes exactly into factor-
+and anchor-level contributions, with a bounded idiosyncratic alpha
+reported separately. On CSI 300 and S&P 500, LEXICON attains the
+highest mean RankIC (0.0773 and 0.0128, respectively) among 11
+baselines, as well as the highest gross annualized return and Sharpe
+ratio in both markets. Semantic audits show that anchor alignments
+agree with observed market states, and ablations and inference-
+time audits support the predictive roles of state grounding, balanced
+composition, and anchor identity.
+CCS Concepts
+• Computing methodologies → Learning latent representa-
+tions; • Applied computing → Economics; Business intelligence.
+Keywords
+Stock Prediction, Semantic Representation, Optimal Transport, In-
+terpretable Machine Learning
+ACM Reference Format:
+Namhyoung Kim, Jiwon Park, Yosep Na, and Jae Wook Song. 2027. LEXICON:
+Making Factors Talk with Language-Grounded Anchors in Stock Return
+Prediction. In Proceedings of the 33rd ACM SIGKDD Conference on Knowledge
+Discovery and Data Mining (KDD ’27). ACM, New York, NY, USA, 14 pages.
+https://doi.org/XXXXXXX.XXXXXXX
+1 Introduction
+When a portfolio manager asks why a stock was recommended,
+“momentum is strengthening” or “volatility has entered a high regime”
+∗Corresponding author.
+This work is licensed under a Creative Commons Attribution 4.0 International License.
+KDD ’27, San Jose, CA, USA
+© 2027 Copyright held by the owner/author(s).
+ACM ISBN 978-1-4503-XXXX-X/2018/06
+https://doi.org/XXXXXXX.XXXXXXX
+Figure 1: Overview of the LEXICON framework.
+is an actionable answer; “its representation moved in a certain latent
+direction” is not. This gap highlights a structural mismatch between
+the flexibility of modern return predictors and the stable financial
+semantics that interpretation demands. Because cross-sectional re-
+turn prediction suffers from low signal-to-noise ratios, complex
+inter-asset dependencies, and frequent regime shifts [12, 14, 41],
+the field has turned to machine learning models that capture non-
+linear interactions and conditional factor structures [3, 7, 12, 17, 20].
+Their latent coordinates, however, are not intrinsically tied to sta-
+ble financial language for explanation across stocks and dates [30].
+Conversely, classical factor models organize returns around named
+factors and additive return decompositions that naturally connect
+to portfolio construction [9–11, 31], yet their fixed factor vocabu-
+laries and linear specifications restrict the structures that can be
+learned from large-scale stock-characteristic data. We view this as
+a translation problem in which the model must learn the market’s
+statistical regularities while expressing them in the reusable lan-
+guage of finance (Figure 1). This raises a central question: Can a
+model learn factor structure from market data while explaining its
+predictions faithfully in a reusable financial language?
+Post-hoc methods such as LIME, SHAP, and Integrated Gradients
+attribute a fitted prediction to its input features [25, 29, 33], but
+do not make human-readable financial concepts part of the predic-
+tive computation. Intrinsic approaches, including self-explaining
+networks and concept-based models [2, 19, 39], do place concepts
+inside the predictor, yet they neither define a shared cross-sectional
+factor structure over those concepts nor decompose factor-level con-
+tributions exactly into concept-level contributions. What is missing
+is a compositional factor language: a fixed vocabulary of concepts
+tied to observable market states, over which each factor’s semantic
+identity is learned as a distribution—fixing the units of meaning
+without fixing the factor structure.
+A frozen pretrained language model (PLM) provides the semantic
+space in which such a vocabulary can live. PLMs embed natural-
+language descriptions into a shared space where related proposi-
+tions lie close together [6, 28], and language-guided representation
+arXiv:2612.23417v1  [cs.LG]  14 Dec 2026
+
+<<<PAGEBREAK>>>
+
+KDD ’27, August 2027, San Jose, CA, USA Kim et al.
+learning shows that such embeddings can supervise representa-
+tions in other modalities [21, 22, 27]. Freezing the PLM turns this
+space into a common semantic reference, allowing concept descrip-
+tions embedded once to remain comparable across all stocks and
+dates while the factor structure is learned. We propose LEXICON
+(Language-EXpressive Interpretable COncept Network),1 a factor
+model in which the systematic factor component and its attribution
+share a single computation path.
+LEXICON consists of three tightly coupled components. (1)
+Frozen anchor dictionary. Each anchor is an atomic financial
+concept expressed as a short natural-language proposition tied
+to a market state observable at prediction time and embedded
+using the frozen PLM. The resulting dictionary provides a fixed
+semantic interface for comparisons across stocks and dates. (2)
+Grounded temporal–cross-sectional encoder. A temporal and
+cross-sectional encoder maps each stock into the anchor space
+and is trained to distinguish the observable low, neutral, and high
+states within each supervised family, such as 20-day momentum.
+The stock–anchor similarities used for grounding also enter the
+factor loadings after cross-sectional standardization. (3) Factor se-
+mantics via Optimal Transport. LEXICON learns the semantic
+identity of each factor as a balanced Optimal Transport composition
+of the anchors [5, 15]. The same composition defines the factor’s
+financial meaning and aggregates a stock’s anchor alignments into
+its factor loading. The factor’s date-specific latent value multiplies
+this loading to produce the factor contribution. Because the loading
+is linear in the anchors, the contribution decomposes exactly over
+them. Every prediction therefore decomposes into named factor
+contributions traceable to their atomic anchors, plus an idiosyn-
+cratic alpha that is bounded by design and reported separately.
+Our main contributions are summarized as follows:
+• Observable-state grounding. We ground stock representations
+in a frozen PLM anchor space using family-wise states observable
+at prediction time, without manually annotated concept labels.
+• Optimal Transport factor semantics. Balanced Optimal Trans-
+port learns anchor compositions to define factor semantics and
+construct stock-specific loadings from stock–anchor alignments.
+• Exact contribution accounting. Systematic predictions decom-
+pose exactly into factor- and anchor-level contributions, with a
+bounded idiosyncratic alpha reported separately.
+• Predictive and interpretive evaluation. LEXICON achieves
+the highest RankIC on CSI 300 and S&P 500 alongside the highest
+annualized return and Sharpe ratio. The explanation behavior
+of LEXICON is audited at horizons that receive no grounding
+supervision and under inference-time interventions.
+2 Related Work
+2.1 Cross-Sectional Prediction and
+Factor-Structured Models
+Classical asset-pricing models explain returns through named fac-
+tors and factor loadings, yielding an additive structure compatible
+with portfolio construction and risk reporting [9–11, 31]. Machine
+learning asset pricing extends this framework by learning nonlinear
+1Code is available at https://github.com/finxlab/lexicon.
+return functions and latent factors from high-dimensional char-
+acteristics [12, 13]. Recent latent-factor models learn conditional,
+graph-structured, or discrete factor representations [7, 8, 17], while
+cross-sectional sequence architectures model temporal dynamics
+and inter-stock relations [3, 20, 38]. Although these models improve
+predictive flexibility, their factors remain defined by statistical role
+rather than by semantic identities that persist across stocks and
+dates. LEXICON retains a learned factor structure while defining
+each factor’s semantic identity as a distribution over a frozen anchor
+dictionary.
+2.2 Discrete Representations and
+Concept-Based Interpretability
+Vector quantization maps continuous representations to recurring
+units from a finite codebook [34] and has been applied to latent
+financial factors [18]. Discreteness alone, however, does not make
+a code semantically meaningful or guarantee that a label attached
+to it reflects the prediction process. Concept bottleneck and self-
+explaining models instead place human-interpretable concepts in-
+side the predictor [2, 19, 39], but typically require concept supervi-
+sion or do not construct reusable cross-sectional factors from those
+concepts. LEXICON fixes a vocabulary of observable atomic states
+while learning soft factor compositions over it, yielding exact factor-
+and anchor-level decompositions of the systematic component.
+2.3 Language Grounding and Optimal Transport
+PLMs provide a semantic geometry for natural-language descrip-
+tions [28]. Contrastive image–text objectives align visual represen-
+tations to text embeddings [27], and recent work uses language
+embeddings to shape discrete codebooks so that learned units in-
+herit textual semantics [21, 22]. Entropy-regularized Optimal Trans-
+port provides a differentiable mechanism for constructing balanced
+couplings [5] and has been used to align embedding spaces [1].
+LEXICON differs from these usages in three ways. The language
+space is frozen rather than co-trained, grounding targets are de-
+rived from observable market states rather than manually paired
+annotations, and the Optimal Transport coupling constructs the
+anchor compositions that define factor semantics and enter the
+factor-loading computation, rather than serving as an auxiliary
+alignment loss.
+3 Preliminaries
+3.1 Task and Interpretability Requirements
+On each trading date 𝑡, we observe a cross-section of 𝑁𝑡 stocks.
+Stock 𝑖 is represented by a trailing feature window 𝑥𝑖,𝑡 ∈ R𝐿×𝐶,
+where 𝐿 is the lookback length and 𝐶 is the feature dimension. Let
+𝑟𝑖,𝑡+1:𝑡+𝐻 denote its 𝐻-day forward return. We use the date-wise
+rank-normalized return as the training target:
+𝑦𝑖,𝑡 = CSRankNorm𝑡
+(︁𝑟𝑖,𝑡+1:𝑡+𝐻 )︁ , (1)
+where CSRankNorm𝑡 denotes Qlib’s date-wise cross-sectional rank
+normalization [37].
+LEXICON predicts the same-date cross-sectional score using
+ˆ𝑦𝑖,𝑡 =𝛼𝑖,𝑡+ 1√ 𝐾 𝜷 ⊤ 𝑖,𝑡𝝀𝑡 =𝛼𝑖,𝑡+ 𝐾∑︁ 𝑘=1 𝑐𝑖,𝑘,𝑡, 𝑐𝑖,𝑘,𝑡 = 1√ 𝐾 𝛽𝑖,𝑘,𝑡𝜆𝑘,𝑡, (2)
+
+<<<PAGEBREAK>>>
+
+LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction KDD ’27, August 2027, San Jose, CA, USA
+where 𝐾 is the number of factors, 𝛽𝑖,𝑘,𝑡 is the stock-specific factor
+loading, 𝜆𝑘,𝑡 is the date-𝑡 value of factor 𝑘 inferred from a shared
+market representation (Section 4.4), and 𝛼𝑖,𝑡 is the stock-specific
+idiosyncratic component. The 1/
+√
+𝐾 scaling stabilizes the aggregate
+scale across 𝐾. Each forward pass processes one complete cross-
+section, and all cross-sectional quantities introduced below are
+computed within date.
+We require the predictor to provide (i) a finite vocabulary of
+human-readable financial concepts shared across stocks and dates,
+(ii) a compositional definition of each factor over this vocabulary,
+and (iii) an exact decomposition of systematic factor contributions
+into concept-level contributions through the actual prediction path,
+such that ∑︁𝐾 𝑘=1 𝑐𝑖,𝑘,𝑡 = ˆ𝑦𝑖,𝑡 −𝛼𝑖,𝑡 .
+3.2 Balanced Entropy-Regularized Optimal
+Transport
+Given marginals 𝑎 ∈ Δ𝑀 and 𝜇 ∈ Δ𝐾 , an affinity matrix Γ ∈
+R𝑀×𝐾 , and 𝜀 > 0, entropy-regularized Optimal Transport in the
+Kantorovich formulation seeks
+Π★ = arg max
+Π∈U(𝑎,𝜇)
+{⟨Π, Γ⟩+𝜀𝐻(Π)},
+U(𝑎,𝜇) =
+{︁
+Π≥ 0 : Π1𝐾 =𝑎, Π⊤1𝑀 =𝜇 }︁ , (3)
+where 𝐻(Π) =−∑︁ 𝑚,𝑘 Π𝑚,𝑘 log Π𝑚,𝑘. This is the standard entropy-
+regularized Kantorovich problem written in affinity-maximization
+form, equivalently with transport cost matrix −Γ [5, 15]. A Kan-
+torovich coupling may split the mass of a single source atom across
+multiple targets, while 𝜀 controls the concentration of the resulting
+coupling. Sinkhorn iterations compute Π★ through alternating row
+and column scaling. In LEXICON, the two marginal constraints
+enforce the prescribed anchor masses and factor capacities, yielding
+the balanced compositions used in Section 4.3.
+4 LEXICON
+Figure 2 presents the computation path of LEXICON. With the date
+index omitted, the encoders map each stock’s temporal history and
+same-date cross-sectional context to a stock representation ℎ𝑖 and
+a shared market representation ℎmkt (Section 4.2). Comparing each
+ℎ𝑖 with the frozen anchor basis 𝐵 (Section 4.1) and standardizing
+the similarities across stocks gives the stock–anchor alignments
+𝑧𝑖,𝑚. Balanced Optimal Transport defines each factor’s financial
+meaning as a distribution 𝑞𝑘,: over anchors (Section 4.3), which is
+shared across all stocks and dates after training and converts the
+alignments into factor loadings 𝛽𝑖,𝑘. A head on ℎmkt produces the
+date-specific latent factors 𝜆𝑘, and their products with the load-
+ings yield contributions that decompose exactly over anchors (Sec-
+tion 4.4). Their sum combines with an idiosyncratic alpha𝛼𝑖 from
+the Mixture-of-Experts branch (Section 4.5) to form the predic-
+tion ˆ𝑦𝑖 = ∑︁ 𝑘𝛽𝑖,𝑘𝜆𝑘/ √ 𝐾+𝛼𝑖. Table 1 marks each quantity as fixed,
+learned, or computed.
+4.1 Frozen Anchor Dictionary
+Let F denote a set of descriptor–horizon families, where each family
+𝑓 ∈F represents one financial descriptor at one horizon, such as 20-
+day momentum, 10-day realized volatility, or 20-day price–volume
+confirmation. Each family specifies a deterministic scalar observable
+Table 1: Quantities on the computation path, marked as fixed
+before training, learned and shared across all stocks and
+dates, or computed per stock and date in the forward pass.
+Quantity Status
+Anchor basis𝐵 and hyperparameters Fixed
+EncodersT andC Learned
+Representationsℎ𝑖 ,ℎmkt and alignments𝑧𝑖,𝑚 Computed
+Factor queries𝑢𝑘 , marginal𝜇, and compositions𝑞𝑘,: Learned
+Loadings𝛽𝑖,𝑘 Computed
+Latent-factor head𝑔𝜓 Learned
+Latent factors𝜆𝑘 and contributions𝑐𝑖,𝑘 ,𝐴𝑖,𝑚 Computed
+Router, experts MLP𝑒 , and scale𝛾𝛼 Learned
+Idiosyncratic alpha𝛼𝑖 and prediction ˆ𝑦𝑖 Computed
+𝜙𝑓 : R𝐿×𝐶 → R, so that 𝜙𝑓(𝑥𝑖,𝑡) is the corresponding value for stock
+𝑖 on date 𝑡, computed using only information available at prediction
+time. Let S ={low, neutral, high} denote the ordinal state set. We
+define one anchor for every family–state pair:
+D =F×S, 𝑀 =|D| = 3|F|, (4)
+where 𝑀 is the total number of anchors. Our dictionary contains
+11 descriptors over five horizons, giving |F| = 55 families and
+𝑀 = 165 anchors. To determine each stock’s observed state within
+a family, let 𝑃 cs 𝑓,𝑡 denote the empirical percentile map of observable
+𝑓 over the same-date cross-section, with ties assigned their average
+percentile. We compute
+𝜋𝑖,𝑓,𝑡 =𝑃 cs 𝑓,𝑡 (︁𝜙𝑓(𝑥𝑖,𝑡))︁ , 𝑠𝑖,𝑓,𝑡 =
+⎧⎪⎪⎪⎨
+⎪⎪⎪⎩
+low, 𝜋𝑖,𝑓,𝑡 ≤𝜃,
+neutral, 𝜃 <𝜋𝑖,𝑓,𝑡 < 1−𝜃,
+high, 𝜋𝑖,𝑓,𝑡 ≥ 1−𝜃,
+(5)
+where 0 <𝜃 < 1/2. Each anchor is a short natural-language proposi-
+tion describing the descriptor, horizon, and state of its family–state
+pair in Eq. (4). For example, with 𝜃 = 0.2, the high-state anchor
+of the 20-day momentum family can be verbalized as “The stock’s
+20-day trailing momentum is in the top cross-sectional quintile on
+the current date.” The anchors describe observable states without
+prespecifying whether those states are favorable. Their signed con-
+tributions are learned through the factor model.
+A frozen PLM embeds a canonical proposition and a training
+rewording for each anchor. An uncentered SVD fitted to these raw
+embeddings first projects them to 𝑑 dimensions. In the projected
+space, each anchor combines a state-specific contrast within its
+family with a language-derived direction shared by the family. The
+shared direction keeps descriptors and horizons distinguishable
+while preserving the differences among the three states of a family.
+The resulting anchors form the semantic basis 𝐵 =[𝑏⊤ 1 ; ... ;𝑏⊤ 𝑀]∈
+R𝑀×𝑑. The complete anchor inventory and compiler are provided
+in Appendices A and B. Once constructed, 𝐵 remains frozen, and
+the PLM is not used during prediction.
+4.2 Grounded Temporal–Cross-Sectional
+Encoder
+Because each forward pass processes one complete cross-section,
+we fix a date 𝑡, write 𝑁 =𝑁𝑡 , and omit the date index throughout
+the remainder of Section 4. A temporal encoder T first maps each
+
+<<<PAGEBREAK>>>
+
+KDD ’27, August 2027, San Jose, CA, USA Kim et al.
+Figure 2: Architecture of LEXICON. Left: a temporal encoder and a [CLS]-augmented cross-sectional Transformer produce stock
+representations, trained to identify each supervised family’s observed state in the frozen anchor space, and a shared market
+representation. Middle: balanced Optimal Transport composes the frozen anchors into factor semantics under a uniform anchor
+marginal and a learned factor marginal. Right: the same compositions turn stock–anchor alignments into loadings, whose
+products with latent factors give factor contributions. A bounded idiosyncratic alpha completes the exact decomposition.
+stock’s trailing feature window to a fixed-dimensional representa-
+tion. A cross-sectional encoder C then prepends a learnable [CLS]
+token and jointly contextualizes all stocks:
+ℎtmp 𝑖 =T(𝑥𝑖), (︂
+ℎmkt,ℎ1,...,ℎ𝑁
+)︂
+=C
+(︂
+[CLS;ℎtmp 1 ;... ;ℎtmp 𝑁 ] )︂ . (6)
+We implement T using DLinear [40], which decomposes each fea-
+ture sequence into trend and seasonal components, applies linear
+projections along the temporal dimension, and mixes the result-
+ing features into ℎtmp 𝑖 . The cross-sectional encoder C is a Trans-
+former [35] without stock-position encodings. Its stock outputs
+are therefore permutation equivariant, while its [CLS] output is
+permutation invariant. We use ℎ𝑖 ∈ R𝑑 as the contextualized repre-
+sentation of stock 𝑖 and ℎmkt ∈ R𝑑 as the shared representation of
+the same-date market.
+Because both grounding and the construction of factor seman-
+tics compare representations in the anchor space, all subsequent
+semantic comparisons use the stabilized cosine similarity
+cos(𝑣,𝑣′) = 𝑣⊤𝑣′
+max(∥𝑣∥2,𝜖n) max(∥𝑣′∥2,𝜖n). (7)
+We ground each stock representation by requiring it to distinguish
+the observable states within each supervised family. Let Fg ⊆F
+denote the families used for direct grounding supervision. For each
+𝑓 ∈Fg, let 𝐵𝑓 ∈ R3×𝑑 denote the submatrix of 𝐵 containing the low-,
+neutral-, and high-state anchor embeddings of family 𝑓 , ordered as
+in S. The three cosine similarities between ℎ𝑖 and the rows of 𝐵𝑓
+serve as the classification scores for family 𝑓 , with the observed
+state𝑠𝑖,𝑓 of Eq. (5) as the target. The grounding objective is
+Lground = 1 𝑁|Fg| 𝑁∑︁ 𝑖=1 ∑︁ 𝑓∈Fg CrossEntropy (︁cos(ℎ𝑖,𝐵𝑓), 𝑠𝑖,𝑓 )︁ , (8)
+where cos(ℎ𝑖,𝐵𝑓)∈ R3 contains the cosine similarities with the
+low-, neutral-, and high-state anchors, respectively. Because the
+anchor embeddings are frozen, the grounding loss updates only
+the temporal and cross-sectional encoders. Families outside Fg
+remain in the factor and prediction paths but receive no direct
+grounding supervision. These ungrounded families are used for the
+state-agreement audit in Section 5.5.
+4.3 Anchor Compositions for Factor Semantics
+We instantiate the balanced Optimal Transport problem in Eq. (3)
+with the 𝑀 anchors as source atoms and 𝐾 target atoms, which
+we call factor slots. Slot 𝑘 is the 𝑘th column of the coupling and
+carries no financial meaning until it receives its anchor composition.
+Accordingly, Π𝑚,𝑘 represents the mass transported from anchor 𝑚
+to factor slot 𝑘. Each factor slot 𝑘 has a learnable query 𝑢𝑘 ∈ R𝑑
+that scores its affinity with every anchor:
+Γ𝑚,𝑘 = cos(𝑏𝑚,𝑢𝑘) 𝜏aff , (9)
+where 𝜏aff is a fixed temperature. The query 𝑢𝑘 determines which an-
+chors factor slot 𝑘 prefers, but is neither its semantic representation
+nor its date-specific value.
+Substituting Γ into Eq. (3) with the uniform anchor marginal
+𝑎𝑚 = 1/𝑀, which gives every anchor the same source mass, and
+a learned positive factor marginal 𝜇 with ∑︁ 𝑘𝜇𝑘 = 1, we obtain a
+coupling that satisfies
+𝐾∑︁
+𝑘=1
+Π★ 𝑚,𝑘 = 1 𝑀, 𝑀∑︁ 𝑚=1 Π★ 𝑚,𝑘 =𝜇𝑘. (10)
+The row constraint preserves each anchor’s prescribed mass, while
+the column constraint assigns factor slot 𝑘 the learned capacity
+𝜇𝑘. The parameterization and lower bound of 𝜇 are provided in
+Appendix D.
+
+<<<PAGEBREAK>>>
+
+LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction KDD ’27, August 2027, San Jose, CA, USA
+Normalizing each column of the coupling gives the correspond-
+ing distribution over anchors:
+𝑞𝑘,𝑚 =
+Π★ 𝑚,𝑘
+𝜇𝑘
+,
+𝑀∑︁
+𝑚=1
+𝑞𝑘,𝑚 = 1. (11)
+The resulting 𝑞𝑘,: defines the financial semantics of factor 𝑘, with
+its highest-mass anchors providing the factor description. Because
+the coupling depends only on the frozen anchors and the global
+parameters 𝑢 and 𝜇, Sinkhorn is recomputed as these parameters
+are updated during training. After training, the resulting coupling
+and anchor compositions are fixed and shared across all stocks
+and dates. The complete composition is used below to construct
+stock-specific factor loadings.
+4.4 Factor Loadings, Latent Factors, and Exact
+Decomposition
+For each anchor𝑚, we standardize the similarities cos(ℎ𝑖,𝑏𝑚) across
+the current cross-section and denote the resulting stock–anchor
+alignments by 𝑧𝑖,𝑚 (Appendix C). The factor loading of stock 𝑖 on
+factor𝑘 is then
+𝛽𝑖,𝑘 =
+∑︁𝑀
+𝑚=1 𝑞𝑘,𝑚𝑧𝑖,𝑚
+𝜎𝑘
+, (12)
+where 𝜎𝑘 is the stabilized cross-sectional standard deviation of∑︁
+𝑚𝑞𝑘,𝑚𝑧𝑖,𝑚. Thus, the same composition that defines factor 𝑘’s
+financial semantics also aggregates stock–anchor alignments into
+its stock-specific loading.
+A two-layer MLP maps the [CLS] market representation to the
+date-specific latent factors:
+𝝀 =𝑔𝜓(ℎmkt), 𝑐𝑖,𝑘 = 1√ 𝐾 𝛽𝑖,𝑘𝜆𝑘. (13)
+Here, 𝜆𝑘 is latent factor 𝑘 on the current date, and 𝑐𝑖,𝑘 is its contri-
+bution to the prediction of stock 𝑖. The 𝑘th output of 𝑔𝜓 is paired
+directly with the corresponding factor loading 𝛽𝑖,𝑘, without an in-
+tervening factor rotation or an external factor input. The factor
+contributions are scaled by 1/
+√
+𝐾 to stabilize the scale of their ag-
+gregate as 𝐾 varies. The systematic component of the prediction is
+therefore ∑︁ 𝑘𝑐𝑖,𝑘.
+Substituting the factor loading in Eq. (12) into the factor contri-
+bution in Eq. (13) and exchanging the order of summation gives the
+exact anchor-level decomposition:
+𝐴𝑖,𝑚 =𝑧𝑖,𝑚
+𝐾∑︁
+𝑘=1
+𝑞𝑘,𝑚𝜆𝑘
+√
+𝐾𝜎𝑘
+,
+𝐾∑︁
+𝑘=1
+𝑐𝑖,𝑘 =
+𝑀∑︁
+𝑚=1
+𝐴𝑖,𝑚. (14)
+Here, 𝐴𝑖,𝑚 aggregates the contribution of anchor 𝑚 across all factors
+to stock 𝑖’s systematic prediction. This equality follows directly
+from the forward computation and does not imply a causal effect
+on realized returns.
+4.5 Bounded Idiosyncratic Alpha and Training
+Objective
+The named factor path is restricted to the frozen anchor vocabulary.
+To capture additional stock-specific variation that is not assigned a
+financial-language interpretation, we use a separate sparse Mixture-
+of-Experts branch [32]. Let ¯ℎ and 𝜎ℎ denote the cross-sectional mean
+and element-wise standard deviation of {ℎ𝑖}𝑁 𝑖=1. The branch input
+for stock𝑖 is
+𝜉𝑖 =[ℎ𝑖; ¯ℎ;𝜎ℎ]. (15)
+A noisy top-𝑅 router assigns each stock to at most 𝑅 of 𝐸 scalar-
+output MLP experts MLP1,..., MLP𝐸:
+𝛿𝑖 =
+𝐸∑︁
+𝑒=1
+𝑤𝑖,𝑒 MLP𝑒(𝜉𝑖), 𝑤𝑖,𝑒 ≥ 0,
+𝐸∑︁
+𝑒=1
+𝑤𝑖,𝑒 = 1, ∥𝑤𝑖∥0 ≤𝑅.
+(16)
+Routing noise is applied only during training. We bound and center
+the residual within the current cross-section:
+𝛼𝑖 =𝛾𝛼
+[︄
+tanh(𝛿𝑖)− 1 𝑁 𝑁∑︁ 𝑗=1 tanh(𝛿𝑗) ]︄ , 0 <𝛾𝛼 <𝑐𝛼. (17)
+Here, 𝛾𝛼 is a learned residual scale, and 𝑐𝛼 > 0 is a fixed hyperpa-
+rameter that upper-bounds it. Thus, ∑︁ 𝑖𝛼𝑖 = 0 and |𝛼𝑖| < 2𝑐𝛼 . The
+resulting 𝛼𝑖 serves as a separate residual outside the named factor
+decomposition.
+Combining the systematic and residual components gives
+ˆ𝑦𝑖 =
+𝐾∑︁
+𝑘=1
+𝑐𝑖,𝑘 +𝛼𝑖 =
+𝑀∑︁
+𝑚=1
+𝐴𝑖,𝑚+𝛼𝑖. (18)
+The training objective is
+L =𝜆predLpred +𝜆groundLground +𝜆resLres +𝜆routeLroute, (19)
+where Lpred is the date-wise MSE between cross-sectionally cen-
+tered predictions and targets, Lres =𝑁−1 ∑︁ 𝑖𝛼2 𝑖 penalizes residual
+magnitude, and Lroute balances expert importance and routing
+load [32]. All learned quantities in Table 1 are trained end-to-end,
+while the anchor dictionary remains frozen.
+For each stock-date, LEXICON exposes its factor- and anchor-
+level contributions, the corresponding factor loadings, and the date-
+specific latent factors. Within a fitted model, the frozen dictio-
+nary and shared factor compositions provide a common financial-
+language reference for factor identities and anchor attributions
+across stock-dates. The idiosyncratic alpha is reported separately
+and carries no semantics.
+5 Experiments
+We evaluate LEXICON on the CSI 300 and S&P 500 through pre-
+dictive and economic performance, sensitivity analyses, ablations
+and controls, and interpretability evidence. All results use the 2022–
+2024 out-of-sample period, with identical preprocessing, data splits,
+and evaluation protocols across predictive baselines.
+Research Questions. We address four questions:
+• RQ1 (Predictive and economic performance): Does LEXI-
+CON improve cross-sectional ranking accuracy and portfolio
+outcomes over competitive neural and factor-model baselines?
+• RQ2 (Robustness and component contribution): How sensi-
+tive is LEXICON to hyperparameter choices, and which compo-
+nents are necessary for this performance?
+• RQ3 (Explanation validity): Do prediction-path anchor align-
+ments agree with observed states at horizons that receive no
+grounding supervision, and is the ranking signal concentrated in
+the named decomposition rather than the alpha branch?
+
+<<<PAGEBREAK>>>
+
+KDD ’27, August 2027, San Jose, CA, USA Kim et al.
+• RQ4 (Mechanism of OT): Does the balanced-OT composition
+operate in the forward prediction path, or does it act only as a
+training-time regularizer?
+5.1 Experimental Setting
+5.1.1 Datasets and Protocol. We conduct experiments on the CSI 300
+and S&P 500 universes using Qlib [37]. Model inputs consist of the
+Alpha158 feature set with a lookback window of 𝐿 = 20 trading
+days. Letting 𝑝𝑖,𝑡 denote the closing price of stock 𝑖 on date 𝑡, the
+raw prediction target is𝑟𝑖,𝑡 =𝑝𝑖,𝑡+5/𝑝𝑖,𝑡+1 − 1.
+We use chronological splits of 2009–2019 for training, 2020–2021
+for validation, and 2022–2024 for testing. Features are normalized
+using the training-fitted RobustZScoreNorm, with missing values
+handled by Fillna. Labels used for training and validation are
+normalized within each date using CSRankNorm. Both universes use
+Qlib’s point-in-time index constituents, and Appendix E details the
+treatment of corporate actions, delistings, and missing prices.
+5.1.2 Baselines. Baselines span three groups: feature-based pre-
+dictors (XGBoost [4], Transformer [35], iTransformer [23], and
+GAT [36]); latent-factor models (CAE [13], FactorVAE [7], FactorVQ-
+VAE [17], and FactorGCL [8]); and stock-prediction architectures
+(DTML [38], MASTER [20], and MATCC [3]). All methods use iden-
+tical splits and preprocessing, with hyperparameters selected on
+the validation set.
+5.1.3 Evaluation Metrics. We evaluate predictive ranking and port-
+folio performance. At each prediction date 𝑡, we average the cross-
+sectional percentile ranks of the five seed predictions and select
+the top 10% of stocks to form an equal-weight long-only portfolio.
+A new portfolio is formed each trading day, entered at the close
+of 𝑡+ 1, and liquidated at the close of 𝑡+ 5. The daily strategy
+return averages the returns of all concurrently active formation-
+date portfolios. The same protocol is applied to every model and
+market, and all portfolio results are reported gross of transaction
+costs. Appendix E provides formal metric and portfolio definitions
+and reports turnover, net-of-cost results, and trading restrictions.
+Reported metrics include:
+• RankIC: Average daily Spearman correlation between predicted
+and realized returns.
+• RankICIR: Mean RankIC divided by its across-day standard
+deviation.
+• AR: Annualized gross portfolio return.
+• MDD: Maximum peak-to-trough drawdown magnitude.
+• Sharpe: Annualized gross Sharpe ratio.
+• WinRate: Fraction of days with positive portfolio return.
+5.1.4 Implementation Details. LEXICON is implemented in Py-
+Torch [26] on a single RTX 3090. We train five seeds for each model.
+Predictive metrics are averaged across seeds, while portfolio re-
+sults use the percentile-rank ensemble described above. The anchor
+dictionary contains 𝑀=165 anchors (55 families from eleven de-
+scriptors over five horizons, with three states each), embedded by
+a frozen financial sentence encoder2 and projected to 𝑑=128 dimen-
+sions (Appendix B). The model maps Alpha158 sequences of length
+𝐿=20 to five-day forward-return scores via a DLinear temporal
+2FinLang/finance-embeddings-investopedia. A general-purpose encoder is com-
+pared in Section 5.4.
+Figure 3: Cumulative gross returns of equal-weight top-decile
+long-only portfolios on (a) CSI 300 and (b) S&P 500 over
+2022–2024. Signals use the five-seed percentile-rank ensem-
+ble. Portfolios are formed daily, entered at the close of𝑡+ 1,
+and exited at the close of 𝑡+ 5, with concurrently active port-
+folio returns averaged each day. LEXICON is highlighted.
+encoder and one cross-sectional attention layer, producing𝑑=128-
+dimensional representations. We use 𝐾=128 factors for S&P 500 and
+𝐾=512 for CSI 300, with 30 Sinkhorn iterations, a factor-marginal
+floor parameter of 0.08, and a 1/
+√
+𝐾 contribution scale. The alpha
+branch uses a sparse mixture-of-experts with scale cap 𝑐𝛼=0.03
+(eight experts with top-4 for S&P 500 and two experts with top-1
+for CSI 300). Training uses AdamW [24] with early stopping on val-
+idation loss. The loss weights are 1.0 (prediction), 𝜆ground=0.1/0.05
+(S&P 500/CSI 300),𝜆res=5×10−4, and𝜆route=10−3.
+5.2 Main Results
+Table 2 summarizes out-of-sample predictive-ranking and portfo-
+lio performance, while Figure 3 shows cumulative gross portfolio
+returns. LEXICON achieves the highest RankIC on both markets
+(0.0773 on CSI 300 and 0.0128 on S&P 500), with RankICIR leading
+on S&P 500 and ranking second on CSI 300 (0.4326 vs. 0.4443 for
+FactorVAE). Under the fixed-holding protocol, LEXICON attains the
+highest gross annualized return, Sharpe ratio, and win rate on both
+markets. On CSI 300, it achieves an annualized return of 20.21%
+and a Sharpe ratio of 1.012, compared with the strongest respective
+baselines, MATCC at 18.11% and FactorVAE at 1.002. On S&P 500,
+LEXICON records the highest point estimates at 10.55% and 0.619,
+narrowly exceeding DTML at 10.50% and 0.597. The advantage is
+concentrated in return and risk-adjusted performance rather than
+drawdown, for which FactorVAE and XGB rank first on CSI 300
+and S&P 500, respectively. One-sided tests of paired daily RankIC
+differences with Newey–West HAC standard errors indicate that
+LEXICON’s ranking advantage on CSI 300 is statistically signifi-
+cant against 9 of 11 baselines at 𝑝 < 0.05. The differences against
+FactorVAE (𝑝 = 0.247) and DTML (𝑝 = 0.267) are not significant.
+On S&P 500, where absolute RankIC levels are smaller, LEXICON
+attains the highest point estimate, though most pairwise differences
+are not statistically separable (Appendix H).
+5.3 Sensitivity Analysis
+Figure 4 varies four hyperparameters around the per-market main
+configuration. The number of factors 𝐾 is market dependent. CSI 300,
+where the cross-sectional signal is stronger, peaks at 𝐾=512, whereas
+the S&P 500 favors 𝐾=128 and degrades at larger 𝐾. More factor
+slots help where the signal supports them and overfit where it is
+
+<<<PAGEBREAK>>>
+
+LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction KDD ’27, August 2027, San Jose, CA, USA
+Table 2: Predictive-ranking and gross fixed-holding portfolio performance on CSI 300 and S&P 500.
+CSI 300 S&P 500
+Model RankIC↑ RankICIR↑ AR↑ MDD↓ Sharpe↑ WinRate↑ RankIC↑ RankICIR↑ AR↑ MDD↓ Sharpe↑ WinRate↑
+XGB 0.0558 0.3817 0.0926 0.2617 0.5286 0.4681 0.0085 0.0773 0.0869 0.1885 0.4959 0.5007
+Transformer 0.0633 0.3941 0.1174 0.2598 0.6722 0.4931 0.0063 0.0515 0.0905 0.2043 0.5275 0.5207
+iTransformer 0.0556 0.3831 0.1225 0.2190 0.7173 0.4848 −0.0031 −0.0276 0.0311 0.2681 0.2521 0.5033
+GAT 0.0617 0.3653 0.0505 0.3047 0.3269 0.4751 0.0010 0.0071 0.0463 0.2319 0.3096 0.4967
+CAE 0.0520 0.3266 0.0784 0.2649 0.4731 0.4806 0.0042 0.0367 0.0659 0.2032 0.4427 0.5220
+FactorVAE 0.0741 0.4443 0.1767 0.1948 1.0019 0.5000 0.0040 0.0302 0.0521 0.2464 0.3625 0.5140
+FactorVQVAE 0.0659 0.3926 0.1058 0.1949 0.6855 0.4848 −0.0010 −0.0075 0.0471 0.2513 0.3336 0.5207
+FactorGCL 0.0586 0.3484 0.1294 0.2619 0.6621 0.4931 0.0076 0.0564 0.0678 0.2014 0.4246 0.5314
+DTML 0.0736 0.4258 0.1773 0.2638 0.8400 0.4931 0.0058 0.0459 0.1050 0.2471 0.5967 0.5260
+MASTER 0.0646 0.3829 0.1504 0.2456 0.8138 0.4931 0.0070 0.0519 0.0701 0.2427 0.4241 0.5274
+MATCC 0.0629 0.3689 0.1811 0.2445 0.9330 0.4834 0.0015 0.0099 0.0640 0.2109 0.4448 0.5234
+LEXICON 0.0773 0.4326 0.2021 0.2658 1.0119 0.5042 0.0128 0.0783 0.1055 0.2016 0.6185 0.5327
+Note: Best and second best per column. All metrics use the 2022–2024 test period. RankIC and RankICIR are averaged across five seeds. Portfolio metrics use the five-seed
+percentile-rank ensemble and an equal-weight top-decile long-only portfolio formed daily, entered at the close of 𝑡+ 1, and exited at the close of 𝑡+ 5. Returns from concurrently
+active formation-date portfolios are averaged each day. Portfolio results are gross of transaction costs and contain 722 daily observations for CSI 300 and 749 for S&P 500.
+Figure 4: Sensitivity of test RankIC (mean over five seeds, ±1
+std) on CSI 300 (top) and S&P 500 (bottom) to the number
+of factors 𝐾, grounding weight 𝜆ground, residual mixture-of-
+experts configuration 𝐸×𝑅, and representation dimension 𝑑.
+thin. Grounding prefers a moderate weight. CSI 300 peaks at 0.05 and
+falls at 0.10, while S&P 500 is worst at 0.01 and keeps improving
+up to 0.10, so a stronger grounding signal helps more where the
+raw signal is weaker. Residual capacity trades off against the named
+path. CSI 300 is best with the smallest residual (2×1) and drops
+sharply at 8×4, whereas S&P 500 benefits from the larger one. A
+minimal residual suffices on CSI 300, although removing the branch
+entirely still degrades training (Section 5.5). The representation di-
+mension is stable. Both markets peak at 𝑑=128. Across all four axes
+the main configuration sits at or near the optimum and RankIC
+varies smoothly.
+5.4 Ablation and Control Studies
+Component ablations. Table 3 shows that removing or modify-
+ing components of LEXICON degrades test RankIC across both
+markets. Removing the grounding objective drops S&P 500 RankIC
+from 0.0128 to 0.0049, indicating that anchor-state alignment aids
+forecasting beyond interpretability. Permuting state assignments
+{low, neutral, high} reduces CSI 300 RankIC to 0.0630, suggesting
+that anchors rely on proper state alignment rather than serving
+as a static basis. Replacing balanced coupling with independent
+softmax over anchors for each factor lowers RankIC to 0.0699 on
+CSI 300 and 0.0060 on S&P 500, highlighting the contribution of
+Table 3: Component ablation of LEXICON (test RankIC). The
+upper block presents component ablations, while the lower
+block controls the language-derived anchor basis and, in the
+final row, replaces the anchored path itself.
+Variant CSI 300 S&P 500
+LEXICON 0.0773 0.0128
+w/o grounding loss 0.0672 0.0049
+w/ permuted state assignments 0.0630 0.0086
+w/o balanced OT (softmax) 0.0699 0.0060
+w/ uniform factor marginal 0.0733 0.0065
+w/ one factor per anchor (𝐾=165) 0.0685 0.0053
+w/o MoE residual (single MLP) 0.0523 0.0079
+w/ random anchors (frozen) 0.0730 0.0048
+w/ trainable random-init anchors 0.0705 0.0081
+w/ general-purpose encoder 0.0547 0.0094
+w/ shuffled anchor sentences 0.0731 0.0042
+w/ unconstrained latent factors 0.0505 0.0045
+marginal constraints in Eq. (3). Keeping Optimal Transport but fix-
+ing every factor’s marginal to 1/𝐾 gives 0.0733 and 0.0065, between
+the softmax variant and the full model. Using each anchor as its
+own factor, with no learned composition, gives 0.0685 and 0.0053.
+Replacing the sparse Mixture-of-Experts residual with a single MLP
+induces the largest upper-block drop on CSI 300 from 0.0773 to
+0.0523, implying that conditional routing shapes the training path
+despite small inference effects (Section 5.5).
+Anchor basis controls. In the lower block, random frozen anchors
+yield 0.0730 on CSI 300 and 0.0048 on S&P 500. On S&P 500, random
+anchors perform comparably to omitting grounding (0.0049), indi-
+cating that structural bottlenecking without language semantics
+yields no gain and ruling out a purely generic regularization effect.
+This market asymmetry indicates a higher utility of language pri-
+ors in markets where raw signals are thinner. Making the random
+anchors trainable gives 0.0705 and 0.0081, below LEXICON in both
+markets. Re-embedding the identical 165-anchor dictionary with
+a general-purpose sentence encoder (all-MiniLM-L6-v2) lowers
+RankIC to 0.0547 on CSI 300 and 0.0094 on S&P 500. Shuffling the
+anchor sentences across anchors, which keeps the set and geometry
+
+<<<PAGEBREAK>>>
+
+KDD ’27, August 2027, San Jose, CA, USA Kim et al.
+Figure 5: High-minus-low alignment for the ungrounded 30-
+session momentum family versus the observed percentile
+(S&P 500), for models trained without (left) and with (right)
+the grounding loss. Faint curves are per-date profiles over
+five seeds and the bold curve is their mean.
+of their embeddings but leaves no anchor with its own sentence,
+lowers RankIC to 0.0731 and 0.0042, the level of the frozen random
+anchors. In the last row, replacing the anchored path with 𝐾 freely
+learned factor vectors achieves 0.0505 on CSI 300 and 0.0045 on
+S&P 500, showing that freely learned factors do not substitute for
+the frozen language prior.
+Feature-recombination controls. To confirm that LEXICON’s per-
+formance advantage stems from continuous alignment rather than
+simple feature recombination, we evaluate Ridge and LightGBM [16]
+baselines trained directly on the anchor observables, the state indi-
+cators, and the full 158 features. These feature-level baselines reach
+at most 0.0542 on CSI 300 and 0.0083 on S&P 500, which LEXICON
+exceeds by 43% and 54%. Because discrete state indicators yield the
+weakest performance, at most 0.0346 and 0.0057, the advantage
+appears to derive from learned continuous alignments rather than
+discrete anchor labels alone.
+5.5 Explanation Audits
+State agreement at ungrounded horizons. The 5- and 30-session
+families receive no grounding supervision, so we test whether their
+high-minus-low alignment differences separate top versus bottom
+quintiles of observed characteristics. Because each audited observ-
+able is correlated with the same descriptor at adjacent supervised
+horizons, we remove from the alignment difference, within each
+date, its linear fit on the observed percentiles of that descriptor at
+those horizons. Conditional AUROC ranges from 0.521 to 0.555
+across the four market–horizon settings (Table 4), compared with
+raw AUROC values of 0.612–0.787, and all four 95% confidence in-
+tervals lie above 0.5. Under the same audit, models trained without
+grounding, with random anchors, or with permuted states reach
+conditional values of 0.47–0.52 and raw values of at most 0.54. Fig-
+ure 5 illustrates the 30-session momentum family, where applying
+the grounding loss to the supervised horizons shifts a nearly flat re-
+lation ( ¯𝜌𝑠=+0.11) toward a monotonic one ( ¯𝜌𝑠=+0.77). Appendix F
+details the protocol and a raw-path counterfactual audit.
+Recurring factor meanings. We test whether separately trained
+models learn factors with the same meaning. A factor’s dominant
+descriptor is the one whose 15 anchors receive the largest total
+Table 4: State agreement at ungrounded horizons. Adj. is the
+AUROC of the adjacent supervised observables alone.
+Market Horizon Raw Adj. Cond. [95% CI]
+S&P 500 5 0.710 0.898 0.535 [0.528, 0.542]
+S&P 500 30 0.787 0.973 0.555 [0.548, 0.562]
+CSI 300 5 0.612 0.901 0.521 [0.508, 0.541]
+CSI 300 30 0.665 0.972 0.536 [0.519, 0.555]
+weight in its composition 𝑞𝑘,:. We match the factors of two models
+one-to-one by composition cosine with the Hungarian algorithm
+and report the share of matched pairs with the same dominant
+descriptor, using the same models at random initialization as the
+reference. Across the 10 seed pairs, training raises this share from
+59% to 85% on CSI 300 and from 55% to 81% on S&P 500, against
+59% and 48% with shuffled anchor sentences and 55% and 30% with
+frozen random anchors. Between the two markets, where each
+S&P 500 factor is matched to a distinct CSI 300 factor over 25 seed
+combinations, it rises from 71% to 94%. Between models trained on
+2009–2014 and on 2015–2019 (25 pairs), it rises from 59% to 78% on
+CSI 300 and from 55% to 73% on S&P 500.
+Neutralizing high-contribution anchors. An anchor may accu-
+rately reflect an observable market state yet contribute little to the
+prediction. For each stock and date, we set the alignments 𝑧𝑖,𝑚 of
+the 10 anchors with the largest |𝐴𝑖,𝑚| to their cross-sectional mean
+of zero and recompute the prediction with all parameters of the
+five trained models frozen. Test RankIC falls from 0.0773 to 0.0730
+on CSI 300 in all five seeds and from 0.0128 to 0.0098 on S&P 500
+in four of five, and 30% and 51% of top-decile stocks leave the top
+decile. Neutralizing 10 random anchors or the 10 with the smallest
+|𝐴𝑖,𝑚| changes RankIC by at most 0.0002 and moves at most 13.1%
+of top-decile stocks on average over seeds. The ranking therefore
+depends on the anchors that the decomposition identifies as the
+largest contributors.
+Idiosyncratic-alpha audit. Exactness of Eqs. (14) and (18) holds
+by construction. The risk is that the alpha branch carries the rank-
+ing signal, which the cap 𝑐𝛼 does not preclude. The admissible
+range |𝛼𝑖| < 0.06 equals 0.5–1.0 times the cross-sectional stan-
+dard deviation of predicted scores, leaving ample room to reorder
+stocks. In trained models, however, the mean absolute alpha re-
+mains below 0.03% of the mean absolute systematic component,
+and setting 𝛼𝑖 = 0 at inference changes test RankIC by less than
+4 × 10−6 (Appendix F). The cap alone does not force this negli-
+gible inference-time contribution. Retraining without the branch
+nonetheless lowers RankIC from 0.0128 to 0.0067 on S&P 500 and
+from 0.0773 to 0.0551 on CSI 300, indicating that the branch aids
+training without carrying material ranking signal at inference.
+Functional role of balanced OT. Because retrained models adapt
+to alternative compositions, Table 3 cannot isolate forward-path
+mechanisms from training-time regularization. We therefore inter-
+vene on 𝑞𝑘,𝑚 in trained CSI 300 models at inference while holding
+parameters fixed. We summarize the factor bank, the set of normal-
+ized factor embeddings ¯𝑏𝑘 ∝ ∑︁ 𝑚𝑞𝑘,𝑚𝑏𝑚, by its effective rank 𝑟eff,
+defined as the exponential entropy of its normalized singular values,
+and by its mean pairwise cosine ¯𝑐. Figure 6 shows the factor bank
+
+<<<PAGEBREAK>>>
+
+LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction KDD ’27, August 2027, San Jose, CA, USA
+Figure 6: Joint-PCA of the factor bank under three composi-
+tions (trained CSI 300 model). Balanced OT (left) stays high-
+rank and predictive, factor-wise anchor softmax (middle)
+collapses toward a common direction, and anchor permuta-
+tion (right) keeps spread but loses meaning.
+Figure 7: Explanations for one long (PANW) and one short
+(FII) forecast, showing price around the forecast date (dashed)
+and the four largest signed descriptor contributions with
+each descriptor’s observed percentiles at the five horizons.
+under each composition. An independent softmax over anchors for
+each factor reduces RankIC from 0.0773 to 0.0356 while collapsing
+𝑟eff from 39.9 to 6.5 and raising ¯𝑐 from 0.044 to 0.951. Permut-
+ing anchor identities instead preserves a non-collapsed geometry
+(𝑟eff=50.2, ¯𝑐=0.255), yet reduces RankIC to 0.0012. The balanced
+marginals thus appear to mitigate factor collapse, while predic-
+tion relies primarily on anchor identity. We do not claim that OT
+improves semantic alignment. That question is assessed by the
+state-agreement audit.
+5.6 Outcome-Linked Case Study
+Figure 7 traces one long and one short forecast using the same
+named quantities that compute the score, aggregated per descriptor
+as 𝐶𝑖,𝑑 = ∑︁ 𝑚:desc(𝑚)=𝑑𝐴𝑖,𝑚. The two stocks are the highest- and
+lowest-scoring names on the first test date of a quarter and serve
+as qualitative illustrations, not aggregate evidence. Reading these
+cases requires one distinction. The state label and the contribution
+sign answer different questions. The state label describes the ob-
+served regime. The contribution sign, by Eq. (14), is determined
+by the alignment 𝑧𝑖,𝑚 together with the 𝜆-weighted composition
+mass on that anchor, and therefore reflects what the model has
+learned about that state. Since anchors encode states rather than
+directions of favorability (Section 4.1), a positive contribution from
+low-momentum anchors is a reversal signal, not a claim of strong
+momentum.
+PANW, October 1, 2024. PANW is in the low-momentum state at
+all five horizons (percentiles 0.034–0.174) with negative high-minus-
+low alignments, matching the observed input. The 𝜆-weighted com-
+position mass on the low-momentum anchors is positive on that
+date, so these anchors contribute +0.0181 of the +0.0244 momen-
+tum total. The factor contributing most to the long score has three
+highest-mass anchors, all low-momentum (combined mass 0.6237),
+and their positive contribution on that date is a reversal signal.
+Trend strength (+0.0195) and volume trend (+0.0116) follow, and
+PANW realizes+6.92% over five days.
+FII, July 3, 2023. FII shows the opposite regime, with range-
+position percentiles of 0.843 and 0.920 at 30 and 60 sessions, trend
+slope in the top quintile at four of five horizons, and positive align-
+ments. The 𝜆-weighted mass on these high-state anchors is negative
+on that date, so range position contributes −0.0931, up/down bal-
+ance −0.0837, and trend slope −0.0689, producing a short forecast.
+In the CSI 300 model, the factor that contributes most to this short
+score places 0.63 of its mass on three high trend-slope anchors. FII
+realizes−3.17%.
+In the S&P 500 model of the PANW case, the ten factors with
+the largest mean absolute contributions, averaged over all stocks
+and dates in the test period, each have three highest-mass anchors
+that share the same descriptor and state. The first is a low trend-
+slope factor whose top three anchors hold 0.64 of its mass, and the
+second a low-momentum factor with 0.62, about 35 times the 0.018
+that any three anchors would receive under uniform mass. Beyond
+these two cases, Appendix G reports incorrect forecasts whose state
+descriptions remain aligned with the observed inputs, separating
+explanation validity from predictive correctness.
+6 Conclusion and Limitations
+We introduced LEXICON, a factor model in which financial concepts
+directly participate in prediction. Balanced Optimal Transport com-
+poses frozen, observable-state anchors into factors, and the same
+compositions construct stock-specific loadings. This design allows
+every systematic prediction to be decomposed exactly into factor-
+and anchor-level contributions. Using the same anchor vocabulary,
+LEXICON achieves the highest mean RankIC among compared
+methods on CSI 300 and S&P 500 alongside the highest annualized
+return and Sharpe ratio. Inference-time interventions show that
+balanced OT prevents factor collapse and that predictions depend
+on the learned anchor identities. LEXICON does not provide causal
+explanations. Interpretation is limited to the predefined anchor vo-
+cabulary, the idiosyncratic alpha remains uninterpreted, and state
+agreement at ungrounded horizons varies across anchor families.
+Even with these limitations, LEXICON provides a direct and ver-
+ifiable account of how named financial states contribute to each
+prediction.
+Acknowledgments
+This work was supported by the National Research Foundation of
+Korea (NRF) grant funded by the Korea government (MSIT, Ministry
+of Science and ICT) (No. RS-2026-25487692) and the Institute of
+Information & Communications Technology Planning & Evaluation
+(IITP) grant funded by the Korea government (MSIT) (No. RS-2026-
+25548925).
+
+<<<PAGEBREAK>>>
+
+KDD ’27, August 2027, San Jose, CA, USA Kim et al.
+References
+[1] David Alvarez-Melis and Tommi Jaakkola. 2018. Gromov-Wasserstein alignment
+of word embedding spaces. In Proceedings of the 2018 conference on empirical
+methods in natural language processing. 1881–1890.
+[2] David Alvarez Melis and Tommi Jaakkola. 2018. Towards robust interpretability
+with self-explaining neural networks. Advances in neural information processing
+systems 31 (2018).
+[3] Zhiyuan Cao, Jiayu Xu, Chengqi Dong, Peiwen Yu, and Tian Bai. 2024. Matcc: A
+novel approach for robust stock price prediction incorporating market trends and
+cross-time correlations. In Proceedings of the 33rd ACM International Conference
+on Information and Knowledge Management. 187–196.
+[4] Tianqi Chen and Carlos Guestrin. 2016. Xgboost: A scalable tree boosting system.
+In Proceedings of the 22nd acm sigkdd international conference on knowledge
+discovery and data mining. 785–794.
+[5] Marco Cuturi. 2013. Sinkhorn distances: Lightspeed computation of optimal
+transport. Advances in neural information processing systems 26 (2013).
+[6] Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2018. Bert:
+Pre-training of deep bidirectional transformers for language understanding. arXiv
+preprint arXiv:1810.04805 (2018).
+[7] Yitong Duan, Lei Wang, Qizhong Zhang, and Jian Li. 2022. Factorvae: A proba-
+bilistic dynamic factor model based on variational autoencoder for predicting
+cross-sectional stock returns. In Proceedings of the AAAI conference on artificial
+intelligence, Vol. 36. 4468–4476.
+[8] Yitong Duan, Weiran Wang, and Jian Li. 2025. FactorGCL: A Hypergraph-Based
+Factor Model with Temporal Residual Contrastive Learning for Stock Returns
+Prediction. In Proceedings of the AAAI Conference on Artificial Intelligence, Vol. 39.
+173–181.
+[9] Eugene F Fama and Kenneth R French. 1992. The cross-section of expected stock
+returns. the Journal of Finance 47, 2 (1992), 427–465.
+[10] Eugene F Fama and Kenneth R French. 1993. Common risk factors in the returns
+on stocks and bonds. Journal of financial economics 33, 1 (1993), 3–56.
+[11] Eugene F Fama and Kenneth R French. 2015. A five-factor asset pricing model.
+Journal of financial economics 116, 1 (2015), 1–22.
+[12] Shihao Gu, Bryan Kelly, and Dacheng Xiu. 2020. Empirical asset pricing via
+machine learning. The Review of Financial Studies 33, 5 (2020), 2223–2273.
+[13] Shihao Gu, Bryan Kelly, and Dacheng Xiu. 2021. Autoencoder asset pricing
+models. Journal of Econometrics 222, 1 (2021), 429–450.
+[14] Ronen Israel, Bryan T Kelly, and Tobias J Moskowitz. 2020. Can Machines’
+Learn’Finance? Journal of Investment Management (2020).
+[15] Leonid Kantorovitch. 1958. On the translocation of masses. Management science
+5, 1 (1958), 1–4.
+[16] Guolin Ke, Qi Meng, Thomas Finley, Taifeng Wang, Wei Chen, Weidong Ma,
+Qiwei Ye, and Tie-Yan Liu. 2017. Lightgbm: A highly efficient gradient boosting
+decision tree. Advances in neural information processing systems 30 (2017).
+[17] Namhyoung Kim, Seung Eun Ock, and Jae Wook Song. 2025. FactorVQVAE:
+Discrete latent factor model via Vector Quantized Variational Autoencoder.
+Knowledge-Based Systems 318 (2025), 113460.
+[18] Namhyoung Kim and Jae Wook Song. 2026. Vector-Quantized Discrete Latent
+Factors Meet Financial Priors: Dynamic Cross-Sectional Stock Ranking Prediction
+for Portfolio Construction. arXiv preprint arXiv:2605.13407 (2026).
+[19] Pang Wei Koh, Thao Nguyen, Yew Siang Tang, Stephen Mussmann, Emma Pier-
+son, Been Kim, and Percy Liang. 2020. Concept bottleneck models. In International
+conference on machine learning. PMLR, 5338–5348.
+[20] Tong Li, Zhaoyang Liu, Yanyan Shen, Xue Wang, Haokun Chen, and Sen Huang.
+2024. Master: Market-guided stock transformer for stock price forecasting. In
+Proceedings of the AAAI Conference on Artificial Intelligence, Vol. 38. 162–170.
+[21] Guotao Liang, Baoquan Zhang, Yaowei Wang, Xutao Li, Yunming Ye, Huaibin
+Wang, Chuyao Luo, Kola Ye, et al. 2024. Lg-vq: Language-guided codebook
+learning. arXiv preprint arXiv:2405.14206 (2024).
+[22] Guotao Liang, Baoquan Zhang, Zhiyuan Wen, Junteng Zhao, Yunming Ye, Kola
+Ye, and Yao He. 2025. Towards Improved Text-Aligned Codebook Learning:
+Multi-Hierarchical Codebook-Text Alignment with Long Text. In Proceedings of
+the Computer Vision and Pattern Recognition Conference. 4060–4069.
+[23] Yong Liu, Tengge Hu, Haoran Zhang, Haixu Wu, Shiyu Wang, Lintao Ma, and
+Mingsheng Long. 2023. itransformer: Inverted transformers are effective for time
+series forecasting. arXiv preprint arXiv:2310.06625 (2023).
+[24] Ilya Loshchilov and Frank Hutter. 2017. Decoupled weight decay regularization.
+arXiv preprint arXiv:1711.05101 (2017).
+[25] Scott M Lundberg and Su-In Lee. 2017. A unified approach to interpreting model
+predictions. Advances in neural information processing systems 30 (2017).
+[26] Adam Paszke, Sam Gross, Francisco Massa, Adam Lerer, James Bradbury, Gregory
+Chanan, Trevor Killeen, Zeming Lin, Natalia Gimelshein, Luca Antiga, et al. 2019.
+Pytorch: An imperative style, high-performance deep learning library. Advances
+in neural information processing systems 32 (2019).
+[27] Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh,
+Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark,
+et al. 2021. Learning transferable visual models from natural language supervision.
+In International conference on machine learning. PmLR, 8748–8763.
+[28] Nils Reimers and Iryna Gurevych. 2019. Sentence-bert: Sentence embeddings
+using siamese bert-networks. In Proceedings of the 2019 conference on empirical
+methods in natural language processing and the 9th international joint conference
+on natural language processing (EMNLP-IJCNLP). 3982–3992.
+[29] Marco Tulio Ribeiro, Sameer Singh, and Carlos Guestrin. 2016. " Why should i
+trust you?" Explaining the predictions of any classifier. In Proceedings of the 22nd
+ACM SIGKDD international conference on knowledge discovery and data mining.
+1135–1144.
+[30] Cynthia Rudin. 2019. Stop explaining black box machine learning models for
+high stakes decisions and use interpretable models instead. Nature machine
+intelligence 1, 5 (2019), 206–215.
+[31] William F Sharpe. 1964. Capital asset prices: A theory of market equilibrium
+under conditions of risk. The journal of finance 19, 3 (1964), 425–442.
+[32] Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le,
+Geoffrey Hinton, and Jeff Dean. 2017. Outrageously large neural networks: The
+sparsely-gated mixture-of-experts layer. arXiv preprint arXiv:1701.06538 (2017).
+[33] Mukund Sundararajan, Ankur Taly, and Qiqi Yan. 2017. Axiomatic attribution
+for deep networks. In International conference on machine learning. PMLR, 3319–
+3328.
+[34] Aaron Van Den Oord, Oriol Vinyals, et al. 2017. Neural discrete representation
+learning. Advances in neural information processing systems 30 (2017).
+[35] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. 2017. Attention is all
+you need. Advances in neural information processing systems 30 (2017).
+[36] Petar Veličković, Guillem Cucurull, Arantxa Casanova, Adriana Romero, Pietro
+Lio, and Yoshua Bengio. 2017. Graph attention networks. arXiv preprint
+arXiv:1710.10903 (2017).
+[37] Xiao Yang, Weiqing Liu, Dong Zhou, Jiang Bian, and Tie-Yan Liu. 2020. Qlib: An
+ai-oriented quantitative investment platform. arXiv preprint arXiv:2009.11189
+(2020).
+[38] Jaemin Yoo, Yejun Soun, Yong-chan Park, and U Kang. 2021. Accurate multivariate
+stock movement prediction via data-axis transformer with multi-level contexts.
+In Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery &
+Data Mining. 2037–2045.
+[39] Mateo Espinosa Zarlenga, Pietro Barbiero, Gabriele Ciravegna, Giuseppe Marra,
+Francesco Giannini, Michelangelo Diligenti, Zohreh Shams, Frederic Precioso,
+Stefano Melacci, Adrian Weller, et al. 2022. Concept embedding models: Beyond
+the accuracy-explainability trade-off. arXiv preprint arXiv:2209.09056 (2022).
+[40] Ailing Zeng, Muxi Chen, Lei Zhang, and Qiang Xu. 2023. Are transformers
+effective for time series forecasting?. In Proceedings of the AAAI conference on
+artificial intelligence, Vol. 37. 11121–11128.
+[41] Lu Zhang and Lei Hua. 2025. Major issues in high-frequency financial data
+analysis: A survey of solutions. Mathematics 13, 3 (2025), 347.
+Appendix
+A Anchor Dictionary Inventory
+Table 5 lists each descriptor with its deterministic observable 𝜙𝑓
+and the low- and high-state clauses used to verbalize the anchors.
+The neutral clause follows the same pattern (e.g., “moderate trailing
+momentum”). Every observable is a standard Alpha158 character-
+istic of the stock’s own trailing window, so each anchor state is
+computable at prediction time from the model input alone. The sign
+column gives the orientation applied to the raw Qlib feature so that
+larger 𝜙𝑓 always corresponds to the high state of the named quan-
+tity. Qlib’s ROCℎ and VMAℎ are inverted ratios and are therefore
+negated. The grounded set Fg of Section 4.2 contains the 10-, 20-,
+and 60-session families of all eleven descriptors (|Fg| = 33). The 5-
+and 30-session families receive no grounding supervision and are
+reserved for the state-agreement audit (Appendix F).
+A.1 Anchor sentences
+Each anchor sentence combines the descriptor, a horizon phrase,
+and the state clause of Table 5. The horizon phrase gives the exact
+session count and a distinct semantic time scale, with an immediate
+one-trading-week reading from the latest 5 sessions, a short tactical
+two-trading-week reading from the latest 10 sessions, a monthly
+
+<<<PAGEBREAK>>>
+
+LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction KDD ’27, August 2027, San Jose, CA, USA
+Table 5: The eleven descriptors of the anchor dictionary. Each descriptor is instantiated at horizons ℎ∈{5, 10, 20, 30, 60} sessions
+with three cross-sectional states (Eq. (5),𝜃 = 0.2).
+Descriptor Observable𝜙𝑓 (Qlib Alpha158) Sign Low state High state
+Momentum ROCℎ = Ref(𝑐,ℎ)/𝑐 − weak or negative trailing momentum strong positive trailing momentum
+Realized volatility STDℎ = Std(𝑐,ℎ)/𝑐 + subdued price fluctuations elevated price fluctuations and risk
+Trend slope BETAℎ = Slope(𝑐,ℎ)/𝑐 + a downward price trend an upward price trend
+Trend strength RSQRℎ =𝑅2 of linear close–time fit + a weak and irregular trend a strong and persistent trend
+Range position RSVℎ = 𝑐−Min(𝑙,ℎ) Max(𝑢,ℎ)−Min(𝑙,ℎ) + a price near the bottom of its recent range a price near the top of its recent range
+Up/down balance CNTDℎ: up-day minus down-day fraction + more down days than up days more up days than down days
+Return balance SUMDℎ =
+∑︁ gains−∑︁ losses∑︁ |Δ𝑐| + negative price changes dominating positive price changes dominating
+Relative volume VMAℎ = Mean(𝑣,ℎ)/𝑣 − unusually low current trading volume unusually high current trading volume
+Volume variability VSTDℎ = Std(𝑣,ℎ)/𝑣 + stable trading volume highly variable trading volume
+Volume trend VSUMDℎ: volume analogue of SUMDℎ + a weakening volume trend a strengthening volume trend
+Price–volume confirmation CORDℎ = Corr(𝑐𝑡/𝑐𝑡−1, log(1+𝑣𝑡/𝑣𝑡−1)) + price changes opposed by volume changes price changes confirmed by volume changes
+reading from the latest 20 sessions, an intermediate six-trading-
+week reading from the latest 30 sessions, and a medium-term one-
+trading-quarter reading from the latest 60 sessions. Each anchor is
+rendered in three wording views, a canonical proposition, a training
+rewording, and an explicit-quantile paraphrase, and Table 6 gives
+the three sentences of the high-state 20-session momentum anchor.
+Only the canonical proposition and the training rewording are used
+to fit the SVD basis and construct 𝐵, so that the basis does not
+depend on a single sentence template, and the explicit-quantile
+paraphrase is held out.
+Table 6: The three wording views of the high-state 20-session
+momentum anchor.
+Canonical proposition
+Compared with other stocks on the same date, the stock’s trailing momentum has a
+monthly reading from the latest 20 trading sessions characterized by strong positive
+trailing momentum.
+Training rewording
+For the one-trading-month horizon of 20 trading sessions, the stock’s trailing
+momentum indicates strong positive trailing momentum relative to same-date peers.
+Explicit-quantile paraphrase
+On the monthly window covering the most recent 20 sessions, the stock’s trailing
+momentum measure falls in the top cross-sectional quintile; relative to same-date
+peers, this means strong positive trailing momentum.
+B Anchor Compiler
+Let 𝑥(1) 𝑓,𝑠 and 𝑥(2) 𝑓,𝑠 denote the ℓ2-normalized frozen-encoder embed-
+dings of the canonical proposition and the training rewording of
+family 𝑓 in state 𝑠. Stacking both views of all 𝑀 = 165 anchors, we
+fit an uncentered SVD 𝑋 =[𝑋(1); 𝑋(2)] =𝑈 Σ𝑉⊤ and project each
+view as ˜𝑥(𝑗) 𝑓,𝑠 = Norm(𝑥(𝑗) 𝑓,𝑠𝑉:,1:𝑑) with 𝑑 = 128 for 𝑗∈{1, 2}, where
+Norm(·) denotes ℓ2 normalization. No return target enters this step.
+State contrast. Let 𝑝 =(𝜃, 1 − 2𝜃,𝜃) =(0.2, 0.6, 0.2) denote the
+state shares. The canonical vectors of family 𝑓 are centered at their
+𝑝-weighted mean and scaled to unit 𝑝-weighted mean squared
+norm,
+𝑚𝑓 =
+∑︁
+𝑠∈S
+𝑝𝑠 ˜𝑥(1) 𝑓,𝑠, 𝑤𝑓,𝑠 = ˜𝑥(1) 𝑓,𝑠 −𝑚𝑓 (︁∑︁
+𝑠′∈S𝑝𝑠′∥ ˜𝑥(1) 𝑓,𝑠′−𝑚𝑓∥2 2 )︁1/2 , (20)
+so that ∑︁ 𝑠𝑝𝑠𝑤𝑓,𝑠 = 0 and ∑︁ 𝑠𝑝𝑠∥𝑤𝑓,𝑠∥2 2 = 1. Centering leaves only
+what distinguishes the three states and removes the component
+they share, which also carries the identity of the family. The three
+state-contrast vectors of a family therefore span a subspace W𝑓 of
+dimension at most two.
+Family direction. The family direction 𝜈𝑓 restores this identity. It
+starts from the 𝑝-weighted centroid of both views, centered across
+families,
+𝑐𝑓 =
+∑︁
+𝑠∈S
+𝑝𝑠 Norm(︁ ˜𝑥(1) 𝑓,𝑠 + ˜𝑥(2) 𝑓,𝑠 )︁, ¯𝑐𝑓 =𝑐𝑓 − 1 |F| ∑︁ 𝑓′∈F 𝑐𝑓′. (21)
+We stack the centered centroids as the rows of ¯𝐶 and write its SVD
+as ¯𝐶 =𝑃 diag(𝜍)𝑄⊤, keeping the singular values above 10−5𝜍1. The
+centroids are whitened along the retained directions,
+𝑔𝑓 =𝑄 diag(︁max(𝜍,𝜍))︁−1𝑄⊤¯𝑐𝑓, (22)
+where the maximum is taken elementwise and the floor 𝜍 is the
+first quartile of the retained singular values. Starting from {𝑔𝑓}, we
+alternate two projections for 200 iterations. The first removes from
+each vector its component in W𝑓 . The second subtracts the group
+mean within each of three family groups, the grounded families and
+the 5- and 30-session families, so that the vectors of a group sum
+to zero. A final application of the first projection gives 𝜈𝑓 ⊥W𝑓 ,
+and the result is rescaled so that|F|−1 ∑︁ 𝑓∥𝜈𝑓∥2 2 = 1.
+Anchors. The family direction is added to every state of the
+family:
+𝑏𝑓,𝑠 =𝑤𝑓,𝑠 +𝛾𝜈𝑓, 𝛾 = 0.4. (23)
+Because the three states share 𝜈𝑓 , their differences 𝑏𝑓,𝑠 −𝑏𝑓,𝑠′ =
+𝑤𝑓,𝑠 −𝑤𝑓,𝑠′ are unchanged, while 𝜈𝑓 separates families. Since both
+components have unit mean squared norm, 𝛾 is the magnitude of
+the family component relative to the state contrast. Stacking the
+𝑏𝑓,𝑠 gives 𝐵 ∈ R165×128, which is serialized once and held fixed
+throughout training.
+C Within-Date Loading Normalization
+All normalizations are computed within each trading date. The raw
+alignment𝑟𝑖,𝑚 = cos(ℎ𝑖,𝑏𝑚) is standardized across the𝑁 stocks,
+𝑧𝑖,𝑚 = 𝑟𝑖,𝑚− Mean𝑗[𝑟𝑗,𝑚] max(Std𝑗[𝑟𝑗,𝑚],𝜖cs), (24)
+
+<<<PAGEBREAK>>>
+
+KDD ’27, August 2027, San Jose, CA, USA Kim et al.
+using the population standard deviation. The induced loading 𝑣𝑖,𝑘 =∑︁
+𝑚𝑞𝑘,𝑚𝑧𝑖,𝑚 is standardized in the same way. Because every col-
+umn 𝑧·,𝑚 is centered, Mean𝑗[𝑣𝑗,𝑘] = 0 algebraically (the imple-
+mentation re-centers for numerical stability), so we obtain, with
+𝜎𝑘 = max(Std𝑗[𝑣𝑗,𝑘],𝜖cs), the main-text expression 𝛽𝑖,𝑘 =𝑣𝑖,𝑘/𝜎𝑘
+of Eq. (12).
+D Learned Factor Marginal
+The factor marginal is parameterized by learned logits 𝜁∈ R𝐾 and
+a fixed floor parameter𝛿𝜇 ∈[0, 1):
+𝜇𝑘 = 𝛿𝜇 𝐾 +(1−𝛿𝜇) softmax(𝜁)𝑘, (25)
+so that𝜇𝑘 ≥𝛿𝜇/𝐾 and ∑︁ 𝑘𝜇𝑘 = 1. When𝛿𝜇 > 0, the floor prevents
+arbitrarily small factor masses while allowing unequal shares of
+the total anchor mass, and 𝜁 is learned end-to-end through the
+differentiable Sinkhorn coupling. The marginal affects prediction
+only through the compositions 𝑞𝑘,:. When marginal learning is
+disabled, we use𝜇𝑘 = 1/𝐾.
+E Evaluation Details
+Let 𝑡 = 1,...,𝑇 index test dates, ˆ𝑦𝑖,𝑡 predicted scores, and 𝑟𝑖,𝑡+1:𝑡+𝐻
+realized 𝐻-day forward returns (𝐻=5). Evaluation is strictly out-
+of-sample. RankIC𝑡 is the Spearman correlation (average ranks
+for ties) between { ˆ𝑦𝑖,𝑡}𝑖 and {𝑟𝑖,𝑡+1:𝑡+𝐻}𝑖. RankIC is its mean over
+dates, and RankICIR is the ratio of that mean to its sample standard
+deviation over dates (not annualized). Both are computed per seed
+and averaged over five seeds.
+For portfolios, let 𝑅𝑗 denote the period-𝑗 return, 𝑎=252 the num-
+ber of periods per year, and 𝑉𝑗 = ∏︁ 𝜏≤𝑗(1 + 𝑅𝜏) with 𝑉0 = 1.
+Then AR =𝑉𝑎/𝑇 𝑇 − 1, MDD = max𝑗 (︁1−𝑉𝑗/max𝜏≤𝑗𝑉𝜏 )︁, Sharpe =√𝑎𝜇𝑅/𝜎𝑅 with a zero risk-free rate, and WinRate is the fraction of
+periods with𝑅𝑗 > 0.
+Point-in-time universe and corporate actions. Each date uses Qlib’s
+point-in-time constituent intervals, so stocks enter and leave the
+cross-section with their index membership. Prices exist for 100%
+(CSI 300) and 99.3% (S&P 500) of the test-period member stock-days,
+and prices and features are split- and dividend-adjusted.
+Delistings and missing prices. The target is 𝑝𝑖,𝑡+5/𝑝𝑖,𝑡+1 − 1, and a
+stock-date missing either endpoint is excluded from RankIC, which
+affects 0.09% (CSI 300) and 0.14% (S&P 500) of test targets. Portfolios
+buy only quoted names, and a held name whose quotes stop is
+marked at its last price. Writing such positions down by 30% or
+100% lowers LEXICON’s gross S&P 500 Sharpe ratio by 0.004 or
+0.015, and no CSI 300 name’s quotes end during the test period.
+Turnover and transaction costs. Daily one-way turnover of LEX-
+ICON, netted across the four overlapping portfolios, is 13.9% on
+CSI 300 and 13.6% on S&P 500. At 5 bp per side, the net Sharpe ratio
+(gross 1.01 and 0.62) is 0.84 on CSI 300, first of 12 models, and 0.44
+on S&P 500, second after DTML (0.49). With a 2.5 bp commission
+plus China’s sell-side stamp duty, the CSI 300 net Sharpe ratio is
+0.79, still first. The mean net return remains positive up to an all-in
+per-side cost of about 30 bp on CSI 300 and 17 bp on S&P 500.
+Suspensions and price limits. Forbidding buys at limit-up or in
+suspension and deferring exits at limit-down or in suspension on
+CSI 300 blocks 0.3% of intended buys and lowers every model’s
+Sharpe ratio by 0.01–0.04 in the gross, 5 bp, and 10 bp settings, and
+LEXICON remains first in net Sharpe ratio at 5 bp per side.
+F Explanation Audit Details
+F.1 State-agreement protocol
+For family 𝑓 at an ungrounded horizon, the audit score of stock
+𝑖 on date 𝑡 is Δ𝑖,𝑓,𝑡 =𝑧𝑖,𝑚high (𝑓),𝑡 −𝑧𝑖,𝑚low (𝑓),𝑡 , where 𝑧𝑖,𝑚,𝑡 are the
+standardized alignments of Section 4.4. Labels are the same-date
+percentiles of the observed characteristic 𝜙𝑓(𝑥𝑖,𝑡), where 𝜋𝑖,𝑓,𝑡 ≥ 0.8
+are positives, 𝜋𝑖,𝑓,𝑡 ≤ 0.2 are negatives, and the remainder is ex-
+cluded. Raw AUROC is computed per date, averaged over test dates,
+macro-averaged over the eleven families, and averaged over five
+seeds. For the conditional variant, we regress Δ𝑖,𝑓,𝑡 within each
+date on the observed percentiles of the same descriptor at the ad-
+jacent supervised horizons (10-session for the 5-session audit, 20-
+and 60-session for the 30-session audit) and use the residual as
+the audit score. The adjacent-only baseline applies the same AU-
+ROC computation to the fitted values. Its high values (Table 4, Adj.)
+quantify how much of the raw AUROC is attributable to the ad-
+jacent supervised observables alone, motivating the conditional
+variant. Confidence intervals use a moving-block bootstrap over
+test dates (block length 30) with seed-level resampling, 4,000 repli-
+cates. Because the anchor vocabulary is fixed and shared across
+horizons, this audit measures generalization to families withheld
+from instance-level supervision, not to unseen financial concepts.
+F.2 Raw-path counterfactual audit
+State agreement is correlational, so we additionally test whether
+a controlled change in an observable raw-path property moves
+its corresponding named alignment more than unrelated descrip-
+tors. We evaluate the five frozen S&P 500 checkpoints on every
+tenth test date (76 dates), selecting 12 stocks per date by outcome-
+independent, evenly spaced positions in the sorted cross-section.
+For each stock, symmetric high and low interventions modify one
+30-session property. A log-price ramp changes momentum while
+fixing the event-date price, expanding or contracting demeaned log
+returns changes realized volatility while preserving the path end-
+points, and an exponential volume tilt changes volume trend while
+preserving mean volume. We recompute all Alpha158 expressions,
+apply the frozen training-period RobustZScoreNorm statistics, and
+rerun the complete same-date cross-section without updating any
+parameter. The unmodified reconstruction matches the serialized
+input to a maximum absolute error of 5.3 × 10−6, and no realized
+return enters intervention construction or stock selection. For a tar-
+get descriptor, we measure the high-path minus low-path change
+in its 30-session high-minus-low alignment, normalized by the
+baseline cross-sectional standard deviation. Spillover is the mean
+absolute response of the other ten descriptors, and specificity is
+the target response minus spillover. Confidence intervals resample
+seeds and use a moving-block bootstrap over dates (block length 6,
+2,000 replicates). Specificity is positive for momentum (0.357, 95%
+CI [0.252, 0.488]) and volume trend (0.506, [0.374, 0.620]). Realized
+
+<<<PAGEBREAK>>>
+
+LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction KDD ’27, August 2027, San Jose, CA, USA
+volatility moves in the intended direction (0.360, [0.268, 0.459]) but
+is not descriptor-specific (−0.086,[−0.180, 0.012]).
+F.3 Inference-time alpha audit
+Predictions of the five trained models are recomputed with 𝛼𝑖 = 0
+and no parameter change. Mean test RankIC moves from 0.0128067
+to 0.0128071 on the S&P 500 and from 0.0773181 to 0.0773143 on
+CSI 300—below 4×10−6 in absolute value—so the fitted rankings are
+effectively preserved by the named path alone. This inference-time
+audit is distinct from the retrained no-alpha result in Section 5.5.
+G Incorrect-Return Explanation Cases
+State agreement and exact accounting do not imply correct forecasts.
+We inspect two long forecasts with negative realized returns. TSLA
+(Oct. 3, 2022) scores +0.1059 yet realizes −10.62% over five days. Its
+10- and 30-session relative-volume percentiles (0.925, 0.917) carry
+positive alignments, and its 20-session trend-slope (0.081) and 30-
+session momentum (0.108) percentiles carry negative ones, so all
+four state readings match the input despite the incorrect forecast.
+Luxshare Precision (Apr. 1, 2022) scores +0.2119 yet realizes
+−4.43%. All five momentum percentiles (0.017–0.064) and the 10-
+session trend slope (0.040) are low with negative alignments.
+H Statistical Significance of Ranking
+Differences
+For each model, we compute daily RankIC separately for each seed
+and average the resulting daily series across the five seeds. For each
+baseline, we then form the paired difference 𝑑𝑡 = RankICLEXICON 𝑡 −
+RankICbaseline 𝑡 and test whether its mean is positive using a one-
+sided intercept test with Newey–West HAC standard errors. On
+CSI 300, LEXICON is significantly better than 9 of 11 baselines at
+𝑝 < 0.05. The differences against FactorVAE (𝑝 = 0.247) and DTML
+(𝑝 = 0.267) are not significant. On S&P 500, only one pairwise
+difference reaches significance, consistent with the small absolute
+RankIC levels on this market. The Newey–West estimator uses a
+Bartlett kernel with 30 lags, and the conclusions are unchanged for
+lags 3 to 30. After Holm correction, LEXICON remains significantly
+better than 8 baselines on CSI 300, FactorVQVAE being the one that
+drops, with gaps of +0.013 to +0.025 and one-sided 95% HAC lower
+bounds of +0.006 to +0.016. On S&P 500, all 11 mean differences
+favor LEXICON, and none remains significant.
+I Portfolio-Construction Sensitivity
+We vary the portfolio style and tail size of the protocol in Section 5.1.
+For each model and date, we convert the predictions from each of
+the five seeds into cross-sectional percentile ranks and average the
+resulting ranks. For a tail fraction 𝑞∈{5%, 10%, 20%}, the long-only
+portfolio equally weights stocks in the top 𝑞, while the long–short
+portfolio equally weights the top and bottom 𝑞 with equal notional
+exposure. A new portfolio is formed each trading day, entered at
+the close of 𝑡+ 1, and exited at the close of 𝑡+ 5. Returns from
+concurrently active formation-date portfolios are averaged each
+day. All results are reported gross of transaction costs.
+Figure 8 and Table 7 report the results. The long-only 10% spec-
+ification reproduces the portfolio results in Table 2. We use this
+Figure 8: Portfolio-construction sensitivity of LEXICON on
+(a) CSI 300 and (b) S&P 500. Curves show cumulative gross
+returns for long-only (LO) and long–short (LS) portfolios
+with tail fractions of 5%, 10%, and 20%. The thick LO-10% curve
+denotes the main-text specification.
+Table 7: Portfolio-construction sensitivity of LEXICON. Each
+market cell reports gross annualized return (%) / Sharpe ra-
+tio, followed by their respective ranks among 12 models in
+parentheses. The bold row is the main-text specification.
+Style Tail CSI 300 S&P 500
+Long-only 5% 23.40/1.092(2/3) 11.84/0.663(1/1)
+Long-only 10% 20.21/1.012(1/1) 10.55/0.619(1/1)
+Long-only 20% 13.84/0.763(2/1) 8.61/0.540(1/1)
+Long–short 5% 38.01/2.542(2/3) 5.97/0.729(1/1)
+Long–short 10% 31.77/2.660(1/1) 4.79/0.669(1/2)
+Long–short 20% 22.86/2.514(1/2) 2.80/0.487(2/4)
+standard decile portfolio in the main text because it avoids short-
+selling assumptions while maintaining identical construction across
+markets. Across the six specifications and two markets, LEXICON
+ranks first in 15 of the 24 annualized-return and Sharpe compar-
+isons and within the top three in 23. The only result outside the
+top three is the S&P 500 Sharpe ratio under the long–short 20%
+specification. Overall, the relative performance remains robust to
+both the tail fraction and the inclusion of a short leg.
+J Sentence-Encoder Ablation
+As in the general-purpose encoder row of Table 3, we re-embed the
+identical 165-anchor dictionary with a general-purpose encoder
+(all-MiniLM-L6-v2) and keep everything else fixed, so only the
+language embeddings defining the anchors change. Table 8 shows
+that the finance-domain encoder improves RankIC from 0.0547
+to 0.0773 on CSI 300 and from 0.0094 to 0.0128 on S&P 500, with
+corresponding RankICIR gains. LEXICON remains predictive under
+a generic encoder, while the finance-domain embeddings provide a
+stronger anchor basis.
+Table 8: Effect of the frozen sentence encoder embedding
+the anchor dictionary, all other components fixed. Best per
+dataset.
+Dataset Encoder RankIC↑ RankICIR↑
+CSI 300 MiniLM (general) 0.0547 0.3019 FinLang (finance) 0.0773 0.4326
+S&P 500 MiniLM (general) 0.0094 0.0568 FinLang (finance) 0.0128 0.0783
+
+<<<PAGEBREAK>>>
+
+KDD ’27, August 2027, San Jose, CA, USA Kim et al.
+Table 10: Interpretable baselines on the anchor observables
+(test RankIC, identical stock-dates as Table 2). LightGBM
+values are five-seed means (dispersion ≤ 0.0015 throughout),
+and ridge fits are deterministic.
+CSI 300 S&P 500
+Input Ridge LightGBM Ridge LightGBM
+55 observables 0.0471 0.0536 0.0077 0.0083
+165 state indicators 0.0333 0.0346 0.0046 0.0057
+158 features 0.0503 0.0542 0.0068 0.0081
+LEXICON (sequence) 0.0773 0.0128
+K Inference-Time OT Intervention
+This appendix gives the full results of the intervention in Section 5.5.
+Because the retraining ablation in Table 3 cannot separate a forward-
+path mechanism from training-time regularization—a retrained
+model adapts to whatever composition it is given—we intervene on
+the five trained CSI 300 (𝐾=512) models at inference. All learned
+parameters, stock representations, latent factors, and idiosyncratic
+alphas are held fixed, and only 𝑞𝑘,𝑚 is replaced by (i) an indepen-
+dent softmax over anchors for each factor using the same learned
+affinities, which removes the balanced marginals, or (ii) an anchor
+permutation of the OT composition, which preserves weights and
+marginals but breaks anchor identity. For structural statistics we
+use ¯𝑏𝑘 = Norm(∑︁ 𝑚𝑞𝑘,𝑚𝑏𝑚). Effective rank is the exponential en-
+tropy of the normalized singular values of { ¯𝑏𝑘}, and pairwise cosine
+is the mean similarity between distinct ¯𝑏𝑘.
+Table 9 shows that factor-wise anchor softmax collapses the
+factors to near-collinearity (effective rank 39.91 → 6.45, cosine
+0.044 → 0.951) and lowers RankIC to 0.0356, whereas anchor
+permutation preserves a non-collapsed geometry (rank 50.24) yet
+makes the scores uncorrelated with the originals and lowers RankIC
+to 0.0012. Balanced marginals therefore prevent the compositions
+from collapsing onto nearly identical anchor mixtures, while pre-
+diction rests on the learned anchor identities. These interventions
+do not establish that OT is the unique admissible composition rule
+or that every factor carries a standalone causal interpretation.
+Table 9: Inference-time OT intervention on the five trained
+CSI 300 (𝐾=512) models, where only 𝑞𝑘,𝑚 is changed. RankIC
+and score correlation to the original composition are mean
+± std over seeds, and structural statistics are seed means.
+Composition Test RankIC Score corr. Eff. rank Pairwise cos.
+Entropic OT 0.0773± 0.0077 1.000± 0.000 39.91 0.044
+Factor-wise softmax 0.0356± 0.0349 0.558± 0.374 6.45 0.951
+Anchor-permuted OT 0.0012± 0.0538 0.004± 0.541 50.24 0.255
+L Anchor-Observable Baselines
+Since every anchor state is a deterministic function of the Alpha158
+inputs, LEXICON’s gains could in principle reflect a nonlinear re-
+combination of the anchor observables. We therefore fit Ridge
+and LightGBM [16] predictors on three input sets—the 55 fam-
+ily observables, the 165 discretized state indicators, and the full
+158 features—evaluated on exactly the same stock-dates as LEXI-
+CON. Hyperparameters are selected on the validation split. Table 10
+reports the results behind the feature-recombination controls of
+Section 5.4. LEXICON exceeds the strongest observable baseline
+by 43% on CSI 300 (0.0773 vs. 0.0542) and 54% on S&P 500 (0.0128
+vs. 0.0083), so the encoder and OT composition capture structure
+beyond nonlinear combinations of the observables. The 165 discrete
+state indicators—a concept-bottleneck-style reference that predicts
+directly from the concept states—are the weakest input, indicating
+that the anchor labels alone carry limited signal and that the learned
+continuous alignments contribute. The 55 observables perform on
+par with the full 158 features, so LEXICON’s advantage does not
+stem from access to a wider feature set, and the parity also supports
+the dictionary’s coverage of the informative characteristics.

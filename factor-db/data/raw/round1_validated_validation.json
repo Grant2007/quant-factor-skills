@@ -1,0 +1,812 @@
+[
+  {
+    "factor_name": "book_to_price",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "sales_to_price",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "earnings_yield",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "dividend_yield",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "roa",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "roe",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "gross_margin",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "net_margin",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "asset_turnover",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "cfo_to_net_income",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "percent_accruals",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "receivables_to_profit",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "working_capital_to_sales",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "sales_growth",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "earnings_growth",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "asset_growth",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "delta_gross_margin",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "standardized_earnings_surprise",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "earnings_variability",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "market_beta",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "debt_to_asset",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "current_ratio",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "momentum_12_1",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "reversal_1m",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "bollinger_zscore",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "ppo",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "lottery_max",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "原文未给出该特征的显式公式，字段定义需人工补齐"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "inter_bp_mom",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "inter_bp_roa",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "inter_bp_gm",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "inter_gm_turnover",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "inter_beta_max",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "inter_mom_rev",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "inter_mom_sue",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [],
+    "recommended_status": "qualified_candidate"
+  },
+  {
+    "factor_name": "inter_max_strev",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [],
+    "recommended_status": "qualified_candidate"
+  },
+  {
+    "factor_name": "inter_mom_epsvol",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "inter_bp_sg",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "inter_sue_epsvol",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "inter_bp_cfo",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "lex_momentum",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "lex_realized_vol",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "lex_trend_slope",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "lex_trend_strength",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "lex_range_position",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "lex_updown_balance",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "lex_return_balance",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "lex_relative_volume",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "lex_volume_variability",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "lex_volume_trend",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "lex_price_volume_confirmation",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "audit_book_to_price",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "audit_earnings_yield",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "audit_dividend_yield",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "audit_mom_12_1",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "audit_mom_6_1",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "audit_reversal_1m",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "audit_low_volatility",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "audit_small_size",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "audit_low_turnover",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [
+      "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+    ],
+    "needs_human_review_reasons": [
+      "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    ],
+    "recommended_status": "rejected"
+  },
+  {
+    "factor_name": "mo_pe",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_pb",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_ps",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_pcf",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_return",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_turnover",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_volatility",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_mom_3m",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_mom_6m",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_mom_12m",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_roe",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_np_margin",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "mo_log_mcap",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "实证指标为模型层而非单因子，需人工以单因子回测校准"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "macd",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "rsi",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
+    ],
+    "recommended_status": "needs_human_review"
+  },
+  {
+    "factor_name": "kdj",
+    "passed_schema": true,
+    "schema_errors": [],
+    "hard_reject_reasons": [],
+    "needs_human_review_reasons": [
+      "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
+    ],
+    "recommended_status": "needs_human_review"
+  }
+]

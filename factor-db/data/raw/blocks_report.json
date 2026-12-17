@@ -1,0 +1,58 @@
+[
+ {
+  "paper": "2104.12484v1",
+  "src_chars": 20319,
+  "block_chars": 978,
+  "n_blocks": 2,
+  "reduction_pct": 95
+ },
+ {
+  "paper": "2304.04676v2",
+  "src_chars": 11735,
+  "block_chars": 2084,
+  "n_blocks": 4,
+  "reduction_pct": 82
+ },
+ {
+  "paper": "2501.08668v1",
+  "src_chars": 17635,
+  "block_chars": 1439,
+  "n_blocks": 1,
+  "reduction_pct": 92
+ },
+ {
+  "paper": "2510.21147v1",
+  "src_chars": 22363,
+  "block_chars": 2010,
+  "n_blocks": 3,
+  "reduction_pct": 91
+ },
+ {
+  "paper": "2606.12843v2",
+  "src_chars": 26420,
+  "block_chars": 9618,
+  "n_blocks": 9,
+  "reduction_pct": 64
+ },
+ {
+  "paper": "2607.20168v1",
+  "src_chars": 22485,
+  "block_chars": 3402,
+  "n_blocks": 3,
+  "reduction_pct": 85
+ },
+ {
+  "paper": "2610.01213v2",
+  "src_chars": 33423,
+  "block_chars": 672,
+  "n_blocks": 1,
+  "reduction_pct": 98
+ },
+ {
+  "paper": "2612.23417v1",
+  "src_chars": 45334,
+  "block_chars": 13081,
+  "n_blocks": 7,
+  "reduction_pct": 71
+ }
+]

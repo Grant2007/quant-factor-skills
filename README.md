@@ -1,4 +1,4 @@
-# A股中低频量化因子发现与筛选 Skills（模块化交付包 v2.4）
+# A股中低频量化因子发现与筛选 Skills（模块化交付包 v2.5.1）
 
 本目录按功能拆分为 **4 个独立模块**，每个模块均配有专属 `README.md` 说明文档与对应交付文件，方便逐模块审阅与部署。
 
@@ -11,7 +11,28 @@
 | `03_评分体系与标准规范模块/` | `README.md` | `scoring_config.yaml`, `rankings_cache.json`, `factor_schema.json`, `factor_scorer.py` | 60/40 可配置打分、学科百分位、3年加速度、量化人才密度与 18+ 字段 Schema |
 | `04_自动化提取校验与入库模块/` | `README.md` | `key_page_extractor.py`, `factor_validator.py`, `factor_store.py` | PDF 关键页提取（降 Token）、硬门槛校验、SQLite 因子级去重与经验记忆 |
 | 根目录 | `高校论文与券商因子Skill优化报告.md` | — | 整体优化背景、架构设计、真实样本实测结果与后续计划 |
-| `scripts/` | — | `add_dict_factors.py`, `render_digest.py`, `intake_batch.py`, `prepare_pages_bundle.py` | SKILL 01/02 收尾步骤引用的下游脚本（v2.5 补齐，幂等、按 `screening_status` 过滤） |
+| `scripts/` | — | `add_dict_factors.py`, `render_digest.py`, `intake_batch.py`, `prepare_pages_bundle.py`, `factor_*.py`, `key_page_extractor.py` | 收尾步骤 + **SKILL 命令可直接执行**（4 个 shim 转发到模块内唯一实现） |
+| `config/` | — | `factor_schema.json`, `scoring_config.yaml`, `rankings_cache.json` | SKILL 命令里的 `--schema config/...` 路径真实存在 |
+| `factor-db/` | `README.md` | `qfdb/`, `scripts/`, `data/`, `exports/`, `dashboard/`, `docs/`, `reports/` | **可长期留用的因子库**（首轮 75 条）+ 自动化流水线（发现→排序→抓取→压块→入库→看板） |
+
+## 目录可用性修复（v2.5.1）
+
+之前 SKILL.md 里写的命令路径（`scripts/factor_validator.py`、`config/factor_schema.json` 等）在仓库里并不存在。
+现在补成可复制的命令：
+
+- `scripts/{factor_validator,factor_store,factor_scorer,key_page_extractor}.py` = 薄 shim，转发到 `04_*/` `03_*/` 里的唯一实现（不复制，避免漂移）。
+- `config/` = 指向 `03_评分体系与标准规范模块/` 三份配置的真实副本（`factor_schema.json` / `scoring_config.yaml` / `rankings_cache.json`）。
+
+## 自动化流水线（`factor-db/`，v2.5.1）
+
+```bash
+cd factor-db
+python scripts/pipeline.py                     # 入库 + 导出（幂等）
+python scripts/pipeline.py --discover          # arXiv 检索 → 摘要打分 → 压块 → 入库 → 导出
+python scripts/pipeline.py --harvest --top 8   # 再自动下 PDF + 抽关键页 + 量因子密度
+```
+
+降 token 实测：关键页 199,714 → **33,284 字符（-83%）**；重复跑全部 `duplicate`（幂等）。
 
 ## v2.5 补齐的下游脚本（`scripts/`）
 

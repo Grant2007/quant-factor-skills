@@ -1,0 +1,625 @@
+Quantum Kernels and the Cross-Section of Stock Returns:
+Anatomy of a Vanishing Advantage∗
+Junchi Shen
+July 2026
+Abstract
+Do quantum kernels improve cross-sectional stock return prediction? We run a controlled
+horse race on the Chinese A-share market in which a quantum fidelity kernel, a projected
+quantum kernel, and a classical RBF control share identical training subsamples, solver,
+and tuning budgets, so that only the kernel is exchanged. On the main evaluation—a point-
+in-time universe and 170 walk-forward windows (2012–2025)—no quantum advantage
+exists: the fidelity kernel is indistinguishable from its RBF control (∆IC = +0.005,
+p = 0.42), and a 2 × 2 design crossing kernel type with training budget (a Nystr¨om
+extension to the full ≈38,000-observation windows) shows quantum kernels matching,
+but never beating, equal-budget linear models; after family-wise correction no pairwise
+difference among eleven models is significant, with point estimates favoring penalized
+linear regressions throughout. We then document how the opposite conclusion arises:
+a 60-window evaluation on a universe screened with full-sample information makes the
+same quantum kernel appear dominant on stability criteria and significantly better than
+neural baselines. Interaction characteristics from the anomalies literature help nothing,
+quantum or classical; a widened bandwidth grid reveals an interior optimum rather than
+the near-classical endpoint a coarse grid suggests; and the geometric difference, while
+large throughout (g ≫ 1), does not predict out-of-sample gains (ρ = −0.20). We propose
+protocol standards—kernel-swap controls, budget-equalized comparisons, point-in-time
+universes, and multiplicity-robust inference—for empirical claims of quantum advantage
+in finance.
+Keywords: quantum machine learning; kernel methods; cross-section of stock returns;
+survivorship bias; empirical asset pricing; China A-shares
+1 Introduction
+The machine-learning turn in empirical asset pricing established that flexible function approx-
+imators extract economically meaningful signal from large sets of firm characteristics (Gu et
+al., 2020; Leippold et al., 2022). The models of that literature—penalized linear regressions,
+boosted trees, shallow networks—differ chiefly in the feature spaces they implicitly induce.
+∗Manuscript prepared for submission to Quantitative Finance. Code and intermediate data for full
+replication are available from the author.
+1
+arXiv:2607.20168v1  [q-fin.PR]  22 Jul 2026
+
+<<<PAGEBREAK>>>
+
+Kernel methods make the choice explicit: a kernel κ(x, x′) fully determines the geometry in
+which cross-sectional similarity between stocks is measured. Quantum computing supplies
+a structurally new kernel family. Encoding a characteristic vector x ∈ Rd into an n-qubit
+state |ψ(x)⟩ maps the data into a 2n-dimensional complex Hilbert space, and the overlap
+κQ(x, x′) = |⟨ψ(x)|ψ(x′)⟩|2 is a positive semi-definite kernel whose entangling structure
+encodes feature interactions natively (Havl´ıˇcek et al., 2019; Schuld and Killoran, 2019).
+A growing applied literature reports encouraging results for quantum kernels on financial
+prediction tasks. Nearly all of it, however, shares three vulnerabilities: evaluations over short
+samples, universes assembled with hindsight, and comparisons against baselines—typically
+small neural networks—that are weak in exactly the small-data regimes where quantum
+kernels are deployed. Meanwhile the theoretical QML literature has grown markedly more
+cautious: expressive quantum embeddings concentrate exponentially unless inputs are rescaled
+by a bandwidth (Shaydulin and Wild, 2022; Canatar et al., 2023; Thanasilp et al., 2024);
+the geometric difference between quantum and classical Gram matrices is necessary but not
+sufficient for advantage (Huang et al., 2021); and on generic classical data, tuned fidelity
+kernels rarely beat classical kernels (Slattery et al., 2023; K¨ubler et al., 2021). What has
+been missing is a financial study built to withstand its own destruction: controls that isolate
+the kernel, universes buildable in real time, and enough statistical power to resolve the effect
+sizes at stake.
+This paper supplies that study, and its arc is the result. We predict 20-day-ahead returns
+for Chinese A-shares from a rotating top-8 subset of up to 31 firm characteristics, embedded in
+an entangling feature map and regressed by quantum kernel ridge regression (QKRR), under a
+walk-forward protocol whose defining discipline is a kernel-swap control: the quantum fidelity
+kernel, a projected quantum kernel (Huang et al., 2021), and a classical RBF kernel share
+identical training subsamples (N = 1,536 per window), an identical ridge solver, and identical
+per-window hyperparameter budgets, so that performance differences are attributable to
+kernel geometry alone.
+Our main evaluation—27 characteristics rebuilt from raw exchange and financial-statement
+data with announcement-date alignment, a point-in-time universe (trailing coverage and
+market-capitalization screens only), and 170 out-of-sample windows spanning 2012–2025—
+finds no quantum advantage of any kind. The fidelity QKRR ties its RBF control (∆IC =
++0.005, p = 0.42), ties the three-layer network of Gu et al. (2020) (p = 0.90), and trails
+plain ridge regression in point estimate (∆IC = −0.022, nominal p = 0.04)—a deficit that
+a budget-equalized 2 × 2 design reveals to be an artifact of comparing a 1,536-observation
+kernel machine against a 37,800-observation regression: at matched budgets, small or large,
+no quantum–classical difference is statistically distinguishable, and no pairwise difference in
+the study survives family-wise correction. Penalized linear models—with or without explicit
+pairwise interactions in the spirit of Kozak et al. (2020)—occupy the top five places on every
+metric, in every five-year subperiod.
+The paper’s contribution lies in what comes next: an anatomy of how the opposite
+conclusion is produced. On a 60-window evaluation restricted to 2021–2025, with a universe
+2
+
+<<<PAGEBREAK>>>
+
+screened by full-sample price coverage—a criterion unimplementable in real time—the very
+same quantum kernel appears to be the most stable predictor in a sixteen-model field:
+highest ICIR (0.49), highest IC t-statistic (3.78), highest hit rate (80%), smallest portfolio
+drawdown (−27%), all while training on 4% of the classical benchmarks’ observations, and
+with statistically significant wins over neural baselines. Every element of that apparent
+edge dissolves under the clean protocol; most tellingly, merely rebuilding the same period’s
+universe point-in-time halves the quantum kernel’s IC—though ridge falls nearly as much,
+and a formal difference-in-differences test cannot attribute the flattery to the universe alone.
+That, we argue, is itself the finding: with sixty windows one cannot even diagnose which
+ingredient of one’s own design produced the artifact.
+Two further experiments trace the mechanism to its roots. First, we compile twelve
+pairwise interaction characteristics with published evidence—value×momentum (Asness,
+1997), value×profitability (Piotroski, 2000), gross profitability (Novy-Marx, 2013), lottery-
+demand×beta (Bali et al., 2017), and others—and find they improve nothing: not ridge,
+not boosted trees, and not the quantum kernel, whose rotation pool they actively damage
+(∆IC = −0.031, p = 0.03) by displacing stronger primitive signals from scarce qubits
+that the entangling layer would otherwise combine itself. Second, bandwidth diagnostics
+on a widened eight-point grid locate the tuned optimum at moderate bandwidths, with
+performance collapsing in the exponential-concentration regime—the spectrum that generalizes
+is dominated by low-order, classically accessible terms—and the geometric difference g of
+Huang et al. (2021), though far above unity in every window, is uncorrelated (indeed slightly
+negatively correlated, ρ = −0.20) with realized out-of-sample gains.
+We draw two lessons. Substantively, the equity cross-section—heavily screened, low
+signal-to-noise, approximately linear in standardized characteristics—is a hostile arena for
+quantum kernels, exactly as the cautious strand of QML theory predicts for generic classical
+data. Methodologically, statistical “quantum advantage” in finance is easy to manufacture
+unintentionally; we propose that future claims meet three protocol standards: (i) kernel-swap
+controls that isolate the kernel from the pipeline, (ii) point-in-time universes, and (iii) window
+counts sufficient to resolve the claimed effect size.
+Section 2 reviews the literature. Section 3 describes characteristics, universes, and the
+interaction catalog. Section 4 specifies models and protocol. Section 5 presents the main
+(clean-sample) results, Section 6 the anatomy of the spurious advantage, Section 7 the
+interaction experiments, and Section 8 the bandwidth and geometry mechanism. Section 9
+discusses limitations and Section 10 concludes.
+2 Related literature
+Quantum kernel methods. Havl´ıˇcek et al. (2019) and Schuld and Killoran (2019) es-
+tablished data-encoding circuits as feature maps whose inner products quantum hardware
+estimates natively; Schuld (2021) showed variational quantum models reduce to kernel ma-
+chines. Huang et al. (2021) derived generalization bounds separating quantum from classical
+3
+
+<<<PAGEBREAK>>>
+
+learners, introduced the projected quantum kernel, and proposed the geometric difference
+as a data-dependent screen. The bandwidth literature (Shaydulin and Wild, 2022; Canatar
+et al., 2023) identified input rescaling as the first-order design choice, and Thanasilp et al.
+(2024) formalized exponential concentration. K¨ubler et al. (2021) showed quantum kernels
+help only when the target function projects onto their top eigenspaces, and Slattery et al.
+(2023) reported numerical evidence against fidelity-kernel advantage on classical data. Our
+results are the financial-market counterpart of that caution, obtained under controls the
+applied finance literature has generally lacked.
+Quantum computing in finance. Surveys span portfolio optimization, pricing, and
+risk (Or´us et al., 2019; Egger et al., 2020; Herman et al., 2023). Empirical QML-finance
+studies concentrate on classification with small, static datasets; walk-forward cross-sectional
+regression against a realistic factor zoo, with the controls above, is to our knowledge new.
+Machine learning and the cross-section. Gu et al. (2020) benchmark the model classes
+we deploy; Leippold et al. (2022) replicate on China, where retail dominance strengthens
+technical characteristics—consistent with our rotation logs, in which lottery MAX (Bali et
+al., 2011) and short-term reversal are the most frequently selected features. Liu et al. (2019)
+document China-specific factor structure; Kozak et al. (2020) and Freyberger et al. (2020)
+supply the explicit-interaction and nonparametric-additive benchmarks that bracket our
+interaction experiments.
+3 Data, universes, and the interaction catalog
+3.1 Characteristics
+All data are daily and cover January 2010 through March 2026. From exchange snapshots
+(price, valuation ratios, market capitalization, turnover) and quarterly financial statements
+we construct the firm characteristics in Table 1, grouped by economic category. Market-based
+characteristics are point-in-time by construction. Fundamental characteristics are merged
+as of their announcement dates: single-quarter income and cash-flow items are aggregated
+to trailing-twelve-month sums only when four consecutive quarters span at most 380 days,
+balance-sheet items enter at their latest disclosed level, year-over-year growth requires a
+330–400-day span, and every value is forward-filled for at most 250 trading days. Each
+characteristic is winsorized at ±3σ and standardized cross-sectionally each day over the
+full market before any universe restriction. The main study uses the 27 characteristics
+reconstructible from raw data back to 2010; the short-sample study of Section 6 additionally
+uses four characteristics available only from 2020 (RSRS, analyst revisions, and variants), for
+31 in total.
+4
+
+<<<PAGEBREAK>>>
+
+Table 1: Firm characteristics by economic category (main-study set).
+Category Characteristics
+Value (4) book-to-price, sales-to-price, earnings yield, dividend yield
+Profitability & qual-
+ity (9)
+ROA, ROE, gross margin, net margin, asset turnover, CFO-to-net-
+income, percent accruals, receivables-to-profit, working-capital-to-sales
+Growth & surprises
+(6)
+sales growth, earnings growth, asset growth, ∆gross margin, standard-
+ized earnings surprise, earnings variability
+Risk & leverage (3) market beta, debt-to-asset, current ratio
+Technical (5) 12–1 momentum, 1-month reversal, Bollinger z-score, PPO, lottery
+MAX (Bali et al., 2011)
+3.2 Two universes: point-in-time versus static screen
+The distinction between our two universe constructions carries the paper’s methodological
+weight.
+Point-in-time universe (main study). At each trading day t, eligible stocks are those
+whose trailing 252-day price coverage exceeds 90%; the investable pool is the top 450 by
+trailing 20-day mean float market capitalization. No information beyond t enters. The panel
+contains 1.66 million pool stock-days over 2011–2025.
+Static-screen universe (diagnostic study). The pool is fixed over the whole evaluation
+as the 450 stocks with the highest price coverage across the full 2020–2025 sample. This
+mimics a common construction in applied studies—and it conditions on survival through
+the sample’s end, a screen unimplementable in real time. We retain it deliberately, as the
+treatment arm of a natural experiment in research design.
+The prediction target is throughout the 20-trading-day forward return, with prices
+extended beyond each study’s end so no training label is truncated.
+3.3 A literature-guided interaction catalog
+Pure pairwise interactions za × zb of standardized, weakly correlated characteristics have
+near-zero univariate correlation with returns and are therefore invisible both to linear models
+and to any univariate-IC screen—while being precisely what an entangling feature map is
+built to encode. To test whether such signals exist and whether the quantum kernel can
+monetize them, we compiled from a systematic literature review the twelve interactions in
+Table 2, each constructed as the daily cross-sectional product of its components’ z-scores, re-
+winsorized and re-standardized. Signs are not imposed from the (largely U.S.-based) sources;
+the window-level IC screen orients interactions exactly as it does base characteristics. Pooled-
+sample diagnostics confirm the features carry information distinct from their components:
+momentum×surprise attains a pooled IC of +0.022 against −0.029 and +0.007 for its
+components, and lottery×reversal −0.021 against +0.08 for both of its components.
+5
+
+<<<PAGEBREAK>>>
+
+Table 2: Interaction catalog: twelve pairwise interactions with published evidence.
+Interaction Components Source
+Value × momentum bp × mom Asness (1997); Asness et al. (2013)
+Value × profitability bp × roa Piotroski (2000); Fama and French
+(2015)
+Value × gross margin bp × gm Novy-Marx (2013)
+Gross profitability (GP/A) gm × turnover Novy-Marx (2013)
+Beta × lottery demand beta × max Bali et al. (2017)
+Momentum × revisions mom × rev Chan et al. (1996)
+Momentum × surprise mom × sue Chan et al. (1996)
+Lottery × reversal max × strev Nartea et al. (2017); Bali et al. (2011)
+Momentum × uncertainty mom × epsvol Zhang (2006)
+Value × sales growth bp × sg Lakonishok et al. (1994)
+Surprise × uncertainty sue × epsvol Francis et al. (2007)
+Value × cash-flow quality bp × cfo/ni Piotroski (2000); Sloan (1996)
+4 Models and protocol
+4.1 Walk-forward protocol with factor rotation
+At each rebalancing date t (every 20 trading days) the training window comprises the trailing
+252 trading days ending 20 days before t, so every label is realized; cross-sections are sampled
+every third day. For each characteristic we compute the window’s average cross-sectional
+rank IC. The active set keeps characteristics with |IC| ≥ 0.015 (minimum six), sign-corrected;
+the top-8 set keeps the eight largest |IC| characteristics and is shared verbatim by all top-8
+models, classical and quantum. Chinese factor premia rotate strongly across regimes, and the
+rotation is visible in the logs: EBITDA/EV’s sign flips negative after September 2024, while
+lottery MAX enters the top-8 in 56 of 60 short-study windows. The main study yields 170
+rebalancing dates (2012–2025); the diagnostic study yields 60 (2021–2025).
+4.2 Quantum feature map and kernels
+Let x ∈ R8 collect the sign-corrected top-8 z-scores clipped to [−3, 3], and let ˜x = λx for
+bandwidth λ. The encoding circuit applies R = 2 repetitions of an IQP-style layer on n = 8
+qubits,
+|ψ(x)⟩ =
+R∏
+r=1
+[ n∏
+q=1
+e−i˜xq ˜xq+1ZqZq+1
+n∏
+q=1
+e−i˜xqZqHq
+]
+|0⟩⊗n, (1)
+with ring entanglement (indices mod n). Single-qubit phases encode factor tilts; ZZ
+phases encode pairwise interactions. The fidelity kernel is κQ(x, x′) = |⟨ψ(x)|ψ(x′)⟩|2.
+The projected quantum kernel (Huang et al., 2021) collects each qubit’s Bloch vector
+ϕq(x) = (⟨Xq⟩,⟨Yq⟩,⟨Zq⟩) into ϕ(x) ∈ R24 and sets κP (x, x′) = exp(−γ∥ϕ(x) − ϕ(x′)∥2).
+The bandwidth governs spectral decay—large λ concentrates the kernel toward the identity,
+small λ toward a constant (Shaydulin and Wild, 2022; Canatar et al., 2023)—and is tuned
+per window on the grid {0.05, 0.1, 0.2, 0.4}. All states are computed by exact statevector
+simulation (PennyLane, batched Bergholm et al., 2018); Gram matrices follow from one
+6
+
+<<<PAGEBREAK>>>
+
+inner-product matrix multiplication.
+4.3 QKRR and the kernel-swap control
+Given training Gram matrix K and 20-day forward returns y, kernel ridge regression solves
+ˆα = (K+αI)−1y with α ∈ {10−3, 10−2, 10−1, 1}. Because exact KRR is O(N 3), each window’s
+training set is subsampled to N = 1,536 observations stratified by date (Nystr¨om extensions
+would restore linear scaling; Williams and Seeger, 2001). The kernel-swap control applies
+the identical subsample, solver, and search budget to three kernels—fidelity (qkrr-fid),
+projected (qkrr-pqk), and classical RBF on the same top-8 inputs (krr-rbf)—so that any
+performance difference isolates the kernel geometry.
+4.4 Classical benchmarks
+On the full active set (and separately on the top-8 set), trained on all ≈ 37,800 window
+observations: ridge regression (α = 10; Hoerl and Kennard, 1970); XGBoost (150 trees, depth
+3, learning rate 0.05) (Chen and Guestrin, 2016); a two-hidden-layer MLP (64–32); and the
+three-hidden-layer network (32–16–8, three-seed ensemble) that is the strongest model in Gu
+et al. (2020) and Leippold et al. (2022) (nn3). Interaction-aware benchmarks: poly2ridge,
+ridge on all pairwise products of the top-8 characteristics in the spirit of Kozak et al. (2020);
+ridge-int, ridge on the active set plus catalog interactions passing the same IC screen; xgb-x,
+XGBoost on that extended set; and qkrr-x, the fidelity QKRR whose top-8 rotation pool
+includes the catalog interactions. A rank-average hybrid of qkrr-fid and ridge completes
+the field.
+4.5 Hyperparameters, diagnostics, and evaluation
+Within each window the kernel subsample splits temporally 80/20; the selection criterion
+for (λ, α, γ) is validation rank IC—the quantity a cross-sectional strategy monetizes. As a
+diagnostic we compute per window, on a 400-point subset, the regularized geometric difference
+(Huang et al., 2021)
+g
+(
+Kc ∥ Kq
+)
+=
+√‖‖‖ √ Kq ( Kc + λgNI )−1√ Kq ‖‖‖ ∞ , λg = 10−6. (2)
+Evaluation is identical for all models: out-of-sample cross-sectional rank IC at each rebalancing
+date (summarized by mean, ICIR, t-statistic, hit rate; differences tested by paired t and
+Wilcoxon); and a long-only top-30% equal-weighted portfolio rebalanced every 20 days at
+23 bp one-way cost.
+5 Main results: no advantage on the clean sample
+Table 3 contains the paper’s central evidence, and its message is unambiguous. Penalized
+linear models occupy the top five places on mean IC; the best of them, the KNS-style pairwise-
+interaction expansion, is statistically indistinguishable from its purely linear counterpart
+7
+
+<<<PAGEBREAK>>>
+
+Table 3: Main evaluation: point-in-time universe, 170 out-of-sample windows (2012–2025).
+Model Mean IC ICIR t-stat Hit rate Sharpe
+Poly(2) ridge (top-8) 0.0499 0.272 3.55 0.629 0.272
+Ridge (top-8) 0.0494 0.247 3.21 0.671 0.306
+Ridge (full set) 0.0477 0.248 3.23 0.647 0.272
+Hybrid (QKRR + ridge) 0.0453 0.250 3.26 0.635 0.283
+Ridge + catalog interactions 0.0451 0.243 3.17 0.653 0.242
+XGBoost (top-8) 0.0385 0.247 3.22 0.606 0.219
+XGBoost (full set) 0.0299 0.197 2.57 0.594 0.203
+QKRR fidelity 0.0254 0.171 2.23 0.582 0.134
+NN3 (Gu et al., 2020) 0.0243 0.202 2.64 0.529 0.137
+KRR-RBF control 0.0208 0.161 2.10 0.582 0.162
+QKRR projected 0.0168 0.134 1.74 0.571 0.092
+(∆IC = +0.0004, p = 0.94)—the cross-section is approximately linear in standardized
+characteristics, and what nonlinearity exists is not stably exploitable.
+Within the kernel-swap triplet, the fidelity quantum kernel adds nothing over the classical
+RBF geometry: ∆IC = +0.005 (p = 0.42 paired t, p = 0.66 Wilcoxon) over 170 windows.
+Against models outside the triplet the quantum kernel is either tied or beaten: +0.001 versus
+nn3 (p = 0.90), −0.013 versus top-8 XGBoost (p = 0.16), and −0.022 versus plain ridge
+(nominal p = 0.043; Wilcoxon p = 0.027). The last comparison, however, confounds the kernel
+with its computational constraint: exact KRR is O(N 3) and trains on 1,536 observations
+while ridge trains on all 37,800. Section 5.1 disposes of the confound—and of the deficit’s
+significance. The quantum–ridge hybrid no longer improves on ridge alone (p = 0.59). The
+ranking is stable across subperiods: the fidelity QKRR trails ridge in 2011–2015 (0.027 vs.
+0.044), 2016–2020 (0.032 vs. 0.070), and 2021–2025 (0.020 vs. 0.034) alike. Portfolio results
+agree (final column of Table 3): the quantum portfolio’s net Sharpe of 0.13 sits below the
+equal-weight benchmark’s 0.15, while top-8 ridge reaches 0.31. Figure 1 shows the rolling IC
+differentials: the quantum-minus-RBF series oscillates around zero without trend, and the
+quantum-minus-ridge series is predominantly negative.
+5.1 Equalizing the training budget: the kernel–budget 2 × 2
+Table 4 completes the design by crossing model class with training budget on the same
+170 windows. The small-budget linear control (ridge-sub) trains on exactly the kernel
+machines’ 1,536-observation subsamples; the full-budget quantum model (qkrr-nys) is
+a Nystr¨om extension (Williams and Seeger, 2001) of the fidelity QKRR to all ≈37,800
+window observations, using the subsample as landmarks and each window’s already-selected
+bandwidth.
+The 2 × 2 overturns the one nominally significant comparison in Table 3. At the matched
+small budget, the quantum kernel trails the linear model by −0.010—insignificant (p = 0.26).
+At the matched full budget, the Nystr¨om QKRR reaches 0.0438 against ridge’s 0.0494—again
+insignificant (−0.006, p = 0.43). The apparent significant deficit to ridge was the sample-
+budget confound: both model classes gain comparably from data (quantum +0.018, p = 0.07;
+8
+
+<<<PAGEBREAK>>>
+
+Figure 1: Main evaluation, 170 windows. Top: 12-window rolling mean out-of-sample rank
+IC. Bottom: rolling quantum-minus-classical IC differentials.
+Table 4: Kernel type × training budget: mean out-of-sample rank IC over the same 170
+windows. The full-budget quantum entry is a Nystr¨om extension with the 1,536-observation
+subsample as landmarks.
+N = 1,536 N ≈ 37,800
+Ridge (top-8 inputs) 0.0355 0.0494
+QKRR fidelity 0.0254 0.0438
+KRR-RBF control 0.0208 —
+linear +0.014, p = 0.06), and once budgets are matched, at either scale, nothing separates
+them. This cuts both ways: it removes the significant quantum loss, and it removes the
+sample-efficiency selling point—the quantum kernel is as data-hungry as everything else, and
+at no budget does it beat its classical counterparts.
+5.2 Multiplicity
+The study reports many pairwise comparisons, and at conventional thresholds some nominal
+p-values in the 0.03–0.05 range will arise by chance. Holm-adjusting each test family confirms
+that nothing in the main evaluation survives correction: the smallest adjusted p-value in
+the ten-pair family is 0.43 (fidelity QKRR versus ridge). For a negative-result paper the
+correction is welcome news—the core conclusion of no quantum advantage is multiplicity-
+robust by construction—and the same discipline applies symmetrically to the diagnostic study
+of Section 6, where it proves equally corrosive to the apparent quantum wins.
+9
+
+<<<PAGEBREAK>>>
+
+Table 5: Diagnostic study: static-screen universe, 60 windows (2021–2025). Selected models.
+Model Mean IC ICIR t-stat Hit rate Max DD
+Hybrid (QKRR + ridge) 0.0606 0.469 3.63 0.783 −31.3%
+Ridge (full set) 0.0567 0.389 3.02 0.717 −33.7%
+QKRR fidelity 0.0512 0.488 3.78 0.800 −27.1%
+Ridge (top-8) 0.0507 0.344 2.66 0.633 −33.2%
+Poly(2) ridge (top-8) 0.0470 0.354 2.74 0.617 −29.8%
+XGBoost (full set) 0.0366 0.320 2.48 0.700 −32.5%
+KRR-RBF control 0.0365 0.429 3.32 0.717 −32.8%
+QKRR projected 0.0316 0.372 2.88 0.717 −31.8%
+NN3 0.0258 0.328 2.54 0.617 −32.1%
+MLP (full set) 0.0110 0.147 1.14 0.533 −33.7%
+6 Anatomy of a vanishing advantage
+Had we stopped at a shorter, more conventional design, this paper would have reported
+the opposite result. This section documents that design and decomposes its flattery of the
+quantum model.
+6.1 The short-sample study and its apparent quantum edge
+The diagnostic study evaluates the identical protocol on 60 windows (2021–2025) with the
+static-screen universe of Section 3.2 and the full 31-characteristic set. Table 5 summarizes.
+The fidelity QKRR posts a mean IC of 0.0512 with the best ICIR (0.488), t-statistic (3.78), hit
+rate (80%), and smallest portfolio drawdown (−27.1%) of all sixteen models—while training
+on 1,536 observations per window against 37,800 for the classical benchmarks. It beats the
+MLP by ∆IC = +0.040 (p = 0.006) and nn3 by +0.025 (p = 0.053), exceeds XGBoost and
+the RBF control by +0.015 each (insignificant at p = 0.35 and 0.17), and the quantum–ridge
+hybrid attains the field’s best mean IC (0.0606). Presented alone, these numbers would read
+as a success story for quantum kernels—best stability, sample efficiency, significant wins over
+deep baselines.
+6.2 Decomposing the illusion
+Three ingredients jointly produce the apparent edge. We examine each, and—importantly—
+test whether the decomposition itself can be pinned down statistically.
+Universe construction. The static screen conditions on full-sample data availability—
+stocks that survived, continuously traded, and were never delisted through 2025—and its
+repair moves the numbers most. Matching the 60 static-universe windows to their nearest
+point-in-time counterparts within the same 2021–2025 period (±10 days, 60 pairs), the
+quantum kernel’s mean IC falls from 0.0512 to 0.0184; but ridge falls too, from 0.0567 to
+0.0330. A formal difference-in-differences test of the quantum kernel’s excess sensitivity to
+the universe yields +0.009 with p = 0.71 (bootstrap 95% CI [−0.039, +0.058]): the clean
+universe deflates both models, and the attribution of the quantum kernel’s relative flattery to
+survivorship specifically, while suggested by the point estimates, cannot be established at
+10
+
+<<<PAGEBREAK>>>
+
+window-level power. We flag this honestly—and note that it sharpens, rather than blunts, the
+methodological moral: a 60-window design lacks the power not only to establish an advantage
+but even to diagnose the provenance of its own artifacts.
+Insufficient power and multiplicity. Sixty windows cannot resolve IC differentials of
+±0.015: the “stability” superlatives (ICIR, drawdown) sat within sampling noise, as their sign
+reversal under extension to 170 windows demonstrates. Holm-adjusting the diagnostic study’s
+own eight-pair test family leaves no comparison significant (smallest adjusted p = 0.19);
+across both studies, the only quantum win that survives family-wise correction anywhere is
+the comparison against the MLP—the weakest model in the field.
+Weak deep baselines. That surviving win is telling: the only (even nominally) significant
+quantum victories in either study are against neural networks, the model class most starved
+at this data scale. Against properly regularized linear models the quantum kernel never held
+a significant advantage in any sample, at any budget.
+7 Interactions do not rescue the quantum kernel
+The entangling layer of Eq. (1) is an interaction engine, and Section 3.3 showed that univariate
+screens are structurally blind to pure interactions. A natural conjecture is that supplying
+documented interaction signals directly would be worth most to the quantum model. The
+data reject the conjecture at every level (short-sample study; the clean-sample evaluation of
+Table 3 confirms the classical half).
+Interactions do not help classical models. Ridge with catalog interactions scores 0.0531
+against 0.0567 without; the KNS-style poly(2) expansion scores 0.0470 against 0.0507 for
+linear top-8. On the extended sample the corresponding gaps are −0.003 (p = 0.33) and
++0.0004 (p = 0.94). Twenty years of documented interaction anomalies, constructed faithfully,
+do not beat their own linear components out of sample in this market.
+Interactions actively hurt the quantum kernel. qkrr-x, whose rotation pool admits
+catalog interactions (they enter the top-8 in 53% of windows), scores 0.0199 against 0.0512
+for the unmodified qkrr-fid (∆IC = −0.031, nominal p = 0.032; the point estimate is
+large though the comparison, like all others in its family, does not survive Holm correction).
+The mechanism is threefold: the ZZ layer already generates products internally, making
+explicit product features redundant; qubit capacity is scarce, so an admitted interaction
+displaces a base characteristic whose stronger, more stable IC was worth more; and product
+features inherit noise multiplicatively, degrading the rotation itself. The design rule for
+quantum feature maps in finance follows: spend qubits on the strongest primitive signals and
+let entanglement build the interactions; never hand the circuit pre-computed products.
+8 Mechanism: bandwidth and geometry
+Two diagnostics, tracked window by window, explain why no genuinely quantum structure
+ever earned out-of-sample rents.
+11
+
+<<<PAGEBREAK>>>
+
+Generalization confines the kernel to its low-order regime. On the production grid
+{0.05, 0.1, 0.2, 0.4}, validation selects the smallest bandwidth in 24 of 60 short-study windows,
+and the quantum kernel’s edge over the RBF control concentrates entirely there (∆IC = +0.043
+in those windows; ≈ 0 or negative elsewhere). A referee might suspect—correctly—a grid-
+endpoint effect, so we re-ran the bandwidth selection on a widened eight-point grid spanning
+λ ∈ [0.01, 1.6]. The pile-up at the smallest point disappears: selections concentrate at interior
+values (λ = 0.2 in 16 and 0.4 in 13 of 60 windows), and the mean validation IC is single-
+peaked at λ = 0.2 (0.163), decaying mildly toward small bandwidths (0.123 at λ = 0.01) and
+collapsing in the concentration regime (0.104 at λ = 0.8, 0.077 at 1.6) (Thanasilp et al., 2024).
+The robust statement is therefore not that tuning drives the kernel to a classical endpoint, but
+that the bandwidths which generalize are those at which the kernel’s spectrum is dominated
+by low-order Taylor terms—polynomial-like structure that classical kernels replicate— while
+the genuinely quantum, high-order interference regime is exactly where generalization dies.
+Either way, no channel remains through which quantum structure could earn out-of-sample
+rents.
+The geometric difference does not predict gains. The regularized g of Eq. (2) averages 5.4
+(median 3.4, never below 2.4): the quantum geometry is at all times distinct from the tuned
+RBF geometry, satisfying the necessary condition of Huang et al. (2021) throughout. Yet the
+window-level correlation between g and the realized quantum-minus-RBF IC differential is
+−0.20. Different geometry is not better-aligned geometry: the label must live in the subspace
+the classical kernel cannot reach, and in this market it does not (K¨ubler et al., 2021). Figure 2
+displays both series.
+9 Discussion and limitations
+No hardware, and deliberately so. All kernels are computed by noiseless statevector
+simulation; at n = 8 qubits the kernel is classically computable and no computational speedup
+was ever at stake. This is the correct arena for the question we ask—whether the kernel family
+carries statistical value—because hardware noise could only subtract from the simulated
+ceiling we measure.
+Scope. One market, one horizon, one feature-map family. The 20-day horizon and long-only
+design reflect A-share shorting constraints; richer encodings (data re-uploading, learned
+kernel alignment) might lift the quantum models, though every mechanism we document—
+bandwidth confinement, geometry–payoff disconnect, interaction scarcity—operates upstream
+of the ansatz choice. Transaction costs are proportional; neural baselines are deliberately not
+re-tuned per window, mirroring standard practice (Gu et al., 2020).
+Where quantum kernels might still matter in finance. Our negative result is condi-
+tional on this market’s statistical character: heavy screening, low signal-to-noise, approximate
+linearity. The quantum kernel did match full-sample deep networks on 4% of the data in
+both studies—though the 2 × 2 design shows it gains from additional data just as classical
+12
+
+<<<PAGEBREAK>>>
+
+Figure 2: Short-sample study, 60 windows. Top: regularized geometric difference g between
+quantum kernels and the tuned RBF control. Bottom: within-window validation rank ICs of
+the three kernels.
+models do, so this is kernel-machine sample efficiency, not a quantum property. Regimes
+where usable history is genuinely short (post-structural-break markets, newly listed assets,
+crypto cross-sections) remain a natural test bed, provided the protocol standards below travel
+along. Group-structured data with symmetries matched to covariant kernels (Glick et al.,
+2024) and quantum-generated data are the theoretically favored arenas.
+10 Conclusion
+On a point-in-time universe with fourteen years of data and the statistical power to resolve
+the effect sizes at stake, quantum kernel ridge regression offers no advantage for cross-sectional
+return prediction in Chinese A-shares: it ties its classical kernel control at the matched budget,
+ties equal-budget linear models at full scale under a Nystr¨om extension, ties the strongest
+deep-learning benchmark, and—once training budgets are equalized and inference is corrected
+for multiplicity—neither beats nor significantly loses to any well-specified classical model,
+while penalized linear regressions—indifferent to explicit interaction terms—sit atop every
+point-estimate ranking. The same pipeline, evaluated the way much of the applied literature
+evaluates, would have reported a quantum success: best stability metrics, apparent sample
+efficiency, significant wins over neural baselines. The difference between the two conclusions
+is not the model but the protocol—a hindsight-screened universe, a 60-window sample, and
+data-hungry baselines suffice to manufacture a statistical quantum advantage where none
+exists; and, as our difference-in-differences test shows, such a design lacks the power even to
+13
+
+<<<PAGEBREAK>>>
+
+diagnose which of its own ingredients did the manufacturing.
+We therefore propose that empirical claims of quantum advantage in finance be held
+to four standards: a kernel-swap (or equivalent like-for-like) control that isolates the quan-
+tum component; budget-equalized comparisons that do not confound the kernel with its
+computational constraints; universes and features constructible in real time; and evaluation
+windows sufficient to resolve the claimed effect size under family-wise correction. Under
+those standards, the productive research frontier is not further horse races on the equity
+cross-section, but the search for financial problems whose data are scarce and whose structure
+aligns with quantum geometry. Finding one would be genuine news. Until then, in this
+market, the cross-section belongs to ridge regression.
+Data and code availability
+The full pipeline—data construction (both universes), classical baselines, quantum kernel
+training, robustness experiments, and evaluation—is implemented in fourteen Jupyter note-
+books with all intermediate artifacts persisted to disk; quantum simulation uses PennyLane
+(Bergholm et al., 2018). Materials are available from the author on request.
+References
+Asness, C. S. (1997). The interaction of value and momentum strategies. Financial Analysts
+Journal, 53(2):29–36.
+Asness, C. S., Moskowitz, T. J., and Pedersen, L. H. (2013). Value and momentum everywhere.
+Journal of Finance, 68(3):929–985.
+Bali, T. G., Cakici, N., and Whitelaw, R. F. (2011). Maxing out: Stocks as lotteries and the
+cross-section of expected returns. Journal of Financial Economics, 99(2):427–446.
+Bali, T. G., Brown, S. J., Murray, S., and Tang, Y. (2017). A lottery-demand-based explanation
+of the beta anomaly. Journal of Financial and Quantitative Analysis, 52(6):2369–2397.
+Bergholm, V., Izaac, J., Schuld, M., et al. (2018). PennyLane: Automatic differentiation of
+hybrid quantum-classical computations. arXiv:1811.04968.
+Canatar, A., Peters, E., Pehlevan, C., Wild, S. M., and Shaydulin, R. (2023). Bandwidth
+enables generalization in quantum kernel models. Transactions on Machine Learning
+Research.
+Chan, L. K. C., Jegadeesh, N., and Lakonishok, J. (1996). Momentum strategies. Journal of
+Finance, 51(5):1681–1713.
+Chen, T. and Guestrin, C. (2016). XGBoost: A scalable tree boosting system. In Proceedings
+of the 22nd ACM SIGKDD, 785–794.
+14
+
+<<<PAGEBREAK>>>
+
+Egger, D. J., Gambella, C., Marecek, J., et al. (2020). Quantum computing for finance: State-
+of-the-art and future prospects. IEEE Transactions on Quantum Engineering, 1:3101724.
+Fama, E. F. and French, K. R. (2015). A five-factor asset pricing model. Journal of Financial
+Economics, 116(1):1–22.
+Francis, J., LaFond, R., Olsson, P., and Schipper, K. (2007). Information uncertainty and
+post-earnings-announcement-drift. Journal of Business Finance & Accounting, 34(3–4):403–
+433.
+Freyberger, J., Neuhierl, A., and Weber, M. (2020). Dissecting characteristics nonparametri-
+cally. Review of Financial Studies, 33(5):2326–2377.
+Glick, J. R., Gujarati, T. P., C´orcoles, A. D., et al. (2024). Covariant quantum kernels for
+data with group structure. Nature Physics, 20:479–483.
+Gu, S., Kelly, B., and Xiu, D. (2020). Empirical asset pricing via machine learning. Review
+of Financial Studies, 33(5):2223–2273.
+Havl´ıˇcek, V., C´orcoles, A. D., Temme, K., et al. (2019). Supervised learning with quantum-
+enhanced feature spaces. Nature, 567:209–212.
+Herman, D., Googin, C., Liu, X., et al. (2023). Quantum computing for finance. Nature
+Reviews Physics, 5:450–465.
+Hoerl, A. E. and Kennard, R. W. (1970). Ridge regression: Biased estimation for nonorthogo-
+nal problems. Technometrics, 12(1):55–67.
+Huang, H.-Y., Broughton, M., Mohseni, M., et al. (2021). Power of data in quantum machine
+learning. Nature Communications, 12:2631.
+Kozak, S., Nagel, S., and Santosh, S. (2020). Shrinking the cross-section. Journal of Financial
+Economics, 135(2):271–292.
+K¨ubler, J. M., Buchholz, S., and Sch¨olkopf, B. (2021). The inductive bias of quantum kernels.
+Advances in Neural Information Processing Systems, 34.
+Lakonishok, J., Shleifer, A., and Vishny, R. W. (1994). Contrarian investment, extrapolation,
+and risk. Journal of Finance, 49(5):1541–1578.
+Leippold, M., Wang, Q., and Zhou, W. (2022). Machine learning in the Chinese stock market.
+Journal of Financial Economics, 145(2):64–82.
+Liu, J., Stambaugh, R. F., and Yuan, Y. (2019). Size and value in China. Journal of Financial
+Economics, 134(1):48–69.
+Nartea, G. V., Kong, D., and Wu, J. (2017). Do extreme returns matter in emerging markets?
+Evidence from the Chinese stock market. Journal of Banking & Finance, 76:189–197.
+15
+
+<<<PAGEBREAK>>>
+
+Novy-Marx, R. (2013). The other side of value: The gross profitability premium. Journal of
+Financial Economics, 108(1):1–28.
+Or´us, R., Mugel, S., and Lizaso, E. (2019). Quantum computing for finance: Overview and
+prospects. Reviews in Physics, 4:100028.
+Piotroski, J. D. (2000). Value investing: The use of historical financial statement information
+to separate winners from losers. Journal of Accounting Research, 38:1–41.
+Schuld, M. (2021). Supervised quantum machine learning models are kernel methods.
+arXiv:2101.11020.
+Schuld, M. and Killoran, N. (2019). Quantum machine learning in feature Hilbert spaces.
+Physical Review Letters, 122:040504.
+Shaydulin, R. and Wild, S. M. (2022). Importance of kernel bandwidth in quantum machine
+learning. Physical Review A, 106:042407.
+Slattery, L., Shaydulin, R., Chakrabarti, S., Pistoia, M., Khairy, S., and Wild, S. M. (2023).
+Numerical evidence against advantage with quantum fidelity kernels on classical data.
+Physical Review A, 107:062417.
+Sloan, R. G. (1996). Do stock prices fully reflect information in accruals and cash flows about
+future earnings? The Accounting Review, 71(3):289–315.
+Thanasilp, S., Wang, S., Cerezo, M., and Holmes, Z. (2024). Exponential concentration in
+quantum kernel methods. Nature Communications, 15:5200.
+Williams, C. K. I. and Seeger, M. (2001). Using the Nystr¨om method to speed up kernel
+machines. Advances in Neural Information Processing Systems, 13.
+Zhang, X. F. (2006). Information uncertainty and stock returns. Journal of Finance, 61(1):105–
+137.
+16

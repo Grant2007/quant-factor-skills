@@ -1,7 +1,7 @@
 ---
 name: securities-factor-direction
 description: "Use when continuously scouting broker financial-engineering reports for A-share mid/low-frequency factor leads and research directions."
-version: 2.4.0
+version: 2.5.1
 author: Hermes Agent (Optimized)
 license: MIT
 metadata:

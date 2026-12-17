@@ -1,0 +1,168 @@
+# -*- coding: utf-8 -*-
+"""SQLite store: dedupe by name+calc_expr, variant detection, review queue, provenance."""
+from __future__ import annotations
+
+import json
+import sqlite3
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, Iterable, List
+
+from .records import fingerprint, slug
+
+DDL = """
+CREATE TABLE IF NOT EXISTS factors (
+    id           INTEGER PRIMARY KEY AUTOINCREMENT,
+    factor_slug  TEXT UNIQUE NOT NULL,
+    factor_name  TEXT NOT NULL,
+    category     TEXT,
+    calc_expr    TEXT NOT NULL,
+    fingerprint  TEXT NOT NULL,
+    source_title TEXT,
+    source_url   TEXT,
+    screening    TEXT,
+    record_json  TEXT NOT NULL,
+    first_seen   TEXT NOT NULL,
+    last_seen    TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS history (
+    id        INTEGER PRIMARY KEY AUTOINCREMENT,
+    factor_id INTEGER,
+    action    TEXT,
+    detail    TEXT,
+    ts        TEXT
+);
+CREATE TABLE IF NOT EXISTS review_queue (
+    id        INTEGER PRIMARY KEY AUTOINCREMENT,
+    factor_id INTEGER,
+    reason    TEXT,
+    resolved  INTEGER DEFAULT 0,
+    ts        TEXT
+);
+CREATE TABLE IF NOT EXISTS exploration_memory (
+    id     INTEGER PRIMARY KEY AUTOINCREMENT,
+    key    TEXT UNIQUE,
+    action TEXT,
+    detail TEXT,
+    ts     TEXT
+);
+CREATE TABLE IF NOT EXISTS harvest_runs (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    ts TEXT, source TEXT, query TEXT, n_found INTEGER, n_kept INTEGER, note TEXT
+);
+"""
+
+
+def now() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+class Store:
+    def __init__(self, db_path: Path):
+        self.db_path = Path(db_path)
+        self.db_path.parent.mkdir(parents=True, exist_ok=True)
+        self.conn = sqlite3.connect(self.db_path)
+        self.conn.row_factory = sqlite3.Row
+        self.conn.executescript(DDL)
+        self.conn.commit()
+
+    # ---------- writes ----------
+    def log(self, action: str, detail: str = "", factor_id: int | None = None) -> None:
+        self.conn.execute(
+            "INSERT INTO history(factor_id, action, detail, ts) VALUES (?,?,?,?)",
+            (factor_id, action, detail, now()),
+        )
+
+    def log_run(self, source: str, query: str, n_found: int, n_kept: int, note: str = "") -> None:
+        self.conn.execute(
+            "INSERT INTO harvest_runs(ts, source, query, n_found, n_kept, note) VALUES (?,?,?,?,?,?)",
+            (now(), source, query, n_found, n_kept, note),
+        )
+
+    def upsert(self, rec: Dict[str, Any]) -> str:
+        """Insert or skip. Returns 'inserted' | 'duplicate' | 'variant'."""
+        name, calc = rec["factor_name"], rec["calc_expr"]
+        fp = rec.get("_fingerprint") or fingerprint(name, calc)
+        s = slug(name)
+        row = self.conn.execute(
+            "SELECT id, factor_name, calc_expr FROM factors WHERE factor_slug=? OR fingerprint=?",
+            (s, fp),
+        ).fetchone()
+        if row:
+            self.log("duplicate_skip", f"{name} matches {row['factor_name']}", row["id"])
+            return "duplicate"
+
+        # variant: same slug prefix (base name) but different expression
+        base = re_base(name)
+        like = self.conn.execute(
+            "SELECT id, factor_name, calc_expr FROM factors WHERE lower(factor_slug) LIKE ?",
+            (base + "%",),
+        ).fetchall()
+        status = "variant" if like else "inserted"
+
+        cur = self.conn.execute(
+            """INSERT INTO factors(factor_slug, factor_name, category, calc_expr, fingerprint,
+                                   source_title, source_url, screening, record_json, first_seen, last_seen)
+               VALUES (?,?,?,?,?,?,?,?,?,?,?)""",
+            (
+                s, name, rec.get("category"), calc, fp,
+                rec.get("source_title"), rec.get("source_url"),
+                rec.get("screening_status"), json.dumps(rec, ensure_ascii=False), now(), now(),
+            ),
+        )
+        fid = cur.lastrowid
+        self.log("insert" if status == "inserted" else "insert_variant", name, fid)
+        if status == "variant":
+            self.conn.execute(
+                "INSERT INTO review_queue(factor_id, reason, ts) VALUES (?,?,?)",
+                (fid, f"疑似与既有 {like[0]['factor_name']} 变体（同族名不同表达式）", now()),
+            )
+        for r in rec.get("needs_human_review_reasons", []):
+            self.conn.execute(
+                "INSERT INTO review_queue(factor_id, reason, ts) VALUES (?,?,?)", (fid, r, now())
+            )
+        self.conn.commit()
+        return status
+
+    def remember(self, key: str, action: str, detail: str = "") -> None:
+        self.conn.execute(
+            "INSERT OR REPLACE INTO exploration_memory(key, action, detail, ts) VALUES (?,?,?,?)",
+            (key, action, detail, now()),
+        )
+        self.conn.commit()
+
+    # ---------- reads ----------
+    def by_id(self, fid: int) -> Dict[str, Any]:
+        row = self.conn.execute("SELECT record_json FROM factors WHERE id=?", (fid,)).fetchone()
+        return json.loads(row["record_json"])
+
+    def all_records(self) -> List[Dict[str, Any]]:
+        rows = self.conn.execute(
+            "SELECT id, record_json FROM factors ORDER BY id"
+        ).fetchall()
+        out = []
+        for r in rows:
+            rec = json.loads(r["record_json"])
+            rec["_id"] = r["id"]
+            out.append(rec)
+        return out
+
+    def stats(self) -> Dict[str, Any]:
+        c = self.conn.execute
+        return {
+            "n_factors": c("SELECT COUNT(*) FROM factors").fetchone()[0],
+            "n_categories": c("SELECT COUNT(DISTINCT category) FROM factors").fetchone()[0],
+            "n_sources": c("SELECT COUNT(DISTINCT source_title) FROM factors").fetchone()[0],
+            "n_review_open": c("SELECT COUNT(*) FROM review_queue WHERE resolved=0").fetchone()[0],
+            "n_runs": c("SELECT COUNT(*) FROM harvest_runs").fetchone()[0],
+        }
+
+    def to_records_list(self) -> List[Dict[str, Any]]:
+        return self.all_records()
+
+
+def re_base(name: str) -> str:
+    """Base name for family matching: strip trailing window/version suffixes."""
+    import re as _re
+    b = _re.sub(r"(?i)[_\-\s]?(v\d+|\d+d|\d+m|\d+y|\d+d月|\d+月)$", "", name)
+    return slug(b)[:24]

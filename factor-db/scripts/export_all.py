@@ -1,0 +1,57 @@
+# -*- coding: utf-8 -*-
+"""Export everything: dict CSV, factorlab JSON, dashboard payload (+ file:// wrapper)."""
+from __future__ import annotations
+
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from qfdb.store import Store  # noqa: E402
+from qfdb.export import export_dict_csv, export_factorlab  # noqa: E402
+from qfdb.dashboard_data import build_payload  # noqa: E402
+
+PAPERS = [
+    {"title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+     "authors": "Junchi Shen", "year": "2026-07", "url": "https://arxiv.org/abs/2607.20168",
+     "sample": "2010-01~2026-03 日频；PIT 前450只流通市值 A股池；标签=未来20交易日收益",
+     "headline_metric": "Ridge(top-8) mean IC 0.0494 / ICIR 0.247；量子核未展现优势（ΔIC +0.0004, p=0.94）"},
+    {"title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+     "authors": "Namhyoung Kim, Jiwon Park, Yosep Na, Jae Wook Song (Hanyang Univ.)", "year": "2026-12",
+     "url": "https://arxiv.org/abs/2612.23417", "sample": "CSI 300 与 S&P 500，测试期 2022–2024，日频",
+     "headline_metric": "CSI 300 RankIC 0.0773 / RankICIR 0.4326（模型层）；11 描述符 × 5 窗口 = 165 语言锚"},
+    {"title": "From language-model stock rankings to testable economic rules: A computational audit",
+     "authors": "Shuai Wu, Xue Li, Zhijun Wang, Bolun Liu, Weilin Cai", "year": "2026-10",
+     "url": "https://arxiv.org/abs/2610.01213", "sample": "SSE50/CSI300/CSI500，72 个月度持有期，10bp 成本",
+     "headline_metric": "9 特征等权组合 CSI300 净年化 8.99%、Sharpe 0.60；LLM 排名未显著战胜等权因子"},
+    {"title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+     "authors": "Xiao Han (Emory), Yao Xiao (Georgia Tech), Zhen Zhang (UPenn), Moxuan Zheng (NYU)", "year": "2026-06",
+     "url": "https://arxiv.org/abs/2606.12843", "sample": "2009–2019 月度面板，3,199 股 / 254,854 股月",
+     "headline_metric": "XGBoost mean AUC 0.547，rank IC 0.119，ICIR 1.12 (t=8.26)；13 特征 SHAP 排序"},
+    {"title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
+     "authors": "Chujun He 等 (HKU / HKUST)", "year": "2025-10", "url": "https://arxiv.org/abs/2510.21147",
+     "sample": "CSI 300 成分股，日频；训练/测试分段回测",
+     "headline_metric": "技术指标单策略测试期 Sharpe：KDJ 0.78 / MACD 0.60 / RSI 0.05；多智能体框架 Sharpe 1.96"},
+]
+
+
+def main():
+    store = Store(ROOT / "data" / "candidates.db")
+    recs = store.all_records()
+    n = export_dict_csv(recs, ROOT / "exports" / "因子字典_候选.csv")
+    m = export_factorlab(recs, ROOT / "exports" / "factorlab_ready.json")
+    payload = build_payload(recs, store.stats(), ROOT / "dashboard" / "factors.json", PAPERS)
+    payload["generated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    (ROOT / "dashboard" / "factors.json").write_text(
+        json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    (ROOT / "dashboard" / "factors.js").write_text(
+        "window.FACTOR_DATA = " + json.dumps(payload, ensure_ascii=False) + ";\n", encoding="utf-8")
+    print(f"csv={n} factorlab={m} dashboard={len(payload['factors'])}")
+    print("statuses:", payload["dictionary"]["statuses"])
+
+
+if __name__ == "__main__":
+    main()

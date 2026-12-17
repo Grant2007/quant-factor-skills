@@ -1,0 +1,123 @@
+# 可配置文献与因子优先级评分参数 (v2.3)
+# 核心原则：
+# 1. 重因子本身（可复现性、可复用性、周期稳定性、因子容量占核心权重）；
+# 2. 机构评价引入「动态加速度（近3年跃升/产出增速）」、「量化人才/校友密度」与「团队连续性/开源文化」，
+#    让加速发展的黑马机构可以反超起点高但停滞的老牌机构；所有子项均支持缺失归一化，绝不虚构。
+
+version: "2.3"
+
+# 一级维度权重（总和需为 1.0）
+dimension_weights:
+  reproducibility: 0.60      # 可复现性与可复用性
+  research_quality: 0.40     # 因子内在质量与机构研究生态
+
+# 二级指标权重 - 可复现性 (内部之和 1.0，占总分 60%)
+reproducibility_subweights:
+  formula_clarity: 0.30            # 占总分 18%：原文公式明确、无歧义、可程序化
+  data_and_availability: 0.25      # 占总分 15%：变量口径与 PIT 清晰 + 常规库可得
+  reusability_and_modularity: 0.20 # 占总分 12%：可复用性（构造通用、可跨股票池迁移、非一次性特例）
+  verifiable_metrics: 0.25         # 占总分 15%：可核对 IC / Rank IC / ICIR / 分层收益
+
+# 二级指标权重 - 因子内在质量与机构研究生态 (内部之和 1.0，占总分 40%)
+research_quality_subweights:
+  periodicity_and_stability: 0.35  # 占总分 14%：周期性与跨期稳定性（分年度/牛熊表现、OOS、衰减斜率）
+  capacity_and_tradability: 0.35   # 占总分 14%：因子容量与交易可行性（换手率、扣费后超额、流动性/市值覆盖）
+  bias_and_rigor_control: 0.15     # 占总分 6%：前视/幸存者偏差控制、行业市值中性化
+  institution_ecosystem: 0.15      # 占总分 6%：机构动态生态分（静态基准 + 发展加速度 + 量化校友密度 + 连续性/开源）
+
+# 机构动态生态分内部拆解（仅在有可核查数据时计算，缺失项自动归一化，不编造）
+institution_ecosystem_weights:
+  discipline_baseline: 0.25        # 统一口径学科基准分（仅占生态分 25%，不再一味唯名次论）
+  growth_velocity: 0.35            # 近 3 年发展加速度（排名跃升斜率 / 近两年量化产出增速，最高可反超停滞名校）
+  quant_talent_density: 0.25       # 量化领域校友与核心人才密度（买方/卖方核心骨干输送与师承密度）
+  continuity_and_open_culture: 0.15 # 团队系列连贯性（券商多因子系列/团队稳定性）或开源代码复现文化（高校）
+
+# 缺失值与“证据不足”处理策略
+missing_data_policy:
+  mode: "renormalize_and_flag"
+  min_evidence_completeness: 0.55
+
+# 准入分级阈值（0-100 分制）
+grading_thresholds:
+  A_qualified: 80.0
+  B_candidate: 65.0
+  C_reference: 45.0
+
+# 统一口径的学科世界排名路由（QS World University Rankings by Subject）
+discipline_routing:
+  quant_math_fe:
+    label: "金融工程 / 数学 / 量化 / 统计 / 概率"
+    keywords:
+      - "stochastic"
+      - "financial engineering"
+      - "martingale"
+      - "optimal execution"
+      - "statistical arbitrage"
+      - "bayesian"
+      - "copula"
+      - "random matrix"
+      - "随机"
+      - "概率"
+      - "统计学"
+      - "金融工程"
+      - "数学"
+    primary_rank_sources: ["QS_Mathematics", "QS_Statistics_OR"]
+    adjacent_rank_sources: ["QS_Accounting_Finance", "QS_CS_IS"]
+  cs_ai_ml:
+    label: "计算机 / 人工智能 / 机器学习因子"
+    keywords:
+      - "machine learning"
+      - "deep learning"
+      - "transformer"
+      - "graph neural"
+      - "reinforcement learning"
+      - "llm"
+      - "nlp"
+      - "textual"
+      - "机器学习"
+      - "深度学习"
+      - "神经网络"
+      - "大模型"
+      - "文本挖掘"
+    primary_rank_sources: ["QS_CS_IS", "QS_Statistics_OR"]
+    adjacent_rank_sources: ["QS_Mathematics"]
+  finance_econ:
+    label: "金融学 / 经济学 / 实证资产定价"
+    keywords:
+      - "asset pricing"
+      - "cross-sectional"
+      - "anomaly"
+      - "fundamental"
+      - "earnings"
+      - "accruals"
+      - "资产定价"
+      - "横截面"
+      - "异象"
+      - "盈利"
+      - "估值"
+      - "基本面"
+      - "动量"
+    primary_rank_sources: ["QS_Accounting_Finance", "QS_Economics_Econometrics"]
+    adjacent_rank_sources: ["QS_Mathematics", "QS_Statistics_OR"]
+
+adjacent_discipline_discount: 0.85
+
+qs_subject_universe_size:
+  QS_Accounting_Finance: 370
+  QS_Economics_Econometrics: 550
+  QS_Mathematics: 550
+  QS_Statistics_OR: 260
+  QS_CS_IS: 720
+
+percentile_to_score_10:
+  top_5_pct: 10.0
+  top_10_pct: 9.0
+  top_20_pct: 8.0
+  top_40_pct: 6.5
+  beyond_40_pct: 4.5
+
+domain_adjustments:
+  a_share_empirical_bonus: 5.0
+  mid_low_freq_confirmed_bonus: 2.0
+  high_freq_penalty: -15.0
+  lookahead_risk_penalty: -10.0

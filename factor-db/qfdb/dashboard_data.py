@@ -1,0 +1,69 @@
+# -*- coding: utf-8 -*-
+"""Build docs/factors.json for the static dashboard (mirrors agentmatrix factor-db payload)."""
+from __future__ import annotations
+
+import json
+from collections import Counter
+from pathlib import Path
+from typing import Any, Dict, List
+
+
+def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path: Path,
+                  papers: List[Dict[str, Any]] | None = None) -> Dict[str, Any]:
+    items: List[Dict[str, Any]] = []
+    for r in records:
+        fv = r.get("formula_versions", [{}])[0]
+        m = r.get("reported_metrics", {})
+        items.append({
+            "id": r.get("_id"),
+            "name": r["factor_name"],
+            "category": r["category"],
+            "hypothesis_tag": r.get("hypothesis_tag"),
+            "direction": None,
+            "calc_expr": r.get("calc_expr"),
+            "raw_formula": fv.get("raw_formula"),
+            "normalized_formula": fv.get("normalized_formula"),
+            "definition": r.get("definition"),
+            "financial_logic": r.get("financial_logic"),
+            "variables": r.get("variables", []),
+            "frequency": r.get("frequency"),
+            "market": r.get("market"),
+            "sample_period": r.get("sample_period"),
+            "source_title": r.get("source_title"),
+            "source_url": r.get("source_url"),
+            "authors_institution": r.get("authors_institution"),
+            "evidence_tier": r.get("evidence_tier"),
+            "evidence_level": r.get("evidence_level"),
+            "access_status": r.get("access_status"),
+            "screening_status": r.get("screening_status"),
+            "review_reasons": r.get("needs_human_review_reasons", []),
+            "open_issues": r.get("open_issues", []),
+            "metrics": {
+                "ic_mean": m.get("ic_mean"),
+                "rank_ic_mean": m.get("rank_ic_mean"),
+                "icir": m.get("icir"),
+                "t_stat": m.get("t_stat"),
+                "ls_return": m.get("long_short_annual_return"),
+                "quote": m.get("source_quote"),
+            },
+            "reproducibility": r.get("reproducibility_eval", {}).get("score_100"),
+            "research_quality": r.get("research_quality_eval", {}).get("score_100"),
+        })
+
+    payload = {
+        "generated_at": None,
+        "dictionary": {
+            "total": len(items),
+            "categories": dict(Counter(i["category"] for i in items)),
+            "statuses": dict(Counter(i["screening_status"] for i in items)),
+            "evidence_tiers": dict(Counter(i["evidence_tier"] for i in items)),
+            "frequencies": dict(Counter(i["frequency"] for i in items)),
+            "markets": dict(Counter(i["market"] for i in items)),
+        },
+        "factors": items,
+        "papers": papers or [],
+        "stats": stats,
+    }
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    return payload

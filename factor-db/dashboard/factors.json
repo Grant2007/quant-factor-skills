@@ -1,0 +1,3619 @@
+{
+ "generated_at": "2026-12-17 09:41 UTC",
+ "dictionary": {
+  "total": 75,
+  "categories": {
+   "估值因子": 11,
+   "盈利质量因子": 13,
+   "成长因子": 6,
+   "低波动因子": 4,
+   "动量与反转因子": 14,
+   "特色因子": 22,
+   "流动性因子": 5
+  },
+  "statuses": {
+   "rejected": 42,
+   "needs_human_review": 31,
+   "qualified_candidate": 2
+  },
+  "evidence_tiers": {
+   "model_level_only": 65,
+   "single_factor_metric": 6,
+   "single_factor_portfolio": 4
+  },
+  "frequencies": {
+   "日频": 53,
+   "月频": 22
+  },
+  "markets": {
+   "A股": 64,
+   "跨市场含A股": 11
+  }
+ },
+ "factors": [
+  {
+   "id": 1,
+   "name": "book_to_price",
+   "category": "估值因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "B/P = 每股净资产 / 股价",
+   "raw_formula": "B/P = 每股净资产 / 股价",
+   "normalized_formula": "B/P = 每股净资产 / 股价",
+   "definition": "账面市值比越高（低估值）股票预期收益越高，价值溢价。",
+   "financial_logic": "账面市值比越高（低估值）股票预期收益越高，价值溢价。",
+   "variables": [
+    {
+     "symbol": "B",
+     "meaning": "每股净资产(归母)"
+    },
+    {
+     "symbol": "P",
+     "meaning": "收盘价"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 2,
+   "name": "sales_to_price",
+   "category": "估值因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "S/P = 主营业务收入(TTM) / 流通市值",
+   "raw_formula": "S/P = 主营业务收入(TTM) / 流通市值",
+   "normalized_formula": "S/P = 主营业务收入(TTM) / 流通市值",
+   "definition": "市销率倒数，捕捉低估值但盈利不稳定的公司。",
+   "financial_logic": "市销率倒数，捕捉低估值但盈利不稳定的公司。",
+   "variables": [
+    {
+     "symbol": "S",
+     "meaning": "营业收入TTM"
+    },
+    {
+     "symbol": "MV",
+     "meaning": "流通市值"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 3,
+   "name": "earnings_yield",
+   "category": "估值因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "EP = 净利润(TTM) / 总市值",
+   "raw_formula": "EP = 净利润(TTM) / 总市值",
+   "normalized_formula": "EP = 净利润(TTM) / 总市值",
+   "definition": "盈利收益率越高，估值越便宜，长期定价偏差修正。",
+   "financial_logic": "盈利收益率越高，估值越便宜，长期定价偏差修正。",
+   "variables": [
+    {
+     "symbol": "E",
+     "meaning": "归母净利润TTM"
+    },
+    {
+     "symbol": "MV",
+     "meaning": "总市值"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 4,
+   "name": "dividend_yield",
+   "category": "估值因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "DY = 近12个月现金分红总额 / 总市值",
+   "raw_formula": "DY = 近12个月现金分红总额 / 总市值",
+   "normalized_formula": "DY = 近12个月现金分红总额 / 总市值",
+   "definition": "高股息率公司分红可持续且信息质量更高，长期超额收益来源。",
+   "financial_logic": "高股息率公司分红可持续且信息质量更高，长期超额收益来源。",
+   "variables": [
+    {
+     "symbol": "D",
+     "meaning": "近12月现金分红"
+    },
+    {
+     "symbol": "MV",
+     "meaning": "总市值"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 5,
+   "name": "roa",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "ROA = 净利润(TTM) / 总资产",
+   "raw_formula": "ROA = 净利润(TTM) / 总资产",
+   "normalized_formula": "ROA = 净利润(TTM) / 总资产",
+   "definition": "资产使用效率越高，经营质量与现金创造能力越强。",
+   "financial_logic": "资产使用效率越高，经营质量与现金创造能力越强。",
+   "variables": [
+    {
+     "symbol": "NI",
+     "meaning": "净利润TTM"
+    },
+    {
+     "symbol": "TA",
+     "meaning": "总资产"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 6,
+   "name": "roe",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "ROE = 归母净利润(TTM) / 归母净资产",
+   "raw_formula": "ROE = 归母净利润(TTM) / 归母净资产",
+   "normalized_formula": "ROE = 归母净利润(TTM) / 归母净资产",
+   "definition": "股东资本回报率，高ROE隐性无形资产被市场低估。",
+   "financial_logic": "股东资本回报率，高ROE隐性无形资产被市场低估。",
+   "variables": [
+    {
+     "symbol": "NI",
+     "meaning": "归母净利润TTM"
+    },
+    {
+     "symbol": "EQ",
+     "meaning": "归母净资产"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 7,
+   "name": "gross_margin",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "GM = (营业收入 - 营业成本) / 营业收入",
+   "raw_formula": "GM = (营业收入 - 营业成本) / 营业收入",
+   "normalized_formula": "GM = (营业收入 - 营业成本) / 营业收入",
+   "definition": "毛利率高低反映定价权与产品壁垒，Novy-Marx 毛利率溢价。",
+   "financial_logic": "毛利率高低反映定价权与产品壁垒，Novy-Marx 毛利率溢价。",
+   "variables": [
+    {
+     "symbol": "REV",
+     "meaning": "营业收入TTM"
+    },
+    {
+     "symbol": "COGS",
+     "meaning": "营业成本TTM"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 8,
+   "name": "net_margin",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "NM = 净利润(TTM) / 营业收入(TTM)",
+   "raw_formula": "NM = 净利润(TTM) / 营业收入(TTM)",
+   "normalized_formula": "NM = 净利润(TTM) / 营业收入(TTM)",
+   "definition": "销售净利率反映成本管控与终局盈利质量。",
+   "financial_logic": "销售净利率反映成本管控与终局盈利质量。",
+   "variables": [
+    {
+     "symbol": "NI",
+     "meaning": "净利润TTM"
+    },
+    {
+     "symbol": "REV",
+     "meaning": "营业收入TTM"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 9,
+   "name": "asset_turnover",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "AT = 营业收入(TTM) / 平均总资产",
+   "raw_formula": "AT = 营业收入(TTM) / 平均总资产",
+   "normalized_formula": "AT = 营业收入(TTM) / 平均总资产",
+   "definition": "周转效率越高，同样资产创造收入能力越强。",
+   "financial_logic": "周转效率越高，同样资产创造收入能力越强。",
+   "variables": [
+    {
+     "symbol": "REV",
+     "meaning": "营业收入TTM"
+    },
+    {
+     "symbol": "TA",
+     "meaning": "平均总资产"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 10,
+   "name": "cfo_to_net_income",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "CFO/NI = 经营活动现金流净额(TTM) / 净利润(TTM)",
+   "raw_formula": "CFO/NI = 经营活动现金流净额(TTM) / 净利润(TTM)",
+   "normalized_formula": "CFO/NI = 经营活动现金流净额(TTM) / 净利润(TTM)",
+   "definition": "现金流覆盖利润越高，盈利质量越高（Sloan 应计对立面）。",
+   "financial_logic": "现金流覆盖利润越高，盈利质量越高（Sloan 应计对立面）。",
+   "variables": [
+    {
+     "symbol": "CFO",
+     "meaning": "经营活动现金流净额TTM"
+    },
+    {
+     "symbol": "NI",
+     "meaning": "净利润TTM"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 11,
+   "name": "percent_accruals",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "PACC = (NI_t - CFO_t) / |NI_t|",
+   "raw_formula": "PACC = (NI_t - CFO_t) / |NI_t|",
+   "normalized_formula": "PACC = (NI_t - CFO_t) / |NI_t|",
+   "definition": "应计占比高者未来收益低，盈利含金量差的代理变量。",
+   "financial_logic": "应计占比高者未来收益低，盈利含金量差的代理变量。",
+   "variables": [
+    {
+     "symbol": "NI",
+     "meaning": "净利润TTM"
+    },
+    {
+     "symbol": "CFO",
+     "meaning": "经营现金流TTM"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 12,
+   "name": "receivables_to_profit",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "RTP = 应收账款 / 净利润",
+   "raw_formula": "RTP = 应收账款 / 净利润",
+   "normalized_formula": "RTP = 应收账款 / 净利润",
+   "definition": "应收账款相对利润越高，收入确认越激进、回款质量越差。",
+   "financial_logic": "应收账款相对利润越高，收入确认越激进、回款质量越差。",
+   "variables": [
+    {
+     "symbol": "AR",
+     "meaning": "应收账款"
+    },
+    {
+     "symbol": "NI",
+     "meaning": "净利润TTM"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 13,
+   "name": "working_capital_to_sales",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "WCS = (流动资产 - 流动负债) / 营业收入",
+   "raw_formula": "WCS = (流动资产 - 流动负债) / 营业收入",
+   "normalized_formula": "WCS = (流动资产 - 流动负债) / 营业收入",
+   "definition": "营运资本占收入比重反映资金占用与运营效率。",
+   "financial_logic": "营运资本占收入比重反映资金占用与运营效率。",
+   "variables": [
+    {
+     "symbol": "CA",
+     "meaning": "流动资产"
+    },
+    {
+     "symbol": "CL",
+     "meaning": "流动负债"
+    },
+    {
+     "symbol": "REV",
+     "meaning": "营业收入"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 14,
+   "name": "sales_growth",
+   "category": "成长因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "SG = 营业收入(TTM)_t / 营业收入(TTM)_{t-4} - 1",
+   "raw_formula": "SG = 营业收入(TTM)_t / 营业收入(TTM)_{t-4} - 1",
+   "normalized_formula": "SG = 营业收入(TTM)_t / 营业收入(TTM)_{t-4} - 1",
+   "definition": "销售增长代表需求端扩张，但需与估值匹配（Lakonishok 1994）。",
+   "financial_logic": "销售增长代表需求端扩张，但需与估值匹配（Lakonishok 1994）。",
+   "variables": [
+    {
+     "symbol": "REV",
+     "meaning": "营业收入TTM"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 15,
+   "name": "earnings_growth",
+   "category": "成长因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "EG = 归母净利润(TTM)_t / 归母净利润(TTM)_{t-4} - 1",
+   "raw_formula": "EG = 归母净利润(TTM)_t / 归母净利润(TTM)_{t-4} - 1",
+   "normalized_formula": "EG = 归母净利润(TTM)_t / 归母净利润(TTM)_{t-4} - 1",
+   "definition": "盈利增长反映基本面改善，市场对增长预期修正滞后。",
+   "financial_logic": "盈利增长反映基本面改善，市场对增长预期修正滞后。",
+   "variables": [
+    {
+     "symbol": "NI",
+     "meaning": "归母净利润TTM"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 16,
+   "name": "asset_growth",
+   "category": "成长因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "AG = 总资产_t / 总资产_{t-4} - 1",
+   "raw_formula": "AG = 总资产_t / 总资产_{t-4} - 1",
+   "normalized_formula": "AG = 总资产_t / 总资产_{t-4} - 1",
+   "definition": "过度投资假说：资产扩张快者未来收益低。",
+   "financial_logic": "过度投资假说：资产扩张快者未来收益低。",
+   "variables": [
+    {
+     "symbol": "TA",
+     "meaning": "总资产"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 17,
+   "name": "delta_gross_margin",
+   "category": "成长因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "ΔGM = 毛利率_t - 毛利率_{t-4}",
+   "raw_formula": "ΔGM = 毛利率_t - 毛利率_{t-4}",
+   "normalized_formula": "ΔGM = 毛利率_t - 毛利率_{t-4}",
+   "definition": "毛利率同比改善体现成本结构优化与竞争优势增强。",
+   "financial_logic": "毛利率同比改善体现成本结构优化与竞争优势增强。",
+   "variables": [
+    {
+     "symbol": "GM",
+     "meaning": "毛利率"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 18,
+   "name": "standardized_earnings_surprise",
+   "category": "成长因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
+   "raw_formula": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
+   "normalized_formula": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
+   "definition": "标准化盈利惊喜度，PEAD（盈余公告后漂移）核心变量。",
+   "financial_logic": "标准化盈利惊喜度，PEAD（盈余公告后漂移）核心变量。",
+   "variables": [
+    {
+     "symbol": "EPS",
+     "meaning": "每股收益"
+    },
+    {
+     "symbol": "σ",
+     "meaning": "过去8季盈利惊喜标准差"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": 0.007,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "§3.3 池化IC（成分参照值）：论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 19,
+   "name": "earnings_variability",
+   "category": "成长因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "EVOL = σ(ROE_t, 过去8季)",
+   "raw_formula": "EVOL = σ(ROE_t, 过去8季)",
+   "normalized_formula": "EVOL = σ(ROE_t, 过去8季)",
+   "definition": "盈利波动性越高，不确定性溢价使未来收益上行（或为风险代理）。",
+   "financial_logic": "盈利波动性越高，不确定性溢价使未来收益上行（或为风险代理）。",
+   "variables": [
+    {
+     "symbol": "ROE",
+     "meaning": "季度ROE"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 20,
+   "name": "market_beta",
+   "category": "低波动因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "BETA = Cov(r_i, r_m) / Var(r_m)（过去252日滚动）",
+   "raw_formula": "BETA = Cov(r_i, r_m) / Var(r_m)（过去252日滚动）",
+   "normalized_formula": "BETA = Cov(r_i, r_m) / Var(r_m)（过去252日滚动）",
+   "definition": "高beta风险溢价与低beta异常并存，beta是横截面定价核心。",
+   "financial_logic": "高beta风险溢价与低beta异常并存，beta是横截面定价核心。",
+   "variables": [
+    {
+     "symbol": "r_i",
+     "meaning": "个股日收益"
+    },
+    {
+     "symbol": "r_m",
+     "meaning": "市场日收益"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 21,
+   "name": "debt_to_asset",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "LEV = 总负债 / 总资产",
+   "raw_formula": "LEV = 总负债 / 总资产",
+   "normalized_formula": "LEV = 总负债 / 总资产",
+   "definition": "财务杠杆越高，破产风险与再融资压力越大。",
+   "financial_logic": "财务杠杆越高，破产风险与再融资压力越大。",
+   "variables": [
+    {
+     "symbol": "TL",
+     "meaning": "总负债"
+    },
+    {
+     "symbol": "TA",
+     "meaning": "总资产"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 22,
+   "name": "current_ratio",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "CR = 流动资产 / 流动负债",
+   "raw_formula": "CR = 流动资产 / 流动负债",
+   "normalized_formula": "CR = 流动资产 / 流动负债",
+   "definition": "短期偿债能力，越高流动性越安全（但过高或反映资产利用率低）。",
+   "financial_logic": "短期偿债能力，越高流动性越安全（但过高或反映资产利用率低）。",
+   "variables": [
+    {
+     "symbol": "CA",
+     "meaning": "流动资产"
+    },
+    {
+     "symbol": "CL",
+     "meaning": "流动负债"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 23,
+   "name": "momentum_12_1",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "MOM12_1 = 股价_{t-21} / 股价_{t-252} - 1",
+   "raw_formula": "MOM12_1 = 股价_{t-21} / 股价_{t-252} - 1",
+   "normalized_formula": "MOM12_1 = 股价_{t-21} / 股价_{t-252} - 1",
+   "definition": "剔除最近1个月的中期动量，跨期动量溢价。",
+   "financial_logic": "剔除最近1个月的中期动量，跨期动量溢价。",
+   "variables": [
+    {
+     "symbol": "P",
+     "meaning": "复权收盘价"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": -0.029,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "§3.3 池化IC（成分参照值）：论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 24,
+   "name": "reversal_1m",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "REV1M = -(股价_t / 股价_{t-21} - 1)",
+   "raw_formula": "REV1M = -(股价_t / 股价_{t-21} - 1)",
+   "normalized_formula": "REV1M = -(股价_t / 股价_{t-21} - 1)",
+   "definition": "最近1个月涨跌的短期反转，流动性冲击与过度反应修正。",
+   "financial_logic": "最近1个月涨跌的短期反转，流动性冲击与过度反应修正。",
+   "variables": [
+    {
+     "symbol": "P",
+     "meaning": "复权收盘价"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": 0.08,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "§3.3 池化IC（成分参照值）：论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 25,
+   "name": "bollinger_zscore",
+   "category": "特色因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "BBZ = (P - MA_20) / STD_20(P)",
+   "raw_formula": "BBZ = (P - MA_20) / STD_20(P)",
+   "normalized_formula": "BBZ = (P - MA_20) / STD_20(P)",
+   "definition": "布林带z分数刻画价格相对20日均线的偏离程度，捕捉超买超卖。",
+   "financial_logic": "布林带z分数刻画价格相对20日均线的偏离程度，捕捉超买超卖。",
+   "variables": [
+    {
+     "symbol": "P",
+     "meaning": "收盘价"
+    },
+    {
+     "symbol": "MA/STD",
+     "meaning": "20日滚动均值与标准差"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 26,
+   "name": "ppo",
+   "category": "特色因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "PPO = (EMA_12 - EMA_26) / EMA_26",
+   "raw_formula": "PPO = (EMA_12 - EMA_26) / EMA_26",
+   "normalized_formula": "PPO = (EMA_12 - EMA_26) / EMA_26",
+   "definition": "百分比价格振荡器（MACD 的标准化版本），趋势强度信号。",
+   "financial_logic": "百分比价格振荡器（MACD 的标准化版本），趋势强度信号。",
+   "variables": [
+    {
+     "symbol": "EMA",
+     "meaning": "指数移动平均(12/26日)"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 27,
+   "name": "lottery_max",
+   "category": "特色因子",
+   "hypothesis_tag": "cross_sectional_anomaly",
+   "direction": null,
+   "calc_expr": "MAX = max(r_d) 过去20个交易日（Bali 2011）",
+   "raw_formula": "MAX = max(r_d) 过去20个交易日（Bali 2011）",
+   "normalized_formula": "MAX = max(r_d) 过去20个交易日（Bali 2011）",
+   "definition": "博彩偏好：曾出现单日极端涨幅的股票被高估，未来收益下行。",
+   "financial_logic": "博彩偏好：曾出现单日极端涨幅的股票被高估，未来收益下行。",
+   "variables": [
+    {
+     "symbol": "r_d",
+     "meaning": "日收益率"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐"
+   ],
+   "open_issues": [
+    "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+   ],
+   "metrics": {
+    "ic_mean": 0.08,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "§3.3 池化IC（成分参照值）：论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 28,
+   "name": "inter_bp_mom",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(bp × momentum_12_1)",
+   "raw_formula": "bp × mom",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: bp × momentum_12_1",
+   "definition": "Value × momentum：两个标准化特征的横截面乘积（bp × momentum_12_1）",
+   "financial_logic": "Value × momentum 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Asness (1997); Asness et al. (2013)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 29,
+   "name": "inter_bp_roa",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(bp × roa)",
+   "raw_formula": "bp × roa",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: bp × roa",
+   "definition": "Value × profitability：两个标准化特征的横截面乘积（bp × roa）",
+   "financial_logic": "Value × profitability 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Piotroski (2000); Fama and French (2015)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 30,
+   "name": "inter_bp_gm",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(bp × gross_margin)",
+   "raw_formula": "bp × gm",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: bp × gross_margin",
+   "definition": "Value × gross margin：两个标准化特征的横截面乘积（bp × gross_margin）",
+   "financial_logic": "Value × gross margin 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Novy-Marx (2013)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 31,
+   "name": "inter_gm_turnover",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(gross_margin × turnover)",
+   "raw_formula": "gm × turnover",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: gross_margin × turnover",
+   "definition": "Gross profitability (GP/A) — gm × 换手率：两个标准化特征的横截面乘积（gross_margin × turnover）",
+   "financial_logic": "Gross profitability (GP/A) — gm × 换手率 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Novy-Marx (2013)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 32,
+   "name": "inter_beta_max",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(market_beta × lottery_max)",
+   "raw_formula": "beta × max",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: market_beta × lottery_max",
+   "definition": "Beta × lottery demand：两个标准化特征的横截面乘积（market_beta × lottery_max）",
+   "financial_logic": "Beta × lottery demand 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Bali et al. (2017)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 33,
+   "name": "inter_mom_rev",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(momentum_12_1 × analyst_revision)",
+   "raw_formula": "mom × rev",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: momentum_12_1 × analyst_revision",
+   "definition": "Momentum × analyst revisions：两个标准化特征的横截面乘积（momentum_12_1 × analyst_revision）",
+   "financial_logic": "Momentum × analyst revisions 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Chan et al. (1996)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 34,
+   "name": "inter_mom_sue",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(momentum_12_1 × standardized_earnings_surprise)",
+   "raw_formula": "mom × sue",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: momentum_12_1 × standardized_earnings_surprise",
+   "definition": "Momentum × earnings surprise：两个标准化特征的横截面乘积（momentum_12_1 × standardized_earnings_surprise）",
+   "financial_logic": "Momentum × earnings surprise 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Chan et al. (1996)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "qualified_candidate",
+   "review_reasons": [],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": 0.022,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "§3.3：momentum×surprise 池化 IC +0.022（成分 -0.029 / +0.007）；lottery×reversal -0.021（成分 +0.08 / +0.08）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 35,
+   "name": "inter_max_strev",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(lottery_max × reversal_1m)",
+   "raw_formula": "max × strev",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: lottery_max × reversal_1m",
+   "definition": "Lottery × short-term reversal：两个标准化特征的横截面乘积（lottery_max × reversal_1m）",
+   "financial_logic": "Lottery × short-term reversal 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Nartea et al. (2017); Bali et al. (2011)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "qualified_candidate",
+   "review_reasons": [],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": -0.021,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "§3.3：momentum×surprise 池化 IC +0.022（成分 -0.029 / +0.007）；lottery×reversal -0.021（成分 +0.08 / +0.08）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 36,
+   "name": "inter_mom_epsvol",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(momentum_12_1 × earnings_variability)",
+   "raw_formula": "mom × epsvol",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: momentum_12_1 × earnings_variability",
+   "definition": "Momentum × uncertainty：两个标准化特征的横截面乘积（momentum_12_1 × earnings_variability）",
+   "financial_logic": "Momentum × uncertainty 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Zhang (2006)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 37,
+   "name": "inter_bp_sg",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(book_to_price × sales_growth)",
+   "raw_formula": "bp × sg",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: book_to_price × sales_growth",
+   "definition": "Value × sales growth：两个标准化特征的横截面乘积（book_to_price × sales_growth）",
+   "financial_logic": "Value × sales growth 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Lakonishok et al. (1994)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 38,
+   "name": "inter_sue_epsvol",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(standardized_earnings_surprise × earnings_variability)",
+   "raw_formula": "sue × epsvol",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: standardized_earnings_surprise × earnings_variability",
+   "definition": "Surprise × uncertainty：两个标准化特征的横截面乘积（standardized_earnings_surprise × earnings_variability）",
+   "financial_logic": "Surprise × uncertainty 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Francis et al. (2007)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 39,
+   "name": "inter_bp_cfo",
+   "category": "特色因子",
+   "hypothesis_tag": "interaction",
+   "direction": null,
+   "calc_expr": "z(book_to_price × cfo_to_net_income)",
+   "raw_formula": "bp × cfo/ni",
+   "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: book_to_price × cfo_to_net_income",
+   "definition": "Value × cash-flow quality：两个标准化特征的横截面乘积（book_to_price × cfo_to_net_income）",
+   "financial_logic": "Value × cash-flow quality 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Piotroski (2000); Sloan (1996)）。",
+   "variables": [
+    {
+     "symbol": "z_a",
+     "meaning": "第一个标准化特征"
+    },
+    {
+     "symbol": "z_b",
+     "meaning": "第二个标准化特征"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 40,
+   "name": "lex_momentum",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）",
+   "raw_formula": "ROC_h = Ref(c,h)/c - 1",
+   "normalized_formula": "ROC_h = Ref(close,h)/close - 1",
+   "definition": "h日动量：低状态=弱/负动量，高状态=强正动量",
+   "financial_logic": "h日动量：低状态=弱/负动量，高状态=强正动量；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "c",
+     "meaning": "收盘价"
+    },
+    {
+     "symbol": "h",
+     "meaning": "回看窗口∈{5,10,20,30,60}"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 41,
+   "name": "lex_realized_vol",
+   "category": "低波动因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）",
+   "raw_formula": "STD_h = Std(c,h)/c",
+   "normalized_formula": "STD_h = std(close,h)/close",
+   "definition": "已实现波动率：低状态=价格波动温和，高状态=波动放大",
+   "financial_logic": "已实现波动率：低状态=价格波动温和，高状态=波动放大；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "c",
+     "meaning": "收盘价"
+    },
+    {
+     "symbol": "h",
+     "meaning": "回看窗口"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 42,
+   "name": "lex_trend_slope",
+   "category": "特色因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）",
+   "raw_formula": "BETA_h = Slope(c,h)/c",
+   "normalized_formula": "BETA_h = slope(close_t ~ t, h)/close",
+   "definition": "价格线性趋势斜率，正=上升趋势",
+   "financial_logic": "价格线性趋势斜率，正=上升趋势；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "c",
+     "meaning": "收盘价"
+    },
+    {
+     "symbol": "h",
+     "meaning": "回看窗口"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 43,
+   "name": "lex_trend_strength",
+   "category": "特色因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）",
+   "raw_formula": "RSQR_h = R² of linear close–time fit over h",
+   "normalized_formula": "RSQR_h = R²(close ~ t) over h",
+   "definition": "趋势强度（拟合R²），高=趋势稳定持续",
+   "financial_logic": "趋势强度（拟合R²），高=趋势稳定持续；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "c",
+     "meaning": "收盘价"
+    },
+    {
+     "symbol": "h",
+     "meaning": "回看窗口"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 44,
+   "name": "lex_range_position",
+   "category": "特色因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60}）",
+   "raw_formula": "RSV_h = (c - Min(l,h)) / (Max(u,h) - Min(l,h))",
+   "normalized_formula": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))",
+   "definition": "区间位置：接近近期区间底部=低，接近顶部=高",
+   "financial_logic": "区间位置：接近近期区间底部=低，接近顶部=高；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "l",
+     "meaning": "最低价"
+    },
+    {
+     "symbol": "u",
+     "meaning": "最高价"
+    },
+    {
+     "symbol": "h",
+     "meaning": "回看窗口"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 45,
+   "name": "lex_updown_balance",
+   "category": "特色因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）",
+   "raw_formula": "CNTD_h = 上涨日占比 - 下跌日占比",
+   "normalized_formula": "CNTD_h = mean(up_day) - mean(down_day) over h",
+   "definition": "涨跌日平衡：高=上涨日多于下跌日",
+   "financial_logic": "涨跌日平衡：高=上涨日多于下跌日；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "h",
+     "meaning": "回看窗口"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 46,
+   "name": "lex_return_balance",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）",
+   "raw_formula": "SUMD_h = (Σ gains - Σ losses) / Σ|Δc|",
+   "normalized_formula": "SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)",
+   "definition": "涨跌幅度平衡：高=正向涨跌主导",
+   "financial_logic": "涨跌幅度平衡：高=正向涨跌主导；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "c",
+     "meaning": "收盘价"
+    },
+    {
+     "symbol": "h",
+     "meaning": "回看窗口"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 47,
+   "name": "lex_relative_volume",
+   "category": "流动性因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）",
+   "raw_formula": "VMA_h = Mean(v,h)/v",
+   "normalized_formula": "VMA_h = mean(volume,h)/volume",
+   "definition": "相对成交量：低=当前量异常低，高=量能放大",
+   "financial_logic": "相对成交量：低=当前量异常低，高=量能放大；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "v",
+     "meaning": "成交量"
+    },
+    {
+     "symbol": "h",
+     "meaning": "回看窗口"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 48,
+   "name": "lex_volume_variability",
+   "category": "流动性因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）",
+   "raw_formula": "VSTD_h = Std(v,h)/v",
+   "normalized_formula": "VSTD_h = std(volume,h)/volume",
+   "definition": "成交量波动率：低=量能稳定，高=量能剧烈波动",
+   "financial_logic": "成交量波动率：低=量能稳定，高=量能剧烈波动；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "v",
+     "meaning": "成交量"
+    },
+    {
+     "symbol": "h",
+     "meaning": "回看窗口"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 49,
+   "name": "lex_volume_trend",
+   "category": "流动性因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,20,30,60}）",
+   "raw_formula": "VSUMD_h: volume analogue of SUMD_h",
+   "normalized_formula": "VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h",
+   "definition": "成交量趋势：低=量能减弱，高=量能增强",
+   "financial_logic": "成交量趋势：低=量能减弱，高=量能增强；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "v",
+     "meaning": "成交量"
+    },
+    {
+     "symbol": "h",
+     "meaning": "回看窗口"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 50,
+   "name": "lex_price_volume_confirmation",
+   "category": "特色因子",
+   "hypothesis_tag": "anchor_descriptor",
+   "direction": null,
+   "calc_expr": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
+   "raw_formula": "CORD_h = Corr(c_t/c_{t-1}, log(1+v_t/v_{t-1}))",
+   "normalized_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h",
+   "definition": "量价确认：低=量价背离，高=量价同向确认",
+   "financial_logic": "量价确认：低=量价背离，高=量价同向确认；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+   "variables": [
+    {
+     "symbol": "c",
+     "meaning": "收盘价"
+    },
+    {
+     "symbol": "v",
+     "meaning": "成交量"
+    },
+    {
+     "symbol": "h",
+     "meaning": "回看窗口"
+    }
+   ],
+   "frequency": "日频",
+   "market": "跨市场含A股",
+   "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.0773,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 51,
+   "name": "audit_book_to_price",
+   "category": "估值因子",
+   "hypothesis_tag": "classic_anomaly",
+   "direction": null,
+   "calc_expr": "BP = 1 / PB（仅 PB>0）",
+   "raw_formula": "Reciprocal of positive price-to-book ratio",
+   "normalized_formula": "BP = 1 / PB（仅 PB>0）",
+   "definition": "账面市值比，等权打分中越大代表越多账面价值。",
+   "financial_logic": "账面市值比，等权打分中越大代表越多账面价值。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。",
+   "variables": [
+    {
+     "symbol": "PB",
+     "meaning": "市净率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "SSE 50 / CSI 300 / CSI 500；72 个月度持有期；10bp 交易成本",
+   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "source_url": "https://arxiv.org/abs/2610.01213",
+   "authors_institution": "Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 52,
+   "name": "audit_earnings_yield",
+   "category": "估值因子",
+   "hypothesis_tag": "classic_anomaly",
+   "direction": null,
+   "calc_expr": "EP = 1 / PE_TTM（仅 PE≠0）",
+   "raw_formula": "Reciprocal of nonzero trailing price-to-earnings ratio",
+   "normalized_formula": "EP = 1 / PE_TTM（仅 PE≠0）",
+   "definition": "盈利收益率，越大代表越高 TTM 盈利收益率。",
+   "financial_logic": "盈利收益率，越大代表越高 TTM 盈利收益率。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。",
+   "variables": [
+    {
+     "symbol": "PE_TTM",
+     "meaning": "滚动市盈率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "SSE 50 / CSI 300 / CSI 500；72 个月度持有期；10bp 交易成本",
+   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "source_url": "https://arxiv.org/abs/2610.01213",
+   "authors_institution": "Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 53,
+   "name": "audit_dividend_yield",
+   "category": "估值因子",
+   "hypothesis_tag": "classic_anomaly",
+   "direction": null,
+   "calc_expr": "DY = 过去12月现金分红 / 总市值",
+   "raw_formula": "Trailing dividend yield from daily indicators",
+   "normalized_formula": "DY = 过去12月现金分红 / 总市值",
+   "definition": "股息率，越大代表越高股息。",
+   "financial_logic": "股息率，越大代表越高股息。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。",
+   "variables": [
+    {
+     "symbol": "D",
+     "meaning": "过去12月分红"
+    },
+    {
+     "symbol": "MV",
+     "meaning": "总市值"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "SSE 50 / CSI 300 / CSI 500；72 个月度持有期；10bp 交易成本",
+   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "source_url": "https://arxiv.org/abs/2610.01213",
+   "authors_institution": "Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 54,
+   "name": "audit_mom_12_1",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "classic_anomaly",
+   "direction": null,
+   "calc_expr": "MOM12_1 = close_{t-21}/close_{t-252} - 1",
+   "raw_formula": "P_{t-21} / P_{t-252} - 1",
+   "normalized_formula": "MOM12_1 = close_{t-21}/close_{t-252} - 1",
+   "definition": "12-1个月中期动量，越大代表越强中期动量。",
+   "financial_logic": "12-1个月中期动量，越大代表越强中期动量。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。",
+   "variables": [
+    {
+     "symbol": "P",
+     "meaning": "复权收盘价"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "SSE 50 / CSI 300 / CSI 500；72 个月度持有期；10bp 交易成本",
+   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "source_url": "https://arxiv.org/abs/2610.01213",
+   "authors_institution": "Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 55,
+   "name": "audit_mom_6_1",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "classic_anomaly",
+   "direction": null,
+   "calc_expr": "MOM6_1 = close_{t-21}/close_{t-126} - 1",
+   "raw_formula": "P_{t-21} / P_{t-126} - 1",
+   "normalized_formula": "MOM6_1 = close_{t-21}/close_{t-126} - 1",
+   "definition": "6-1个月中期动量。",
+   "financial_logic": "6-1个月中期动量。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。",
+   "variables": [
+    {
+     "symbol": "P",
+     "meaning": "复权收盘价"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "SSE 50 / CSI 300 / CSI 500；72 个月度持有期；10bp 交易成本",
+   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "source_url": "https://arxiv.org/abs/2610.01213",
+   "authors_institution": "Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 56,
+   "name": "audit_reversal_1m",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "classic_anomaly",
+   "direction": null,
+   "calc_expr": "REV1M = -(close_t/close_{t-21} - 1)",
+   "raw_formula": "Negative adjusted return over the latest 21 sessions",
+   "normalized_formula": "REV1M = -(close_t/close_{t-21} - 1)",
+   "definition": "1个月反转，越大代表越弱近期表现。",
+   "financial_logic": "1个月反转，越大代表越弱近期表现。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。",
+   "variables": [
+    {
+     "symbol": "P",
+     "meaning": "复权收盘价"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "SSE 50 / CSI 300 / CSI 500；72 个月度持有期；10bp 交易成本",
+   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "source_url": "https://arxiv.org/abs/2610.01213",
+   "authors_institution": "Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 57,
+   "name": "audit_low_volatility",
+   "category": "低波动因子",
+   "hypothesis_tag": "classic_anomaly",
+   "direction": null,
+   "calc_expr": "LOWVOL = -std(ret_63) * sqrt(252)",
+   "raw_formula": "-63日日收益标准差 × sqrt(252)",
+   "normalized_formula": "LOWVOL = -std(ret_63) * sqrt(252)",
+   "definition": "低波动：越大代表越低历史波动。",
+   "financial_logic": "低波动：越大代表越低历史波动。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。",
+   "variables": [
+    {
+     "symbol": "ret",
+     "meaning": "日收益率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "SSE 50 / CSI 300 / CSI 500；72 个月度持有期；10bp 交易成本",
+   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "source_url": "https://arxiv.org/abs/2610.01213",
+   "authors_institution": "Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 58,
+   "name": "audit_small_size",
+   "category": "特色因子",
+   "hypothesis_tag": "classic_anomaly",
+   "direction": null,
+   "calc_expr": "SIZE = -log(float_market_cap)",
+   "raw_formula": "Negative log of floating market capitalization",
+   "normalized_formula": "SIZE = -log(float_market_cap)",
+   "definition": "小市值：越大代表越小流通市值。",
+   "financial_logic": "小市值：越大代表越小流通市值。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。",
+   "variables": [
+    {
+     "symbol": "MV",
+     "meaning": "流通市值"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "SSE 50 / CSI 300 / CSI 500；72 个月度持有期；10bp 交易成本",
+   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "source_url": "https://arxiv.org/abs/2610.01213",
+   "authors_institution": "Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 59,
+   "name": "audit_low_turnover",
+   "category": "流动性因子",
+   "hypothesis_tag": "classic_anomaly",
+   "direction": null,
+   "calc_expr": "LOWTO = -turnover_t",
+   "raw_formula": "Negative turnover rate on the signal date",
+   "normalized_formula": "LOWTO = -turnover_t",
+   "definition": "低换手：越大代表当前换手越低。",
+   "financial_logic": "低换手：越大代表当前换手越低。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。",
+   "variables": [
+    {
+     "symbol": "TO",
+     "meaning": "当日换手率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "SSE 50 / CSI 300 / CSI 500；72 个月度持有期；10bp 交易成本",
+   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "source_url": "https://arxiv.org/abs/2610.01213",
+   "authors_institution": "Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "rejected",
+   "review_reasons": [
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 60,
+   "name": "mo_pe",
+   "category": "估值因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "P/E 月度均值",
+   "raw_formula": "Mean P/E (monthly average of daily P/E)",
+   "normalized_formula": "P/E 月度均值",
+   "definition": "Valuation 组：低 P/E 长期跑赢（价值溢价）。",
+   "financial_logic": "Valuation 组：低 P/E 长期跑赢（价值溢价）。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "PE",
+     "meaning": "日度市盈率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 61,
+   "name": "mo_pb",
+   "category": "估值因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "P/B 月度均值",
+   "raw_formula": "Mean P/B",
+   "normalized_formula": "P/B 月度均值",
+   "definition": "Valuation 组：低 P/B 价值溢价。",
+   "financial_logic": "Valuation 组：低 P/B 价值溢价。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "PB",
+     "meaning": "市净率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 62,
+   "name": "mo_ps",
+   "category": "估值因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "P/S 月度均值",
+   "raw_formula": "Mean P/S",
+   "normalized_formula": "P/S 月度均值",
+   "definition": "Valuation 组：低 P/S 收入估值。",
+   "financial_logic": "Valuation 组：低 P/S 收入估值。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "PS",
+     "meaning": "市销率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 63,
+   "name": "mo_pcf",
+   "category": "估值因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "P/CF 月度均值",
+   "raw_formula": "Mean P/CF",
+   "normalized_formula": "P/CF 月度均值",
+   "definition": "Valuation 组：低 P/CF 现金流估值。",
+   "financial_logic": "Valuation 组：低 P/CF 现金流估值。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "PCF",
+     "meaning": "市现率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 64,
+   "name": "mo_return",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "月内累计收益率（剔除<10交易日的股票月）",
+   "raw_formula": "Monthly return",
+   "normalized_formula": "月内累计收益率（剔除<10交易日的股票月）",
+   "definition": "Behavioral 组：短期反转/动量混合。",
+   "financial_logic": "Behavioral 组：短期反转/动量混合。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "r",
+     "meaning": "日收益率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 65,
+   "name": "mo_turnover",
+   "category": "流动性因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "月度平均换手率",
+   "raw_formula": "Mean turnover (%)",
+   "normalized_formula": "月度平均换手率",
+   "definition": "Behavioral 组：SHAP 排名第1（16.5%），高换手伴随后续低收益。",
+   "financial_logic": "Behavioral 组：SHAP 排名第1（16.5%），高换手伴随后续低收益。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "TO",
+     "meaning": "日换手率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "single_factor_portfolio",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": "+0.73%/月 (Table III: best single factor = turnover, 55 OOS months)",
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 66,
+   "name": "mo_volatility",
+   "category": "低波动因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "月内日收益率标准差",
+   "raw_formula": "Intra-month return volatility",
+   "normalized_formula": "月内日收益率标准差",
+   "definition": "Behavioral 组：高波动负向预测。",
+   "financial_logic": "Behavioral 组：高波动负向预测。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "r",
+     "meaning": "日收益率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 67,
+   "name": "mo_mom_3m",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "过去3个月累计收益",
+   "raw_formula": "3-month momentum",
+   "normalized_formula": "过去3个月累计收益",
+   "definition": "Behavioral 组：中期动量。",
+   "financial_logic": "Behavioral 组：中期动量。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "P",
+     "meaning": "复权价"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 68,
+   "name": "mo_mom_6m",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "过去6个月累计收益",
+   "raw_formula": "6-month momentum",
+   "normalized_formula": "过去6个月累计收益",
+   "definition": "Behavioral 组：中期动量。",
+   "financial_logic": "Behavioral 组：中期动量。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "P",
+     "meaning": "复权价"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 69,
+   "name": "mo_mom_12m",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "过去12个月累计收益",
+   "raw_formula": "12-month momentum",
+   "normalized_formula": "过去12个月累计收益",
+   "definition": "Behavioral 组：长期动量（SHAP 第3, 11.4%）。",
+   "financial_logic": "Behavioral 组：长期动量（SHAP 第3, 11.4%）。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "P",
+     "meaning": "复权价"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 70,
+   "name": "mo_roe",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "季度 ROE 均值，滞后一季度前向填充",
+   "raw_formula": "ROE (avg, quarterly, forward-filled with one-quarter lag)",
+   "normalized_formula": "季度 ROE 均值，滞后一季度前向填充",
+   "definition": "Fundamental 组：盈利能力。",
+   "financial_logic": "Fundamental 组：盈利能力。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "ROE",
+     "meaning": "季度净资产收益率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 71,
+   "name": "mo_np_margin",
+   "category": "盈利质量因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "季度销售净利率，滞后一季度前向填充",
+   "raw_formula": "Net profit margin (quarterly, ffill w/ 1q lag)",
+   "normalized_formula": "季度销售净利率，滞后一季度前向填充",
+   "definition": "Fundamental 组：净利率。",
+   "financial_logic": "Fundamental 组：净利率。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "NPM",
+     "meaning": "季度销售净利率"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 72,
+   "name": "mo_log_mcap",
+   "category": "特色因子",
+   "hypothesis_tag": "ml_feature",
+   "direction": null,
+   "calc_expr": "log(总市值)",
+   "raw_formula": "Log of market cap",
+   "normalized_formula": "log(总市值)",
+   "definition": "Size 组：SHAP 第2（16.4%），小市值效应。",
+   "financial_logic": "Size 组：SHAP 第2（16.4%），小市值效应。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+   "variables": [
+    {
+     "symbol": "MV",
+     "meaning": "总市值"
+    }
+   ],
+   "frequency": "月频",
+   "market": "A股",
+   "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "open_issues": [
+    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": 0.119,
+    "icir": 1.12,
+    "t_stat": 8.26,
+    "ls_return": null,
+    "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 73,
+   "name": "macd",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "technical_indicator",
+   "direction": null,
+   "calc_expr": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
+   "raw_formula": "MACD = EMA(12) - EMA(26); signal = EMA(MACD, 9)",
+   "normalized_formula": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
+   "definition": "趋势跟踪：快慢指数均线差，捕捉中期动量转折。",
+   "financial_logic": "趋势跟踪：快慢指数均线差，捕捉中期动量转折。 该文仅将其作为 Technical agent 的日度输入（原文只列名称，未给参数细节），需人工确认窗口口径。",
+   "variables": [
+    {
+     "symbol": "close",
+     "meaning": "收盘价"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "CSI 300 成分股；日频；多智能体框架（Macro/Fundamental/Technical/Report/News + Portfolio RL），无单因子IC披露",
+   "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2510.21147",
+   "authors_institution": "Chujun He; Zhonghao Huang; Xiangguo Li; Ye Luo; Kewei Ma; Yuxuan Xiong (HKU); Xiaowei Zhang; Mingyang Zhao (HKUST)",
+   "evidence_tier": "single_factor_portfolio",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
+   ],
+   "open_issues": [
+    "原文只列指标名称，参数（14日RSI / 9,12,26 MACD / 9,3,3 KDJ）为通用默认值，需人工确认"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": "测试期 AR 10.84%, Sharpe 0.60, MDD -11.84% (Table 3)",
+    "quote": "§2.1 列名；Table 3 单指标策略测试期绩效（CSI300，训练/测试划分见 §4）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 74,
+   "name": "rsi",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "technical_indicator",
+   "direction": null,
+   "calc_expr": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
+   "raw_formula": "RSI = 100 - 100/(1 + avg_gain/avg_loss) over 14 days",
+   "normalized_formula": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
+   "definition": "超买超卖：RSI 高位代表上涨动能过度，低位代表超卖。",
+   "financial_logic": "超买超卖：RSI 高位代表上涨动能过度，低位代表超卖。 该文仅将其作为 Technical agent 的日度输入（原文只列名称，未给参数细节），需人工确认窗口口径。",
+   "variables": [
+    {
+     "symbol": "close",
+     "meaning": "收盘价"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "CSI 300 成分股；日频；多智能体框架（Macro/Fundamental/Technical/Report/News + Portfolio RL），无单因子IC披露",
+   "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2510.21147",
+   "authors_institution": "Chujun He; Zhonghao Huang; Xiangguo Li; Ye Luo; Kewei Ma; Yuxuan Xiong (HKU); Xiaowei Zhang; Mingyang Zhao (HKUST)",
+   "evidence_tier": "single_factor_portfolio",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
+   ],
+   "open_issues": [
+    "原文只列指标名称，参数（14日RSI / 9,12,26 MACD / 9,3,3 KDJ）为通用默认值，需人工确认"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": "测试期 AR 0.64%, Sharpe 0.05 (Table 3, CSI300)",
+    "quote": "§2.1 列名；Table 3 单指标策略测试期绩效（CSI300，训练/测试划分见 §4）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  },
+  {
+   "id": 75,
+   "name": "kdj",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "technical_indicator",
+   "direction": null,
+   "calc_expr": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D",
+   "raw_formula": "KDJ: RSV, K, D, J stochastic oscillator",
+   "normalized_formula": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D",
+   "definition": "随机指标：刻画收盘价在近期高低区间的位置以识别反转。",
+   "financial_logic": "随机指标：刻画收盘价在近期高低区间的位置以识别反转。 该文仅将其作为 Technical agent 的日度输入（原文只列名称，未给参数细节），需人工确认窗口口径。",
+   "variables": [
+    {
+     "symbol": "high",
+     "meaning": "最高价"
+    },
+    {
+     "symbol": "low",
+     "meaning": "最低价"
+    },
+    {
+     "symbol": "close",
+     "meaning": "收盘价"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "CSI 300 成分股；日频；多智能体框架（Macro/Fundamental/Technical/Report/News + Portfolio RL），无单因子IC披露",
+   "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2510.21147",
+   "authors_institution": "Chujun He; Zhonghao Huang; Xiangguo Li; Ye Luo; Kewei Ma; Yuxuan Xiong (HKU); Xiaowei Zhang; Mingyang Zhao (HKUST)",
+   "evidence_tier": "single_factor_portfolio",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "review_reasons": [
+    "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
+   ],
+   "open_issues": [
+    "原文只列指标名称，参数（14日RSI / 9,12,26 MACD / 9,3,3 KDJ）为通用默认值，需人工确认"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": "测试期 AR 11.91%, Sharpe 0.78, MDD -9.14% (Table 3)",
+    "quote": "§2.1 列名；Table 3 单指标策略测试期绩效（CSI300，训练/测试划分见 §4）"
+   },
+   "reproducibility": null,
+   "research_quality": null
+  }
+ ],
+ "papers": [
+  {
+   "title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "authors": "Junchi Shen",
+   "year": "2026-07",
+   "url": "https://arxiv.org/abs/2607.20168",
+   "sample": "2010-01~2026-03 日频；PIT 前450只流通市值 A股池；标签=未来20交易日收益",
+   "headline_metric": "Ridge(top-8) mean IC 0.0494 / ICIR 0.247；量子核未展现优势（ΔIC +0.0004, p=0.94）"
+  },
+  {
+   "title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "authors": "Namhyoung Kim, Jiwon Park, Yosep Na, Jae Wook Song (Hanyang Univ.)",
+   "year": "2026-12",
+   "url": "https://arxiv.org/abs/2612.23417",
+   "sample": "CSI 300 与 S&P 500，测试期 2022–2024，日频",
+   "headline_metric": "CSI 300 RankIC 0.0773 / RankICIR 0.4326（模型层）；11 描述符 × 5 窗口 = 165 语言锚"
+  },
+  {
+   "title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "authors": "Shuai Wu, Xue Li, Zhijun Wang, Bolun Liu, Weilin Cai",
+   "year": "2026-10",
+   "url": "https://arxiv.org/abs/2610.01213",
+   "sample": "SSE50/CSI300/CSI500，72 个月度持有期，10bp 成本",
+   "headline_metric": "9 特征等权组合 CSI300 净年化 8.99%、Sharpe 0.60；LLM 排名未显著战胜等权因子"
+  },
+  {
+   "title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "authors": "Xiao Han (Emory), Yao Xiao (Georgia Tech), Zhen Zhang (UPenn), Moxuan Zheng (NYU)",
+   "year": "2026-06",
+   "url": "https://arxiv.org/abs/2606.12843",
+   "sample": "2009–2019 月度面板，3,199 股 / 254,854 股月",
+   "headline_metric": "XGBoost mean AUC 0.547，rank IC 0.119，ICIR 1.12 (t=8.26)；13 特征 SHAP 排序"
+  },
+  {
+   "title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
+   "authors": "Chujun He 等 (HKU / HKUST)",
+   "year": "2025-10",
+   "url": "https://arxiv.org/abs/2510.21147",
+   "sample": "CSI 300 成分股，日频；训练/测试分段回测",
+   "headline_metric": "技术指标单策略测试期 Sharpe：KDJ 0.78 / MACD 0.60 / RSI 0.05；多智能体框架 Sharpe 1.96"
+  }
+ ],
+ "stats": {
+  "n_factors": 75,
+  "n_categories": 7,
+  "n_sources": 5,
+  "n_review_open": 130,
+  "n_runs": 0
+ }
+}

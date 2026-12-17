@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factor DB · 首轮因子库</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span><strong>Factor&nbsp;DB</strong><span class="sub">A股中低频 · 首轮抓取库</span></div>
+  <nav class="tabs">
+    <button class="tab active" data-view="overview">总览</button>
+    <button class="tab" data-view="factors">因子库</button>
+    <button class="tab" data-view="review">人工复核队列</button>
+    <button class="tab" data-view="papers">来源论文</button>
+    <a class="tab ghost" href="reports/round3_summary.md" target="_blank">本轮报告</a>
+  </nav>
+</header>
+
+<main>
+  <section id="view-overview" class="view active">
+    <div class="kpis" id="kpis"></div>
+    <div class="grid2">
+      <div class="card"><h3>分类分布</h3><div id="chart-cat" class="bars"></div></div>
+      <div class="card"><h3>证据层级</h3><div id="chart-tier" class="bars"></div>
+        <p class="note">证据层级 = 该条数字<b>属于谁</b>。<code>single_factor_metric</code>：论文给了这个因子自己的 IC / 池化 IC；
+          <code>single_factor_portfolio</code>：论文给了它单独跑策略的绩效（如 KDJ/MACD/RSI）；<code>model_level_only</code>：只有<u>模型层</u>指标，不能当单因子实证 —— 这类一律留在复核队列。</p></div>
+    </div>
+    <div class="card"><h3>筛选状态</h3><div id="chart-status" class="bars"></div>
+      <p class="note">qualified_candidate = validator 通过且无人工复核事项；needs_human_review = 通过 schema 但有复核标记；rejected = 缺可核对实证指标（仅模型层数字，留待后续补单因子检验）。</p>
+    </div>
+  </section>
+
+  <section id="view-factors" class="view">
+    <div class="toolbar">
+      <input id="q" placeholder="搜索因子名 / 公式 / 逻辑…">
+      <select id="f-cat"><option value="">全部分类</option></select>
+      <select id="f-status"><option value="">全部状态</option></select>
+      <select id="f-freq"><option value="">全部频率</option></select>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="table"></div>
+  </section>
+
+  <section id="view-review" class="view">
+    <div class="card"><h3>待人工复核</h3><p class="note">来源：validator 的 needs_human_review_reasons ∪ SQLite review_queue。</p><div id="review-list"></div></div>
+  </section>
+
+  <section id="view-papers" class="view">
+    <div id="papers"></div>
+  </section>
+</main>
+
+<footer><span id="gen"></span> · 数据源：arXiv 5 篇 A 股论文（首轮） · 结构对齐 AgentMatrix factor-db</footer>
+<script src="factors.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
