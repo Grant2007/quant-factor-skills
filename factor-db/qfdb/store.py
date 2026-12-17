@@ -89,7 +89,15 @@ class Store:
             (s, fp),
         ).fetchone()
         if row:
-            self.log("duplicate_skip", f"{name} matches {row['factor_name']}", row["id"])
+            # 同指纹视为同一因子：原地刷新 record_json，让上游 bugfix / 重新校验结果能传播，
+            # 但不新增行（幂等）。
+            self.conn.execute(
+                "UPDATE factors SET record_json=?, category=?, screening=?, last_seen=? WHERE id=?",
+                (json.dumps(rec, ensure_ascii=False), rec.get("category"),
+                 rec.get("screening_status"), now(), row["id"]),
+            )
+            self.log("duplicate_refresh", f"{name} refreshed", row["id"])
+            self.conn.commit()
             return "duplicate"
 
         # variant: same slug prefix (base name) but different expression

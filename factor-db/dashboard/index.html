@@ -14,7 +14,7 @@
     <button class="tab" data-view="factors">因子库</button>
     <button class="tab" data-view="review">人工复核队列</button>
     <button class="tab" data-view="papers">来源论文</button>
-    <a class="tab ghost" href="reports/round3_summary.md" target="_blank">本轮报告</a>
+    <a class="tab ghost" href="reports/round4_broker_direction.md" target="_blank">本轮报告</a>
   </nav>
 </header>
 
@@ -29,6 +29,9 @@
     </div>
     <div class="card"><h3>筛选状态</h3><div id="chart-status" class="bars"></div>
       <p class="note">qualified_candidate = validator 通过且无人工复核事项；needs_human_review = 通过 schema 但有复核标记；rejected = 缺可核对实证指标（仅模型层数字，留待后续补单因子检验）。</p>
+    </div>
+    <div class="card"><h3>来源类型</h3><div id="chart-src" class="bars"></div>
+      <p class="note">高校论文 = arXiv 全文（<code>evidence_level=full_text</code>）；券商研报 = 慧博投研「金融工程」分类页公开摘要 + 详情页长摘要（<code>evidence_level=prose_archive</code>，PDF 需登录因而未取全文）。</p>
     </div>
   </section>
 
@@ -52,7 +55,7 @@
   </section>
 </main>
 
-<footer><span id="gen"></span> · 数据源：arXiv 5 篇 A 股论文（首轮） · 结构对齐 AgentMatrix factor-db</footer>
+<footer><span id="gen"></span> · 数据源：arXiv 5 篇 A 股论文 + 慧博「金融工程」券商研报（11 条） · 结构对齐 AgentMatrix factor-db</footer>
 <script src="factors.js"></script>
 <script src="app.js"></script>
 </body>

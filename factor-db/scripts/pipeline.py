@@ -34,7 +34,10 @@ STEPS = {
     "triage": ("auto_triage.py", []),
     "harvest": ("auto_harvest.py", ["--top", "8", "--skip-existing"]),
     "blocks": ("extract_candidate_blocks.py", []),
+    "broker": ("broker_search.py", ["10"]),
+    "broker_enrich": ("broker_enrich.py", []),
     "ingest": ("ingest_round1.py", []),
+    "ingest2": ("ingest_round2.py", []),
     "export": ("export_all.py", []),
 }
 
@@ -60,6 +63,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--discover", action="store_true", help="重新跑 arXiv 检索")
     ap.add_argument("--harvest", action="store_true", help="下 PDF + 抽关键页（慢）")
+    ap.add_argument("--broker", action="store_true", help="跑券商研报（慧博金融工程）检索 + 长摘要")
     ap.add_argument("--top", type=int, default=8)
     ap.add_argument("--blocks", action="store_true", help="重抽定义块")
     ap.add_argument("--dry-run", action="store_true")
@@ -72,7 +76,9 @@ def main() -> int:
         plan += ["harvest"]
     if args.blocks or args.harvest or args.discover:
         plan += ["blocks"]
-    plan += ["ingest", "export"]
+    if args.broker:
+        plan += ["broker", "broker_enrich"]
+    plan += ["ingest", "ingest2", "export"]
 
     print("plan:", " -> ".join(plan))
     if args.dry_run:

@@ -1,4 +1,4 @@
-# A股中低频量化因子发现与筛选 Skills（模块化交付包 v2.5.1）
+# A股中低频量化因子发现与筛选 Skills（模块化交付包 v2.5.2）
 
 本目录按功能拆分为 **4 个独立模块**，每个模块均配有专属 `README.md` 说明文档与对应交付文件，方便逐模块审阅与部署。
 
@@ -13,7 +13,7 @@
 | 根目录 | `高校论文与券商因子Skill优化报告.md` | — | 整体优化背景、架构设计、真实样本实测结果与后续计划 |
 | `scripts/` | — | `add_dict_factors.py`, `render_digest.py`, `intake_batch.py`, `prepare_pages_bundle.py`, `factor_*.py`, `key_page_extractor.py` | 收尾步骤 + **SKILL 命令可直接执行**（4 个 shim 转发到模块内唯一实现） |
 | `config/` | — | `factor_schema.json`, `scoring_config.yaml`, `rankings_cache.json` | SKILL 命令里的 `--schema config/...` 路径真实存在 |
-| `factor-db/` | `README.md` | `qfdb/`, `scripts/`, `data/`, `exports/`, `dashboard/`, `docs/`, `reports/` | **可长期留用的因子库**（首轮 75 条）+ 自动化流水线（发现→排序→抓取→压块→入库→看板） |
+| `factor-db/` | `README.md` | `qfdb/`, `scripts/`, `data/`, `exports/`, `dashboard/`, `docs/`, `reports/` | **可长期留用的因子库**（86 条：高校论文 75 + 券商研报 11）+ 自动化流水线（发现→排序→抓取→压块→入库→看板） |
 
 ## 目录可用性修复（v2.5.1）
 
@@ -23,16 +23,24 @@
 - `scripts/{factor_validator,factor_store,factor_scorer,key_page_extractor}.py` = 薄 shim，转发到 `04_*/` `03_*/` 里的唯一实现（不复制，避免漂移）。
 - `config/` = 指向 `03_评分体系与标准规范模块/` 三份配置的真实副本（`factor_schema.json` / `scoring_config.yaml` / `rankings_cache.json`）。
 
-## 自动化流水线（`factor-db/`，v2.5.1）
+## 自动化流水线（`factor-db/`，v2.5.2）
 
 ```bash
 cd factor-db
-python scripts/pipeline.py                     # 入库 + 导出（幂等）
+python scripts/pipeline.py                     # 入库 + 导出（两轮都跑，幂等）
 python scripts/pipeline.py --discover          # arXiv 检索 → 摘要打分 → 压块 → 入库 → 导出
+python scripts/pipeline.py --broker            # 慧博「金融工程」券商研报 → 长摘要 → 入库 → 导出
 python scripts/pipeline.py --harvest --top 8   # 再自动下 PDF + 抽关键页 + 量因子密度
 ```
 
 降 token 实测：关键页 199,714 → **33,284 字符（-83%）**；重复跑全部 `duplicate`（幂等）。
+
+## v2.5.2 券商研报落库（第二轮）
+
+券商侧信源实测：**慧博「金融工程」分类页**（免费、不登录、整类金工）为主源，详情页接口补长摘要；
+东财研报 API 当 PDF 直链候选，但实测东财基本不收金工专题（bigram 相似度最高 0.14）→ 只当可选。
+结果：**11 条**券商因子记录，走同一 validator + 同一张表（库合计 86 条：高校论文 75 + 券商研报 11），
+证据层级 `prose_archive`（慧博 PDF 需登录）。方向推荐报告见 `factor-db/reports/round4_broker_direction.md`。
 
 ## v2.5 补齐的下游脚本（`scripts/`）
 

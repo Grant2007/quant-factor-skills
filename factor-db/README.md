@@ -7,8 +7,9 @@
 
 ```bash
 cd C:\QuantResearch\qfs\factor-db
-python scripts/pipeline.py              # 入库 + 导出（4/6 步）
+python scripts/pipeline.py              # 入库 + 导出（两轮都跑）
 python scripts/pipeline.py --discover   # 重新检索 arXiv + 排序 + 压块 + 入库 + 导出
+python scripts/pipeline.py --broker     # 重新抓券商研报（慧博金融工程）+ 补长摘要 + 入库
 python scripts/pipeline.py --harvest --top 8   # 再下载 PDF + 抽关键页（慢）
 # 看板：直接双击 dashboard/index.html（无需起服务）
 ```
@@ -23,6 +24,9 @@ python scripts/pipeline.py --harvest --top 8   # 再下载 PDF + 抽关键页（
 | 4 压缩 | `extract_candidate_blocks.py` | 读整篇关键页 | 关键页 199,714 → **33,284 字符（-83%）** |
 | 5 入库 | `ingest_round1.py` | 手动对 schema | validator 75/75，SQLite 去重幂等 |
 | 6 导出 | `export_all.py` | 手动整理 CSV/看板 | CSV + FactorLab + dashboard 三份同源 |
+
+**第二轮（券商研报）新增**：`broker_search.py`（慧博「金融工程」分类页 → 200 条 → 关键词筛 88 条）
+→ `broker_enrich.py`（详情页补长摘要，88/88 成功）→ `ingest_round2.py`（同一 validator + 同一张表，11 条）。
 
 `auto_harvest.py` 还会用正则量「因子密度」（公式行/变量定义/IC 数字/表格行），
 把「227 篇里哪几篇真有因子清单」这件事变成脚本可判的排序；`--skip-existing` 保证重复跑不重下。
@@ -52,6 +56,10 @@ python "C:/QuantResearch/qfs/04_自动化提取校验与入库模块/key_page_ex
 | `scripts/auto_triage.py` | 摘要打分排序，替代人工挑论文 |
 | `scripts/auto_harvest.py` | 自动下载 PDF + 关键页 + 因子密度测量 |
 | `scripts/extract_candidate_blocks.py` | 关键页 → 因子定义块（-83% 字符） |
+| `scripts/broker_search.py` | 券商研报候选（慧博「金融工程」分类页，免费不登录） |
+| `scripts/broker_enrich.py` | 补详情页长摘要（仍免费，不登录） |
+| `scripts/round2_broker_records.py` | 第二轮 11 条券商因子记录的来源 |
+| `qfdb/broker_seeds.py` | 券商记录构造器（prose 级，evidence_tier 与论文侧同口径） |
 | `data/` | `pdf/` 原文献、`key_pages/` 关键页、`candidates.db`、`raw/*.json` |
 | `exports/` | 双格式导出 |
 | `dashboard/` | 静态看板（总览 / 因子库 / 复核队列 / 来源论文 / 本轮报告） |
@@ -78,6 +86,13 @@ python "C:/QuantResearch/qfs/04_自动化提取校验与入库模块/key_page_ex
 
 75 条来自 5 篇 arXiv A 股论文；schema 通过 75/75；`qualified_candidate` 2、`needs_human_review` 31、`rejected` 42。
 分类：特色 22 / 动量反转 14 / 盈利质量 13 / 估值 11 / 成长 6 / 流动性 5 / 低波 4。
+
+## 第二轮结果（券商研报）
+
+11 条来自 慧博「金融工程」分类页公开摘要（**prose 级**，PDF 需登录故未取全文）。
+schema 通过 11/11；`needs_human_review` 1、`rejected` 10；证据层级 `model_level_only` 10 / `single_factor_metric` 1。
+库合计 **86 条**（高校论文 75 / 券商研报 11）；证据层级 `full_text 75` / `prose_archive 11`。
+详见 `reports/round4_broker_direction.md`（含信源实测结论、4 项 practitioner 检查、6 个方向评分）。
 
 ## 口径约定（来自《因子自动化与跨平台适配架构方案》）
 

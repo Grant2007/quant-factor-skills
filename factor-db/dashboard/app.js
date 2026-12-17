@@ -11,6 +11,7 @@ async function boot() {
   renderBars("chart-cat", S.data.dictionary.categories);
   renderBars("chart-tier", S.data.dictionary.evidence_tiers);
   renderBars("chart-status", S.data.dictionary.statuses);
+  if (S.data.dictionary.source_types) renderBars("chart-src", S.data.dictionary.source_types);
   fillSelect("f-cat", Object.keys(S.data.dictionary.categories));
   fillSelect("f-status", Object.keys(S.data.dictionary.statuses));
   fillSelect("f-freq", Object.keys(S.data.dictionary.frequencies));
@@ -27,10 +28,12 @@ function fillSelect(id, vals) {
 
 function renderKpis() {
   const d = S.data.dictionary, s = S.data.stats || {};
+  const st = d.source_types || {};
   const k = [
     [d.total, "已收录因子"],
     [Object.keys(d.categories).length, "因子分类"],
     [S.data.papers.length, "来源论文"],
+    [st["券商研报"] || 0, "券商研报因子"],
     [d.statuses.qualified_candidate || 0, "合格候选"],
     [d.statuses.needs_human_review || 0, "待人工复核"],
     [s.n_review_open || 0, "复核队列条目"],
@@ -61,18 +64,20 @@ function renderTable() {
     return true;
   });
   document.getElementById("count").textContent = `${rows.length} / ${S.data.factors.length}`;
-  const head = `<tr><th style="width:200px">因子</th><th style="width:80px">分类</th><th>计算定义 (calc_expr)</th>
-    <th style="width:120px">频率/市场</th><th style="width:96px">状态</th><th style="width:120px">证据层级</th></tr>`;
+  const head = `<tr><th style="width:190px">因子</th><th style="width:80px">分类</th><th>计算定义 (calc_expr)</th>
+    <th style="width:120px">频率/市场</th><th style="width:90px">来源</th><th style="width:96px">状态</th><th style="width:120px">证据层级</th></tr>`;
   const body = rows.map(x => {
     const open = S.open.has(x.id);
     const st = STATUS_CLASS[x.screening_status] || "";
+    const src = x.source_type === "券商研报" ? "券商研报" : "高校论文";
     let html = `<tr class="row" data-id="${x.id}"><td><strong>${esc(x.name)}</strong></td>
       <td><span class="tag">${esc(x.category)}</span></td>
       <td><code>${esc(x.calc_expr)}</code></td>
       <td>${esc(x.frequency)}<br><span class="mono">${esc(x.market)}</span></td>
+      <td><span class="tag">${esc(src)}</span></td>
       <td><span class="tag ${st}">${esc(x.screening_status)}</span></td>
       <td><span class="tag">${esc(x.evidence_tier || "-")}</span></td></tr>`;
-    if (open) html += `<tr class="detail"><td colspan="6">${detail(x)}</td></tr>`;
+    if (open) html += `<tr class="detail"><td colspan="7">${detail(x)}</td></tr>`;
     return html;
   }).join("");
   document.getElementById("table").innerHTML = `<table>${head}${body}</table>`;
@@ -115,7 +120,8 @@ function renderReview() {
 }
 
 function renderPapers() {
-  document.getElementById("papers").innerHTML = S.data.papers.map(p => {
+  const box = document.getElementById("papers");
+  const papersHtml = S.data.papers.map(p => {
     const fs = S.data.factors.filter(f => f.source_title === p.title);
     return `<div class="paper"><h4>${esc(p.title)}</h4>
       <div class="meta">${esc(p.authors)} · ${esc(p.year)} · <span class="mono">${esc(p.url)}</span></div>
@@ -123,6 +129,21 @@ function renderPapers() {
         <div class="k">贡献因子</div><div>${fs.length} 条（${[...new Set(fs.map(f => f.category))].join("、")}）</div>
         <div class="k">主要指标</div><div>${esc(p.headline_metric)}</div></div></div>`;
   }).join("");
+
+  // 券商研报：按来源标题聚合（慧博公开摘要，prose 级）
+  const brokerTitles = [...new Set(S.data.factors.filter(f => f.source_type === "券商研报").map(f => f.source_title))];
+  const brokerHtml = brokerTitles.map(t => {
+    const fs = S.data.factors.filter(f => f.source_title === t);
+    const f0 = fs[0];
+    return `<div class="paper"><h4>${esc(t)}</h4>
+      <div class="meta">${esc(f0.authors_institution)} · <span class="mono">${esc(f0.source_url)}</span> · 证据 = ${esc(f0.evidence_level)}</div>
+      <div class="kv"><div class="k">贡献因子</div><div>${fs.length} 条（${[...new Set(fs.map(f => f.category))].join("、")}）</div>
+        <div class="k">因子</div><div>${fs.map(f => `<code>${esc(f.name)}</code>`).join(" · ")}</div></div></div>`;
+  }).join("");
+
+  box.innerHTML =
+    `<h3 style="margin:0 0 8px">高校论文（arXiv，full_text）</h3>${papersHtml}` +
+    (brokerHtml ? `<h3 style="margin:22px 0 8px">券商研报（慧博金融工程，prose_archive）</h3>${brokerHtml}` : "");
 }
 
 document.querySelectorAll(".tab[data-view]").forEach(t => t.onclick = () => {
