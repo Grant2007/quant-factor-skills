@@ -43,10 +43,15 @@ def main():
     recs = store.all_records()
     n = export_dict_csv(recs, ROOT / "exports" / "因子字典_候选.csv")
     m = export_factorlab(recs, ROOT / "exports" / "factorlab_ready.json")
-    payload = build_payload(recs, store.stats(), ROOT / "dashboard" / "factors.json", PAPERS)
-    payload["generated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    (ROOT / "dashboard" / "factors.json").write_text(
-        json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    out = ROOT / "dashboard" / "factors.json"
+    prev = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
+    payload = build_payload(recs, store.stats(), out, PAPERS)
+    # keep the previous stamp when the payload is otherwise identical -> re-runs stay byte-stable
+    same = {k: v for k, v in prev.items() if k != "generated_at"} == payload
+    payload["generated_at"] = (prev.get("generated_at") if same and prev.get("generated_at")
+                               else datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
+    body = json.dumps(payload, ensure_ascii=False, indent=1)
+    out.write_text(body, encoding="utf-8")
     (ROOT / "dashboard" / "factors.js").write_text(
         "window.FACTOR_DATA = " + json.dumps(payload, ensure_ascii=False) + ";\n", encoding="utf-8")
     print(f"csv={n} factorlab={m} dashboard={len(payload['factors'])}")
