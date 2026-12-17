@@ -56,7 +56,7 @@ Extract factor records strictly following `config/factor_schema.json` (preservin
 python3 scripts/factor_validator.py --input <extracted_factors.json> --schema config/factor_schema.json
 python3 scripts/factor_store.py --db data/candidate_factors.db --insert <extracted_factors.json> --export-csv <因子字典_候选_export.csv>
 ```
-Sync qualified entries to `scripts/add_dict_factors.py --src-type 券商研报`, archive `digests/<YYYY-MM-DD>-券商研报.md/.pdf`, and publish via `prepare_pages_bundle.py`.
+- Sync qualified entries to `scripts/add_dict_factors.py --src-type 券商研报`, archive `digests/<YYYY-MM-DD>-券商研报.md/.pdf`, and publish via `scripts/prepare_pages_bundle.py`. 一键编排：`python scripts/intake_batch.py --input <json> --src-type 券商研报`。
 
 ### 6. Practitioner Benchmark Audits (v2.4)
 - **Experience Memory Check (`FactorMiner` / `RD-Agent(Q)`)**: Query `python3 scripts/factor_store.py --db data/candidate_factors.db --query-memory` before deep extraction to avoid re-investigating known redundant or look-ahead-biased concepts, and tag every factor with `hypothesis_tag`.

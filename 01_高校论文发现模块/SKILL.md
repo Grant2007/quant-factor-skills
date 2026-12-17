@@ -80,7 +80,9 @@ Store validated factors in SQLite (`data/candidate_factors.db`) with variable-to
 python3 scripts/factor_store.py --db data/candidate_factors.db --insert <extracted_factors.json> --export-csv <因子字典_候选_export.csv>
 ```
 - Exact duplicates (`EXACT_DUPLICATE`) are skipped; same-name-different-formula or high-Jaccard-overlap factors (`LIKELY_VARIANT`) are flagged `needs_human_review` rather than blindly merged.
-- Sync qualified items to existing downstream pipelines (`scripts/lit/intake_batch.py`, `scripts/add_dict_factors.py --src-type 高校论文`, `digests/<YYYY-MM-DD>-高校论文.md/.pdf`, and `prepare_pages_bundle.py`).
+- Sync qualified items to existing downstream pipelines (`scripts/intake_batch.py`, `scripts/add_dict_factors.py --src-type 高校论文`, `digests/<YYYY-MM-DD>-高校论文.md/.pdf`, and `scripts/prepare_pages_bundle.py`).
+  - `rejected` (缺单因子实证) 不进因子字典；`needs_human_review` 进字典但必须带 `needs_human_review_reasons`。
+  - 每条因子记录应带 `calc_expr`（程序可读的单一计算定义，见《因子自动化与跨平台适配架构方案》）与 `evidence_tier`（`single_factor_metric` / `single_factor_portfolio` / `model_level_only`）。**模型层 IC 不得当作单因子实证**填写。
 - Verify cron execution via `~/.hermes/cron/executions.db` (`executions` table) and report `finished_at` accurately.
 
 ### 7. Academic & Industry Benchmark Audits (v2.4)
