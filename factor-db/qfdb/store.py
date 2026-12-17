@@ -74,10 +74,18 @@ class Store:
         )
 
     def log_run(self, source: str, query: str, n_found: int, n_kept: int, note: str = "") -> None:
+        # 同一 (source, query) 只记一次：重跑 pipeline 是幂等的，不能让 n_runs 每次都涨
+        # （否则 dashboard stats 每次都变，git 又脏了）
+        seen = self.conn.execute(
+            "SELECT 1 FROM harvest_runs WHERE source=? AND query=?", (source, query)
+        ).fetchone()
+        if seen:
+            return
         self.conn.execute(
             "INSERT INTO harvest_runs(ts, source, query, n_found, n_kept, note) VALUES (?,?,?,?,?,?)",
             (now(), source, query, n_found, n_kept, note),
         )
+        self.conn.commit()  # 之前漏 commit：进程退出即回滚，harvest_runs 一直是 0 条
 
     def upsert(self, rec: Dict[str, Any]) -> str:
         """Insert or skip. Returns 'inserted' | 'duplicate' | 'variant'."""
