@@ -20,7 +20,9 @@ Use this skill to continuously discover securities company (券商) financial-en
 - **Phase 1: Free / Public Sources Only**: Currently search only free, publicly accessible broker pages and aggregators (新浪财经研报中心、东方财富研报中心、发现报告、未来智库、萝卜投研公开页、慧博免费页、券商官网公开页、公众号转载). Do not log into or bypass Wind/iFinD/Choice or VIP paywalls. (Phase 2 paid sources can be enabled later by updating this policy block and cron prompt.)
 - **实测信源优先级（2026-12 实测，省掉重复试错）**：
   1. **慧博投研「金融工程」分类页** `https://www.hibor.com.cn/microns_18.html` — 免费、不登录、整类就是金工；
-     每页 20 条、`microns_18_<n>.html` 可翻页到 64 页。列表每条含 机构/标题/日期/作者/页数/摘要（~120 字）。
+     每页 20 条、`microns_18_<n>.html` 可翻页。**实测上限 11 页 / 200 条**（`_0`~`_10` 有货，`_11` 起 0 条）：
+     这是**滚动窗口约 5 周**，不保留历史，url 里的 64 是模板最大值而非有效页数 → 想扩样本要换维度，
+     不是多翻页。列表每条含 机构/标题/日期/作者/页数/摘要（~120 字）。
   2. **慧博详情页长摘要** `POST /hiborweb/DocDetail/NewContent`（表单 `ncid`，从详情页 `var ncid=` 取，
      用一次性 cookie jar）→ 摘要扩到 ~200–400 字，含「投资要点/核心观点」。**PDF 下载需登录**（`loginLayer`），
      所以慧博侧证据停在 `public_prose_archive` / `prose_archive`。
@@ -39,6 +41,7 @@ Use this skill to continuously discover securities company (券商) financial-en
 ```bash
 python factor-db/scripts/broker_search.py 10   # 慧博金融工程前 10 页 → factor-db/data/raw/broker_candidates.json
 python factor-db/scripts/broker_enrich.py      # 详情页补长摘要（只补非日报类）；加 `all` 补全部
+python factor-db/scripts/broker_tracking.py    # 周报/月报 → tracking_leads.json（跟踪线索，不进因子主表）
 python factor-db/scripts/ingest_round2.py      # 同一 validator + 同一 SQLite 表 → round2_broker_validated.json
 # 或一条命令跑全流程（含导出）：
 python factor-db/scripts/pipeline.py --broker
