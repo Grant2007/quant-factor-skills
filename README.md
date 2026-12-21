@@ -54,6 +54,47 @@ python scripts/pipeline.py --harvest --top 8   # 再自动下 PDF + 抽关键页
 
 详见 `factor-db/reports/round5_selfcheck_and_tracking.md`。
 
+## 第六轮：评分器接通（字段差异已修，86 条全部打分）
+
+**根因**：SKILL.md 写的 `factor_scorer.py` 输入字段（`title` / `abstract` / `institution` /
+`reproducibility_inputs{4}` / `research_quality_inputs{4}`）与字典实际字段（`source_title` /
+`authors_institution` / `calc_expr` / `reported_metrics` / `sample_period` / `frequency` /
+`evidence_level`）是**两套名字**，所以 scorer 从未跑过，86 条 `score_100` 全是 `null`
+（当初只写了一句"待 factor_scorer 打分"的占位）。校验（`factor_validator.py` 的
+`rejected / needs_human_review / qualified_candidate`）是另一回事，它确实跑过。
+
+**修法**：新增 `scripts/score_dict.py` 桥接层，只做确定性映射、缺证据留 `None`（由 scorer 的
+`renormalize_and_flag` 处理，不打 0 分也不编造）：
+
+| 子项（权重） | 取自字典哪个字段 |
+|---|---|
+| formula_clarity (.30) | `calc_expr` 是否含运算符 / 是否多版本公式 |
+| data_and_availability (.25) | `required_data[].availability` 有无付费/终端 |
+| reusability_and_modularity (.20) | `variables[]` 是否都有释义 + 有无单一定义 |
+| verifiable_metrics (.25) | `reported_metrics` 里数值指标个数（≥2 → 9，1 → 7，0 → 缺） |
+| periodicity_and_stability (.35) | `sample_period` 是否含年份 |
+| capacity_and_tradability (.35) | `reported_metrics.turnover` / `frequency` |
+| bias_and_rigor_control (.15) | `num_trials_disclosed`+`multiple_testing_corrected` / `oos_verified` |
+| institution_ecosystem (.15) | 不推导，交 scorer 用 `rankings_cache.json` 自动匹配 |
+
+```bash
+python scripts/score_dict.py --dict factor_dict.json --sync-db
+python factor-db/scripts/export_all.py
+```
+
+结果：**86 条全部打分**，`score_final` 61.12 ~ 91.00（中位 85.00），等级 **A 71 / B 14 / C 1**；
+证据完备度最低 0.59（`min_evidence_completeness` 阈值 0.55，无一条掉进 INSUFFICIENT_EVIDENCE）。
+评分写回 `factor_dict.json` 的三个字段（`score_grade` / `score_final` / `score_evidence_completeness`）
++ 两个评估块，并经 `qfdb.store.Store.upsert` 同步进 `factor-db/data/candidates.db`（看板读这个库），
+看板「因子库」页新增「评级」列、详情块新增「评分」行。
+
+顺带修掉一个真缺陷：`upsert` 刷新记录时只写 `record_json`、不更新冗余列 `calc_expr`/`fingerprint`，
+导致 `price_to_sales_ttm` 的去重键停在旧值（`fdd7f6c8fe67b271` vs `f449bd4ac2e7285a`）；
+现已同步更新两列，并对「内容未变但列漂移」的记录做 `column_repair`（history 记 1 条）。
+
+护栏测试：`tests/test_score_bridge.py` 5 条（只从字典字段推导 / 缺证据为 None / 写回后
+schema 必填两段仍在 / 重复打分幂等 / 字典 86 条都有分）；`qfs` 合计 **10 passed**。
+
 ## v2.5 补齐的下游脚本（`scripts/`）
 
 第一轮 SKILL.md 引用了 `add_dict_factors.py --src-type`、`digests/<date>-高校论文.md`、`intake_batch.py`、`prepare_pages_bundle.py`，但仓库未附。本轮已补齐并端到端实跑：
