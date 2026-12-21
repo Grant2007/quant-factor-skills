@@ -80,7 +80,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -88,7 +89,8 @@
   "direction_basis": "论文 §3.3 自报池化 IC = +0.007 → 正向",
   "score_grade": "A",
   "score_final": 84.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "momentum_12_1",
@@ -167,7 +169,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -175,7 +178,8 @@
   "direction_basis": "论文 §3.3 自报池化 IC = -0.029 → 负向（注：标准定义 MOM 本应正向，论文原文即 -0.029，故按符号记录，不按文献约定改写）",
   "score_grade": "A",
   "score_final": 84.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "reversal_1m",
@@ -254,7 +258,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -262,7 +267,8 @@
   "direction_basis": "论文 §3.3 自报池化 IC = +0.08（论文的 REV1M 已是 -1×近月收益，故为正向得分）",
   "score_grade": "A",
   "score_final": 84.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lottery_max",
@@ -341,7 +347,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -349,7 +356,8 @@
   "direction_basis": "论文 §3.3 自报池化 IC = +0.08 → 正向（按论文构造后的符号，非 Bali 原始负号）",
   "score_grade": "A",
   "score_final": 84.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_mom_sue",
@@ -428,7 +436,8 @@
    "schema_errors": [],
    "hard_reject_reasons": [],
    "needs_human_review_reasons": [],
-   "recommended_status": "qualified_candidate"
+   "recommended_status": "qualified_candidate",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -436,7 +445,8 @@
   "direction_basis": "论文 §3.3 自报池化 IC = +0.022 → 正向（论文对交互项按窗口 IC 定向）",
   "score_grade": "A",
   "score_final": 84.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_max_strev",
@@ -515,7 +525,8 @@
    "schema_errors": [],
    "hard_reject_reasons": [],
    "needs_human_review_reasons": [],
-   "recommended_status": "qualified_candidate"
+   "recommended_status": "qualified_candidate",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -523,7 +534,8 @@
   "direction_basis": "论文 §3.3 自报池化 IC = -0.021 → 负向",
   "score_grade": "A",
   "score_final": 84.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_momentum",
@@ -606,7 +618,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -614,7 +627,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_realized_vol",
@@ -697,7 +711,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -705,7 +720,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_trend_slope",
@@ -788,7 +804,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -796,7 +813,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_trend_strength",
@@ -879,7 +897,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -887,7 +906,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_range_position",
@@ -974,7 +994,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -982,7 +1003,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_updown_balance",
@@ -1061,7 +1083,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1069,7 +1092,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_return_balance",
@@ -1152,7 +1176,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1160,7 +1185,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_relative_volume",
@@ -1243,7 +1269,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1251,7 +1278,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_volume_variability",
@@ -1334,7 +1362,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1342,7 +1371,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_volume_trend",
@@ -1425,7 +1455,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1433,7 +1464,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "lex_price_volume_confirmation",
@@ -1520,7 +1552,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1528,7 +1561,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_pe",
@@ -1610,7 +1644,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1618,7 +1653,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 85.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_pb",
@@ -1700,7 +1736,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1708,7 +1745,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 85.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_ps",
@@ -1790,7 +1828,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1798,7 +1837,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 85.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_pcf",
@@ -1880,7 +1920,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1888,7 +1929,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 85.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_return",
@@ -1970,7 +2012,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1978,7 +2021,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 81.8,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_turnover",
@@ -2060,7 +2104,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2068,7 +2113,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 81.8,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_volatility",
@@ -2150,7 +2196,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2158,7 +2205,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 81.8,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_mom_3m",
@@ -2240,7 +2288,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2248,7 +2297,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 81.8,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_mom_6m",
@@ -2330,7 +2380,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2338,7 +2389,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 81.8,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_mom_12m",
@@ -2420,7 +2472,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2428,7 +2481,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 81.8,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_roe",
@@ -2510,7 +2564,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2518,7 +2573,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 81.8,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_np_margin",
@@ -2600,7 +2656,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2608,7 +2665,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 81.8,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "mo_log_mcap",
@@ -2690,7 +2748,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2698,7 +2757,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 85.4,
-  "score_evidence_completeness": 0.88
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2"
  },
  {
   "factor_name": "macd",
@@ -2777,7 +2837,8 @@
    "needs_human_review_reasons": [
     "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2785,7 +2846,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 86.0,
-  "score_evidence_completeness": 0.74
+  "score_evidence_completeness": 0.74,
+  "review_priority": "P2"
  },
  {
   "factor_name": "rsi",
@@ -2864,7 +2926,8 @@
    "needs_human_review_reasons": [
     "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2872,7 +2935,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 86.0,
-  "score_evidence_completeness": 0.74
+  "score_evidence_completeness": 0.74,
+  "review_priority": "P2"
  },
  {
   "factor_name": "kdj",
@@ -2959,7 +3023,8 @@
    "needs_human_review_reasons": [
     "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2967,7 +3032,8 @@
   "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "score_grade": "A",
   "score_final": 86.0,
-  "score_evidence_completeness": 0.74
+  "score_evidence_completeness": 0.74,
+  "review_priority": "P2"
  },
  {
   "factor_name": "book_to_price",
@@ -3052,15 +3118,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "sales_to_price",
@@ -3145,15 +3214,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "earnings_yield",
@@ -3238,15 +3310,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "dividend_yield",
@@ -3331,15 +3406,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "roa",
@@ -3424,15 +3502,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "roe",
@@ -3517,15 +3598,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "gross_margin",
@@ -3610,15 +3694,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "net_margin",
@@ -3703,15 +3790,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "asset_turnover",
@@ -3796,15 +3886,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "cfo_to_net_income",
@@ -3889,15 +3982,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "percent_accruals",
@@ -3982,15 +4078,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 91.0,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P1"
  },
  {
   "factor_name": "receivables_to_profit",
@@ -4075,15 +4174,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "working_capital_to_sales",
@@ -4172,15 +4274,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "sales_growth",
@@ -4261,15 +4366,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "earnings_growth",
@@ -4350,15 +4458,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "asset_growth",
@@ -4439,15 +4550,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "delta_gross_margin",
@@ -4528,15 +4642,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "earnings_variability",
@@ -4617,15 +4734,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "market_beta",
@@ -4710,15 +4830,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "debt_to_asset",
@@ -4803,15 +4926,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "current_ratio",
@@ -4896,15 +5022,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "bollinger_zscore",
@@ -4989,15 +5118,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 91.0,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P1"
  },
  {
   "factor_name": "ppo",
@@ -5078,15 +5210,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "原文未给出该特征的显式公式，字段定义需人工补齐"
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 91.0,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P1"
  },
  {
   "factor_name": "inter_bp_mom",
@@ -5170,14 +5305,18 @@
    "hard_reject_reasons": [
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
-   "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "needs_human_review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_bp_roa",
@@ -5261,14 +5400,18 @@
    "hard_reject_reasons": [
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
-   "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "needs_human_review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_bp_gm",
@@ -5352,14 +5495,18 @@
    "hard_reject_reasons": [
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
-   "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "needs_human_review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_gm_turnover",
@@ -5443,14 +5590,18 @@
    "hard_reject_reasons": [
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
-   "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "needs_human_review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_beta_max",
@@ -5534,14 +5685,18 @@
    "hard_reject_reasons": [
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
-   "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "needs_human_review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_mom_rev",
@@ -5625,14 +5780,18 @@
    "hard_reject_reasons": [
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
-   "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "needs_human_review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_mom_epsvol",
@@ -5716,14 +5875,18 @@
    "hard_reject_reasons": [
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
-   "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "needs_human_review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_bp_sg",
@@ -5807,14 +5970,18 @@
    "hard_reject_reasons": [
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
-   "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "needs_human_review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_sue_epsvol",
@@ -5898,14 +6065,18 @@
    "hard_reject_reasons": [
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
-   "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "needs_human_review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "inter_bp_cfo",
@@ -5989,14 +6160,18 @@
    "hard_reject_reasons": [
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
-   "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "needs_human_review_reasons": [
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 86.2,
-  "score_evidence_completeness": 0.73
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P2"
  },
  {
   "factor_name": "audit_book_to_price",
@@ -6077,15 +6252,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 80.2,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "audit_earnings_yield",
@@ -6166,15 +6344,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 80.2,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "audit_dividend_yield",
@@ -6259,15 +6440,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 80.2,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "audit_mom_12_1",
@@ -6348,15 +6532,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "audit_mom_6_1",
@@ -6437,15 +6624,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "audit_reversal_1m",
@@ -6526,15 +6716,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "audit_low_volatility",
@@ -6615,15 +6808,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "audit_small_size",
@@ -6704,15 +6900,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "audit_low_turnover",
@@ -6793,15 +6992,18 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
-    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
+    "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "dividend_yield_rankic",
@@ -6894,15 +7096,18 @@
    "hard_reject_reasons": [],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "score_grade": "A",
   "score_final": 85.4,
-  "score_evidence_completeness": 0.74
+  "score_evidence_completeness": 0.74,
+  "review_priority": "P2"
  },
  {
   "factor_name": "price_to_sales_ttm",
@@ -7000,15 +7205,19 @@
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 84.2,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "dw_rpv",
@@ -7093,15 +7302,19 @@
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "dw_gtr",
@@ -7186,15 +7399,19 @@
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "dw_utd",
@@ -7279,15 +7496,19 @@
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "B",
   "score_final": 79.4,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "dw_momentum_volume_adjusted",
@@ -7372,15 +7593,19 @@
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 84.2,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "dw_candle_five_price_proxy",
@@ -7465,15 +7690,19 @@
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 84.2,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "dw_e2e_fundamental_nn",
@@ -7560,15 +7789,19 @@
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 84.2,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "ct_state_regression_relative_advantage",
@@ -7657,15 +7890,19 @@
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 84.2,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "hf_dividend_multi_factor_score",
@@ -7751,15 +7988,19 @@
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 84.2,
-  "score_evidence_completeness": 0.59
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P2"
  },
  {
   "factor_name": "ky_smart_money_factor",
@@ -7849,14 +8090,18 @@
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级",
-    "需 Level-2/逐笔数据，中低频适配性待评估"
+    "需 Level-2/逐笔数据，中低频适配性待评估",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "C",
   "score_final": 61.12,
-  "score_evidence_completeness": 0.65
+  "score_evidence_completeness": 0.65,
+  "review_priority": "P2"
  }
 ]

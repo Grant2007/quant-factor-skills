@@ -56,6 +56,8 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
             "score_grade": r.get("score_grade"),
             "score_final": r.get("score_final"),
             "score_completeness": r.get("score_evidence_completeness"),
+            # 打分降级为「复核优先级」后的排序键（P1..P4），不做准入闸
+            "review_priority": r.get("review_priority"),
         })
 
     payload = {

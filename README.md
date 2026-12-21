@@ -95,6 +95,23 @@ python factor-db/scripts/export_all.py
 护栏测试：`tests/test_score_bridge.py` 5 条（只从字典字段推导 / 缺证据为 None / 写回后
 schema 必填两段仍在 / 重复打分幂等 / 字典 86 条都有分）；`qfs` 合计 **10 passed**。
 
+### 打分降级为「复核优先级」（2026-12-21 用户拍板）
+
+实测发现分数与准入结果**弱负相关**：`r(score_final, 过 validator) = -0.311`
+（A 级 71 条仅 23 条过 = 32%，B 级 14 条 11 条过 = 79%，C 级 0/1）。
+根因是分数 60% 权重压在看「论文写得多完整」的可复现性上——`model_level_only`（52 条、无单因子实证）
+可复现性均分 82.9 **高于** `single_factor_metric`（31 条、有 IC 实证）的 79.7。
+
+故 `factor_validator.py` 第 5 步改为：**分数只输出 `review_priority`（P1≥80 / P2≥65 / P3≥45 / P4<45）**，
+不再用 `composite < C_reference` 判 `rejected`、也不再产生 `reference_only`；准入只由
+schema + 三条硬门槛 + 人工复核触发条件决定（宽进口径不变：86/86 全收、`dict_tier` 分级）。
+现状：`review_priority` P1 3 条 / P2 83 条；`screening_status` 分布与降级前**完全一致**
+（rejected 52 / needs_human_review 32 / qualified_candidate 2，逐条比对 0 条变化）。
+看板「评级」列下方显示 P1/P2 标签，详情块写「分数只排复核优先级，不做准入闸」。
+
+护栏测试：`tests/test_review_priority.py` 4 条（20 分也不得被判 rejected / 分数只动 priority 不动 status /
+86 条都有合法 priority / 不再产生 reference_only）；`qfs` 合计 **14 passed**。
+
 ## v2.5 补齐的下游脚本（`scripts/`）
 
 第一轮 SKILL.md 引用了 `add_dict_factors.py --src-type`、`digests/<date>-高校论文.md`、`intake_batch.py`、`prepare_pages_bundle.py`，但仓库未附。本轮已补齐并端到端实跑：

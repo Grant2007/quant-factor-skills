@@ -85,7 +85,10 @@ Run the configurable scorer (default **Reproducibility 60% + Research Quality 40
 python3 scripts/factor_scorer.py --input <candidates.json> --config config/scoring_config.yaml --cache config/rankings_cache.json --output <scored.json>
 ```
 - **Missing-data rule**: If an institution/discipline rank or metric is unverified, **never assign 0** or fabricate a rank. The scorer flags `insufficient_evidence`, renormalizes over verified sub-weights, and reports `evidence_completeness`.
-- **Thresholds**: A >=80 (优先复现), B 65–79 (合格候选), C 45–64 (参考留存), D <45 (不入库).
+- **Thresholds**: A >=80 (优先复现), B 65–79 (合格候选), C 45–64 (参考留存), D <45 (低优先级). 
+  **口径（2026-12-21 实测修正）**：评分只排**复核优先级**（P1/P2/P3/P4），**不做准入闸**——86 条实测中
+  score_final 与「过了 validator」呈弱负相关（r=-0.311；A 级 32% 过、B 级 79% 过），因为分数衡量的是
+  「论文写得多完整」而非「因子在 A 股能否用」。所有 D 档仍入库，只是排在复核队列末尾。
 
 ### 5. Standardized Factor Extraction & Hard-Gate Validation
 Extract factors strictly preserving **original mathematical formulas** (separate `raw_formula` vs `normalized_formula`, and record multiple versions as separate items in `formula_versions`). Output JSON conforming to `config/factor_schema.json` (18+ fields), then validate:

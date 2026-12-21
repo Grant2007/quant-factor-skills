@@ -75,6 +75,7 @@ function renderTable() {
     const tier = x.dict_tier === "dictionary_only" ? "仅结构化收录" : "候选";
     const src = x.source_type === "券商研报" ? "券商研报" : "高校论文";
     const grade = x.score_grade || "-";
+    const pri = x.review_priority || "-";
     let html = `<tr class="row" data-id="${x.id}"><td><strong>${esc(x.name)}</strong></td>
       <td><span class="tag">${esc(x.category)}</span></td>
       <td><code>${esc(x.calc_expr)}</code></td>
@@ -83,7 +84,7 @@ function renderTable() {
       <td><span class="tag ${st}">${esc(x.screening_status)}</span></td>
       <td><span class="tag">${esc(tier)}</span></td>
       <td><span class="tag">${esc(x.evidence_tier || "-")}</span></td>
-      <td><span class="tag">${esc(grade)}</span>${x.score_final != null ? `<br><span class="mono">${esc(String(x.score_final))}</span>` : ""}</td></tr>`;
+      <td><span class="tag">${esc(grade)}</span>${x.score_final != null ? `<br><span class="mono">${esc(String(x.score_final))}</span>` : ""}${x.review_priority ? `<br><span class="tag">${esc(pri)}</span>` : ""}</td></tr>`;
     if (open) html += `<tr class="detail"><td colspan="9">${detail(x)}</td></tr>`;
     return html;
   }).join("");
@@ -102,7 +103,7 @@ function detail(x) {
   ].filter(([, v]) => v !== null && v !== undefined && v !== "");
   const vars = (x.variables || []).map(v => `<code>${esc(v.symbol)}</code> ${esc(v.meaning)}`).join(" · ") || "-";
   return `<div class="kv">
-      <div class="k">评分</div><div>${esc(x.score_grade || "-")}${x.score_final != null ? ` ｜ 总分 <strong>${esc(String(x.score_final))}</strong>` : ""}${x.reproducibility != null ? ` ｜ 可复现 ${esc(String(x.reproducibility))}` : ""}${x.research_quality != null ? ` ｜ 研究质量 ${esc(String(x.research_quality))}` : ""}${x.score_completeness != null ? ` ｜ 证据完备度 ${esc(String(x.score_completeness))}` : ""}</div>
+      <div class="k">评分</div><div>${esc(x.score_grade || "-")}${x.score_final != null ? ` ｜ 总分 <strong>${esc(String(x.score_final))}</strong>` : ""}${x.reproducibility != null ? ` ｜ 可复现 ${esc(String(x.reproducibility))}` : ""}${x.research_quality != null ? ` ｜ 研究质量 ${esc(String(x.research_quality))}` : ""}${x.score_completeness != null ? ` ｜ 证据完备度 ${esc(String(x.score_completeness))}` : ""}${x.review_priority ? ` ｜ 复核优先级 <strong>${esc(pri)}</strong>` : ""}<br><span class="mono">分数只排复核优先级，不做准入闸</span></div>
       <div class="k">方向</div><div><code>${esc(x.direction)}</code>　<span class="mono">${esc(x.direction_basis || "（无依据说明）")}</span></div>
       <div class="k">原文公式</div><div class="mono">${esc(x.raw_formula)}</div>
       <div class="k">标准化公式</div><div class="mono">${esc(x.normalized_formula)}</div>

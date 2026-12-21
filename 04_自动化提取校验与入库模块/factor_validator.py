@@ -80,15 +80,26 @@ def validate_factor(
 
     human_review_reasons = list(dict.fromkeys(human_review_reasons))
 
-    # 5. 结合评分阈值确定最终推荐状态
+    # 5. 评分只定「复核优先级」，不做准入闸（用户 2026-12-21 拍板）
+    #    原因：86 条实测 score_final 与过了 validator 呈弱负相关（r=-0.311，
+    #    A 级仅 32% 过 / B 级 79% 过）——分数衡量的是「论文写得多完整」，
+    #    不是「因子在 A 股能不能用」，不能据此拒收（宽进口径：全部入库分级）。
     rep_s = record.get("reproducibility_eval", {}).get("score_100")
     rq_s = record.get("research_quality_eval", {}).get("score_100")
     composite = (0.6 * rep_s + 0.4 * rq_s) if (rep_s is not None and rq_s is not None) else None
+    if composite is None:
+        review_priority = None
+    elif composite >= thresholds.get("A_qualified", 80.0):
+        review_priority = "P1"
+    elif composite >= thresholds["B_candidate"]:
+        review_priority = "P2"
+    elif composite >= thresholds["C_reference"]:
+        review_priority = "P3"
+    else:
+        review_priority = "P4"
 
-    if schema_errors or hard_reject_reasons or (composite is not None and composite < thresholds["C_reference"]):
+    if schema_errors or hard_reject_reasons:
         final_status = "rejected"
-    elif composite is not None and composite < thresholds["B_candidate"]:
-        final_status = "reference_only"
     elif human_review_reasons:
         final_status = "needs_human_review"
     else:
@@ -101,6 +112,7 @@ def validate_factor(
         "hard_reject_reasons": hard_reject_reasons,
         "needs_human_review_reasons": human_review_reasons,
         "recommended_status": final_status,
+        "review_priority": review_priority,
     }
 
 
