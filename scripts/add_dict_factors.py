@@ -8,7 +8,9 @@ SKILL 01/02 的入库步骤引用本脚本（`add_dict_factors.py --src-type 高
   * 默认只收 `screening_status in {qualified_candidate, needs_human_review}` 的条目；
     `--include-rejected` 时连 rejected 一并收录（容纳性优先：字典求全，验证门再严筛），
     并用 `dict_tier` 标注层级：candidate（有可核对指标） / dictionary_only（仅结构化收录）；
-  * 同一 (因子名称 + 原始公式) 已存在 -> 跳过，保留首次记录（幂等，可反复跑）；
+  * 同一「因子名称 + 计算表达式」已存在 -> 跳过，保留首次记录（幂等，可反复跑）。
+    去重键与 qfdb.records.fingerprint（sha256(name||calc_expr)[:16]）同一真源：
+    原文写得不一样、但 calc_expr 相同的，算同一个因子，不重复收录。
   * 支持按来源类型增量入库：`--src-type 高校论文|券商研报|公开因子库`。
 
 用法:
@@ -19,6 +21,7 @@ SKILL 01/02 的入库步骤引用本脚本（`add_dict_factors.py --src-type 高
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 from typing import Any, Dict, List
@@ -27,8 +30,15 @@ KEEP_STATUS = {"qualified_candidate", "needs_human_review", "reference_only"}
 
 
 def key_of(r: Dict[str, Any]) -> str:
-    fv = (r.get("formula_versions") or [{}])[0]
-    return (r.get("factor_name", "") + "||" + (fv.get("raw_formula") or "")).strip().lower()
+    """去重键：与 qfdb.records.fingerprint 同一真源（name + calc_expr）。"""
+    name = r.get("factor_name", "")
+    expr = r.get("calc_expr")
+    if not expr:
+        fv = (r.get("formula_versions") or [{}])[0]
+        expr = fv.get("raw_formula") or ""
+    h = hashlib.sha256()
+    h.update((name + "||" + str(expr)).encode("utf-8"))
+    return h.hexdigest()[:16]
 
 
 def load_json_any(path: Path) -> List[Dict[str, Any]]:
