@@ -42,6 +42,18 @@ python scripts/pipeline.py --harvest --top 8   # 再自动下 PDF + 抽关键页
 结果：**11 条**券商因子记录，走同一 validator + 同一张表（库合计 86 条：高校论文 75 + 券商研报 11），
 证据层级 `prose_archive`（慧博 PDF 需登录）。方向推荐报告见 `factor-db/reports/round4_broker_direction.md`。
 
+## 第五轮：自验口径 + 跟踪线索（因子条数不变，仍 86）
+
+- **`direction` 一律以论文自报 IC 符号为准**（此前用名称白名单猜，`momentum_12_1`/`lottery_max`/`reversal_1m` 三条搞反），
+  negative 8 → 6；每条记录新增 **`direction_basis`（86/86 非空）** 写明依据。
+- **`version_label` 不再虚标**：论文只给名称的 39 条从此前 `paper_definition` 改为 `standard_definition_from_name`；
+  现分布 `paper_definition` 36 / `standard_definition_from_name` 39 / `broker_public_abstract` 11。
+- **46 条周报/月报** → `data/raw/tracking_leads.json`（周报 40 / 月报 6），**不进因子主表**，
+  dashboard 新增「跟踪线索」标签页。
+- 前提纠正：慧博「金融工程」分类页**只有 11 页 / 200 条**（滚动窗口约 5 周），此前说的"64 页"不成立。
+
+详见 `factor-db/reports/round5_selfcheck_and_tracking.md`。
+
 ## v2.5 补齐的下游脚本（`scripts/`）
 
 第一轮 SKILL.md 引用了 `add_dict_factors.py --src-type`、`digests/<date>-高校论文.md`、`intake_batch.py`、`prepare_pages_bundle.py`，但仓库未附。本轮已补齐并端到端实跑：

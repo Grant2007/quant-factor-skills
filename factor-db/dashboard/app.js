@@ -152,6 +152,26 @@ function renderPapers() {
     (brokerHtml ? `<h3 style="margin:22px 0 8px">券商研报（慧博金融工程，prose_archive）</h3>${brokerHtml}` : "");
 }
 
+function renderTracking() {
+  const box = document.getElementById("tracking-list");
+  const rows = S.data.tracking || [];
+  if (!rows.length) { box.innerHTML = "<p class='note'>无跟踪线索。</p>"; return; }
+  const byType = {};
+  rows.forEach(r => { byType[r.report_type] = (byType[r.report_type] || 0) + 1; });
+  const summary = Object.entries(byType).map(([k, v]) => `<span class="tag">${esc(k)} ${v}</span>`).join(" ");
+  box.innerHTML = `<p class="note">共 <b>${rows.length}</b> 条跟踪线索 ${summary}</p>` +
+    `<table><tr><th style="width:100px">日期</th><th style="width:110px">机构</th><th style="width:70px">类型</th>
+      <th>研报标题</th><th style="width:150px">命中的因子词汇</th><th style="width:240px">摘要中的数值观测</th></tr>` +
+    rows.map(r => `<tr>
+      <td class="mono">${esc(r.date)}</td>
+      <td>${esc(r.org)}</td>
+      <td><span class="tag">${esc(r.report_type)}</span></td>
+      <td><a href="${esc(r.url)}" target="_blank">${esc(r.title)}</a> <span class="mono">${esc(r.pages)}p</span></td>
+      <td>${(r.factor_vocab || []).map(v => `<code>${esc(v)}</code>`).join(" ") || "-"}</td>
+      <td>${(r.metric_quotes || []).map(q => `<div class="mono">${esc(q)}</div>`).join("") || "-"}</td></tr>`).join("") +
+    "</table>";
+}
+
 document.querySelectorAll(".tab[data-view]").forEach(t => t.onclick = () => {
   document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
   document.querySelectorAll(".view").forEach(x => x.classList.remove("active"));

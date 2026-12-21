@@ -58,6 +58,7 @@ python "C:/QuantResearch/qfs/04_自动化提取校验与入库模块/key_page_ex
 | `scripts/extract_candidate_blocks.py` | 关键页 → 因子定义块（-83% 字符） |
 | `scripts/broker_search.py` | 券商研报候选（慧博「金融工程」分类页，免费不登录） |
 | `scripts/broker_enrich.py` | 补详情页长摘要（仍免费，不登录） |
+| `scripts/broker_tracking.py` | 46 条周报/月报 → `data/raw/tracking_leads.json`（跟踪线索，不进因子主表） |
 | `scripts/round2_broker_records.py` | 第二轮 11 条券商因子记录的来源 |
 | `qfdb/broker_seeds.py` | 券商记录构造器（prose 级，evidence_tier 与论文侧同口径） |
 | `data/` | `pdf/` 原文献、`key_pages/` 关键页、`candidates.db`、`raw/*.json` |
@@ -93,6 +94,18 @@ python "C:/QuantResearch/qfs/04_自动化提取校验与入库模块/key_page_ex
 schema 通过 11/11；`needs_human_review` 1、`rejected` 10；证据层级 `model_level_only` 10 / `single_factor_metric` 1。
 库合计 **86 条**（高校论文 75 / 券商研报 11）；证据层级 `full_text 75` / `prose_archive 11`。
 详见 `reports/round4_broker_direction.md`（含信源实测结论、4 项 practitioner 检查、6 个方向评分）。
+
+## 第五轮结果（自验 + 跟踪线索）
+
+不改因子条数（仍 86 条），做的是**审计自己的记录**：
+
+- **`direction` 与论文自报 IC 符号矛盾 4 条**（规则应为"IC 符号即方向"，之前用名称白名单猜）：`momentum_12_1` −0.029 → negative、`lottery_max` → positive、`reversal_1m` → positive；全库 negative 8 → **6**。
+- **`direction_basis` 从 0 → 86 条**：每条写明方向依据（论文自报 IC / 论文未报按构造定义 / 券商摘要定性）。
+- **`version_label` 虚标修掉**：P1 有 39 条"论文只给名称"却标 `paper_definition` → 改 `standard_definition_from_name`；现分布 36 / 39 / 11（含券商 `broker_public_abstract`）。
+- **46 条周报/月报**（周报 40 / 月报 6）→ `data/raw/tracking_leads.json`，**不进因子主表**，dashboard 单开「跟踪线索」标签页。
+- 前提纠正：慧博「金融工程」分类页**只有 11 页 / 200 条**（滚动窗口 5 周），"64 页"不成立。
+
+详见 `reports/round5_selfcheck_and_tracking.md`。
 
 ## 口径约定（来自《因子自动化与跨平台适配架构方案》）
 
