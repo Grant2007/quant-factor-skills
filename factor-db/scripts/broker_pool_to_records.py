@@ -54,6 +54,28 @@ def name_of(url: str) -> str:
     return "hibor_" + hashlib.sha1(url.encode("utf-8")).hexdigest()[:8]
 
 
+_NEG_WORDS = ("看空", "负向", "反向", "做空", "空头")
+_POS_WORDS = ("看多", "正向", "做多", "多头")
+
+
+def direction_basis_of(abstract: str) -> str:
+    """给 direction_basis 一个如实、可核对的赋值（券商摘要多数没写方向）。
+
+    base_record 的 direction 默认是 positive；若 direction_basis 留空，
+    下游会误以为「有依据」，所以要显式写明是「摘要就这么说」还是「schema 默认值」。
+    """
+    txt = abstract or ""
+    neg = [w for w in _NEG_WORDS if w in txt]
+    pos = [w for w in _POS_WORDS if w in txt]
+    if pos and not neg:
+        return "慧博公开摘要含「看多」措辞（择时/信号类）；direction=positive 按原文措辞记录，待 PDF 正文核实"
+    if neg and pos:
+        return "摘要同时出现「看多/看空」（择时信号随市况切换）；direction=positive 为 schema 默认值，待 PDF 正文核实"
+    if neg:
+        return "慧博公开摘要仅含「看空」措辞；方向待 PDF 正文核实"
+    return "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实"
+
+
 def build(cands: list[dict], dict_records: list[dict]) -> list[dict]:
     have = {r.get("source_url") for r in dict_records if r.get("source_type") == "券商研报"}
     recs = []
@@ -72,6 +94,7 @@ def build(cands: list[dict], dict_records: list[dict]) -> list[dict]:
             category=pick_category(title + " " + abs_txt[:80]),
             required_data=COMMON_DATA,
             source_page=f"慧博摘要（{c.get('date', '')}，{c.get('pages', '?')}页）",
+            direction_basis=direction_basis_of(abs_txt),
         )
         rec["abstract"] = abs_txt
         rec["evidence_tier"] = tier_from_metrics(rec["reported_metrics"])

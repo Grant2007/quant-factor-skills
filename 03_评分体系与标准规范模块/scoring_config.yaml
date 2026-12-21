@@ -43,6 +43,14 @@ grading_thresholds:
   B_candidate: 65.0
   C_reference: 45.0
 
+# 复核优先级阈值（validator 用来排「人工复核顺序」，不是准入闸）
+# 2026-12-21 实测 119 条 composite（0.6 可复现性 + 0.4 研究质量）只落在 73.2~84.0，
+# 用 grading_thresholds 分档会得出 P1=3 / P2=116（几乎无区分度），故按实测分布另设阈值。
+review_priority_thresholds:
+  P1: 79.0
+  P2: 77.4
+  P3: 74.0
+
 # 统一口径的学科世界排名路由（QS World University Rankings by Subject）
 discipline_routing:
   quant_math_fe:

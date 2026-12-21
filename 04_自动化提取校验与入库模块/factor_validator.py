@@ -89,16 +89,39 @@ def validate_factor(
     rep_s = record.get("reproducibility_eval", {}).get("score_100")
     rq_s = record.get("research_quality_eval", {}).get("score_100")
     composite = (0.6 * rep_s + 0.4 * rq_s) if (rep_s is not None and rq_s is not None) else None
+    # 分档阈值：优先用 review_priority_thresholds（按实测分布另设，见 scoring_config.yaml），
+    # 缺该段时退回 grading_thresholds，保持向后兼容。
+    _rp = thresholds.get("_review_priority") or {}
     if composite is None:
         review_priority = None
-    elif composite >= thresholds.get("A_qualified", 80.0):
-        review_priority = "P1"
-    elif composite >= thresholds["B_candidate"]:
-        review_priority = "P2"
-    elif composite >= thresholds["C_reference"]:
-        review_priority = "P3"
     else:
-        review_priority = "P4"
+        if "P1" in _rp:
+            _t = _rp
+        else:
+            _t = {"P1": thresholds.get("A_qualified", 80.0),
+                  "P2": thresholds.get("B_candidate", 65.0),
+                  "P3": thresholds.get("C_reference", 45.0)}
+        if composite >= _t["P1"]:
+            review_priority = "P1"
+        elif composite >= _t["P2"]:
+            review_priority = "P2"
+        elif composite >= _t["P3"]:
+            review_priority = "P3"
+        else:
+            review_priority = "P4"
+
+        # 复核排序要按「人能推进什么」排，不只按论文写得多完整：
+        #   公式是占位符 → 复核前必须先拿到原文（PDF），否则看了也没法做 → 直接排到 P4。
+        #   （不再给「缺实证指标」降档：可核对指标在 composite 里已占 15% 权重
+        #     —— verifiable_metrics 0.25 × 0.60，再降一档是重复扣分；
+        #     且 86/119 无指标，一降就等于全部降级、失去区分度。）
+        _placeholders = any(
+            is_placeholder_formula(fv.get("normalized_formula", ""))
+            or is_placeholder_formula(fv.get("raw_formula", ""))
+            for fv in record.get("formula_versions", [])
+        )
+        if _placeholders:
+            review_priority = "P4"
 
     if schema_errors or hard_reject_reasons:
         final_status = "rejected"
@@ -129,6 +152,10 @@ def main():
     schema = json.loads(Path(args.schema).read_text(encoding="utf-8"))
     cfg = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
     thresholds = cfg.get("grading_thresholds", {"B_candidate": 65.0, "C_reference": 45.0})
+    # review_priority 另设阈值（按 119 条实测 composite 分布，避免 P1=3/P2=116 无区分度）
+    if cfg.get("review_priority_thresholds"):
+        thresholds = dict(thresholds)
+        thresholds["_review_priority"] = cfg["review_priority_thresholds"]
 
     validator = Draft202012Validator(schema)
     raw = json.loads(Path(args.input).read_text(encoding="utf-8"))
