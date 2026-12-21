@@ -54,7 +54,7 @@ def tmp_dict(tmp_path: Path) -> Path:
 def test_dictionary_invariants():
     """字典本体的一致性：无重复、分级与状态对得上、指纹可复算。"""
     d = json.loads(DICT.read_text(encoding="utf-8"))
-    assert len(d) == 86, f"字典条数变了: {len(d)}"
+    assert len(d) == 119, f"字典条数变了: {len(d)}"
     fps = [r["_fingerprint"] for r in d]
     assert len(set(fps)) == len(fps), "字典内出现重复指纹"
     for r in d:

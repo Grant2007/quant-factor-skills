@@ -197,6 +197,41 @@ def write_back(r: Dict[str, Any], res: Dict[str, Any]) -> None:
     r["score_evidence_completeness"] = res.get("evidence_completeness")
 
 
+def backfill_review_priority(records: List[Dict[str, Any]]) -> int:
+    """打分后重跑 validator，只把 review_priority 回填进记录。
+
+    为什么要重跑：`broker_pool_to_records.py` 等入库路径是「先 validator 后打分」，
+    跑 validator 时 `score_100` 还是 None -> review_priority 算不出来。
+    分打完之后，同一条记录的 review_priority 才可确定。
+    不在这里重新实现优先级规则：validator 是唯一真源，这里只回填。
+    """
+    import subprocess
+    import sys as _sys
+    import tempfile
+    validator = QFS_ROOT / "04_自动化提取校验与入库模块" / "factor_validator.py"
+    schema = QFS_ROOT / "config" / "factor_schema.json"
+    if not validator.exists():
+        return 0
+    with tempfile.TemporaryDirectory(prefix="hermes-verify-") as td:
+        tin, tout = Path(td) / "in.json", Path(td) / "out.json"
+        tin.write_text(json.dumps(records, ensure_ascii=False, indent=1), encoding="utf-8")
+        proc = subprocess.run([_sys.executable, str(validator), "--input", str(tin),
+                               "--schema", str(schema), "--config", str(CONFIG),
+                               "--output", str(tout)], capture_output=True, text=True)
+        if proc.returncode != 0:
+            print("[warn] validator 重跑失败，review_priority 未回填:", proc.stderr[-300:])
+            return 0
+        reports = json.loads(tout.read_text(encoding="utf-8"))
+    by_name = {rep.get("factor_name"): rep for rep in reports}
+    n = 0
+    for r in records:
+        rep = by_name.get(r.get("factor_name"))
+        if rep and rep.get("review_priority") and r.get("review_priority") != rep["review_priority"]:
+            r["review_priority"] = rep["review_priority"]
+            n += 1
+    return n
+
+
 def sync_db(records: List[Dict[str, Any]]) -> None:
     """把打分后的记录写回 factor-db/data/candidates.db（看板读的是这个库）。
 
@@ -247,8 +282,11 @@ def main() -> None:
             write_back(r, res)
 
     if not args.dry_run:
-        dict_path.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n",
-                             encoding="utf-8")
+        n_pri = backfill_review_priority(records)
+        print("review_priority backfilled:", n_pri)
+        # 与仓库既有格式一致：indent=1 + LF + 末尾换行（否则 diff 全是格式噪音）
+        with dict_path.open("w", encoding="utf-8", newline="\n") as fh:
+            fh.write(json.dumps(records, ensure_ascii=False, indent=1) + "\n")
         if args.sync_db:
             sync_db(records)
     print("graded", len(records), "| grades:", dict(grades))
