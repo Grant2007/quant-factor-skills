@@ -62,9 +62,10 @@ def main() -> None:
 
     dict_path = Path(args.dict)
     existing: List[Dict[str, Any]] = load_json_any(dict_path) if dict_path.exists() else []
-    seen = {key_of(r) for r in existing}
+    seen = {key_of(r): r for r in existing}
 
     added: List[Dict[str, Any]] = []
+    refreshed = 0
     skipped_dup = 0
     skipped_status = 0
     for f in args.factors:
@@ -74,10 +75,16 @@ def main() -> None:
                 continue
             k = key_of(rec)
             if k in seen:
+                # 幂等：不新增，但把上游后来补的溯源字段回填（direction 是本轮补的，
+                # 旧字典里 33 条缺它，导致负向因子在看板里看不出方向）
+                tgt = seen[k]
+                for field in ("direction", "direction_basis"):
+                    if rec.get(field) and not tgt.get(field):
+                        tgt[field] = rec[field]
+                        refreshed += 1
                 skipped_dup += 1
                 continue
-            seen.add(k)
-            rec = dict(rec)
+            seen[k] = rec = dict(rec)
             rec.setdefault("source_type", args.src_type)
             rec["source_type"] = args.src_type
             rec["added_by"] = "add_dict_factors.py"
