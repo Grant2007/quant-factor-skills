@@ -21,12 +21,16 @@
 规则本该是：**论文报了某因子 IC，IC 符号就是方向**。实际上一轮我用的是"按名字猜"的 `NEGATIVE_NAMES` 白名单，
 和论文 §3.3 自己给出的池化 IC 符号打对不上。逐条复核 86 条后定位到 4 条：
 
+实际被改动的记录共 **4 条**（与 `3465284` 的 CSV 逐行 diff 得出）：
+
 | 因子 | 论文 §3.3 池化 IC | 原 `direction` | 改为 |
 |---|---|---|---|
-| `momentum_12_1` | **−0.029** | positive ❌ | **negative** |
-| `standardized_earnings_surprise` | +0.007 | positive ✅ | positive |
-| `lottery_max` | +0.08 | negative ❌ | **positive** |
-| `reversal_1m` | +0.08 | negative ❌ | **positive** |
+| `momentum_12_1` | **−0.029** | positive | **negative** |
+| `lottery_max` | +0.08 | negative | **positive** |
+| `reversal_1m` | +0.08 | negative | **positive** |
+| `inter_mom_sue` | +0.022 | negative | **positive** |
+
+（`standardized_earnings_surprise` +0.007 本来就是 positive，只是作为对照一并核了，未改动。）
 
 论文原文（`data/key_pages/_full_2607.txt`）：「Signs are not imposed from the sources … the window-level
 IC screen orients … exactly as it does base characteristics」——**符号由 IC 决定，不是由文献先验决定**。
