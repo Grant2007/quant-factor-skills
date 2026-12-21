@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 14:50 UTC",
+ "generated_at": "2026-12-21 05:29 UTC",
  "dictionary": {
   "total": 86,
   "categories": {
@@ -73,6 +73,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -124,6 +125,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -175,6 +177,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -226,6 +229,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -277,6 +281,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -328,6 +333,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -379,6 +385,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -430,6 +437,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -481,6 +489,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -532,6 +541,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -583,6 +593,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -634,6 +645,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -689,6 +701,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -736,6 +749,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -783,6 +797,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -830,6 +845,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -877,6 +893,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -928,6 +945,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
@@ -974,6 +992,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -1025,6 +1044,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -1076,6 +1096,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -1127,6 +1148,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -1174,6 +1196,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
@@ -1220,6 +1243,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
@@ -1270,6 +1294,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -1317,6 +1342,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -1364,6 +1390,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
@@ -1414,6 +1441,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
@@ -1464,6 +1492,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
@@ -1514,6 +1543,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
@@ -1564,6 +1594,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
@@ -1614,6 +1645,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
@@ -1664,6 +1696,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
@@ -1714,6 +1747,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "qualified_candidate",
+   "dict_tier": "candidate",
    "review_reasons": [],
    "open_issues": [
     "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
@@ -1762,6 +1796,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "qualified_candidate",
+   "dict_tier": "candidate",
    "review_reasons": [],
    "open_issues": [
     "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
@@ -1810,6 +1845,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
@@ -1860,6 +1896,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
@@ -1910,6 +1947,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
@@ -1960,6 +1998,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
@@ -2010,6 +2049,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2061,6 +2101,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2112,6 +2153,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2163,6 +2205,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2218,6 +2261,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2265,6 +2309,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2316,6 +2361,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2367,6 +2413,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2418,6 +2465,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2469,6 +2517,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2524,6 +2573,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2571,6 +2621,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2618,6 +2669,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2669,6 +2721,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2716,6 +2769,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2763,6 +2817,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2810,6 +2865,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2857,6 +2913,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2904,6 +2961,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2951,6 +3009,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -2998,6 +3057,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3045,6 +3105,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3092,6 +3153,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3139,6 +3201,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3186,6 +3249,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3233,6 +3297,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
@@ -3279,6 +3344,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3326,6 +3392,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3373,6 +3440,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3420,6 +3488,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3467,6 +3536,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3514,6 +3584,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3561,6 +3632,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准",
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
@@ -3608,6 +3680,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
    ],
@@ -3654,6 +3727,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
    ],
@@ -3708,6 +3782,7 @@
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
    ],
@@ -3758,6 +3833,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）",
@@ -3818,6 +3894,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）",
@@ -3867,6 +3944,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）",
@@ -3916,6 +3994,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）",
@@ -3965,6 +4044,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）",
@@ -4014,6 +4094,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）",
@@ -4063,6 +4144,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）",
@@ -4112,6 +4194,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）",
@@ -4166,6 +4249,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）",
@@ -4215,6 +4299,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）",
@@ -4264,6 +4349,7 @@
    "evidence_level": "prose_archive",
    "access_status": "public_prose_archive",
    "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
    "review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级",
@@ -4335,5 +4421,723 @@
   "n_sources": 14,
   "n_review_open": 164,
   "n_runs": 2
- }
+ },
+ "tracking": [
+  {
+   "date": "2026-12-15",
+   "org": "华宝证券",
+   "title": "华宝证券-市场环境因子跟踪周报：政策托底下震荡修复，结构性分化格局延续",
+   "report_type": "周报",
+   "pages": 7,
+   "url": "https://www.hibor.com.cn/data/404983a73bed6feef5242f4b2c9fbab6.html",
+   "factor_vocab": [
+    "预期"
+   ],
+   "metric_quotes": [],
+   "abstract": "投资要点 本报告统计时间为2026.12.07-2026.12.11。 A股震荡修复：在政策托底预期与外围扰动交织下，A股走出震荡修复行情，但结构性分化格局延续，三大指数涨跌互现。截至周五收盘，上证指数报3629.10点、周涨0.29%，深证成指周跌0.16%，创业板指周跌1..."
+  },
+  {
+   "date": "2026-12-15",
+   "org": "东方证券",
+   "title": "东方证券-Smart Beta风格跟踪周报",
+   "report_type": "周报",
+   "pages": 1,
+   "url": "https://www.hibor.com.cn/data/76f2cc71a423225c109744bbc6f7c6d4.html",
+   "factor_vocab": [
+    "风格"
+   ],
+   "metric_quotes": [],
+   "abstract": "摘要 1.本报告对Smart Beta风格因子、Smart Beta策略指数、Smart Beta组合配置的业绩表现做持续跟踪，覆盖期限包括过去1周、过去1月、过去3月、年初至今等不同时间长度。本报告的数据结果均为基于历史客观数据、结合定量模型分析得出，不含主观判断。 2.本..."
+  },
+  {
+   "date": "2026-12-15",
+   "org": "财信证券",
+   "title": "财信证券-三维情绪模型跟踪周报：情绪预期快速提升，情绪温度上行幅度有限",
+   "report_type": "周报",
+   "pages": 8,
+   "url": "https://www.hibor.com.cn/data/8abeffec5ec34f2cba7664f16dba1cc0.html",
+   "factor_vocab": [
+    "情绪",
+    "预期",
+    "资金"
+   ],
+   "metric_quotes": [],
+   "abstract": "总结论： 本周全市场情绪温度为0.5971，较前周上升0.0127；情绪预期为0.5839，上升0.1056；情绪浓度为0.7197，上升0.0100。 本周全市场情绪预期明显回升，短期情绪修复继续增强；情绪温度也有所上行，但幅度有限，按模型状态划分仍处于低位徘徊，说明资金热..."
+  },
+  {
+   "date": "2026-12-15",
+   "org": "财信证券",
+   "title": "财信证券-行业轮动模型跟踪周报：关注信安、家电、有色等行业结构性机会",
+   "report_type": "周报",
+   "pages": 7,
+   "url": "https://www.hibor.com.cn/data/7784b55265d8cbbf126186e0f690977f.html",
+   "factor_vocab": [
+    "行业轮动",
+    "资金"
+   ],
+   "metric_quotes": [],
+   "abstract": "投资要点： 行业短期资金投资阶段：根据申万一级行业成交集中度分析，当前市场行业状态呈现结构化特征。截至2026年12月11日，高拥挤区（风险提示）：电子、家用电器、食品饮料、计算机、通信处于高拥挤区间，提示可能存在拥挤或踩踏风险，建议谨慎参与。快速升温区（及时关注）：纺织服饰、农林牧渔..."
+  },
+  {
+   "date": "2026-12-14",
+   "org": "山西证券",
+   "title": "山西证券-金工因子周报：Barra风格因子市场追踪",
+   "report_type": "周报",
+   "pages": 7,
+   "url": "https://www.hibor.com.cn/data/b7f85ed50c88fb5a56e954ccb5433376.html",
+   "factor_vocab": [
+    "动量",
+    "波动率",
+    "流动性",
+    "成长",
+    "Barra",
+    "风格",
+    "价值",
+    "防御"
+   ],
+   "metric_quotes": [],
+   "abstract": "风格因子相关性 本周风格因子相关性结构较上周回摆：价值与波动率、Beta的负相关明显收窄，防御端对高弹性端的对冲属性减弱；流动性与波动率、Beta的正相关自高位回落，高暴露集聚降温；杠杆—非线性集聚小幅回落但仍偏高，动量与波动率、Beta的联动回升、独立性回摆，成长因子独立性未受扰动，..."
+  },
+  {
+   "date": "2026-12-13",
+   "org": "东吴证券",
+   "title": "东吴证券-风格轮动周报：价值表现占优，中小盘领涨",
+   "report_type": "周报",
+   "pages": 12,
+   "url": "https://www.hibor.com.cn/data/8541a565f36fc928a581b50de284a890.html",
+   "factor_vocab": [
+    "成长",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "本周价值风格普遍跑赢成长，收益差距主要体现在市值选择上。12月7日至11日，14只指数中有10只上涨。2000价值上涨5.63%，中证500价值和1000价值分别上涨3.52%和3.16%，居全市场样本前三。大盘内部，300价值虽跑赢300成长，却仍下跌0.07%。对配置而言，选对价值方向并不意..."
+  },
+  {
+   "date": "2026-12-12",
+   "org": "国信证券",
+   "title": "国信证券-主动量化策略周报：超预期精选组合本周相对主动股基指数超额1.91%",
+   "report_type": "周报",
+   "pages": 17,
+   "url": "https://www.hibor.com.cn/data/22116ec0f757fc49c974b00819eb6964.html",
+   "factor_vocab": [
+    "动量",
+    "预期",
+    "超预期"
+   ],
+   "metric_quotes": [
+    "超额收益-2.46%",
+    "超额收益5.37%"
+   ],
+   "abstract": "国信金工主动量化策略表现跟踪： 本周，优秀基金业绩增强组合绝对收益-1.57%，相对偏股混合型基金指数超额收益-2.46%。本年，优秀基金业绩增强组合绝对收益-6.62%，相对偏股混合型基金指数超额收益5.37%。今年以来，优秀基金业绩增强组合在主动股基中排名33.73%分位点（125..."
+  },
+  {
+   "date": "2026-12-12",
+   "org": "国信证券",
+   "title": "国信证券-多因子选股周报：估值因子表现出色，中证1000增强组合年内超额19.47%",
+   "report_type": "周报",
+   "pages": 18,
+   "url": "https://www.hibor.com.cn/data/c0f06a7f1957390d662f19a7885cbe54.html",
+   "factor_vocab": [
+    "估值"
+   ],
+   "metric_quotes": [
+    "年内超额19.47% 国信金工指",
+    "本周超额收益-0.16%",
+    "超额收益7.89%",
+    "本周超额收益-0.08%"
+   ],
+   "abstract": "国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益-0.16%，本年超额收益7.89%。 中证500指数增强组合本周超额收益-0.08%，本年超额收益8.19%。 中证1000指数增强组合本周超额收益1.09%，本年超额收益19.47%。 中..."
+  },
+  {
+   "date": "2026-12-09",
+   "org": "国金证券",
+   "title": "国金证券-量化选基月报：申报信息ETF轮动策略今年以来超额收益率超过70％",
+   "report_type": "月报",
+   "pages": 11,
+   "url": "https://www.hibor.com.cn/data/e6472b4d42fc6c5805b456e807e554fd.html",
+   "factor_vocab": [
+    "资金"
+   ],
+   "metric_quotes": [
+    "今年以来超额收益率超过70％ 11月"
+   ],
+   "abstract": "11月科技类ETF资金净流入额超过200亿元 本月各类宽基ETF均呈资金净流入状态，其中沪:深3OOETF资金净流入超过1900亿元。本月行业ETF中周期、金融地产、医药生物、消费等板块处于净流出状态,科技、高端制造板块资金净流入;其中科技类ETF资金净流入额超过200亿元。..."
+  },
+  {
+   "date": "2026-12-07",
+   "org": "华福证券",
+   "title": "华福证券-策略化选股月报（2026/12）：11月情绪评分显著下行，平衡类策略相对占优",
+   "report_type": "月报",
+   "pages": 30,
+   "url": "https://www.hibor.com.cn/data/c5e8c587b49b8a59f0514b00661487c9.html",
+   "factor_vocab": [
+    "质量",
+    "情绪",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [
+    "超额收益为-1.17%"
+   ],
+   "abstract": "投资要点： 多策略选股策略 2026年12月，价值股策略权重占比最高，为48.52%，质量选股策略权重占比最低，为8.90%。2026年11月，多策略选股组合绝对收益为1.60%，相对中证全指超额收益为-1.17%。 极致风格高BETA选股策略 2026年..."
+  },
+  {
+   "date": "2026-12-07",
+   "org": "财信证券",
+   "title": "财信证券-三维情绪模型跟踪周报：情绪温度延续回升，市场修复进一步确认",
+   "report_type": "周报",
+   "pages": 8,
+   "url": "https://www.hibor.com.cn/data/41851115601a310bd2b429614dc717b4.html",
+   "factor_vocab": [
+    "情绪",
+    "预期",
+    "资金"
+   ],
+   "metric_quotes": [],
+   "abstract": "总结论： 本周全市场情绪面继续回暖。情绪温度连续第二周上行，表明资金热度的修复具有一定延续性；情绪预期在经历快速调整后重新回升，与情绪温度形成同步改善，市场修复信号较上周更加明确。情绪浓度继续提高，说明市场走势的一致性有所增强，但尚未达到极端警戒水平。与此同时，情绪温度的中长期位置仍处..."
+  },
+  {
+   "date": "2026-12-07",
+   "org": "华福证券",
+   "title": "华福证券-高维宏观周期驱动风格、行业月报（2026/12）：11月风格组合上涨，12月等权配置红利、价值",
+   "report_type": "月报",
+   "pages": 15,
+   "url": "https://www.hibor.com.cn/data/2ce3f1cd71c9da21fa4120acc7b6c79f.html",
+   "factor_vocab": [
+    "红利",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "投资要点： 传统宏观因子、宏观周期的高维度体系构建 宏观因子变量的构建：将宏观指数分别对宽基指数、代理宏观变量做回归，选取t值显著的细分宏观变量，用过去一年标准差倒数加权构建宏观因子变量。采用单边HP滤波器对宏观经济数据进行调整，消除短期波动对长期趋势判断的影响。基于滤波变量..."
+  },
+  {
+   "date": "2026-12-07",
+   "org": "财信证券",
+   "title": "财信证券-行业轮动模型跟踪周报：跟踪信息安全热点，关注有色供给",
+   "report_type": "周报",
+   "pages": 6,
+   "url": "https://www.hibor.com.cn/data/1bd9f420f1af08c8874985368e340cd3.html",
+   "factor_vocab": [
+    "行业轮动",
+    "资金"
+   ],
+   "metric_quotes": [],
+   "abstract": "行业短期资金投资阶段：根据申万一级行业成交集中度分析，当前市场行业状态呈现结构化特征。截至2026年12月4日，高拥挤区（风险提示）：电子、家用电器、机械设备、计算机、银行处于高拥挤区间，提示可能存在拥挤或踩踏风险，建议谨慎参与。快速升温区（及时关注）：通信、有色金属成交活跃度快速升温，显示资金..."
+  },
+  {
+   "date": "2026-12-07",
+   "org": "山西证券",
+   "title": "山西证券-金工因子周报：Barra风格因子市场追踪",
+   "report_type": "周报",
+   "pages": 7,
+   "url": "https://www.hibor.com.cn/data/5733f3ef672948eea3c09258ec6861f3.html",
+   "factor_vocab": [
+    "动量",
+    "波动率",
+    "流动性",
+    "Barra",
+    "风格",
+    "价值",
+    "防御"
+   ],
+   "metric_quotes": [],
+   "abstract": "投资要点： 风格因子相关性 本周相关性结构出现边际变化，核心是价值与波动率、Beta的负相关明显走阔，防御端与高弹性端的反向联动增强；流动性与波动率、Beta的正相关同步抬升，高流动性、高波动、高Beta暴露集聚更紧，而动量在核心三角中的独立性边际抬升；杠杆和非线性集聚维持高..."
+  },
+  {
+   "date": "2026-12-06",
+   "org": "东吴证券",
+   "title": "东吴证券-金工定期报告：风格轮动周报，市场反弹分化，配置转向大盘价值",
+   "report_type": "周报",
+   "pages": 12,
+   "url": "https://www.hibor.com.cn/data/5578147d006c269927e094101c0b23e5.html",
+   "factor_vocab": [
+    "成长",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "本周市场由普遍反弹转为结构分化，中小盘成长仍有韧性，但成长内部并不同步。11月30日至12月4日，14只跟踪指数中5只上涨，等权基准下跌0.41%。中证500成长上涨3.26%，1000成长与科创综指分别上涨2.43%和2.45%；创业板指却下跌3.68%，两只大盘成长指数也均下跌超过2%。与上..."
+  },
+  {
+   "date": "2026-12-05",
+   "org": "国信证券",
+   "title": "国信证券-多因子选股周报：长期动量因子表现出色，沪深300增强组合本周超额1.19%",
+   "report_type": "周报",
+   "pages": 18,
+   "url": "https://www.hibor.com.cn/data/8e1ad6db9d19df713603e879931a5644.html",
+   "factor_vocab": [
+    "动量"
+   ],
+   "metric_quotes": [
+    "本周超额1.19% 核心观点 国",
+    "本周超额收益1.19%",
+    "超额收益8.07%",
+    "本周超额收益-0.96%"
+   ],
+   "abstract": "核心观点 国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益1.19%，本年超额收益8.07%。 中证500指数增强组合本周超额收益-0.96%，本年超额收益8.18%。 中证1000指数增强组合本周超额收益-0.98%，本年超额收益18.2..."
+  },
+  {
+   "date": "2026-12-04",
+   "org": "财通证券",
+   "title": "财通证券-金融工程市场周报：市场放量震荡，公募指增超额小幅波动",
+   "report_type": "周报",
+   "pages": 13,
+   "url": "https://www.hibor.com.cn/data/68dbe1e0daee5733784bca2e64cfa32e.html",
+   "factor_vocab": [
+    "估值"
+   ],
+   "metric_quotes": [],
+   "abstract": "本周市场指数表现：截至2026-12-04，本周上证指数上涨0.34%，深证成指下跌1.04%，沪深300下跌1.41%，市场放量震荡，科创50年内收益转正。 从估值分位点来看，宽基指数中，上证指数PB近十年分位点为18.8%，深证成指近十年分位点为21.2%，沪深300近十年分位点为..."
+  },
+  {
+   "date": "2026-12-05",
+   "org": "国信证券",
+   "title": "国信证券-主动量化策略周报：成长稳健组合年内排名主动股基前1/4分位点",
+   "report_type": "周报",
+   "pages": 17,
+   "url": "https://www.hibor.com.cn/data/e665cebabf6f1c72f4d520b906e6fb31.html",
+   "factor_vocab": [
+    "动量",
+    "成长"
+   ],
+   "metric_quotes": [
+    "超额收益-0.15%",
+    "超额收益7.63%"
+   ],
+   "abstract": "国信金工主动量化策略表现跟踪： 本周，优秀基金业绩增强组合绝对收益-0.25%，相对偏股混合型基金指数超额收益-0.15%。本年，优秀基金业绩增强组合绝对收益-5.13%，相对偏股混合型基金指数超额收益7.63%。今年以来，优秀基金业绩增强组合在主动股基中排名27.22%分位点（101..."
+  },
+  {
+   "date": "2026-12-03",
+   "org": "华宝证券",
+   "title": "华宝证券-市场环境因子跟踪周报：市场放量反弹，成长超跌修复",
+   "report_type": "周报",
+   "pages": 7,
+   "url": "https://www.hibor.com.cn/data/7b6c0d550357e0ba08626899d3e6756f.html",
+   "factor_vocab": [
+    "成长"
+   ],
+   "metric_quotes": [],
+   "abstract": "投资要点 本报告统计时间为2026.11.23-2026.11.27。 A股放量反弹：上周A股周中回落后，在周五放量大幅反弹。沪指周三收盘跌破3500点，周五重回3600点上方，收于3606.49点，全周上涨2.06%，沪深两市日均成交有所上升。周五当日国常会提出完善资本市场..."
+  },
+  {
+   "date": "2026-12-01",
+   "org": "西南证券",
+   "title": "西南证券-机器学习因子选股月报（2026年12月）",
+   "report_type": "月报",
+   "pages": 13,
+   "url": "https://www.hibor.com.cn/data/eb9a97828e53d135c7cff11dc7250ac3.html",
+   "factor_vocab": [
+    "量价"
+   ],
+   "metric_quotes": [],
+   "abstract": "GAN_GRU因子：基于前期报告《量价时序特征挖掘模型在深度学习因子中的应用》（2024年7月11日）中提到的GAN_GRU模型，定期更新GAN_GRU因子自2024年以来表现情况。其中GAN_GRU因子为利用生成式对抗神经网络GAN模型进行量价时序特征处理后再利用GRU模型进行时序特征编码得到..."
+  },
+  {
+   "date": "2026-12-01",
+   "org": "东方证券",
+   "title": "东方证券-Smart Beta风格跟踪周报（截至2026年11月27日）",
+   "report_type": "周报",
+   "pages": 1,
+   "url": "https://www.hibor.com.cn/data/693f06a8323c51a42fa75fce36ada9c4.html",
+   "factor_vocab": [
+    "风格"
+   ],
+   "metric_quotes": [],
+   "abstract": "摘要 1.本报告对Smart Beta风格因子、Smart Beta策略指数、Smart Beta组合配置的业绩表现做持续跟踪，覆盖期限包括过去1周、过去1月、过去3月、年初至今等不同时间长度。本报告的数据结果均为基于历史客观数据、结合定量模型分析得出，不含主观判断。 2.本..."
+  },
+  {
+   "date": "2026-12-01",
+   "org": "财信证券",
+   "title": "财信证券-三维情绪模型跟踪周报：情绪温度低位回暖，修复持续性仍待确认",
+   "report_type": "周报",
+   "pages": 8,
+   "url": "https://www.hibor.com.cn/data/dfb35ec3a8b3a936a0b7341f3e5cea7f.html",
+   "factor_vocab": [
+    "情绪",
+    "预期"
+   ],
+   "metric_quotes": [],
+   "abstract": "总结论： 本周全市场情绪面出现边际改善。情绪温度止跌回升，表明交易热度开始从低位修复。 情绪预期面对市场的快速变化仍处于方向确认阶段，单周回落不宜被简单理解为整体转弱，后续应关注其能否逐步企稳并与情绪温度形成共振。情绪浓度小幅上升，全市场情绪一定程度共振。 综合来看..."
+  },
+  {
+   "date": "2026-11-30",
+   "org": "财信证券",
+   "title": "财信证券-行业轮动模型跟踪周报：关注电子与通信短期修复弹性，保留家电防御配置",
+   "report_type": "周报",
+   "pages": 6,
+   "url": "https://www.hibor.com.cn/data/5504e5bf4db5b7cbe9c53ef22b4172f7.html",
+   "factor_vocab": [
+    "行业轮动",
+    "资金",
+    "防御"
+   ],
+   "metric_quotes": [],
+   "abstract": "行业短期资金投资阶段：根据申万一级行业成交集中度分析，当前市场行业状态呈现结构化特征。截至2026年11月27日，高拥挤区（风险提示）：电子、家用电器、银行、汽车、机械设备、食品饮料处于高拥挤区间，提示可能存在拥挤或踩踏风险，建议谨慎参与。快速升温区（及时关注）：通信、纺织服饰、计算机、有色金属..."
+  },
+  {
+   "date": "2026-11-30",
+   "org": "开源证券",
+   "title": "开源证券-金融工程定期：开源交易行为因子绩效月报（2026年11月）",
+   "report_type": "月报",
+   "pages": 12,
+   "url": "https://www.hibor.com.cn/data/576e0c6f63c301fe46500f94e8d58330.html",
+   "factor_vocab": [
+    "成长",
+    "盈利",
+    "Barra",
+    "风格",
+    "预期",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "Barra风格因子表现跟踪 通过对Barra风格因子2026年11月的收益测算可以发现：从大/小盘风格来看，市值因子录得了2.79%的收益。从价值/成长维度看，账面市值比因子录得了-0.04%的收益，成长因子录得了0.24%的收益，盈利预期因子录得了0.53%的收益。 开源交..."
+  },
+  {
+   "date": "2026-11-30",
+   "org": "开源证券",
+   "title": "开源证券-资产配置月报（2026年12月）——金融工程定期",
+   "report_type": "月报",
+   "pages": 13,
+   "url": "https://www.hibor.com.cn/data/7b7beac8f292b55e6ee04618b375541d.html",
+   "factor_vocab": [
+    "估值"
+   ],
+   "metric_quotes": [],
+   "abstract": "多资产配置观点：看多短债，转债观点中性 债券久期择时：模型预测未来三个月水平因子上升，斜率因子陡峭化，曲率因子增凸，推荐持有1年期短久期债券。 转债配置：“百元转股溢价率”为32.5%，转债估值压力有较大缓和；“修正YTM–信用债YTM”指标中位数为-0.26%，偏债型转债相..."
+  },
+  {
+   "date": "2026-11-30",
+   "org": "山西证券",
+   "title": "山西证券-金工因子周报：Barra风格因子市场追踪",
+   "report_type": "周报",
+   "pages": 7,
+   "url": "https://www.hibor.com.cn/data/386171c3d1bbf92442b1fea7ce7605ff.html",
+   "factor_vocab": [
+    "动量",
+    "波动率",
+    "成长",
+    "盈利",
+    "Barra",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "投资要点： 风格因子相关性 本周相关性结构与上周基本一致，仅边际微调：价值因子负相关网络小幅走阔，波动率、Beta维持高位联动而动量独立性微升，杠杆、非线性相关性维持高位、盈利、市值基本持平，成长因子独立性未受扰动，整体未出现方向性切换 宽基池因子表现方面..."
+  },
+  {
+   "date": "2026-11-29",
+   "org": "东吴证券",
+   "title": "东吴证券-金工定期报告：风格轮动周报，成长反弹强化，价值配置承压",
+   "report_type": "周报",
+   "pages": 12,
+   "url": "https://www.hibor.com.cn/data/4c61f4af0bac5c70b7657c25a2f9ffce.html",
+   "factor_vocab": [
+    "成长",
+    "风格",
+    "价值",
+    "防御"
+   ],
+   "metric_quotes": [],
+   "abstract": "本周市场从上周的价值防御转向成长修复，反弹强度主要集中在周五。11月23日至27日，14只跟踪指数中9只上涨，等权基准上涨4.16%。创业板指和科创综指分别上涨10.48%和10.42%，300、500、1000、2000各组的成长指数均显著好于对应价值指数。与此同时，300价值下跌0.96%，..."
+  },
+  {
+   "date": "2026-11-29",
+   "org": "国信证券",
+   "title": "国信证券-多因子选股周报：反转因子表现出色，中证1000增强组合年内超额18.88%",
+   "report_type": "周报",
+   "pages": 18,
+   "url": "https://www.hibor.com.cn/data/4cbe65d7405dc3034c7914d6a8a2ab64.html",
+   "factor_vocab": [
+    "反转"
+   ],
+   "metric_quotes": [
+    "年内超额18.88% 国信金工指",
+    "本周超额收益-0.59%",
+    "超额收益7.04%",
+    "本周超额收益-0.05%"
+   ],
+   "abstract": "国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益-0.59%，本年超额收益7.04%。 中证500指数增强组合本周超额收益-0.05%，本年超额收益8.93%。 中证1000指数增强组合本周超额收益-0.85%，本年超额收益18.88%。..."
+  },
+  {
+   "date": "2026-11-28",
+   "org": "光大证券",
+   "title": "光大证券-金融工程市场跟踪周报：政策资金托底，交易情绪积极转向",
+   "report_type": "周报",
+   "pages": 18,
+   "url": "https://www.hibor.com.cn/data/439c12d89d2d16f3eca1685b2c589e07.html",
+   "factor_vocab": [
+    "流动性",
+    "情绪",
+    "资金"
+   ],
+   "metric_quotes": [],
+   "abstract": "市场核心观点： 本周（2026.11.23-2026.11.27，下同）A股市场先抑后扬。2026年11月27日，首次在国常会通稿中写入了“国家队”，明确“加力发挥‘国家队’稳市作用，进一步优化中央汇金公司的类‘平准基金’功能，提供充足流动性保障”。相较11月3日《国务院关于金融工作情..."
+  },
+  {
+   "date": "2026-11-27",
+   "org": "财通证券",
+   "title": "财通证券-金融工程市场周报：市场反弹指数普涨，Beta因子表现突出",
+   "report_type": "周报",
+   "pages": 13,
+   "url": "https://www.hibor.com.cn/data/a5886bc90f10ff7b00ebb9c6d2c4dc3b.html",
+   "factor_vocab": [
+    "估值"
+   ],
+   "metric_quotes": [],
+   "abstract": "本周市场指数表现：截至2026-11-27，本周上证指数上涨2.06%，深证成指上涨5.44%，沪深300上涨2.74%，沉寂多日后市场迎来反弹，指数普涨双创涨幅较大。 从估值分位点来看，宽基指数中，上证指数PB近十年分位点为16.0%，深证成指近十年分位点为17.7%，沪深300近十..."
+  },
+  {
+   "date": "2026-11-28",
+   "org": "国信证券",
+   "title": "国信证券-主动量化策略周报：双创板块反弹，成长稳健组合年内排名主动股基前26%分位点",
+   "report_type": "周报",
+   "pages": 17,
+   "url": "https://www.hibor.com.cn/data/693f39f2714b761adcc8a0061c24479c.html",
+   "factor_vocab": [
+    "动量",
+    "成长"
+   ],
+   "metric_quotes": [
+    "超额收益2.72%",
+    "超额收益7.78%"
+   ],
+   "abstract": "国信金工主动量化策略表现跟踪： 本周，优秀基金业绩增强组合绝对收益7.65%，相对偏股混合型基金指数超额收益2.72%。本年，优秀基金业绩增强组合绝对收益-4.89%，相对偏股混合型基金指数超额收益7.78%。今年以来，优秀基金业绩增强组合在主动股基中排名27.25%分位点（1014/..."
+  },
+  {
+   "date": "2026-11-23",
+   "org": "财信证券",
+   "title": "财信证券-三维情绪模型跟踪周报：宽基交易热度全面回落，市场情绪尚未形成企稳信号",
+   "report_type": "周报",
+   "pages": 8,
+   "url": "https://www.hibor.com.cn/data/5bbe91ac95b8fa910dcb6e4c06861d66.html",
+   "factor_vocab": [
+    "情绪",
+    "预期",
+    "资金"
+   ],
+   "metric_quotes": [],
+   "abstract": "总结论： 上周市场呈现“预期先行修复、交易温度等待确认”的特征。本周情绪预期并未继续向上，反而与情绪温度同步回落，说明此前的改善主要是悲观预期压缩后的短期修复，尚未转化为主力资金持续回流。更值得关注的是，情绪温度不仅明显下降，而且在短期、中期和长期维度均处于极低位置；与此同时，七个宽基..."
+  },
+  {
+   "date": "2026-11-23",
+   "org": "财信证券",
+   "title": "财信证券-行业轮动模型跟踪周报：稳健配置为主，兼顾电子短期弹性",
+   "report_type": "周报",
+   "pages": 7,
+   "url": "https://www.hibor.com.cn/data/7d6f55fbe121738736ab98a513fac829.html",
+   "factor_vocab": [
+    "行业轮动",
+    "资金"
+   ],
+   "metric_quotes": [],
+   "abstract": "行业短期资金投资阶段：根据申万一级行业成交集中度分析，当前市场行业状态呈现结构化特征。截至2026年11月20日，高拥挤区（风险提示）：食品饮料、传媒、银行、机械设备、家用电器处于高拥挤区间，提示可能存在拥挤或踩踏风险，建议谨慎参与。快速升温区（及时关注）：电子、通信、计算机、有色金属成交活跃度..."
+  },
+  {
+   "date": "2026-11-23",
+   "org": "山西证券",
+   "title": "山西证券-金工因子周报：Barra风格因子市场追踪",
+   "report_type": "周报",
+   "pages": 6,
+   "url": "https://www.hibor.com.cn/data/77df3ba688c71dd283225cdf32d6a14b.html",
+   "factor_vocab": [
+    "动量",
+    "波动率",
+    "流动性",
+    "成长",
+    "Barra",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "投资要点： 风格因子相关性 本周相关性结构未出现方向性切换，整体延续上周格局：波动率、动量、Beta三角与价值因子负相关网络均保持稳定，成长因子独立性未受扰动。边际变化集中在杠杆端:杠杆与非线性市值因子的集聚进一步走强、杠杆与流动性负相关继续加深，波动率与Beta的联动小幅强..."
+  },
+  {
+   "date": "2026-11-22",
+   "org": "东吴证券",
+   "title": "东吴证券-金工定期报告：风格轮动周报，价值相对占优，市值配置仍受约束",
+   "report_type": "周报",
+   "pages": 12,
+   "url": "https://www.hibor.com.cn/data/14e9f5ecbc8fecbeb5f643d8ad2cdbe4.html",
+   "factor_vocab": [
+    "成长",
+    "风格",
+    "价值",
+    "防御"
+   ],
+   "metric_quotes": [],
+   "abstract": "本周价值相对成长的优势扩大，但防御效果明显向大盘集中。11月16日至20日，14只跟踪指数中11只下跌，等权基准下跌5.05%。300价值和沪深300R价值分别上涨2.95%和1.71%，而1000成长、2000成长分别下跌12.30%和14.57%。300、500、1000和2000各组中价值..."
+  },
+  {
+   "date": "2026-11-21",
+   "org": "国信证券",
+   "title": "国信证券-多因子选股周报：低波因子表现出色，中证1000增强组合本周超额3.46%",
+   "report_type": "周报",
+   "pages": 18,
+   "url": "https://www.hibor.com.cn/data/f33ebf0bbfc1417c675b846ff6d6f35f.html",
+   "factor_vocab": [
+    "低波"
+   ],
+   "metric_quotes": [
+    "本周超额3.46% 核心观点 国",
+    "本周超额收益-0.09%",
+    "超额收益7.39%",
+    "本周超额收益1.15%"
+   ],
+   "abstract": "核心观点 国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益-0.09%，本年超额收益7.39%。 中证500指数增强组合本周超额收益1.15%，本年超额收益8.54%。 中证1000指数增强组合本周超额收益3.46%，本年超额收益18.58..."
+  },
+  {
+   "date": "2026-11-21",
+   "org": "国信证券",
+   "title": "国信证券-主动量化策略周报：A股年内收益中位数跌幅超28%",
+   "report_type": "周报",
+   "pages": 17,
+   "url": "https://www.hibor.com.cn/data/7b705a9a3541373ab6aaa2370ed6c454.html",
+   "factor_vocab": [
+    "动量"
+   ],
+   "metric_quotes": [
+    "超额收益-2.02%",
+    "超额收益5.12%"
+   ],
+   "abstract": "国信金工主动量化策略表现跟踪： 本周，优秀基金业绩增强组合绝对收益-8.35%，相对偏股混合型基金指数超额收益-2.02%。本年，优秀基金业绩增强组合绝对收益-11.66%，相对偏股混合型基金指数超额收益5.12%。今年以来，优秀基金业绩增强组合在主动股基中排名35.37%分位点（13..."
+  },
+  {
+   "date": "2026-11-17",
+   "org": "财信证券",
+   "title": "财信证券-三维情绪模型跟踪周报：情绪预期回升，情绪温度尚未确认反转",
+   "report_type": "周报",
+   "pages": 8,
+   "url": "https://www.hibor.com.cn/data/9aa3daa78369d43f5a963ed1974bbff7.html",
+   "factor_vocab": [
+    "反转",
+    "情绪",
+    "预期"
+   ],
+   "metric_quotes": [],
+   "abstract": "总结论： 上周情绪面的积极变化主要来自预期端。全市场情绪预期明显回升，多数宽基预期同步改善，反映短期悲观情绪有所缓和，并可能带来局部反弹和修复性机会。 不过，决定市场能否形成持续行情的情绪温度尚未出现明显回升。虽然多数宽基温度边际改善，但全市场总温度仍在低位徘徊，且各宽基温度..."
+  },
+  {
+   "date": "2026-11-16",
+   "org": "财信证券",
+   "title": "财信证券-行业轮动模型跟踪周报：银行底仓配置延续，关注汽车智能化细分机会",
+   "report_type": "周报",
+   "pages": 6,
+   "url": "https://www.hibor.com.cn/data/65f5a1211791b0b0adfc4978cf658f55.html",
+   "factor_vocab": [
+    "行业轮动",
+    "资金"
+   ],
+   "metric_quotes": [],
+   "abstract": "行业短期资金投资阶段：根据申万一级行业成交集中度分析，当前市场行业状态呈现结构化特征。截至2026年11月13日，高拥挤区（风险提示）：传媒、银行、机械设备、食品饮料处于高拥挤区间，提示可能存在拥挤或踩踏风险，建议谨慎参与。快速升温区（及时关注）：汽车、纺织服饰、家用电器、通信成交活跃度快速升温..."
+  },
+  {
+   "date": "2026-11-16",
+   "org": "山西证券",
+   "title": "山西证券-金工因子周报：Barra风格因子市场追踪",
+   "report_type": "周报",
+   "pages": 6,
+   "url": "https://www.hibor.com.cn/data/7c04db5dc1a478983e44653e91c519fe.html",
+   "factor_vocab": [
+    "动量",
+    "波动率",
+    "成长",
+    "Barra",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "投资要点： 风格因子相关性 本周因子相关性结构出现结构性回调，主要体现在价值因子负相关网络的重新走阔与动量在核心三角中的边缘化。价值因子和动量因子网的负相关性较之前进一步走宽；动量与波动率及beta的相关性进一步下降，而波动率和beta的相关性维持高位。成长因子独立性未受扰动..."
+  },
+  {
+   "date": "2026-11-16",
+   "org": "东方证券",
+   "title": "东方证券-Smart Beta风格跟踪周报（截至2026年11月13日）",
+   "report_type": "周报",
+   "pages": 1,
+   "url": "https://www.hibor.com.cn/data/8748ba6ea42aee4f1dcf045de6b59d7d.html",
+   "factor_vocab": [
+    "风格"
+   ],
+   "metric_quotes": [],
+   "abstract": "摘要 1.本报告对Smart Beta风格因子、Smart Beta策略指数、Smart Beta组合配置的业绩表现做持续跟踪，覆盖期限包括过去1周、过去1月、过去3月、年初至今等不同时间长度。本报告的数据结果均为基于历史客观数据、结合定量模型分析得出，不含主观判断。 2.本..."
+  },
+  {
+   "date": "2026-11-15",
+   "org": "光大证券",
+   "title": "光大证券-金融工程市场跟踪周报：市场观望情绪浓厚",
+   "report_type": "周报",
+   "pages": 18,
+   "url": "https://www.hibor.com.cn/data/566a1e154fa2fdc72ba19d45866d46bb.html",
+   "factor_vocab": [
+    "情绪"
+   ],
+   "metric_quotes": [],
+   "abstract": "市场核心观点： 本周（2026.11.09-2026.11.13，下同）A股延续宽幅震荡，行业周度多出现回调——通信、银行、电子周度领涨，电力设备及新能源、有色金属、基础化工领跌。市场宽幅震荡背景下，主要宽基指数量能持续收缩，截至周五（2026.11.13），各宽基指数量能择时均为谨慎..."
+  },
+  {
+   "date": "2026-11-15",
+   "org": "东吴证券",
+   "title": "东吴证券-风格轮动周报W44：市场再度回落，价值配置内部向更小市值调整",
+   "report_type": "周报",
+   "pages": 11,
+   "url": "https://www.hibor.com.cn/data/4680e68dc9133b9c4cd17f73c50df4a4.html",
+   "factor_vocab": [
+    "成长",
+    "质量",
+    "红利",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "本周市场回吐部分前期涨幅，指数之间的分化比单一风格标签更为重要。11月9日至13日，跟踪的14只指数中13只下跌，等权基准下跌1.11%。科创综指逆势上涨1.34%，2000成长仅下跌0.06%，而中证500价值、中证红利质量分别下跌2.64%和2.63%。成长与价值的相对强弱并未在不同市值组形..."
+  },
+  {
+   "date": "2026-11-14",
+   "org": "国信证券",
+   "title": "国信证券-多因子选股周报：特异度因子表现出色，指增组合本周超额回暖",
+   "report_type": "周报",
+   "pages": 18,
+   "url": "https://www.hibor.com.cn/data/2a96d0f39e25d0fc570ffd5903b63114.html",
+   "factor_vocab": [],
+   "metric_quotes": [
+    "本周超额回暖 国信金工指数增强组",
+    "本周超额收益0.26%",
+    "超额收益7.58%",
+    "本周超额收益0.53%"
+   ],
+   "abstract": "国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益0.26%，本年超额收益7.58%。 中证500指数增强组合本周超额收益0.53%，本年超额收益8.02%。 中证1000指数增强组合本周超额收益0.93%，本年超额收益16.99%。 中证A..."
+  },
+  {
+   "date": "2026-11-14",
+   "org": "国信证券",
+   "title": "国信证券-主动量化策略周报：成长稳健组合年内排名主动股基前20%",
+   "report_type": "周报",
+   "pages": 17,
+   "url": "https://www.hibor.com.cn/data/516b3b229d94e9123e7b590da040bdce.html",
+   "factor_vocab": [
+    "动量",
+    "成长"
+   ],
+   "metric_quotes": [
+    "超额收益0.94%",
+    "超额收益7.54%"
+   ],
+   "abstract": "国信金工主动量化策略表现跟踪： 本周，优秀基金业绩增强组合绝对收益-0.09%，相对偏股混合型基金指数超额收益0.94%。本年，优秀基金业绩增强组合绝对收益-3.61%，相对偏股混合型基金指数超额收益7.54%。今年以来，优秀基金业绩增强组合在主动股基中排名26.71%分位点（994/..."
+  },
+  {
+   "date": "2026-11-13",
+   "org": "财通证券",
+   "title": "财通证券-金融工程市场周报：市场指数波动，公募指增超额回暖",
+   "report_type": "周报",
+   "pages": 13,
+   "url": "https://www.hibor.com.cn/data/62f1196bbb57a78284714fcc86e7180d.html",
+   "factor_vocab": [
+    "估值"
+   ],
+   "metric_quotes": [],
+   "abstract": "核心观点 本周市场指数表现：截至2026-11-13，本周上证指数下跌0.41%，深证成指下跌1.85%，沪深300下跌0.94%，市场波动较大，指数涨跌不一。 从估值分位点来看，宽基指数中，上证指数PB近十年分位点为36.1%，深证成指近十年分位点为27.0%，沪深300近..."
+  }
+ ]
 }

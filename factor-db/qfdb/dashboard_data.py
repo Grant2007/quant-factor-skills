@@ -38,6 +38,8 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
             "evidence_level": r.get("evidence_level"),
             "access_status": r.get("access_status"),
             "screening_status": r.get("screening_status"),
+            # 容纳性优先：rejected 也进字典，但只算「仅结构化收录」，不参与候选升级
+            "dict_tier": "dictionary_only" if r.get("screening_status") == "rejected" else "candidate",
             "review_reasons": r.get("needs_human_review_reasons", []),
             "open_issues": r.get("open_issues", []),
             "metrics": {

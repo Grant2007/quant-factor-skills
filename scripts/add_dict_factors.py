@@ -5,8 +5,9 @@
 SKILL 01/02 的入库步骤引用本脚本（`add_dict_factors.py --src-type 高校论文`），但原仓库未附。
 本实现严格按 SKILL 的现行口径：
 
-  * 只收 `screening_status in {qualified_candidate, needs_human_review}` 的条目
-    （rejected 缺可核对实证指标，不进字典）；
+  * 默认只收 `screening_status in {qualified_candidate, needs_human_review}` 的条目；
+    `--include-rejected` 时连 rejected 一并收录（容纳性优先：字典求全，验证门再严筛），
+    并用 `dict_tier` 标注层级：candidate（有可核对指标） / dictionary_only（仅结构化收录）；
   * 同一 (因子名称 + 原始公式) 已存在 -> 跳过，保留首次记录（幂等，可反复跑）；
   * 支持按来源类型增量入库：`--src-type 高校论文|券商研报|公开因子库`。
 
@@ -42,8 +43,12 @@ def main() -> None:
     ap.add_argument("--factors", required=True, nargs="+", help="一个或多个标准化因子 JSON（列表或单条）")
     ap.add_argument("--dict", default="factor_dict.json", help="因子字典 JSON 路径（作为追加目标）")
     ap.add_argument("--src-type", default="高校论文", help="来源类型：高校论文 / 券商研报 / 公开因子库")
+    ap.add_argument("--include-rejected", action="store_true",
+                    help="连 rejected 一并收录（容纳性优先：字典求全，用 dict_tier 标注层级）")
     ap.add_argument("--dry-run", action="store_true", help="只报告将新增/跳过的数量，不写文件")
     args = ap.parse_args()
+
+    keep_status = KEEP_STATUS | ({"rejected"} if args.include_rejected else set())
 
     dict_path = Path(args.dict)
     existing: List[Dict[str, Any]] = load_json_any(dict_path) if dict_path.exists() else []
@@ -54,7 +59,7 @@ def main() -> None:
     skipped_status = 0
     for f in args.factors:
         for rec in load_json_any(Path(f)):
-            if rec.get("screening_status") not in KEEP_STATUS:
+            if rec.get("screening_status") not in keep_status:
                 skipped_status += 1
                 continue
             k = key_of(rec)
@@ -66,6 +71,9 @@ def main() -> None:
             rec.setdefault("source_type", args.src_type)
             rec["source_type"] = args.src_type
             rec["added_by"] = "add_dict_factors.py"
+            rec["dict_tier"] = (
+                "dictionary_only" if rec.get("screening_status") == "rejected" else "candidate"
+            )
             added.append(rec)
 
     print(
