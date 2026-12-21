@@ -39,13 +39,25 @@ PAPERS = [
 
 
 def main():
-    store = Store(ROOT / "data" / "candidates.db")
+    store = Store(ROOT / "data" / "candidates.db"
+                  )
     recs = store.all_records()
     n = export_dict_csv(recs, ROOT / "exports" / "因子字典_候选.csv")
     m = export_factorlab(recs, ROOT / "exports" / "factorlab_ready.json")
     out = ROOT / "dashboard" / "factors.json"
     prev = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
     payload = build_payload(recs, store.stats(), out, PAPERS)
+    # 券商周报/跟踪类 → 只作为「跟踪线索」附在 payload，不进 factors（无公式、无单因子 IC）
+    tl_path = ROOT / "data" / "raw" / "tracking_leads.json"
+    if tl_path.exists():
+        leads = json.loads(tl_path.read_text(encoding="utf-8"))
+        payload["tracking"] = [
+            {k: l.get(k) for k in ("date", "org", "title", "report_type", "pages", "url",
+                                   "factor_vocab", "metric_quotes", "abstract")}
+            for l in leads
+        ]
+    else:
+        payload["tracking"] = []
     # keep the previous stamp when the payload is otherwise identical -> re-runs stay byte-stable
     # (both sides must drop generated_at: payload carries it as None, prev as a string)
     strip = lambda d: {k: v for k, v in d.items() if k != "generated_at"}

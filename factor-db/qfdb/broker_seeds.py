@@ -46,8 +46,9 @@ def tier_from_metrics(m: Dict[str, Any]) -> str:
 
 def base_record(
     *, factor_name: str, cand: Dict[str, Any], abstract: str, calc_expr: str,
-    category: str, direction: str = "positive", source_page: str = "",
-    definition_extra: str = "", variables: List[Dict[str, str]] | None = None,
+    category: str, direction: str = "positive", direction_basis: str = "",
+    source_page: str = "", definition_extra: str = "",
+    variables: List[Dict[str, str]] | None = None,
     required_data: List[Dict[str, str]] | None = None,
     formula: str = "", formula_norm: str = "",
 ) -> Dict[str, Any]:
@@ -66,6 +67,7 @@ def base_record(
         "definition": (definition_extra or abstract)[:400],
         "calc_expr": calc_expr,
         "direction": direction,
+        "direction_basis": direction_basis,
         "formula_versions": [{
             "version_label": "broker_public_abstract",
             "raw_formula": formula or f"摘要未给出算式（原文：{title}，需取 PDF 正文）",

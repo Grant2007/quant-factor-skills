@@ -58,6 +58,8 @@ def make_record(
     rep_score: float | None = None,
     rq_score: float | None = None,
     direction: str = "positive",
+    direction_basis: str = "",
+    version_label: str = "paper_definition",
     screening_status: str = "needs_human_review",
     needs_human_review_reasons: List[str] | None = None,
     open_issues: List[str] | None = None,
@@ -77,9 +79,10 @@ def make_record(
         "definition": definition,
         "calc_expr": calc_expr,
         "direction": direction,
+        "direction_basis": direction_basis,
         "formula_versions": [
             {
-                "version_label": "paper_definition",
+                "version_label": version_label,
                 "raw_formula": raw_formula,
                 "normalized_formula": normalized_formula,
                 "source_page_table": source_page_table,

@@ -18,6 +18,7 @@ async function boot() {
   renderTable();
   renderReview();
   renderPapers();
+  renderTracking();
   document.getElementById("gen").textContent = "生成于 " + (S.data.generated_at || "");
 }
 
@@ -95,6 +96,7 @@ function detail(x) {
   ].filter(([, v]) => v !== null && v !== undefined && v !== "");
   const vars = (x.variables || []).map(v => `<code>${esc(v.symbol)}</code> ${esc(v.meaning)}`).join(" · ") || "-";
   return `<div class="kv">
+      <div class="k">方向</div><div><code>${esc(x.direction)}</code>　<span class="mono">${esc(x.direction_basis || "（无依据说明）")}</span></div>
       <div class="k">原文公式</div><div class="mono">${esc(x.raw_formula)}</div>
       <div class="k">标准化公式</div><div class="mono">${esc(x.normalized_formula)}</div>
       <div class="k">变量</div><div>${vars}</div>

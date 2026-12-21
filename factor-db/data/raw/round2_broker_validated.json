@@ -13,12 +13,13 @@
   "definition": "源达信息（吴起涤）：股息率因子 2015—2026Q3 在沪深300/中证500/中证1000 平均 RankIC 0.093 / 0.061 / 0.063；两阶段策略＝先按股息率初筛，再用动量筛选。",
   "calc_expr": "DY = 近12个月现金分红总额 / 总市值（TTM 口径）",
   "direction": "positive",
+  "direction_basis": "摘要自报 RankIC 0.093/0.061/0.063（均为正）→ 正向；有数字可比对，与第一轮的 IC 符号规则一致",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
     "raw_formula": "股息率因子 = 最近一年现金分红 / 总市值",
     "normalized_formula": "DY = D_12m / MV",
-    "source_page_table": "慧博详情页摘要（2026-11-12，12页）"
+    "source_page_table": "慧博详情页摘要（2026-11-27，12页）"
    }
   ],
   "variables": [
@@ -106,13 +107,14 @@
   "evidence_level": "prose_archive",
   "financial_logic": "市销率因子定义：市销率＝总市值÷营业收入（TTM）＝股价÷每股营业收入（TTM）。小费雪《超级强势股》认为营业收入比利润更难被会计政策扭曲，是更可靠的估值之锚。",
   "definition": "源达信息（吴起涤）转述小费雪「超级强势股」市销率理论：市销率=总市值/营业收入(TTM)。摘要明确给出公式，属 prose 级但公式可核实。",
-  "calc_expr": "PS = 总市值 / 营业收入(TTM)（取倒数 S/P = 营业收入TTM / 总市值 作正向打分）",
+  "calc_expr": "PS = 总市值 / 营业收入(TTM)",
   "direction": "negative",
+  "direction_basis": "摘要给的是 PS 定义式（越小越便宜）；direction=negative 指 PS 本身，若按 S/P 倒数打分则方向为正向 —— 这里统一按 calc_expr 的 PS 记 negative，避免与公式符号打架",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
     "raw_formula": "市销率 = 总市值 ÷ 营业收入（TTM）= 股价 ÷ 每股营业收入（TTM）",
-    "normalized_formula": "PS = MV / REV_TTM = P / SPS_TTM；打分用 S/P（低 PS 更优）",
+    "normalized_formula": "PS = MV / REV_TTM = P / SPS_TTM（PS 越小越便宜，故 direction=negative：直接用 PS 打分则取负）",
     "source_page_table": "慧博详情页摘要（2026-11-27，15页）"
    }
   ],
@@ -178,7 +180,7 @@
   "open_issues": [
    "公式/变量表需原文确认（慧博 PDF 需登录）"
   ],
-  "_fingerprint": "fdd7f6c8fe67b271",
+  "_fingerprint": "f449bd4ac2e7285a",
   "evidence_tier": "model_level_only",
   "validator_report": {
    "factor_name": "price_to_sales_ttm",
@@ -208,6 +210,7 @@
   "definition": "RPV 价量因子（东吴「技术分析拥抱选股因子」系列）；摘要称「几乎没有发生回撤」，多空对冲净值创新高。",
   "calc_expr": "待公式：RPV 的构造式未在公开摘要给出（原文 24 页，PDF 需登录），需人工取原文补齐",
   "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -295,6 +298,7 @@
   "definition": "GTR 价量因子（东吴系列）；摘要称「几乎没有发生回撤」，多空对冲净值创新高。",
   "calc_expr": "待公式：GTR 的构造式未在公开摘要给出（原文 24 页，PDF 需登录），需人工取原文补齐",
   "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -382,6 +386,7 @@
   "definition": "UTD 价量因子（东吴系列）；摘要称「几乎没有发生回撤」，多空对冲净值创新高。",
   "calc_expr": "待公式：UTD 的构造式未在公开摘要给出（原文 24 页，PDF 需登录），需人工取原文补齐",
   "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -469,6 +474,7 @@
   "definition": "东吴（高子剑）「求索动量因子」系列之五：把日内收益与隔夜收益按换手率分组——日内高换手→反转信号，前日高换手→隔夜动量信号。",
   "calc_expr": "待公式：动量因子切割 + 成交量修正（日内/隔夜高换手分组），摘要给出方向性结论但未给完整算式",
   "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -556,6 +562,7 @@
   "definition": "东吴（高子剑）：用 K 线五价位替代「昨收→今收」作为全天涨跌代理，属「技术分析拥抱选股因子」系列第十七篇。",
   "calc_expr": "待公式：以 K 线五个关键价位（O/H/L/C 及另一价）构造的全天涨跌代理变量，摘要未给算式",
   "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -643,6 +650,7 @@
   "definition": "东吴（于明明、周金铭）深度学习系列之六：端到端基本面因子，跳出手工公式，直接学原始财务科目。",
   "calc_expr": "待公式：端到端神经网络（输入=Wind三表 600+ 原始科目，输出=因子得分），无显式解析式",
   "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -732,6 +740,7 @@
   "definition": "财通（缪铃凯、姚远超）：以「价格状态」为条件做当期截面回归，用残差衡量指标相对优势，统一处理 20 日反转、中期动量与低波动三类指标。",
   "calc_expr": "残差 = 指标实际值 - 截面回归拟合值，回归自变量为价格状态（收益/区间位置/波动）",
   "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -823,6 +832,7 @@
   "definition": "华福（王程畅等）：红利股增强——在中证红利成分内，用「分红可持续性 + 估值不过热 + 波动可控」三维打分，弥补股息率单维选样的缺口。",
   "calc_expr": "综合得分 = w1·分红可持续性 + w2·估值(不过热) + w3·低波动（三因子打分，权重摘要未给）",
   "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -911,6 +921,7 @@
   "definition": "开源证券（魏建榕、盛少成）「市场微观结构研究系列（35）」：聪明钱因子 + 深度学习框架，从分钟至逐笔数据挖掘高频 alpha。",
   "calc_expr": "待公式：聪明钱因子（分钟/逐笔大单资金流方向加权），本系列 35 篇为深度学习增强版",
   "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",

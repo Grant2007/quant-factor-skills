@@ -14,6 +14,7 @@
     <button class="tab" data-view="factors">因子库</button>
     <button class="tab" data-view="review">人工复核队列</button>
     <button class="tab" data-view="papers">来源论文</button>
+    <button class="tab" data-view="tracking">跟踪线索</button>
     <a class="tab ghost" href="reports/round4_broker_direction.md" target="_blank">本轮报告</a>
   </nav>
 </header>
@@ -52,6 +53,13 @@
 
   <section id="view-papers" class="view">
     <div id="papers"></div>
+  </section>
+
+  <section id="view-tracking" class="view">
+    <div class="card"><h3>券商周报 / 跟踪类研报</h3>
+      <p class="note">这类研报<b>不进因子库</b>：没有公式、没有单因子 IC，只给「当期哪个因子表现好」这类市场状态观测。
+        单列在此作为线索，字段与因子库观测口径一致，可直接进入后续 dashboard / 复核。</p>
+      <div id="tracking-list"></div></div>
   </section>
 </main>
 

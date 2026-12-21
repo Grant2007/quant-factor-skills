@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 DICT_COLUMNS = [
-    "factor_name", "category", "factor_direction", "hypothesis_tag", "formula_raw",
+    "factor_name", "category", "factor_direction", "direction_basis", "hypothesis_tag", "formula_raw",
     "formula_normalized", "variables", "required_data", "frequency", "market",
     "sample_period", "source_type", "source_title", "source_url", "evidence_level",
     "screening_status", "needs_human_review", "review_reasons", "open_issues",
@@ -52,7 +52,8 @@ def export_dict_csv(records: List[Dict[str, Any]], path: Path) -> int:
         for r in records:
             fv = r.get("formula_versions", [{}])[0]
             w.writerow([
-                r["factor_name"], r["category"], _direction(r), r.get("hypothesis_tag"),
+                r["factor_name"], r["category"], _direction(r), r.get("direction_basis"),
+                r.get("hypothesis_tag"),
                 fv.get("raw_formula"), fv.get("normalized_formula"),
                 _flat_i18n([v.get("symbol", "") + "=" + v.get("meaning", "") for v in r.get("variables", [])]),
                 _flat_i18n([d.get("field") for d in r.get("required_data", [])]),

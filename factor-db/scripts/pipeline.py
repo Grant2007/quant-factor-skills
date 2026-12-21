@@ -36,6 +36,7 @@ STEPS = {
     "blocks": ("extract_candidate_blocks.py", []),
     "broker": ("broker_search.py", ["10"]),
     "broker_enrich": ("broker_enrich.py", []),
+    "broker_tracking": ("broker_tracking.py", []),
     "ingest": ("ingest_round1.py", []),
     "ingest2": ("ingest_round2.py", []),
     "export": ("export_all.py", []),
@@ -78,7 +79,7 @@ def main() -> int:
         plan += ["blocks"]
     if args.broker:
         plan += ["broker", "broker_enrich"]
-    plan += ["ingest", "ingest2", "export"]
+    plan += ["broker_tracking", "ingest", "ingest2", "export"]
 
     print("plan:", " -> ".join(plan))
     if args.dry_run:

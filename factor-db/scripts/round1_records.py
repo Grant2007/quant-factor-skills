@@ -21,16 +21,51 @@ from qfdb.records import make_record  # noqa: E402
 OUT: list[dict] = []
 
 
-# Explicit IC sign as reported in the papers (never inferred from the name).
+# Directions. RULE (self-checked 2026-12-17): when the paper reports a pooled/univariate IC for
+# the factor, the sign of that IC IS the direction — the paper's own screen orients the feature
+# ("Signs are not imposed from the [US] sources; the window-level IC screen orients interactions",
+# §3.3). Only when the paper reports NO number do we fall back to the published-sign convention,
+# and then direction_basis says so explicitly.
 NEGATIVE_NAMES = {
-    "reversal_1m",          # -1x recent return; paper reports pooled IC +0.08 on the reversed score
-    "percent_accruals",     # high accruals -> lower future returns
-    "asset_growth",         # asset growth anomaly is negative
-    "lottery_max",          # MAX lottery demand -> lower future returns
-    "earnings_variability", # uncertainty premium, negative sign in most A-share tests
-    "inter_max_strev",      # pooled IC -0.021 (reported)
-    "inter_mom_sue",        # sign oriented by paper screen; pooled IC +0.022 as constructed
+    "percent_accruals",     # high accruals -> lower future returns (Sloan 1996 convention, no IC in paper)
+    "asset_growth",         # asset-growth anomaly is negative (no IC in paper)
+    "earnings_variability", # uncertainty premium, negative sign in most A-share tests (no IC in paper)
 }
+# 论文 §3.3 直接报告的池化 IC —— 符号即方向（覆盖 NEGATIVE_NAMES 的约定）
+P1_POOLED_IC = {"momentum_12_1": -0.029, "standardized_earnings_surprise": 0.007,
+                "lottery_max": 0.08, "reversal_1m": 0.08}          # 单因子（成分参照值）
+P1_POOLED_IC_INT = {"inter_mom_sue": 0.022, "inter_max_strev": -0.021}  # 交互项
+
+DIRECTION_BASIS = {
+    "momentum_12_1": "论文 §3.3 自报池化 IC = -0.029 → 负向（注：标准定义 MOM 本应正向，"
+                     "论文原文即 -0.029，故按符号记录，不按文献约定改写）",
+    "standardized_earnings_surprise": "论文 §3.3 自报池化 IC = +0.007 → 正向",
+    "reversal_1m": "论文 §3.3 自报池化 IC = +0.08（论文的 REV1M 已是 -1×近月收益，故为正向得分）",
+    "lottery_max": "论文 §3.3 自报池化 IC = +0.08 → 正向（按论文构造后的符号，非 Bali 原始负号）",
+    "inter_mom_sue": "论文 §3.3 自报池化 IC = +0.022 → 正向（论文对交互项按窗口 IC 定向）",
+    "inter_max_strev": "论文 §3.3 自报池化 IC = -0.021 → 负向",
+    "percent_accruals": "论文未报告该特征 IC；按 Sloan(1996) 应计异象约定为负向（待原文核实）",
+    "asset_growth": "论文未报告该特征 IC；按资产增长异象约定为负向（待原文核实）",
+    "earnings_variability": "论文未报告该特征 IC；按不确定性溢价在 A 股的多数结论记为负向（待原文核实）",
+}
+
+
+def direction_for(name: str) -> str:
+    """有论文自报 IC 就用 IC 符号；没有才用文献约定。"""
+    if name in P1_POOLED_IC:
+        return "negative" if P1_POOLED_IC[name] < 0 else "positive"
+    if name in P1_POOLED_IC_INT:
+        return "negative" if P1_POOLED_IC_INT[name] < 0 else "positive"
+    return "negative" if name in NEGATIVE_NAMES else "positive"
+
+
+def basis_for(name: str) -> str:
+    if name in DIRECTION_BASIS:
+        return DIRECTION_BASIS[name]
+    # 论文没报该因子 IC：方向来自构造定义 / 文献约定，如实声明，不留空
+    if name in NEGATIVE_NAMES:
+        return "论文未报告该因子 IC；方向按文献约定记为负向（待原文核实）"
+    return "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
 
 COMMON_DATA_P1 = [
     {"field": "日度收盘价/成交量/换手率/流通市值（交易所快照）", "data_category": "行情量价",
@@ -44,6 +79,11 @@ def add(**kw) -> None:
     kw.setdefault("required_data", COMMON_DATA_P1)
     kw.setdefault("access_status", "open_fulltext")
     kw.setdefault("evidence_level", "full_text")
+    # 方向 + 方向依据兜底：论文未报该因子 IC 时如实声明，不留空串
+    nm0 = kw.get("factor_name", "")
+    kw.setdefault("direction", direction_for(nm0))
+    if not kw.get("direction_basis"):
+        kw["direction_basis"] = basis_for(nm0)
     OUT.append(make_record(**kw))
 
 
@@ -125,8 +165,7 @@ P1_BASE = [
 ]
 
 # §3.3 pooled IC for the 4 components named in the interaction diagnostics (paper-stated)
-P1_POOLED_IC = {"momentum_12_1": -0.029, "standardized_earnings_surprise": 0.007,
-                "lottery_max": 0.08, "reversal_1m": 0.08}
+# (definition lives at the top of the file: P1_POOLED_IC / P1_POOLED_IC_INT / DIRECTION_BASIS)
 
 for name, cat, formula, logic, vars_ in P1_BASE:
     _m = {"is_author_claimed": True, "source_quote": P1_NOTE}
@@ -139,7 +178,8 @@ for name, cat, formula, logic, vars_ in P1_BASE:
         definition=logic, financial_logic=logic,
         hypothesis_tag="cross_sectional_anomaly", source_page_table=P1_T,
         variables=v(vars_), frequency="日频", market="A股", sample_period=P1_SP,
-        direction=("negative" if name in NEGATIVE_NAMES else "positive"),
+        direction=direction_for(name), direction_basis=basis_for(name),
+        version_label="standard_definition_from_name",
         reported_metrics=_m,
         source_title="Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
         authors_institution=P1_AUTH, source_url=P1_URL,
@@ -184,7 +224,8 @@ for fname, raw, label, expr, src in P1_INT:
         hypothesis_tag="interaction", source_page_table="arXiv:2607.20168 §3.3, Table 2 (p.6)",
         variables=v(f"z_a|第一个标准化特征; z_b|第二个标准化特征"),
         frequency="日频", market="A股", sample_period=P1_SP,
-        direction=("negative" if fname in NEGATIVE_NAMES else "positive"),
+        direction=direction_for(fname), direction_basis=basis_for(fname),
+        version_label="standard_definition_from_name",
         reported_metrics={
             "is_author_claimed": True,
             "ic_mean": 0.022 if fname == "inter_mom_sue" else (-0.021 if fname == "inter_max_strev" else None),

@@ -13,9 +13,10 @@
   "definition": "账面市值比越高（低估值）股票预期收益越高，价值溢价。",
   "calc_expr": "B/P = 每股净资产 / 股价",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "B/P = 每股净资产 / 股价",
     "normalized_formula": "B/P = 每股净资产 / 股价",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -100,9 +101,10 @@
   "definition": "市销率倒数，捕捉低估值但盈利不稳定的公司。",
   "calc_expr": "S/P = 主营业务收入(TTM) / 流通市值",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "S/P = 主营业务收入(TTM) / 流通市值",
     "normalized_formula": "S/P = 主营业务收入(TTM) / 流通市值",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -187,9 +189,10 @@
   "definition": "盈利收益率越高，估值越便宜，长期定价偏差修正。",
   "calc_expr": "EP = 净利润(TTM) / 总市值",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "EP = 净利润(TTM) / 总市值",
     "normalized_formula": "EP = 净利润(TTM) / 总市值",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -274,9 +277,10 @@
   "definition": "高股息率公司分红可持续且信息质量更高，长期超额收益来源。",
   "calc_expr": "DY = 近12个月现金分红总额 / 总市值",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "DY = 近12个月现金分红总额 / 总市值",
     "normalized_formula": "DY = 近12个月现金分红总额 / 总市值",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -361,9 +365,10 @@
   "definition": "资产使用效率越高，经营质量与现金创造能力越强。",
   "calc_expr": "ROA = 净利润(TTM) / 总资产",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "ROA = 净利润(TTM) / 总资产",
     "normalized_formula": "ROA = 净利润(TTM) / 总资产",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -448,9 +453,10 @@
   "definition": "股东资本回报率，高ROE隐性无形资产被市场低估。",
   "calc_expr": "ROE = 归母净利润(TTM) / 归母净资产",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "ROE = 归母净利润(TTM) / 归母净资产",
     "normalized_formula": "ROE = 归母净利润(TTM) / 归母净资产",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -535,9 +541,10 @@
   "definition": "毛利率高低反映定价权与产品壁垒，Novy-Marx 毛利率溢价。",
   "calc_expr": "GM = (营业收入 - 营业成本) / 营业收入",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "GM = (营业收入 - 营业成本) / 营业收入",
     "normalized_formula": "GM = (营业收入 - 营业成本) / 营业收入",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -622,9 +629,10 @@
   "definition": "销售净利率反映成本管控与终局盈利质量。",
   "calc_expr": "NM = 净利润(TTM) / 营业收入(TTM)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "NM = 净利润(TTM) / 营业收入(TTM)",
     "normalized_formula": "NM = 净利润(TTM) / 营业收入(TTM)",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -709,9 +717,10 @@
   "definition": "周转效率越高，同样资产创造收入能力越强。",
   "calc_expr": "AT = 营业收入(TTM) / 平均总资产",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "AT = 营业收入(TTM) / 平均总资产",
     "normalized_formula": "AT = 营业收入(TTM) / 平均总资产",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -796,9 +805,10 @@
   "definition": "现金流覆盖利润越高，盈利质量越高（Sloan 应计对立面）。",
   "calc_expr": "CFO/NI = 经营活动现金流净额(TTM) / 净利润(TTM)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "CFO/NI = 经营活动现金流净额(TTM) / 净利润(TTM)",
     "normalized_formula": "CFO/NI = 经营活动现金流净额(TTM) / 净利润(TTM)",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -883,9 +893,10 @@
   "definition": "应计占比高者未来收益低，盈利含金量差的代理变量。",
   "calc_expr": "PACC = (NI_t - CFO_t) / |NI_t|",
   "direction": "negative",
+  "direction_basis": "论文未报告该特征 IC；按 Sloan(1996) 应计异象约定为负向（待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "PACC = (NI_t - CFO_t) / |NI_t|",
     "normalized_formula": "PACC = (NI_t - CFO_t) / |NI_t|",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -970,9 +981,10 @@
   "definition": "应收账款相对利润越高，收入确认越激进、回款质量越差。",
   "calc_expr": "RTP = 应收账款 / 净利润",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "RTP = 应收账款 / 净利润",
     "normalized_formula": "RTP = 应收账款 / 净利润",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1057,9 +1069,10 @@
   "definition": "营运资本占收入比重反映资金占用与运营效率。",
   "calc_expr": "WCS = (流动资产 - 流动负债) / 营业收入",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "WCS = (流动资产 - 流动负债) / 营业收入",
     "normalized_formula": "WCS = (流动资产 - 流动负债) / 营业收入",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1148,9 +1161,10 @@
   "definition": "销售增长代表需求端扩张，但需与估值匹配（Lakonishok 1994）。",
   "calc_expr": "SG = 营业收入(TTM)_t / 营业收入(TTM)_{t-4} - 1",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "SG = 营业收入(TTM)_t / 营业收入(TTM)_{t-4} - 1",
     "normalized_formula": "SG = 营业收入(TTM)_t / 营业收入(TTM)_{t-4} - 1",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1231,9 +1245,10 @@
   "definition": "盈利增长反映基本面改善，市场对增长预期修正滞后。",
   "calc_expr": "EG = 归母净利润(TTM)_t / 归母净利润(TTM)_{t-4} - 1",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "EG = 归母净利润(TTM)_t / 归母净利润(TTM)_{t-4} - 1",
     "normalized_formula": "EG = 归母净利润(TTM)_t / 归母净利润(TTM)_{t-4} - 1",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1314,9 +1329,10 @@
   "definition": "过度投资假说：资产扩张快者未来收益低。",
   "calc_expr": "AG = 总资产_t / 总资产_{t-4} - 1",
   "direction": "negative",
+  "direction_basis": "论文未报告该特征 IC；按资产增长异象约定为负向（待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "AG = 总资产_t / 总资产_{t-4} - 1",
     "normalized_formula": "AG = 总资产_t / 总资产_{t-4} - 1",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1397,9 +1413,10 @@
   "definition": "毛利率同比改善体现成本结构优化与竞争优势增强。",
   "calc_expr": "ΔGM = 毛利率_t - 毛利率_{t-4}",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "ΔGM = 毛利率_t - 毛利率_{t-4}",
     "normalized_formula": "ΔGM = 毛利率_t - 毛利率_{t-4}",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1480,9 +1497,10 @@
   "definition": "标准化盈利惊喜度，PEAD（盈余公告后漂移）核心变量。",
   "calc_expr": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
   "direction": "positive",
+  "direction_basis": "论文 §3.3 自报池化 IC = +0.007 → 正向",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
     "normalized_formula": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1566,9 +1584,10 @@
   "definition": "盈利波动性越高，不确定性溢价使未来收益上行（或为风险代理）。",
   "calc_expr": "EVOL = σ(ROE_t, 过去8季)",
   "direction": "negative",
+  "direction_basis": "论文未报告该特征 IC；按不确定性溢价在 A 股的多数结论记为负向（待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "EVOL = σ(ROE_t, 过去8季)",
     "normalized_formula": "EVOL = σ(ROE_t, 过去8季)",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1649,9 +1668,10 @@
   "definition": "高beta风险溢价与低beta异常并存，beta是横截面定价核心。",
   "calc_expr": "BETA = Cov(r_i, r_m) / Var(r_m)（过去252日滚动）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "BETA = Cov(r_i, r_m) / Var(r_m)（过去252日滚动）",
     "normalized_formula": "BETA = Cov(r_i, r_m) / Var(r_m)（过去252日滚动）",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1736,9 +1756,10 @@
   "definition": "财务杠杆越高，破产风险与再融资压力越大。",
   "calc_expr": "LEV = 总负债 / 总资产",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "LEV = 总负债 / 总资产",
     "normalized_formula": "LEV = 总负债 / 总资产",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1823,9 +1844,10 @@
   "definition": "短期偿债能力，越高流动性越安全（但过高或反映资产利用率低）。",
   "calc_expr": "CR = 流动资产 / 流动负债",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "CR = 流动资产 / 流动负债",
     "normalized_formula": "CR = 流动资产 / 流动负债",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1909,10 +1931,11 @@
   "financial_logic": "剔除最近1个月的中期动量，跨期动量溢价。",
   "definition": "剔除最近1个月的中期动量，跨期动量溢价。",
   "calc_expr": "MOM12_1 = 股价_{t-21} / 股价_{t-252} - 1",
-  "direction": "positive",
+  "direction": "negative",
+  "direction_basis": "论文 §3.3 自报池化 IC = -0.029 → 负向（注：标准定义 MOM 本应正向，论文原文即 -0.029，故按符号记录，不按文献约定改写）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "MOM12_1 = 股价_{t-21} / 股价_{t-252} - 1",
     "normalized_formula": "MOM12_1 = 股价_{t-21} / 股价_{t-252} - 1",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -1991,10 +2014,11 @@
   "financial_logic": "最近1个月涨跌的短期反转，流动性冲击与过度反应修正。",
   "definition": "最近1个月涨跌的短期反转，流动性冲击与过度反应修正。",
   "calc_expr": "REV1M = -(股价_t / 股价_{t-21} - 1)",
-  "direction": "negative",
+  "direction": "positive",
+  "direction_basis": "论文 §3.3 自报池化 IC = +0.08（论文的 REV1M 已是 -1×近月收益，故为正向得分）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "REV1M = -(股价_t / 股价_{t-21} - 1)",
     "normalized_formula": "REV1M = -(股价_t / 股价_{t-21} - 1)",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -2074,9 +2098,10 @@
   "definition": "布林带z分数刻画价格相对20日均线的偏离程度，捕捉超买超卖。",
   "calc_expr": "BBZ = (P - MA_20) / STD_20(P)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "BBZ = (P - MA_20) / STD_20(P)",
     "normalized_formula": "BBZ = (P - MA_20) / STD_20(P)",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -2161,9 +2186,10 @@
   "definition": "百分比价格振荡器（MACD 的标准化版本），趋势强度信号。",
   "calc_expr": "PPO = (EMA_12 - EMA_26) / EMA_26",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "PPO = (EMA_12 - EMA_26) / EMA_26",
     "normalized_formula": "PPO = (EMA_12 - EMA_26) / EMA_26",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -2243,10 +2269,11 @@
   "financial_logic": "博彩偏好：曾出现单日极端涨幅的股票被高估，未来收益下行。",
   "definition": "博彩偏好：曾出现单日极端涨幅的股票被高估，未来收益下行。",
   "calc_expr": "MAX = max(r_d) 过去20个交易日（Bali 2011）",
-  "direction": "negative",
+  "direction": "positive",
+  "direction_basis": "论文 §3.3 自报池化 IC = +0.08 → 正向（按论文构造后的符号，非 Bali 原始负号）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "MAX = max(r_d) 过去20个交易日（Bali 2011）",
     "normalized_formula": "MAX = max(r_d) 过去20个交易日（Bali 2011）",
     "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
@@ -2326,9 +2353,10 @@
   "definition": "Value × momentum：两个标准化特征的横截面乘积（bp × momentum_12_1）",
   "calc_expr": "z(bp × momentum_12_1)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "bp × mom",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: bp × momentum_12_1",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -2411,9 +2439,10 @@
   "definition": "Value × profitability：两个标准化特征的横截面乘积（bp × roa）",
   "calc_expr": "z(bp × roa)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "bp × roa",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: bp × roa",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -2496,9 +2525,10 @@
   "definition": "Value × gross margin：两个标准化特征的横截面乘积（bp × gross_margin）",
   "calc_expr": "z(bp × gross_margin)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "bp × gm",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: bp × gross_margin",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -2581,9 +2611,10 @@
   "definition": "Gross profitability (GP/A) — gm × 换手率：两个标准化特征的横截面乘积（gross_margin × turnover）",
   "calc_expr": "z(gross_margin × turnover)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "gm × turnover",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: gross_margin × turnover",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -2666,9 +2697,10 @@
   "definition": "Beta × lottery demand：两个标准化特征的横截面乘积（market_beta × lottery_max）",
   "calc_expr": "z(market_beta × lottery_max)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "beta × max",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: market_beta × lottery_max",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -2751,9 +2783,10 @@
   "definition": "Momentum × analyst revisions：两个标准化特征的横截面乘积（momentum_12_1 × analyst_revision）",
   "calc_expr": "z(momentum_12_1 × analyst_revision)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "mom × rev",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: momentum_12_1 × analyst_revision",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -2835,10 +2868,11 @@
   "financial_logic": "Momentum × earnings surprise 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Chan et al. (1996)）。",
   "definition": "Momentum × earnings surprise：两个标准化特征的横截面乘积（momentum_12_1 × standardized_earnings_surprise）",
   "calc_expr": "z(momentum_12_1 × standardized_earnings_surprise)",
-  "direction": "negative",
+  "direction": "positive",
+  "direction_basis": "论文 §3.3 自报池化 IC = +0.022 → 正向（论文对交互项按窗口 IC 定向）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "mom × sue",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: momentum_12_1 × standardized_earnings_surprise",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -2917,9 +2951,10 @@
   "definition": "Lottery × short-term reversal：两个标准化特征的横截面乘积（lottery_max × reversal_1m）",
   "calc_expr": "z(lottery_max × reversal_1m)",
   "direction": "negative",
+  "direction_basis": "论文 §3.3 自报池化 IC = -0.021 → 负向",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "max × strev",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: lottery_max × reversal_1m",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -2998,9 +3033,10 @@
   "definition": "Momentum × uncertainty：两个标准化特征的横截面乘积（momentum_12_1 × earnings_variability）",
   "calc_expr": "z(momentum_12_1 × earnings_variability)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "mom × epsvol",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: momentum_12_1 × earnings_variability",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -3083,9 +3119,10 @@
   "definition": "Value × sales growth：两个标准化特征的横截面乘积（book_to_price × sales_growth）",
   "calc_expr": "z(book_to_price × sales_growth)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "bp × sg",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: book_to_price × sales_growth",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -3168,9 +3205,10 @@
   "definition": "Surprise × uncertainty：两个标准化特征的横截面乘积（standardized_earnings_surprise × earnings_variability）",
   "calc_expr": "z(standardized_earnings_surprise × earnings_variability)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "sue × epsvol",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: standardized_earnings_surprise × earnings_variability",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -3253,9 +3291,10 @@
   "definition": "Value × cash-flow quality：两个标准化特征的横截面乘积（book_to_price × cfo_to_net_income）",
   "calc_expr": "z(book_to_price × cfo_to_net_income)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
-    "version_label": "paper_definition",
+    "version_label": "standard_definition_from_name",
     "raw_formula": "bp × cfo/ni",
     "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: book_to_price × cfo_to_net_income",
     "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
@@ -3338,6 +3377,7 @@
   "definition": "h日动量：低状态=弱/负动量，高状态=强正动量",
   "calc_expr": "ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -3425,6 +3465,7 @@
   "definition": "已实现波动率：低状态=价格波动温和，高状态=波动放大",
   "calc_expr": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -3512,6 +3553,7 @@
   "definition": "价格线性趋势斜率，正=上升趋势",
   "calc_expr": "BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -3599,6 +3641,7 @@
   "definition": "趋势强度（拟合R²），高=趋势稳定持续",
   "calc_expr": "RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -3686,6 +3729,7 @@
   "definition": "区间位置：接近近期区间底部=低，接近顶部=高",
   "calc_expr": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -3777,6 +3821,7 @@
   "definition": "涨跌日平衡：高=上涨日多于下跌日",
   "calc_expr": "CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -3860,6 +3905,7 @@
   "definition": "涨跌幅度平衡：高=正向涨跌主导",
   "calc_expr": "SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -3947,6 +3993,7 @@
   "definition": "相对成交量：低=当前量异常低，高=量能放大",
   "calc_expr": "VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4034,6 +4081,7 @@
   "definition": "成交量波动率：低=量能稳定，高=量能剧烈波动",
   "calc_expr": "VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4121,6 +4169,7 @@
   "definition": "成交量趋势：低=量能减弱，高=量能增强",
   "calc_expr": "VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4208,6 +4257,7 @@
   "definition": "量价确认：低=量价背离，高=量价同向确认",
   "calc_expr": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4299,6 +4349,7 @@
   "definition": "账面市值比，等权打分中越大代表越多账面价值。",
   "calc_expr": "BP = 1 / PB（仅 PB>0）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4382,6 +4433,7 @@
   "definition": "盈利收益率，越大代表越高 TTM 盈利收益率。",
   "calc_expr": "EP = 1 / PE_TTM（仅 PE≠0）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4465,6 +4517,7 @@
   "definition": "股息率，越大代表越高股息。",
   "calc_expr": "DY = 过去12月现金分红 / 总市值",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4552,6 +4605,7 @@
   "definition": "12-1个月中期动量，越大代表越强中期动量。",
   "calc_expr": "MOM12_1 = close_{t-21}/close_{t-252} - 1",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4635,6 +4689,7 @@
   "definition": "6-1个月中期动量。",
   "calc_expr": "MOM6_1 = close_{t-21}/close_{t-126} - 1",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4718,6 +4773,7 @@
   "definition": "1个月反转，越大代表越弱近期表现。",
   "calc_expr": "REV1M = -(close_t/close_{t-21} - 1)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4801,6 +4857,7 @@
   "definition": "低波动：越大代表越低历史波动。",
   "calc_expr": "LOWVOL = -std(ret_63) * sqrt(252)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4884,6 +4941,7 @@
   "definition": "小市值：越大代表越小流通市值。",
   "calc_expr": "SIZE = -log(float_market_cap)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -4967,6 +5025,7 @@
   "definition": "低换手：越大代表当前换手越低。",
   "calc_expr": "LOWTO = -turnover_t",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5050,6 +5109,7 @@
   "definition": "Valuation 组：低 P/E 长期跑赢（价值溢价）。",
   "calc_expr": "P/E 月度均值",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5136,6 +5196,7 @@
   "definition": "Valuation 组：低 P/B 价值溢价。",
   "calc_expr": "P/B 月度均值",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5222,6 +5283,7 @@
   "definition": "Valuation 组：低 P/S 收入估值。",
   "calc_expr": "P/S 月度均值",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5308,6 +5370,7 @@
   "definition": "Valuation 组：低 P/CF 现金流估值。",
   "calc_expr": "P/CF 月度均值",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5394,6 +5457,7 @@
   "definition": "Behavioral 组：短期反转/动量混合。",
   "calc_expr": "月内累计收益率（剔除<10交易日的股票月）",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5480,6 +5544,7 @@
   "definition": "Behavioral 组：SHAP 排名第1（16.5%），高换手伴随后续低收益。",
   "calc_expr": "月度平均换手率",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5565,6 +5630,7 @@
   "definition": "Behavioral 组：高波动负向预测。",
   "calc_expr": "月内日收益率标准差",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5651,6 +5717,7 @@
   "definition": "Behavioral 组：中期动量。",
   "calc_expr": "过去3个月累计收益",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5737,6 +5804,7 @@
   "definition": "Behavioral 组：中期动量。",
   "calc_expr": "过去6个月累计收益",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5823,6 +5891,7 @@
   "definition": "Behavioral 组：长期动量（SHAP 第3, 11.4%）。",
   "calc_expr": "过去12个月累计收益",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5909,6 +5978,7 @@
   "definition": "Fundamental 组：盈利能力。",
   "calc_expr": "季度 ROE 均值，滞后一季度前向填充",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -5995,6 +6065,7 @@
   "definition": "Fundamental 组：净利率。",
   "calc_expr": "季度销售净利率，滞后一季度前向填充",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -6081,6 +6152,7 @@
   "definition": "Size 组：SHAP 第2（16.4%），小市值效应。",
   "calc_expr": "log(总市值)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -6167,6 +6239,7 @@
   "definition": "趋势跟踪：快慢指数均线差，捕捉中期动量转折。",
   "calc_expr": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -6249,6 +6322,7 @@
   "definition": "超买超卖：RSI 高位代表上涨动能过度，低位代表超卖。",
   "calc_expr": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",
@@ -6331,6 +6405,7 @@
   "definition": "随机指标：刻画收盘价在近期高低区间的位置以识别反转。",
   "calc_expr": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D",
   "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
   "formula_versions": [
    {
     "version_label": "paper_definition",

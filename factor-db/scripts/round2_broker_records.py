@@ -27,6 +27,8 @@ COMMON_DATA = [
 
 def add(**kw) -> None:
     kw.setdefault("required_data", COMMON_DATA)
+    # 券商侧统一：direction_basis 未给时，按「摘要只给定性结论」如实声明
+    kw.setdefault("direction_basis", "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实")
     OUT.append(base_record(**kw))
 
 
@@ -54,7 +56,8 @@ add(
     formula="股息率因子 = 最近一年现金分红 / 总市值",
     formula_norm="DY = D_12m / MV",
     variables=v("D_12m|最近12个月累计现金分红; MV|总市值"),
-    source_page="慧博详情页摘要（2026-11-12，12页）",
+    source_page="慧博详情页摘要（2026-11-27，12页）",
+    direction_basis="摘要自报 RankIC 0.093/0.061/0.063（均为正）→ 正向；有数字可比对，与第一轮的 IC 符号规则一致",
     definition_extra=("源达信息（吴起涤）：股息率因子 2015—2026Q3 在沪深300/中证500/中证1000 平均 RankIC "
                       "0.093 / 0.061 / 0.063；两阶段策略＝先按股息率初筛，再用动量筛选。"),
 )
@@ -74,15 +77,17 @@ add(
           "url": "https://www.hibor.com.cn/data/613091f969a9462991981d5e53bc1a40.html"},
     abstract=("市销率因子定义：市销率＝总市值÷营业收入（TTM）＝股价÷每股营业收入（TTM）。"
               "小费雪《超级强势股》认为营业收入比利润更难被会计政策扭曲，是更可靠的估值之锚。"),
-    calc_expr="PS = 总市值 / 营业收入(TTM)（取倒数 S/P = 营业收入TTM / 总市值 作正向打分）",
+    calc_expr="PS = 总市值 / 营业收入(TTM)",
     category="估值因子",
     direction="negative",
     formula="市销率 = 总市值 ÷ 营业收入（TTM）= 股价 ÷ 每股营业收入（TTM）",
-    formula_norm="PS = MV / REV_TTM = P / SPS_TTM；打分用 S/P（低 PS 更优）",
+    formula_norm="PS = MV / REV_TTM = P / SPS_TTM（PS 越小越便宜，故 direction=negative：直接用 PS 打分则取负）",
     variables=v("MV|总市值; REV_TTM|营业收入TTM; P|股价; SPS_TTM|每股营业收入TTM"),
     source_page="慧博详情页摘要（2026-11-27，15页）",
     definition_extra=("源达信息（吴起涤）转述小费雪「超级强势股」市销率理论：市销率=总市值/营业收入(TTM)。"
                       "摘要明确给出公式，属 prose 级但公式可核实。"),
+    direction_basis="摘要给的是 PS 定义式（越小越便宜）；direction=negative 指 PS 本身，"
+                    "若按 S/P 倒数打分则方向为正向 —— 这里统一按 calc_expr 的 PS 记 negative，避免与公式符号打架",
 )
 OUT[-1]["reported_metrics"] = {
     "is_author_claimed": True, "metric_scope": "model_level",

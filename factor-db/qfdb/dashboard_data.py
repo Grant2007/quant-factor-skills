@@ -21,6 +21,7 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
             "hypothesis_tag": r.get("hypothesis_tag"),
             "source_type": r.get("source_type"),
             "direction": r.get("direction"),
+            "direction_basis": r.get("direction_basis"),
             "calc_expr": r.get("calc_expr"),
             "raw_formula": fv.get("raw_formula"),
             "normalized_formula": fv.get("normalized_formula"),
