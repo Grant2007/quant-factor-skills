@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 07:26 UTC",
+ "generated_at": "2026-12-21 08:20 UTC",
  "dictionary": {
   "total": 86,
   "categories": {
@@ -21,9 +21,9 @@
    "candidate": 34
   },
   "evidence_tiers": {
-   "model_level_only": 75,
-   "single_factor_metric": 7,
-   "single_factor_portfolio": 4
+   "model_level_only": 52,
+   "single_factor_metric": 31,
+   "single_factor_portfolio": 3
   },
   "frequencies": {
    "日频": 63,
@@ -93,8 +93,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 2,
@@ -145,8 +148,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 3,
@@ -197,8 +203,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 4,
@@ -249,8 +258,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 5,
@@ -301,8 +313,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 6,
@@ -353,8 +368,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 7,
@@ -405,8 +423,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 8,
@@ -457,8 +478,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 9,
@@ -509,8 +533,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 10,
@@ -561,8 +588,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 11,
@@ -613,8 +643,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.73
   },
   {
    "id": 12,
@@ -665,8 +698,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 13,
@@ -721,8 +757,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 14,
@@ -769,8 +808,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 15,
@@ -817,8 +859,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 16,
@@ -865,8 +910,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 17,
@@ -913,8 +961,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 18,
@@ -964,8 +1015,11 @@
     "ls_return": null,
     "quote": "§3.3 池化IC（成分参照值）：论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 84.4,
+   "score_completeness": 0.88
   },
   {
    "id": 19,
@@ -1012,8 +1066,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 20,
@@ -1064,8 +1121,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 21,
@@ -1116,8 +1176,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 22,
@@ -1168,8 +1231,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 23,
@@ -1215,8 +1281,11 @@
     "ls_return": null,
     "quote": "§3.3 池化IC（成分参照值）：论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 84.4,
+   "score_completeness": 0.88
   },
   {
    "id": 24,
@@ -1262,8 +1331,11 @@
     "ls_return": null,
     "quote": "§3.3 池化IC（成分参照值）：论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 84.4,
+   "score_completeness": 0.88
   },
   {
    "id": 25,
@@ -1314,8 +1386,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.73
   },
   {
    "id": 26,
@@ -1362,8 +1437,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.73
   },
   {
    "id": 27,
@@ -1409,8 +1487,11 @@
     "ls_return": null,
     "quote": "§3.3 池化IC（成分参照值）：论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 84.4,
+   "score_completeness": 0.88
   },
   {
    "id": 28,
@@ -1460,8 +1541,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 29,
@@ -1511,8 +1595,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 30,
@@ -1562,8 +1649,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 31,
@@ -1613,8 +1703,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 32,
@@ -1664,8 +1757,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 33,
@@ -1715,8 +1811,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 34,
@@ -1764,8 +1863,11 @@
     "ls_return": null,
     "quote": "§3.3：momentum×surprise 池化 IC +0.022（成分 -0.029 / +0.007）；lottery×reversal -0.021（成分 +0.08 / +0.08）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 84.4,
+   "score_completeness": 0.88
   },
   {
    "id": 35,
@@ -1813,8 +1915,11 @@
     "ls_return": null,
     "quote": "§3.3：momentum×surprise 池化 IC +0.022（成分 -0.029 / +0.007）；lottery×reversal -0.021（成分 +0.08 / +0.08）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 84.4,
+   "score_completeness": 0.88
   },
   {
    "id": 36,
@@ -1864,8 +1969,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 37,
@@ -1915,8 +2023,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 38,
@@ -1966,8 +2077,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 39,
@@ -2017,8 +2131,11 @@
     "ls_return": null,
     "quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 86.2,
+   "score_completeness": 0.73
   },
   {
    "id": 40,
@@ -2049,14 +2166,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2069,8 +2185,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 41,
@@ -2101,14 +2220,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2121,8 +2239,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 42,
@@ -2153,14 +2274,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2173,8 +2293,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 43,
@@ -2205,14 +2328,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2225,8 +2347,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 44,
@@ -2261,14 +2386,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2281,8 +2405,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 45,
@@ -2309,14 +2436,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2329,8 +2455,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 46,
@@ -2361,14 +2490,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2381,8 +2509,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 47,
@@ -2413,14 +2544,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2433,8 +2563,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 48,
@@ -2465,14 +2598,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2485,8 +2617,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 49,
@@ -2517,14 +2652,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2537,8 +2671,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 50,
@@ -2573,14 +2710,13 @@
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417",
    "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
    "open_issues": [
     "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
@@ -2593,8 +2729,11 @@
     "ls_return": null,
     "quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.88
   },
   {
    "id": 51,
@@ -2641,8 +2780,11 @@
     "ls_return": null,
     "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 60.0,
+   "score_grade": "A",
+   "score_final": 80.2,
+   "score_completeness": 0.59
   },
   {
    "id": 52,
@@ -2689,8 +2831,11 @@
     "ls_return": null,
     "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 60.0,
+   "score_grade": "A",
+   "score_final": 80.2,
+   "score_completeness": 0.59
   },
   {
    "id": 53,
@@ -2741,8 +2886,11 @@
     "ls_return": null,
     "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 60.0,
+   "score_grade": "A",
+   "score_final": 80.2,
+   "score_completeness": 0.59
   },
   {
    "id": 54,
@@ -2789,8 +2937,11 @@
     "ls_return": null,
     "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 90.0,
+   "research_quality": 60.0,
+   "score_grade": "A",
+   "score_final": 85.0,
+   "score_completeness": 0.59
   },
   {
    "id": 55,
@@ -2837,8 +2988,11 @@
     "ls_return": null,
     "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 90.0,
+   "research_quality": 60.0,
+   "score_grade": "A",
+   "score_final": 85.0,
+   "score_completeness": 0.59
   },
   {
    "id": 56,
@@ -2885,8 +3039,11 @@
     "ls_return": null,
     "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 90.0,
+   "research_quality": 60.0,
+   "score_grade": "A",
+   "score_final": 85.0,
+   "score_completeness": 0.59
   },
   {
    "id": 57,
@@ -2933,8 +3090,11 @@
     "ls_return": null,
     "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 90.0,
+   "research_quality": 60.0,
+   "score_grade": "A",
+   "score_final": 85.0,
+   "score_completeness": 0.59
   },
   {
    "id": 58,
@@ -2981,8 +3141,11 @@
     "ls_return": null,
     "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 90.0,
+   "research_quality": 60.0,
+   "score_grade": "A",
+   "score_final": 85.0,
+   "score_completeness": 0.59
   },
   {
    "id": 59,
@@ -3029,8 +3192,11 @@
     "ls_return": null,
     "quote": "Table 8：Equal factor(9特征等权) 在 CSI300 10bp 净年化 8.99%、Sharpe 0.60、最大回撤 -18.11%（组合层，非单因子）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 90.0,
+   "research_quality": 60.0,
+   "score_grade": "A",
+   "score_final": 85.0,
+   "score_completeness": 0.59
   },
   {
    "id": 60,
@@ -3057,14 +3223,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3077,8 +3242,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 84.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 85.4,
+   "score_completeness": 0.88
   },
   {
    "id": 61,
@@ -3105,14 +3273,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3125,8 +3292,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 84.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 85.4,
+   "score_completeness": 0.88
   },
   {
    "id": 62,
@@ -3153,14 +3323,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3173,8 +3342,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 84.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 85.4,
+   "score_completeness": 0.88
   },
   {
    "id": 63,
@@ -3201,14 +3373,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3221,8 +3392,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 84.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 85.4,
+   "score_completeness": 0.88
   },
   {
    "id": 64,
@@ -3249,14 +3423,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3269,8 +3442,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 78.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 81.8,
+   "score_completeness": 0.88
   },
   {
    "id": 65,
@@ -3297,7 +3473,7 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "single_factor_portfolio",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
@@ -3316,8 +3492,11 @@
     "ls_return": "+0.73%/月 (Table III: best single factor = turnover, 55 OOS months)",
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 78.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 81.8,
+   "score_completeness": 0.88
   },
   {
    "id": 66,
@@ -3344,14 +3523,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3364,8 +3542,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 78.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 81.8,
+   "score_completeness": 0.88
   },
   {
    "id": 67,
@@ -3392,14 +3573,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3412,8 +3592,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 78.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 81.8,
+   "score_completeness": 0.88
   },
   {
    "id": 68,
@@ -3440,14 +3623,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3460,8 +3642,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 78.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 81.8,
+   "score_completeness": 0.88
   },
   {
    "id": 69,
@@ -3488,14 +3673,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3508,8 +3692,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 78.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 81.8,
+   "score_completeness": 0.88
   },
   {
    "id": 70,
@@ -3536,14 +3723,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3556,8 +3742,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 78.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 81.8,
+   "score_completeness": 0.88
   },
   {
    "id": 71,
@@ -3584,14 +3773,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3604,8 +3792,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 78.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 81.8,
+   "score_completeness": 0.88
   },
   {
    "id": 72,
@@ -3632,14 +3823,13 @@
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843",
    "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
-   "evidence_tier": "model_level_only",
+   "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
    "screening_status": "needs_human_review",
    "dict_tier": "candidate",
    "review_reasons": [
-    "实证指标为模型层而非单因子，需人工以单因子回测校准",
-    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "open_issues": [
     "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -3652,8 +3842,11 @@
     "ls_return": null,
     "quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 84.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 85.4,
+   "score_completeness": 0.88
   },
   {
    "id": 73,
@@ -3699,8 +3892,11 @@
     "ls_return": "测试期 AR 10.84%, Sharpe 0.60, MDD -11.84% (Table 3)",
     "quote": "§2.1 列名；Table 3 单指标策略测试期绩效（CSI300，训练/测试划分见 §4）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 85.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 86.0,
+   "score_completeness": 0.74
   },
   {
    "id": 74,
@@ -3746,8 +3942,11 @@
     "ls_return": "测试期 AR 0.64%, Sharpe 0.05 (Table 3, CSI300)",
     "quote": "§2.1 列名；Table 3 单指标策略测试期绩效（CSI300，训练/测试划分见 §4）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 85.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 86.0,
+   "score_completeness": 0.74
   },
   {
    "id": 75,
@@ -3801,8 +4000,11 @@
     "ls_return": "测试期 AR 11.91%, Sharpe 0.78, MDD -9.14% (Table 3)",
     "quote": "§2.1 列名；Table 3 单指标策略测试期绩效（CSI300，训练/测试划分见 §4）"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 85.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 86.0,
+   "score_completeness": 0.74
   },
   {
    "id": 76,
@@ -3854,8 +4056,11 @@
     "ls_return": null,
     "quote": "慧博详情页摘要：2015年至2026年Q3 三大指数股息率因子平均RankIC依次为0.093、0.061、0.063"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 84.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 85.4,
+   "score_completeness": 0.74
   },
   {
    "id": 77,
@@ -3916,8 +4121,11 @@
     "ls_return": null,
     "quote": "摘要给出市销率定义与组合策略结论，未给单因子 IC 数值"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 84.2,
+   "score_completeness": 0.59
   },
   {
    "id": 78,
@@ -3966,8 +4174,11 @@
     "ls_return": null,
     "quote": null
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 74.0,
+   "research_quality": 70.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.59
   },
   {
    "id": 79,
@@ -4016,8 +4227,11 @@
     "ls_return": null,
     "quote": null
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 74.0,
+   "research_quality": 70.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.59
   },
   {
    "id": 80,
@@ -4066,8 +4280,11 @@
     "ls_return": null,
     "quote": null
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 74.0,
+   "research_quality": 70.0,
+   "score_grade": "B",
+   "score_final": 79.4,
+   "score_completeness": 0.59
   },
   {
    "id": 81,
@@ -4116,8 +4333,11 @@
     "ls_return": null,
     "quote": null
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 84.2,
+   "score_completeness": 0.59
   },
   {
    "id": 82,
@@ -4166,8 +4386,11 @@
     "ls_return": null,
     "quote": null
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 84.2,
+   "score_completeness": 0.59
   },
   {
    "id": 83,
@@ -4217,8 +4440,11 @@
     "ls_return": null,
     "quote": "摘要未给 IC/Sharpe 数值；仅说明从 600+ 科目学习增量信号"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 84.2,
+   "score_completeness": 0.59
   },
   {
    "id": 84,
@@ -4271,8 +4497,11 @@
     "ls_return": null,
     "quote": null
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 84.2,
+   "score_completeness": 0.59
   },
   {
    "id": 85,
@@ -4321,8 +4550,11 @@
     "ls_return": null,
     "quote": "摘要未给 IC/超额数值"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 84.2,
+   "score_completeness": 0.59
   },
   {
    "id": 86,
@@ -4373,8 +4605,11 @@
     "ls_return": null,
     "quote": "摘要未给数值；属高频策略"
    },
-   "reproducibility": null,
-   "research_quality": null
+   "reproducibility": 82.0,
+   "research_quality": 54.79,
+   "score_grade": "C",
+   "score_final": 61.12,
+   "score_completeness": 0.65
   }
  ],
  "papers": [

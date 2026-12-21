@@ -52,6 +52,10 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
             },
             "reproducibility": r.get("reproducibility_eval", {}).get("score_100"),
             "research_quality": r.get("research_quality_eval", {}).get("score_100"),
+            # factor_scorer 桥接层（scripts/score_dict.py）写回的三项
+            "score_grade": r.get("score_grade"),
+            "score_final": r.get("score_final"),
+            "score_completeness": r.get("score_evidence_completeness"),
         })
 
     payload = {

@@ -93,7 +93,7 @@ class Store:
         fp = rec.get("_fingerprint") or fingerprint(name, calc)
         s = slug(name)
         row = self.conn.execute(
-            "SELECT id, factor_name, calc_expr, record_json FROM factors WHERE factor_slug=? OR fingerprint=?",
+            "SELECT id, factor_name, calc_expr, fingerprint, record_json FROM factors WHERE factor_slug=? OR fingerprint=?",
             (s, fp),
         ).fetchone()
         if row:
@@ -101,10 +101,19 @@ class Store:
             # 内容一致就真 no-op —— 不写 last_seen / 不记 history，保证重跑后 DB 字节不变。
             new_json = json.dumps(rec, ensure_ascii=False)
             if row["record_json"] == new_json:
+                # 列漂移修复：record_json 与冗余列（calc_expr/fingerprint）不一致时补齐，
+                # 否则去重键会停在旧值（例：price_to_sales_ttm 曾出现 fp 对不上）。
+                if row["calc_expr"] != calc or row["fingerprint"] != fp:
+                    self.conn.execute(
+                        "UPDATE factors SET calc_expr=?, fingerprint=? WHERE id=?",
+                        (calc, fp, row["id"]),
+                    )
+                    self.log("column_repair", f"{name} calc_expr/fingerprint 列已对齐 record_json", row["id"])
+                    self.conn.commit()
                 return "duplicate"
             self.conn.execute(
-                "UPDATE factors SET record_json=?, category=?, screening=?, last_seen=? WHERE id=?",
-                (new_json, rec.get("category"), rec.get("screening_status"), now(), row["id"]),
+                "UPDATE factors SET record_json=?, calc_expr=?, fingerprint=?, category=?, screening=?, last_seen=? WHERE id=?",
+                (new_json, calc, fp, rec.get("category"), rec.get("screening_status"), now(), row["id"]),
             )
             self.log("duplicate_refresh", f"{name} refreshed", row["id"])
             self.conn.commit()

@@ -56,12 +56,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -85,7 +85,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文 §3.3 自报池化 IC = +0.007 → 正向"
+  "direction_basis": "论文 §3.3 自报池化 IC = +0.007 → 正向",
+  "score_grade": "A",
+  "score_final": 84.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "momentum_12_1",
@@ -140,12 +143,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -169,7 +172,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "negative",
-  "direction_basis": "论文 §3.3 自报池化 IC = -0.029 → 负向（注：标准定义 MOM 本应正向，论文原文即 -0.029，故按符号记录，不按文献约定改写）"
+  "direction_basis": "论文 §3.3 自报池化 IC = -0.029 → 负向（注：标准定义 MOM 本应正向，论文原文即 -0.029，故按符号记录，不按文献约定改写）",
+  "score_grade": "A",
+  "score_final": 84.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "reversal_1m",
@@ -224,12 +230,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -253,7 +259,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文 §3.3 自报池化 IC = +0.08（论文的 REV1M 已是 -1×近月收益，故为正向得分）"
+  "direction_basis": "论文 §3.3 自报池化 IC = +0.08（论文的 REV1M 已是 -1×近月收益，故为正向得分）",
+  "score_grade": "A",
+  "score_final": 84.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lottery_max",
@@ -308,12 +317,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -337,7 +346,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文 §3.3 自报池化 IC = +0.08 → 正向（按论文构造后的符号，非 Bali 原始负号）"
+  "direction_basis": "论文 §3.3 自报池化 IC = +0.08 → 正向（按论文构造后的符号，非 Bali 原始负号）",
+  "score_grade": "A",
+  "score_final": 84.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "inter_mom_sue",
@@ -396,12 +408,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "qualified_candidate",
   "needs_human_review_reasons": [],
@@ -421,7 +433,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文 §3.3 自报池化 IC = +0.022 → 正向（论文对交互项按窗口 IC 定向）"
+  "direction_basis": "论文 §3.3 自报池化 IC = +0.022 → 正向（论文对交互项按窗口 IC 定向）",
+  "score_grade": "A",
+  "score_final": 84.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "inter_max_strev",
@@ -480,12 +495,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "qualified_candidate",
   "needs_human_review_reasons": [],
@@ -505,7 +520,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "negative",
-  "direction_basis": "论文 §3.3 自报池化 IC = -0.021 → 负向"
+  "direction_basis": "论文 §3.3 自报池化 IC = -0.021 → 负向",
+  "score_grade": "A",
+  "score_final": 84.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_momentum",
@@ -564,12 +582,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -593,7 +611,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_realized_vol",
@@ -652,12 +673,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -681,7 +702,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_trend_slope",
@@ -740,12 +764,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -769,7 +793,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_trend_strength",
@@ -828,12 +855,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -857,7 +884,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_range_position",
@@ -920,12 +950,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -949,7 +979,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_updown_balance",
@@ -1004,12 +1037,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1033,7 +1066,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_return_balance",
@@ -1092,12 +1128,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1121,7 +1157,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_relative_volume",
@@ -1180,12 +1219,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1209,7 +1248,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_volume_variability",
@@ -1268,12 +1310,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1297,7 +1339,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_volume_trend",
@@ -1356,12 +1401,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1385,7 +1430,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "lex_price_volume_confirmation",
@@ -1448,12 +1496,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1477,7 +1525,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_pe",
@@ -1535,12 +1586,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 84.0,
+   "summary": "factor_scorer v2.3 打分：84.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1564,7 +1615,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 85.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_pb",
@@ -1622,12 +1676,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 84.0,
+   "summary": "factor_scorer v2.3 打分：84.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1651,7 +1705,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 85.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_ps",
@@ -1709,12 +1766,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 84.0,
+   "summary": "factor_scorer v2.3 打分：84.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1738,7 +1795,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 85.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_pcf",
@@ -1796,12 +1856,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 84.0,
+   "summary": "factor_scorer v2.3 打分：84.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1825,7 +1885,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 85.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_return",
@@ -1883,12 +1946,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 78.0,
+   "summary": "factor_scorer v2.3 打分：78.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1912,7 +1975,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 81.8,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_turnover",
@@ -1970,12 +2036,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 78.0,
+   "summary": "factor_scorer v2.3 打分：78.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -1999,7 +2065,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 81.8,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_volatility",
@@ -2057,12 +2126,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 78.0,
+   "summary": "factor_scorer v2.3 打分：78.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -2086,7 +2155,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 81.8,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_mom_3m",
@@ -2144,12 +2216,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 78.0,
+   "summary": "factor_scorer v2.3 打分：78.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -2173,7 +2245,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 81.8,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_mom_6m",
@@ -2231,12 +2306,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 78.0,
+   "summary": "factor_scorer v2.3 打分：78.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -2260,7 +2335,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 81.8,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_mom_12m",
@@ -2318,12 +2396,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 78.0,
+   "summary": "factor_scorer v2.3 打分：78.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -2347,7 +2425,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 81.8,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_roe",
@@ -2405,12 +2486,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 78.0,
+   "summary": "factor_scorer v2.3 打分：78.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -2434,7 +2515,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 81.8,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_np_margin",
@@ -2492,12 +2576,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 78.0,
+   "summary": "factor_scorer v2.3 打分：78.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -2521,7 +2605,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 81.8,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "mo_log_mcap",
@@ -2579,12 +2666,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 84.0,
+   "summary": "factor_scorer v2.3 打分：84.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -2608,7 +2695,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 85.4,
+  "score_evidence_completeness": 0.88
  },
  {
   "factor_name": "macd",
@@ -2663,12 +2753,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 85.0,
+   "summary": "factor_scorer v2.3 打分：85.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -2692,7 +2782,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 86.0,
+  "score_evidence_completeness": 0.74
  },
  {
   "factor_name": "rsi",
@@ -2747,12 +2840,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 85.0,
+   "summary": "factor_scorer v2.3 打分：85.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -2776,7 +2869,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 86.0,
+  "score_evidence_completeness": 0.74
  },
  {
   "factor_name": "kdj",
@@ -2839,12 +2935,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 85.0,
+   "summary": "factor_scorer v2.3 打分：85.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -2868,7 +2964,10 @@
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "direction": "positive",
-  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）"
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 86.0,
+  "score_evidence_completeness": 0.74
  },
  {
   "factor_name": "book_to_price",
@@ -2928,12 +3027,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -2958,7 +3057,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "sales_to_price",
@@ -3018,12 +3120,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3048,7 +3150,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "earnings_yield",
@@ -3108,12 +3213,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3138,7 +3243,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "dividend_yield",
@@ -3198,12 +3306,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3228,7 +3336,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "roa",
@@ -3288,12 +3399,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3318,7 +3429,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "roe",
@@ -3378,12 +3492,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3408,7 +3522,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "gross_margin",
@@ -3468,12 +3585,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3498,7 +3615,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "net_margin",
@@ -3558,12 +3678,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3588,7 +3708,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "asset_turnover",
@@ -3648,12 +3771,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3678,7 +3801,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "cfo_to_net_income",
@@ -3738,12 +3864,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3768,7 +3894,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "percent_accruals",
@@ -3828,12 +3957,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3858,7 +3987,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "receivables_to_profit",
@@ -3918,12 +4050,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -3948,7 +4080,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "working_capital_to_sales",
@@ -4012,12 +4147,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4042,7 +4177,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "sales_growth",
@@ -4098,12 +4236,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4128,7 +4266,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "earnings_growth",
@@ -4184,12 +4325,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4214,7 +4355,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "asset_growth",
@@ -4270,12 +4414,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4300,7 +4444,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "delta_gross_margin",
@@ -4356,12 +4503,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4386,7 +4533,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "earnings_variability",
@@ -4442,12 +4592,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4472,7 +4622,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "market_beta",
@@ -4532,12 +4685,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4562,7 +4715,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "debt_to_asset",
@@ -4622,12 +4778,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4652,7 +4808,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "current_ratio",
@@ -4712,12 +4871,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4742,7 +4901,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "bollinger_zscore",
@@ -4802,12 +4964,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4832,7 +4994,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "ppo",
@@ -4888,12 +5053,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -4918,7 +5083,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "inter_bp_mom",
@@ -4979,12 +5147,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5006,7 +5174,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "inter_bp_roa",
@@ -5067,12 +5238,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5094,7 +5265,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "inter_bp_gm",
@@ -5155,12 +5329,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5182,7 +5356,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "inter_gm_turnover",
@@ -5243,12 +5420,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5270,7 +5447,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "inter_beta_max",
@@ -5331,12 +5511,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5358,7 +5538,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "inter_mom_rev",
@@ -5419,12 +5602,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5446,7 +5629,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "inter_mom_epsvol",
@@ -5507,12 +5693,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5534,7 +5720,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "inter_bp_sg",
@@ -5595,12 +5784,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5622,7 +5811,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "inter_sue_epsvol",
@@ -5683,12 +5875,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5710,7 +5902,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "inter_bp_cfo",
@@ -5771,12 +5966,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5798,7 +5993,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73
  },
  {
   "factor_name": "audit_book_to_price",
@@ -5854,12 +6052,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 60.0,
+   "summary": "factor_scorer v2.3 打分：60.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5884,7 +6082,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 80.2,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "audit_earnings_yield",
@@ -5940,12 +6141,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 60.0,
+   "summary": "factor_scorer v2.3 打分：60.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -5970,7 +6171,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 80.2,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "audit_dividend_yield",
@@ -6030,12 +6234,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 60.0,
+   "summary": "factor_scorer v2.3 打分：60.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -6060,7 +6264,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 80.2,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "audit_mom_12_1",
@@ -6116,12 +6323,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 60.0,
+   "summary": "factor_scorer v2.3 打分：60.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -6146,7 +6353,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 85.0,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "audit_mom_6_1",
@@ -6202,12 +6412,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 60.0,
+   "summary": "factor_scorer v2.3 打分：60.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -6232,7 +6442,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 85.0,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "audit_reversal_1m",
@@ -6288,12 +6501,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 60.0,
+   "summary": "factor_scorer v2.3 打分：60.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -6318,7 +6531,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 85.0,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "audit_low_volatility",
@@ -6374,12 +6590,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 60.0,
+   "summary": "factor_scorer v2.3 打分：60.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -6404,7 +6620,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 85.0,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "audit_small_size",
@@ -6460,12 +6679,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 60.0,
+   "summary": "factor_scorer v2.3 打分：60.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -6490,7 +6709,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 85.0,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "audit_low_turnover",
@@ -6546,12 +6768,12 @@
    "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+   "score_100": 60.0,
+   "summary": "factor_scorer v2.3 打分：60.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -6576,7 +6798,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 85.0,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "dividend_yield_rankic",
@@ -6644,12 +6869,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 84.0,
+   "summary": "factor_scorer v2.3 打分：84.0（缺失项：无）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "needs_human_review",
   "needs_human_review_reasons": [
@@ -6674,7 +6899,10 @@
    "recommended_status": "needs_human_review"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "candidate"
+  "dict_tier": "candidate",
+  "score_grade": "A",
+  "score_final": 85.4,
+  "score_evidence_completeness": 0.74
  },
  {
   "factor_name": "price_to_sales_ttm",
@@ -6744,12 +6972,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -6777,7 +7005,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "dw_rpv",
@@ -6834,12 +7065,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 74.0,
+   "summary": "factor_scorer v2.3 打分：74.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -6867,7 +7098,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "dw_gtr",
@@ -6924,12 +7158,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 74.0,
+   "summary": "factor_scorer v2.3 打分：74.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -6957,7 +7191,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "dw_utd",
@@ -7014,12 +7251,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 74.0,
+   "summary": "factor_scorer v2.3 打分：74.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -7047,7 +7284,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "dw_momentum_volume_adjusted",
@@ -7104,12 +7344,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -7137,7 +7377,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "dw_candle_five_price_proxy",
@@ -7194,12 +7437,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -7227,7 +7470,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "dw_e2e_fundamental_nn",
@@ -7285,12 +7531,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -7319,7 +7565,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "ct_state_regression_relative_advantage",
@@ -7380,12 +7629,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -7413,7 +7662,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "hf_dividend_multi_factor_score",
@@ -7471,12 +7723,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -7504,7 +7756,10 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59
  },
  {
   "factor_name": "ky_smart_money_factor",
@@ -7562,12 +7817,12 @@
    "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
   },
   "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
   },
   "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
+   "score_100": 54.79,
+   "summary": "factor_scorer v2.3 打分：54.79（缺失项：['periodicity_and_stability', 'bias_and_rigor_control']）"
   },
   "screening_status": "rejected",
   "needs_human_review_reasons": [
@@ -7599,6 +7854,9 @@
    "recommended_status": "rejected"
   },
   "added_by": "add_dict_factors.py",
-  "dict_tier": "dictionary_only"
+  "dict_tier": "dictionary_only",
+  "score_grade": "C",
+  "score_final": 61.12,
+  "score_evidence_completeness": 0.65
  }
 ]

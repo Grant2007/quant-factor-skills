@@ -68,12 +68,13 @@ function renderTable() {
   });
   document.getElementById("count").textContent = `${rows.length} / ${S.data.factors.length}`;
   const head = `<tr><th style="width:190px">因子</th><th style="width:80px">分类</th><th>计算定义 (calc_expr)</th>
-    <th style="width:120px">频率/市场</th><th style="width:90px">来源</th><th style="width:96px">状态</th><th style="width:110px">入库层级</th><th style="width:120px">证据层级</th></tr>`;
+    <th style="width:120px">频率/市场</th><th style="width:90px">来源</th><th style="width:96px">状态</th><th style="width:110px">入库层级</th><th style="width:120px">证据层级</th><th style="width:72px">评级</th></tr>`;
   const body = rows.map(x => {
     const open = S.open.has(x.id);
     const st = STATUS_CLASS[x.screening_status] || "";
     const tier = x.dict_tier === "dictionary_only" ? "仅结构化收录" : "候选";
     const src = x.source_type === "券商研报" ? "券商研报" : "高校论文";
+    const grade = x.score_grade || "-";
     let html = `<tr class="row" data-id="${x.id}"><td><strong>${esc(x.name)}</strong></td>
       <td><span class="tag">${esc(x.category)}</span></td>
       <td><code>${esc(x.calc_expr)}</code></td>
@@ -81,8 +82,9 @@ function renderTable() {
       <td><span class="tag">${esc(src)}</span></td>
       <td><span class="tag ${st}">${esc(x.screening_status)}</span></td>
       <td><span class="tag">${esc(tier)}</span></td>
-      <td><span class="tag">${esc(x.evidence_tier || "-")}</span></td></tr>`;
-    if (open) html += `<tr class="detail"><td colspan="8">${detail(x)}</td></tr>`;
+      <td><span class="tag">${esc(x.evidence_tier || "-")}</span></td>
+      <td><span class="tag">${esc(grade)}</span>${x.score_final != null ? `<br><span class="mono">${esc(String(x.score_final))}</span>` : ""}</td></tr>`;
+    if (open) html += `<tr class="detail"><td colspan="9">${detail(x)}</td></tr>`;
     return html;
   }).join("");
   document.getElementById("table").innerHTML = `<table>${head}${body}</table>`;
@@ -100,6 +102,7 @@ function detail(x) {
   ].filter(([, v]) => v !== null && v !== undefined && v !== "");
   const vars = (x.variables || []).map(v => `<code>${esc(v.symbol)}</code> ${esc(v.meaning)}`).join(" · ") || "-";
   return `<div class="kv">
+      <div class="k">评分</div><div>${esc(x.score_grade || "-")}${x.score_final != null ? ` ｜ 总分 <strong>${esc(String(x.score_final))}</strong>` : ""}${x.reproducibility != null ? ` ｜ 可复现 ${esc(String(x.reproducibility))}` : ""}${x.research_quality != null ? ` ｜ 研究质量 ${esc(String(x.research_quality))}` : ""}${x.score_completeness != null ? ` ｜ 证据完备度 ${esc(String(x.score_completeness))}` : ""}</div>
       <div class="k">方向</div><div><code>${esc(x.direction)}</code>　<span class="mono">${esc(x.direction_basis || "（无依据说明）")}</span></div>
       <div class="k">原文公式</div><div class="mono">${esc(x.raw_formula)}</div>
       <div class="k">标准化公式</div><div class="mono">${esc(x.normalized_formula)}</div>
