@@ -60,6 +60,8 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
             "total": len(items),
             "categories": dict(Counter(i["category"] for i in items)),
             "statuses": dict(Counter(i["screening_status"] for i in items)),
+            # 容纳性分级：candidate = 有可核对指标；dictionary_only = 仅结构化收录（rejected）
+            "dict_tiers": dict(Counter(i["dict_tier"] for i in items)),
             "evidence_tiers": dict(Counter(i["evidence_tier"] for i in items)),
             "frequencies": dict(Counter(i["frequency"] for i in items)),
             "markets": dict(Counter(i["market"] for i in items)),

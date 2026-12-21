@@ -1,4 +1,4 @@
-const S = { data: null, filter: { q: "", cat: "", status: "", freq: "" }, open: new Set() };
+const S = { data: null, filter: { q: "", cat: "", status: "", freq: "", tier: "" }, open: new Set() };
 
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const STATUS_CLASS = { qualified_candidate: "ok", needs_human_review: "warn", rejected: "bad", reference_only: "warn" };
@@ -15,6 +15,7 @@ async function boot() {
   fillSelect("f-cat", Object.keys(S.data.dictionary.categories));
   fillSelect("f-status", Object.keys(S.data.dictionary.statuses));
   fillSelect("f-freq", Object.keys(S.data.dictionary.frequencies));
+  if (S.data.dictionary.dict_tiers) fillSelect("f-tier", Object.keys(S.data.dictionary.dict_tiers));
   renderTable();
   renderReview();
   renderPapers();
@@ -58,6 +59,7 @@ function renderTable() {
     if (f.cat && x.category !== f.cat) return false;
     if (f.status && x.screening_status !== f.status) return false;
     if (f.freq && x.frequency !== f.freq) return false;
+    if (f.tier && x.dict_tier !== f.tier) return false;
     if (f.q) {
       const blob = [x.name, x.calc_expr, x.raw_formula, x.financial_logic, x.source_title].join(" ").toLowerCase();
       if (!blob.includes(f.q.toLowerCase())) return false;
@@ -66,10 +68,11 @@ function renderTable() {
   });
   document.getElementById("count").textContent = `${rows.length} / ${S.data.factors.length}`;
   const head = `<tr><th style="width:190px">因子</th><th style="width:80px">分类</th><th>计算定义 (calc_expr)</th>
-    <th style="width:120px">频率/市场</th><th style="width:90px">来源</th><th style="width:96px">状态</th><th style="width:120px">证据层级</th></tr>`;
+    <th style="width:120px">频率/市场</th><th style="width:90px">来源</th><th style="width:96px">状态</th><th style="width:110px">入库层级</th><th style="width:120px">证据层级</th></tr>`;
   const body = rows.map(x => {
     const open = S.open.has(x.id);
     const st = STATUS_CLASS[x.screening_status] || "";
+    const tier = x.dict_tier === "dictionary_only" ? "仅结构化收录" : "候选";
     const src = x.source_type === "券商研报" ? "券商研报" : "高校论文";
     let html = `<tr class="row" data-id="${x.id}"><td><strong>${esc(x.name)}</strong></td>
       <td><span class="tag">${esc(x.category)}</span></td>
@@ -77,8 +80,9 @@ function renderTable() {
       <td>${esc(x.frequency)}<br><span class="mono">${esc(x.market)}</span></td>
       <td><span class="tag">${esc(src)}</span></td>
       <td><span class="tag ${st}">${esc(x.screening_status)}</span></td>
+      <td><span class="tag">${esc(tier)}</span></td>
       <td><span class="tag">${esc(x.evidence_tier || "-")}</span></td></tr>`;
-    if (open) html += `<tr class="detail"><td colspan="7">${detail(x)}</td></tr>`;
+    if (open) html += `<tr class="detail"><td colspan="8">${detail(x)}</td></tr>`;
     return html;
   }).join("");
   document.getElementById("table").innerHTML = `<table>${head}${body}</table>`;
@@ -155,7 +159,7 @@ document.querySelectorAll(".tab[data-view]").forEach(t => t.onclick = () => {
   document.getElementById("view-" + t.dataset.view).classList.add("active");
 });
 document.getElementById("q").oninput = e => { S.filter.q = e.target.value; renderTable(); };
-["f-cat", "f-status", "f-freq"].forEach(id => document.getElementById(id).onchange = e => {
-  S.filter[id === "f-cat" ? "cat" : id === "f-status" ? "status" : "freq"] = e.target.value; renderTable();
+["f-cat", "f-status", "f-freq", "f-tier"].forEach(id => document.getElementById(id).onchange = e => {
+  S.filter[id === "f-cat" ? "cat" : id === "f-status" ? "status" : id === "f-freq" ? "freq" : "tier"] = e.target.value; renderTable();
 });
 boot();

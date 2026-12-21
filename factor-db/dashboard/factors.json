@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 05:29 UTC",
+ "generated_at": "2026-12-21 07:26 UTC",
  "dictionary": {
   "total": 86,
   "categories": {
@@ -15,6 +15,10 @@
    "rejected": 52,
    "needs_human_review": 32,
    "qualified_candidate": 2
+  },
+  "dict_tiers": {
+   "dictionary_only": 52,
+   "candidate": 34
   },
   "evidence_tiers": {
    "model_level_only": 75,
