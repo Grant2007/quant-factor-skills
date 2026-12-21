@@ -101,7 +101,17 @@ def is_relevant(it) -> bool:
 
 
 def main():
+    # 与旧文件合并：arxiv 查询结果是「按关键词最新 N 条」的窗口，
+    # 直接覆盖会把上一轮抓到、但本轮查询没覆盖到的论文丢掉。
     seen = {}
+    if OUT.exists():
+        try:
+            for old in json.loads(OUT.read_text(encoding="utf-8")):
+                if old.get("arxiv_id"):
+                    seen[old["arxiv_id"]] = old
+        except Exception as e:  # noqa: BLE001
+            print(f"[warn] 读旧候选失败（当作空）: {e}")
+    carried = len(seen)
     dropped = 0
     for q in QUERIES:
         try:
@@ -118,11 +128,11 @@ def main():
                 it["found_by"] = [q]
                 seen[it["arxiv_id"]] = it
                 new += 1
-            else:
-                seen[it["arxiv_id"]]["found_by"].append(q)
+            elif q not in seen[it["arxiv_id"]].get("found_by", []):
+                seen[it["arxiv_id"]].setdefault("found_by", []).append(q)
         print(f"{q} -> {len(items)} hits ({new} new, relevant-filtered)")
         time.sleep(3)  # arXiv asks for >=3s between programmatic calls
-    print(f"irrelevant dropped: {dropped}")
+    print(f"irrelevant dropped: {dropped} (carried over from previous file: {carried})")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(
         json.dumps(sorted(seen.values(), key=lambda x: x["published"], reverse=True),

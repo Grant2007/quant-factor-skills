@@ -153,6 +153,28 @@ def attach_em_pdf(items: list[dict], em_rows: list[dict], threshold: float = 0.5
             it["em_pdf"] = f"https://pdf.dfcfw.com/pdf/H3_{best['info_code']}_1.pdf"
 
 
+def merge_existing(picked: list[dict], existing: list[dict]) -> list[dict]:
+    """把新抓的候选与旧文件合并（慧博分类页是滚动窗口，不能覆盖丢历史线索）。
+
+    规则：以 `url` 为键；新记录的非空字段覆盖旧值（标题/日期/摘要会更新），
+    旧记录独有的字段原样保留（`abstract_long`/`author`/`pages`/`em_pdf` 等
+    是 `broker_enrich.py` 花请求补出来的，重抓列表页不会有）。
+    不再出现在滚动窗口里的旧记录也留下，按日期倒序。
+    """
+    by_url: dict[str, dict] = {c["url"]: dict(c) for c in existing if c.get("url")}
+    for it in picked:
+        old = by_url.get(it["url"])
+        if old is None:
+            by_url[it["url"]] = dict(it)
+            continue
+        merged = dict(old)
+        for k, v in it.items():
+            if v not in (None, "", [], {}):
+                merged[k] = v
+        by_url[it["url"]] = merged
+    return sorted(by_url.values(), key=lambda x: x.get("date") or "", reverse=True)
+
+
 def main() -> int:
     pages = int(sys.argv[1]) if len(sys.argv) > 1 else 10
     print("[1/3] 慧博 金融工程 分类页 ...")
@@ -178,6 +200,20 @@ def main() -> int:
     print(f"      配上 PDF {sum(1 for p in picked if p['em_pdf'])} 条")
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
+
+    # 慧博分类页是滚动窗口（实测只 11 页/200 条 ≈ 5 周）：本次抓到的只是最近一小段。
+    # 直接覆盖会冲掉窗口外还留着的历史线索 + broker_enrich 补出来的 abstract_long。
+    existing: list[dict] = []
+    if OUT.exists():
+        try:
+            existing = json.loads(OUT.read_text(encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001
+            print(f"      [warn] 读旧候选失败（当作空）: {e}")
+    if existing:
+        before = len(picked)
+        picked = merge_existing(picked, existing)
+        print(f"      合并旧线索: 本次 {before} + 旧 {len(existing)} -> {len(picked)} 条")
+
     OUT.write_text(json.dumps(picked, ensure_ascii=False, indent=1), encoding="utf-8")
     for m in picked[:15]:
         print("   ", m["date"], m["org"], "|", m["title"][:56], "|", m["pages"], "p",
