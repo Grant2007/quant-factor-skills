@@ -129,7 +129,7 @@ def build_input(r: Dict[str, Any]) -> Dict[str, Any]:
     """字典记录 -> factor_scorer 输入条目。"""
     return {
         "title": r.get("source_title") or r.get("factor_name"),
-        "abstract": " ".join(str(x) for x in [
+        "abstract": (r.get("abstract") or " ").strip() or " ".join(str(x) for x in [
             r.get("financial_logic") or "", r.get("definition") or "",
             r.get("calc_expr") or "",
         ]),

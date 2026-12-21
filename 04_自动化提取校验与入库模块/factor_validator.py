@@ -20,6 +20,8 @@ PLACEHOLDER_FORMULA_PATTERNS = [
     r"\bTBD\b",
     r"\bTODO\b",
     r"见原文",
+    r"待公式",
+    r"待补",
     r"略",
     r"^\s*N/?A\s*$",
 ]
