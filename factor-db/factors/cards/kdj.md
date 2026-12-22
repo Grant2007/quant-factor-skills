@@ -1,7 +1,7 @@
 ## kdj
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`70f1c309e16c72cc` ｜ **冻结**：2026-12-22T06:48:42Z
+- **版本**：paper_definition ｜ **指纹**：`70f1c309e16c72cc` ｜ **冻结**：2026-12-22T10:01:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：86.0
 
 **投资逻辑**：随机指标：刻画收盘价在近期高低区间的位置以识别反转。 该文仅将其作为 Technical agent 的日度输入（原文只列名称，未给参数细节），需人工确认窗口口径。
@@ -14,7 +14,9 @@
 RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D
 ```
 
-- 标准化（ASCII）：`RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D`（ok，面板可得：False）
+- 标准化（ASCII）：`RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D`（ok，面板可得：True）
+
+- 字段：close
 
 - 原始式：`KDJ: RSV, K, D, J stochastic oscillator`
 - 出处：arXiv:2510.21147 §2.1 (p.10)
@@ -33,7 +35,7 @@ RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1);
 
 **血缘**：高校论文《Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market》（Chujun He; Zhonghao Huang; Xiangguo Li; Ye Luo; Kewei Ma; Yuxuan Xiong (HKU); Xiaowei Zhang; Mingyang Zhao (HKUST)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2510.21147
 
-**冻结文件**：`factors/kdj.json` ｜ **记录 sha**：`786bf6330ed372f8`
+**冻结文件**：`factors/kdj.json` ｜ **记录 sha**：`a1c51cdc94cc664f`
 
 **待解决**：
 - 原文只列指标名称，参数（14日RSI / 9,12,26 MACD / 9,3,3 KDJ）为通用默认值，需人工确认

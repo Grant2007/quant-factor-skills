@@ -2,7 +2,7 @@
 
 | 类型 | 条数 |
 |---|---|
-| factor_mining | 78 |
+| factor_mining | 84 |
 | market_view | 50 |
 | factor_repro | 43 |
 | factor_watch | 34 |

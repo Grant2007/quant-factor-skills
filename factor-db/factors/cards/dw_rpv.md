@@ -1,7 +1,7 @@
 ## dw_rpv
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`660c11de53a4ff37` ｜ **冻结**：2026-12-22T07:32:06Z
+- **版本**：paper_definition ｜ **指纹**：`660c11de53a4ff37` ｜ **冻结**：2026-12-22T10:01:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。
@@ -16,7 +16,7 @@ RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_
 
 - 标准化（ASCII）：`RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）`（partial，面板可得：True）
 
-- 字段：turnover_rate
+- 字段：turnover_rate, close, open, prev_close
 
 - 原始式：`每日计算日内涨跌（收盘价减开盘价）、日内换手率（全天换手率减开盘集合竞价换手率），月末回看20个交易日求二者相关系数得CCOIV；每日计算隔夜涨跌（当日开盘价减前收盘价）并取前一日全天换手率，月末回看20个交易日求相关系数得COV；月末分别横截面标准化后，以标准化CCOIV减去标准化COV，再做市值中性化，得到RPV。`
 - 出处：东吴证券《“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》PDF p10 §5.1 因子构造
@@ -35,7 +35,7 @@ RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html
 
-**冻结文件**：`factors/dw_rpv.json` ｜ **记录 sha**：`11fcb086f074635d`
+**冻结文件**：`factors/dw_rpv.json` ｜ **记录 sha**：`0a508debc4b04813`
 
 **待解决**：
 - 公式已从 PDF 正文补齐；尚需按本地面板落实现（集合竞价换手率字段）

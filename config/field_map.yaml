@@ -77,6 +77,15 @@ ascii_fields:
   r_d: {token: daily_return, in_panel: true}
   r_i: {token: stock_return, in_panel: true}
   r_m: {token: market_return, in_panel: false}
+  # 2026-12-22（第五期收口）：面板真值列本身就是 ASCII，写进 calc_expr 的公式
+  # （如公开因子库补录的 6 条）直接用这些 token。登记后才不会判成 unmapped。
+  close: {token: close, in_panel: true}
+  open: {token: open, in_panel: true}
+  prev_close: {token: prev_close, in_panel: true}
+  volume: {token: volume, in_panel: true}
+  total_turnover: {token: total_turnover, in_panel: true}
+  turnover_rate: {token: turnover_rate, in_panel: true}
+  daily_return: {token: daily_return, in_panel: true}
 
 # 描述性中文短语（非字段名，但要把中文换成 ASCII 才能进 formula_lab）
 phrases:

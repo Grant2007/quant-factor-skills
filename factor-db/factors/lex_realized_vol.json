@@ -3,9 +3,9 @@
   "factor_name": "lex_realized_vol",
   "slug": "lex_realized_vol",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:48:42Z",
+  "frozen_at": "2026-12-22T10:01:13Z",
   "fingerprint": "ecb4ce414e22daa3",
-  "record_sha256": "f09f7b24f8d6518c",
+  "record_sha256": "b9050d9b62b78c04",
   "frozen_file": "factors/lex_realized_vol.json",
   "lineage": {
    "source_type": "高校论文",
@@ -113,8 +113,10 @@
   "review_priority": "P2",
   "abstract": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
   "std_formula": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）",
-  "std_fields": [],
-  "std_in_panel": false,
+  "std_fields": [
+   "close"
+  ],
+  "std_in_panel": true,
   "std_status": "ok",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:factor",

@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "factor_name": "turnover_change",
+  "slug": "turnover_change",
+  "frozen_version": "catalog_definition",
+  "frozen_at": "2026-12-22T10:01:13Z",
+  "fingerprint": "821dd2943cfaa95c",
+  "record_sha256": "379a98c1a1dfe751",
+  "frozen_file": "factors/turnover_change.json",
+  "lineage": {
+   "source_type": "公开因子库",
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog",
+   "authors_institution": "Hanming-C (GitHub factor-catalog)",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "formula_page": "factor-library/A股中低频因子库.csv（因子ID=TURNOVER_CHANGE）+ factor-library/因子字典.csv 实测列",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "821dd2943cfaa95c"
+  }
+ },
+ "record": {
+  "factor_name": "turnover_change",
+  "category": "流动性因子",
+  "hypothesis_tag": "公开因子库-流动性",
+  "source_type": "公开因子库",
+  "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+  "authors_institution": "Hanming-C (GitHub factor-catalog)",
+  "source_url": "https://github.com/Hanming-C/factor-catalog",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "短期换手相对长期换手的抬升，代理交易活跃度/情绪变化。catalog 口径：20日均换手 / 252日均换手 − 1。",
+  "definition": "过去20日平均换手率 / 过去252日平均换手率 − 1。",
+  "calc_expr": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
+  "direction": "positive",
+  "direction_basis": "catalog 自报复现实测 IC=0.0341（ICIR=0.2366, t=7.01），方向按 IC 符号记为 positive",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "过去20日平均换手率 / 过去252日平均换手率 − 1。",
+    "normalized_formula": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
+    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=TURNOVER_CHANGE）+ factor-library/因子字典.csv 实测列"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "turnover_rate",
+    "meaning": "日换手率（20日 / 252日两个窗口）"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（成交股数、点时流通股本）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.0341,
+   "icir": 0.2366,
+   "t_stat": 7.01,
+   "rank_ic_mean": null,
+   "long_short_annual_return": null,
+   "net_annual": 0.0056,
+   "source_quote": "catalog_dictionary_1125.csv（factor=TURNOVER_CHANGE）: ic=0.0341, t=7.01, icir=0.2366, net=0.0056, evidence=本库实测（真实A股面板 2020–2026）"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic",
+   "点时规则：catalog 注明「截至截面时点」",
+   "catalog 实施注意：极端事件/指数调整会导致跳升；单独做稳健性测试。"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "821dd2943cfaa95c",
+  "abstract": "短期换手相对长期换手的抬升，代理交易活跃度/情绪变化。catalog 口径：20日均换手 / 252日均换手 − 1。 外部定义：过去20日平均换手率 / 过去252日平均换手率 − 1。",
+  "validator_report": {
+   "factor_name": "turnover_change",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P1"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
+  "std_fields": [
+   "turnover_rate"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true,
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1"
+ }
+}

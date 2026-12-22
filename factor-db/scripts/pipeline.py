@@ -48,6 +48,9 @@ STEPS = {
     # 2026-12-22：把「标准化」「打分回写」接进主流水线（原来只能手动跑）
     # 注意：normalize/score 住在 qfs/scripts/（上一级），不在 factor-db/scripts/
     "normalize": ("../../scripts/normalize_calc_expr.py", ["--apply"]),
+    # 2026-12-22 五期：跨源对照里「外部有、我方没有、且字段全在 22 列面板内」的缺口因子
+    # （factor-catalog 的 6 条）→ 标准记录 → 字典。幂等：按 factor_name 判重。
+    "catalog_gaps": ("catalog_gaps_to_records.py", ["--apply"]),
     # 2026-12-22：文献命中类型（因子挖掘 / 复现 / 跟踪 / 观市 / 方法论…）。张老师反馈候选里混了
     # 宏观/行研/观点类，纯浪费 token；这一步把类别写进字典，下游只看 is_factor_research=true。
     # 必须排在 score --sync-db 之前：sqlite 是导出真源，标签要先进字典再进库。
@@ -95,7 +98,8 @@ def main() -> int:
         plan += ["blocks"]
     if args.broker:
         plan += ["broker", "broker_enrich"]
-    plan += ["broker_tracking", "broker_pool", "ingest", "ingest2", "normalize", "hit_type", "score", "freeze", "export"]
+    plan += ["broker_tracking", "broker_pool", "ingest", "ingest2", "normalize",
+             "catalog_gaps", "hit_type", "score", "freeze", "export"]
 
     print("plan:", " -> ".join(plan))
     if args.dry_run:

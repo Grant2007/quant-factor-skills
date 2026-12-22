@@ -1,57 +1,59 @@
 {
- "generated_at": "2026-12-22 07:32 UTC",
+ "generated_at": "2026-12-22 10:01 UTC",
  "dictionary": {
-  "total": 124,
+  "total": 130,
   "categories": {
    "估值因子": 18,
    "盈利质量因子": 17,
    "成长因子": 6,
    "低波动因子": 6,
-   "动量与反转因子": 24,
+   "动量与反转因子": 26,
    "特色因子": 47,
-   "流动性因子": 6
+   "流动性因子": 10
   },
   "statuses": {
    "rejected": 80,
-   "needs_human_review": 42,
+   "needs_human_review": 48,
    "qualified_candidate": 2
   },
   "dict_tiers": {
    "dictionary_only": 80,
-   "candidate": 44
+   "candidate": 50
   },
   "evidence_tiers": {
    "model_level_only": 80,
-   "single_factor_metric": 39,
+   "single_factor_metric": 45,
    "single_factor_portfolio": 5
   },
   "frequencies": {
-   "日频": 101,
+   "日频": 107,
    "月频": 22,
    "高频/逐笔(不适用中低频)": 1
   },
   "markets": {
-   "A股": 113,
+   "A股": 119,
    "跨市场含A股": 11
   },
   "evidence_levels": {
    "full_text": 85,
-   "prose_archive": 39
+   "prose_archive": 39,
+   "metadata": 6
   },
   "source_types": {
    "高校论文": 75,
-   "券商研报": 49
+   "券商研报": 49,
+   "公开因子库": 6
   },
   "hit_types": {
    "factor_repro": 40,
-   "factor_mining": 45,
+   "factor_mining": 51,
    "method": 4,
    "strategy": 14,
    "market_view": 8,
    "factor_watch": 7,
    "other": 6
   },
-  "factor_research": 92
+  "factor_research": 98
  },
  "factors": [
   {
@@ -2737,12 +2739,14 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "close"
+   ],
    "std_formula": "ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "5791e545b46e76fe",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "01b8d9fa7915c0a1",
    "frozen_file": "factors/lex_momentum.json"
   },
   {
@@ -2803,12 +2807,14 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "close"
+   ],
    "std_formula": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "f09f7b24f8d6518c",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "b9050d9b62b78c04",
    "frozen_file": "factors/lex_realized_vol.json"
   },
   {
@@ -2869,12 +2875,14 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "close"
+   ],
    "std_formula": "BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "77fb0d91e7f037f5",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "ef1fe7e0d91d9bf0",
    "frozen_file": "factors/lex_trend_slope.json"
   },
   {
@@ -2935,12 +2943,14 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "close"
+   ],
    "std_formula": "RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "8a84a2a1ad0a3688",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "1339d394fa782489",
    "frozen_file": "factors/lex_trend_strength.json"
   },
   {
@@ -3005,12 +3015,14 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "close"
+   ],
    "std_formula": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "983c2f740a2b4129",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "40ede9df2c812bb8",
    "frozen_file": "factors/lex_range_position.json"
   },
   {
@@ -3133,12 +3145,14 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "close"
+   ],
    "std_formula": "SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "6068d264e79bbaee",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "2d79c712e049a458",
    "frozen_file": "factors/lex_return_balance.json"
   },
   {
@@ -3199,12 +3213,14 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "volume"
+   ],
    "std_formula": "VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "aa96167316e3368b",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "1f0c59a58119b3b0",
    "frozen_file": "factors/lex_relative_volume.json"
   },
   {
@@ -3265,12 +3281,14 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "volume"
+   ],
    "std_formula": "VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "079558fd74c984f8",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "a78a84c1707e95f9",
    "frozen_file": "factors/lex_volume_variability.json"
   },
   {
@@ -4864,12 +4882,14 @@
    "score_completeness": 0.74,
    "review_priority": "P1",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "close"
+   ],
    "std_formula": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "71b9416adabac840",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "62da317fc1dbe3d2",
    "frozen_file": "factors/macd.json"
   },
   {
@@ -4996,12 +5016,14 @@
    "score_completeness": 0.74,
    "review_priority": "P1",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "close"
+   ],
    "std_formula": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "786bf6330ed372f8",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "a1c51cdc94cc664f",
    "frozen_file": "factors/kdj.json"
   },
   {
@@ -5220,12 +5242,15 @@
    "std_status": "partial",
    "std_in_panel": true,
    "std_fields": [
-    "turnover_rate"
+    "turnover_rate",
+    "close",
+    "open",
+    "prev_close"
    ],
    "std_formula": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T07:32:06Z",
-   "record_sha256": "11fcb086f074635d",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "0a508debc4b04813",
    "frozen_file": "factors/dw_rpv.json"
   },
   {
@@ -8251,6 +8276,426 @@
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "09eae444d3bd0b85",
    "frozen_file": "factors/hibor_c8aa39d1.json"
+  },
+  {
+   "id": 147,
+   "name": "amihud_20",
+   "category": "流动性因子",
+   "hypothesis_tag": "公开因子库-流动性",
+   "source_type": "公开因子库",
+   "hit_type": "factor_mining",
+   "hit_type_reason": "title:因子",
+   "is_factor_research": true,
+   "direction": "negative",
+   "direction_basis": "catalog 自报复现实测 IC=-0.0122（ICIR=-0.0869, t=-2.57），方向按 IC 符号记为 negative",
+   "calc_expr": "MEAN(ABS(daily_return) / total_turnover, 20)",
+   "raw_formula": "过去20日 mean(|日收益| / 日成交额)；成交额用同一货币单位。",
+   "normalized_formula": "MEAN(ABS(daily_return) / total_turnover, 20)",
+   "definition": "过去20日 mean(|日收益| / 日成交额)；成交额用同一货币单位。",
+   "financial_logic": "单位成交额能推动多少价格变化：非流动性越高越难交易。catalog 口径：过去20日 mean(|日收益|/日成交额)。",
+   "variables": [
+    {
+     "symbol": "daily_return",
+     "meaning": "复权日收益率"
+    },
+    {
+     "symbol": "total_turnover",
+     "meaning": "日成交额"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog",
+   "authors_institution": "Hanming-C (GitHub factor-catalog)",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
+   "review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "open_issues": [
+    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+    "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：cost_adjusted_return",
+    "点时规则：catalog 注明「截至决策时点」",
+    "catalog 实施注意：成交额近零、停牌需处理；量纲取log或按截面缩放。"
+   ],
+   "metrics": {
+    "ic_mean": -0.0122,
+    "rank_ic_mean": null,
+    "icir": -0.0869,
+    "t_stat": -2.57,
+    "ls_return": null,
+    "quote": "catalog_dictionary_1125.csv（factor=AMIHUD_20）: ic=-0.0122, t=-2.57, icir=-0.0869, net=-0.0561, evidence=本库实测（真实A股面板 2020–2026）"
+   },
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.88,
+   "review_priority": "P1",
+   "std_status": "ok",
+   "std_in_panel": true,
+   "std_fields": [
+    "total_turnover",
+    "daily_return"
+   ],
+   "std_formula": "MEAN(ABS(daily_return) / total_turnover, 20)",
+   "frozen_version": "catalog_definition",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "441eab3d6eb7570e",
+   "frozen_file": "factors/amihud_20.json"
+  },
+  {
+   "id": 148,
+   "name": "turnover_20",
+   "category": "流动性因子",
+   "hypothesis_tag": "公开因子库-流动性",
+   "source_type": "公开因子库",
+   "hit_type": "factor_mining",
+   "hit_type_reason": "title:因子",
+   "is_factor_research": true,
+   "direction": "positive",
+   "direction_basis": "catalog 自报复现实测 IC=0.0493（ICIR=0.1792, t=5.31），方向按 IC 符号记为 positive",
+   "calc_expr": "MEAN(turnover_rate, 20)",
+   "raw_formula": "过去20个交易日每日换手率均值。",
+   "normalized_formula": "MEAN(turnover_rate, 20)",
+   "definition": "过去20个交易日每日换手率均值。",
+   "financial_logic": "换手率越高说明交易活跃/拥挤。catalog 口径：过去20个交易日每日换手率均值。",
+   "variables": [
+    {
+     "symbol": "turnover_rate",
+     "meaning": "日换手率"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog",
+   "authors_institution": "Hanming-C (GitHub factor-catalog)",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
+   "review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "open_issues": [
+    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+    "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return",
+    "点时规则：catalog 注明「使用点时流通股本」",
+    "catalog 实施注意：高换手可能同时代表投机和拥挤；作为选股因子需中性化。",
+    "与我方 audit_low_turnover 同族不同式：那条只用当日换手（-turnover_t），本条是 20 日均值"
+   ],
+   "metrics": {
+    "ic_mean": 0.0493,
+    "rank_ic_mean": null,
+    "icir": 0.1792,
+    "t_stat": 5.31,
+    "ls_return": null,
+    "quote": "catalog_dictionary_1125.csv（factor=TURNOVER_20）: ic=0.0493, t=5.31, icir=0.1792, net=-0.0883, evidence=本库实测（真实A股面板 2020–2026）"
+   },
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.88,
+   "review_priority": "P1",
+   "std_status": "ok",
+   "std_in_panel": true,
+   "std_fields": [
+    "turnover_rate"
+   ],
+   "std_formula": "MEAN(turnover_rate, 20)",
+   "frozen_version": "catalog_definition",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "2e91a0e6f39a0a08",
+   "frozen_file": "factors/turnover_20.json"
+  },
+  {
+   "id": 149,
+   "name": "turnover_change",
+   "category": "流动性因子",
+   "hypothesis_tag": "公开因子库-流动性",
+   "source_type": "公开因子库",
+   "hit_type": "factor_mining",
+   "hit_type_reason": "title:因子",
+   "is_factor_research": true,
+   "direction": "positive",
+   "direction_basis": "catalog 自报复现实测 IC=0.0341（ICIR=0.2366, t=7.01），方向按 IC 符号记为 positive",
+   "calc_expr": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
+   "raw_formula": "过去20日平均换手率 / 过去252日平均换手率 − 1。",
+   "normalized_formula": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
+   "definition": "过去20日平均换手率 / 过去252日平均换手率 − 1。",
+   "financial_logic": "短期换手相对长期换手的抬升，代理交易活跃度/情绪变化。catalog 口径：20日均换手 / 252日均换手 − 1。",
+   "variables": [
+    {
+     "symbol": "turnover_rate",
+     "meaning": "日换手率（20日 / 252日两个窗口）"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog",
+   "authors_institution": "Hanming-C (GitHub factor-catalog)",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
+   "review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "open_issues": [
+    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+    "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic",
+    "点时规则：catalog 注明「截至截面时点」",
+    "catalog 实施注意：极端事件/指数调整会导致跳升；单独做稳健性测试。"
+   ],
+   "metrics": {
+    "ic_mean": 0.0341,
+    "rank_ic_mean": null,
+    "icir": 0.2366,
+    "t_stat": 7.01,
+    "ls_return": null,
+    "quote": "catalog_dictionary_1125.csv（factor=TURNOVER_CHANGE）: ic=0.0341, t=7.01, icir=0.2366, net=0.0056, evidence=本库实测（真实A股面板 2020–2026）"
+   },
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.88,
+   "review_priority": "P1",
+   "std_status": "ok",
+   "std_in_panel": true,
+   "std_fields": [
+    "turnover_rate"
+   ],
+   "std_formula": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
+   "frozen_version": "catalog_definition",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "379a98c1a1dfe751",
+   "frozen_file": "factors/turnover_change.json"
+  },
+  {
+   "id": 150,
+   "name": "turnover_vol_60",
+   "category": "流动性因子",
+   "hypothesis_tag": "公开因子库-流动性",
+   "source_type": "公开因子库",
+   "hit_type": "factor_mining",
+   "hit_type_reason": "title:因子",
+   "is_factor_research": true,
+   "direction": "positive",
+   "direction_basis": "catalog 自报复现实测 IC=0.0206（ICIR=0.1322, t=3.91），方向按 IC 符号记为 positive",
+   "calc_expr": "STD(turnover_rate, 60) / MEAN(turnover_rate, 60)",
+   "raw_formula": "过去60日换手率标准差 / max(均值, epsilon)。",
+   "normalized_formula": "STD(turnover_rate, 60) / MEAN(turnover_rate, 60)",
+   "definition": "过去60日换手率标准差 / max(均值, epsilon)。",
+   "financial_logic": "换手率的波动性（活跃度稳定性）。catalog 口径：60日换手率标准差 / 均值。",
+   "variables": [
+    {
+     "symbol": "turnover_rate",
+     "meaning": "日换手率"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog",
+   "authors_institution": "Hanming-C (GitHub factor-catalog)",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
+   "review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "open_issues": [
+    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+    "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return",
+    "点时规则：catalog 注明「截至决策时点」",
+    "catalog 实施注意：均值接近0时失稳；要设最小成交额/上市天数门槛。"
+   ],
+   "metrics": {
+    "ic_mean": 0.0206,
+    "rank_ic_mean": null,
+    "icir": 0.1322,
+    "t_stat": 3.91,
+    "ls_return": null,
+    "quote": "catalog_dictionary_1125.csv（factor=TURNOVER_VOL_60）: ic=0.0206, t=3.91, icir=0.1322, net=-0.0398, evidence=本库实测（真实A股面板 2020–2026）"
+   },
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.88,
+   "review_priority": "P1",
+   "std_status": "ok",
+   "std_in_panel": true,
+   "std_fields": [
+    "turnover_rate"
+   ],
+   "std_formula": "STD(turnover_rate, 60) / MEAN(turnover_rate, 60)",
+   "frozen_version": "catalog_definition",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "0fba0f8e8d930520",
+   "frozen_file": "factors/turnover_vol_60.json"
+  },
+  {
+   "id": 151,
+   "name": "nret_20",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "公开因子库-动量与反转",
+   "source_type": "公开因子库",
+   "hit_type": "factor_mining",
+   "hit_type_reason": "title:因子",
+   "is_factor_research": true,
+   "direction": "negative",
+   "direction_basis": "catalog 自报复现实测 IC=-0.011（ICIR=-0.082, t=-2.43），方向按 IC 符号记为 negative",
+   "calc_expr": "MEAN(open / prev_close - 1, 20)",
+   "raw_formula": "NRet=开盘/昨收−1，取20日均值",
+   "normalized_formula": "MEAN(open / prev_close - 1, 20)",
+   "definition": "NRet=开盘/昨收−1，取20日均值",
+   "financial_logic": "隔夜收益（开盘/昨收−1）的信息含量，catalog 称 NRet20 呈动量特征且与 PLUS20 近零相关。",
+   "variables": [
+    {
+     "symbol": "open",
+     "meaning": "开盘价（复权基准）"
+    },
+    {
+     "symbol": "prev_close",
+     "meaning": "前一交易日收盘价"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog",
+   "authors_institution": "Hanming-C (GitHub factor-catalog)",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
+   "review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "open_issues": [
+    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+    "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return,dd_vol_ratio",
+    "点时规则：catalog 注明「t日开盘价+前日收盘即可」",
+    "catalog 实施注意：原文称NRet20呈动量特征且与PLUS20近零相关；隔夜信息在A股受涨跌停/停牌影响需过滤",
+    "与我方 momentum_12_1 / reversal_1m 同属动量族，但只用隔夜腿（open/prev_close）"
+   ],
+   "metrics": {
+    "ic_mean": -0.011,
+    "rank_ic_mean": null,
+    "icir": -0.082,
+    "t_stat": -2.43,
+    "ls_return": null,
+    "quote": "catalog_dictionary_1125.csv（factor=NRET_20）: ic=-0.011, t=-2.43, icir=-0.082, net=-0.1091, evidence=本库实测（真实A股面板 2020–2026）"
+   },
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.88,
+   "review_priority": "P1",
+   "std_status": "ok",
+   "std_in_panel": true,
+   "std_fields": [
+    "open",
+    "prev_close"
+   ],
+   "std_formula": "MEAN(open / prev_close - 1, 20)",
+   "frozen_version": "catalog_definition",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "5bcb564bb344696e",
+   "frozen_file": "factors/nret_20.json"
+  },
+  {
+   "id": 152,
+   "name": "intraday_rev_20",
+   "category": "动量与反转因子",
+   "hypothesis_tag": "公开因子库-动量与反转",
+   "source_type": "公开因子库",
+   "hit_type": "factor_mining",
+   "hit_type_reason": "title:因子",
+   "is_factor_research": true,
+   "direction": "positive",
+   "direction_basis": "catalog 自报复现实测 IC=0.017（ICIR=0.0845, t=2.5），方向按 IC 符号记为 positive",
+   "calc_expr": "-MEAN(close / open - 1, 20)",
+   "raw_formula": "−mean20(收盘/开盘−1)",
+   "normalized_formula": "-MEAN(close / open - 1, 20)",
+   "definition": "−mean20(收盘/开盘−1)",
+   "financial_logic": "日内收益（收盘/开盘−1）的后续反转，catalog 口径取 20 日均值并加负号。",
+   "variables": [
+    {
+     "symbol": "open",
+     "meaning": "开盘价（复权基准）"
+    },
+    {
+     "symbol": "close",
+     "meaning": "收盘价（复权基准）"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog",
+   "authors_institution": "Hanming-C (GitHub factor-catalog)",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
+   "review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "open_issues": [
+    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+    "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：cost_adjusted_return",
+    "点时规则：catalog 注明「t日收盘后可得」",
+    "catalog 实施注意：天风双周报称近一周1个月日内反转表现最优；日内收益与隔夜收益信息结构不同",
+    "与我方 reversal_1m 同属反转族，但只用日内腿（close/open）"
+   ],
+   "metrics": {
+    "ic_mean": 0.017,
+    "rank_ic_mean": null,
+    "icir": 0.0845,
+    "t_stat": 2.5,
+    "ls_return": null,
+    "quote": "catalog_dictionary_1125.csv（factor=INTRADAY_REV_20）: ic=0.017, t=2.5, icir=0.0845, net=-0.0986, evidence=本库实测（真实A股面板 2020–2026）"
+   },
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.88,
+   "review_priority": "P1",
+   "std_status": "ok",
+   "std_in_panel": true,
+   "std_fields": [
+    "close",
+    "open"
+   ],
+   "std_formula": "-MEAN(close / open - 1, 20)",
+   "frozen_version": "catalog_definition",
+   "frozen_at": "2026-12-22T10:01:13Z",
+   "record_sha256": "4abd19dd8c49e4e0",
+   "frozen_file": "factors/intraday_rev_20.json"
   }
  ],
  "papers": [
@@ -8296,11 +8741,11 @@
   }
  ],
  "stats": {
-  "n_factors": 124,
+  "n_factors": 130,
   "n_categories": 7,
-  "n_sources": 49,
-  "n_review_open": 240,
-  "n_runs": 3
+  "n_sources": 50,
+  "n_review_open": 246,
+  "n_runs": 4
  },
  "tracking": [
   {

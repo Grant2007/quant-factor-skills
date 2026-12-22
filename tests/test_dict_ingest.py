@@ -54,7 +54,9 @@ def tmp_dict(tmp_path: Path) -> Path:
 def test_dictionary_invariants():
     """字典本体的一致性：无重复、分级与状态对得上、指纹可复算。"""
     d = json.loads(DICT.read_text(encoding="utf-8"))
-    assert len(d) == 124, f"字典条数变了: {len(d)}"
+    assert len(d) == 130, f"字典条数变了: {len(d)}"
+    # 130 = 124 + 6 条「跨源对照可算缺口」（2026-12-22 五期 catalog_gaps_to_records.py --apply：
+    #        Hanming-C/factor-catalog 有、我方没有、字段全在 22 列真值面板内的因子）
     # 124 = 97（119 − 22 条跟踪/观市占位改判到 tracking_leads 表）+ 27 条候选池非跟踪类研报
     # （2026-12-22 broker_pool_to_records.py --apply：is_diary=False 且不在字典的研报）
     # 97 = 119 条 − 22 条跟踪/观市类占位记录（2026-12-22 改判到 tracking_leads 表，
@@ -65,7 +67,9 @@ def test_dictionary_invariants():
         assert r["_fingerprint"] == fingerprint(r["factor_name"], r["calc_expr"])
         want = "dictionary_only" if r["screening_status"] == "rejected" else "candidate"
         assert r["dict_tier"] == want, f"{r['factor_name']}: tier 与 status 不一致"
-        assert r["source_type"] in {"高校论文", "券商研报"}
+        # 2026-12-22 五期：新增「公开因子库」来源（factor-catalog 6 条可算缺口），
+        # schema 的 source_type 枚举本来就含这三值，这里同步放开。
+        assert r["source_type"] in {"高校论文", "券商研报", "公开因子库"}, r["source_type"]
 
 
 def test_ingest_is_idempotent(tmp_dict: Path, tmp_path: Path):
