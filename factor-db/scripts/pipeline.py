@@ -55,6 +55,9 @@ STEPS = {
     # 宏观/行研/观点类，纯浪费 token；这一步把类别写进字典，下游只看 is_factor_research=true。
     # 必须排在 score --sync-db 之前：sqlite 是导出真源，标签要先进字典再进库。
     "hit_type": ("classify_hit_type.py", ["--apply", "--dict", "../factor_dict.json", "--report"]),
+    # 2026-12-22 六期：八门实测结果回写（am batch_summary.csv -> gate_validation + 升级
+    # needs_human_review -> qualified_candidate）。真源是验证器，必须排在 score --sync-db 之前。
+    "gate_results": ("apply_gate_results.py", ["--apply"]),
     "score": ("../../scripts/score_dict.py", ["--sync-db"]),
     # 2026-12-22 五期：review_queue 卫生（已 rejected 因子仍挂 open 的遗留行 + 理由已过时的行）
     # 只动 review_queue.resolved，不改字典；幂等（只对 resolved=0 操作）。放在 freeze/export
@@ -103,7 +106,8 @@ def main() -> int:
     if args.broker:
         plan += ["broker", "broker_enrich"]
     plan += ["broker_tracking", "broker_pool", "ingest", "ingest2", "normalize",
-             "catalog_gaps", "hit_type", "score", "review_clean", "freeze", "export"]
+             "catalog_gaps", "hit_type", "gate_results", "score", "review_clean",
+             "freeze", "export"]
 
     print("plan:", " -> ".join(plan))
     if args.dry_run:

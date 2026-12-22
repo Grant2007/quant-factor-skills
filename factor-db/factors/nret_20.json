@@ -3,9 +3,9 @@
   "factor_name": "nret_20",
   "slug": "nret_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-22T10:01:13Z",
+  "frozen_at": "2026-12-22T10:20:14Z",
   "fingerprint": "f08af5b84a05ad35",
-  "record_sha256": "5bcb564bb344696e",
+  "record_sha256": "ea6f7c652a075b8c",
   "frozen_file": "factors/nret_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -86,10 +86,8 @@
    "score_100": 75.0,
    "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
-  "screening_status": "needs_human_review",
-  "needs_human_review_reasons": [
-   "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
-  ],
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
   "open_issues": [
    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
    "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return,dd_vol_ratio",
@@ -108,8 +106,9 @@
    "needs_human_review_reasons": [
     "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
    ],
-   "recommended_status": "needs_human_review",
-   "review_priority": "P1"
+   "recommended_status": "qualified_candidate",
+   "review_priority": "P1",
+   "gate_evidence": "am-upstream batch_run_13/batch_summary.csv (8 gates)"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -126,6 +125,17 @@
   "score_grade": "A",
   "score_final": 91.0,
   "score_evidence_completeness": 0.88,
-  "review_priority": "P1"
+  "review_priority": "P1",
+  "gate_validation": {
+   "source": "am-upstream batch_run_13/batch_summary.csv (8 gates)",
+   "status": "validated",
+   "failed_gates": [],
+   "rank_ic_mean": 0.013892,
+   "rank_ic_t": 2.97472,
+   "net_annualized": 0.007029,
+   "style_r2": 0.166616,
+   "retention": 0.590599,
+   "coverage": 0.994643
+  }
  }
 }

@@ -3,9 +3,9 @@
   "factor_name": "amihud_20",
   "slug": "amihud_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-22T10:01:13Z",
+  "frozen_at": "2026-12-22T10:20:14Z",
   "fingerprint": "b696b3e0c87144ff",
-  "record_sha256": "441eab3d6eb7570e",
+  "record_sha256": "84dcaba0e8424425",
   "frozen_file": "factors/amihud_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -125,6 +125,19 @@
   "score_grade": "A",
   "score_final": 91.0,
   "score_evidence_completeness": 0.88,
-  "review_priority": "P1"
+  "review_priority": "P1",
+  "gate_validation": {
+   "source": "am-upstream batch_run_13/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "rank_ic_mean": -0.015406,
+   "rank_ic_t": -3.349558,
+   "net_annualized": -0.081758,
+   "style_r2": 0.671883,
+   "retention": 1.353946,
+   "coverage": 0.994643
+  }
  }
 }

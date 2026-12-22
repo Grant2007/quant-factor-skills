@@ -3,9 +3,9 @@
   "factor_name": "intraday_rev_20",
   "slug": "intraday_rev_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-22T10:01:13Z",
+  "frozen_at": "2026-12-22T10:20:14Z",
   "fingerprint": "f0660f6da00d72d2",
-  "record_sha256": "4abd19dd8c49e4e0",
+  "record_sha256": "b9eaade9cdd2e736",
   "frozen_file": "factors/intraday_rev_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -126,6 +126,19 @@
   "score_grade": "A",
   "score_final": 91.0,
   "score_evidence_completeness": 0.88,
-  "review_priority": "P1"
+  "review_priority": "P1",
+  "gate_validation": {
+   "source": "am-upstream batch_run_13/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "rank_ic_mean": 0.01295,
+   "rank_ic_t": 1.896073,
+   "net_annualized": -0.119921,
+   "style_r2": 0.217246,
+   "retention": 0.809038,
+   "coverage": 0.994911
+  }
  }
 }

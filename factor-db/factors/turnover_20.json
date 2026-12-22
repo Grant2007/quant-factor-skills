@@ -3,9 +3,9 @@
   "factor_name": "turnover_20",
   "slug": "turnover_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-22T10:01:13Z",
+  "frozen_at": "2026-12-22T10:20:14Z",
   "fingerprint": "52e30528a4c420d2",
-  "record_sha256": "2e91a0e6f39a0a08",
+  "record_sha256": "cd6a230401ba6cb2",
   "frozen_file": "factors/turnover_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -121,6 +121,20 @@
   "score_grade": "A",
   "score_final": 91.0,
   "score_evidence_completeness": 0.88,
-  "review_priority": "P1"
+  "review_priority": "P1",
+  "gate_validation": {
+   "source": "am-upstream batch_run_13/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "residual_ic",
+    "cost_adjusted_return"
+   ],
+   "rank_ic_mean": 0.0488,
+   "rank_ic_t": 5.218873,
+   "net_annualized": -0.090438,
+   "style_r2": 0.529731,
+   "retention": 0.075596,
+   "coverage": 0.994911
+  }
  }
 }
