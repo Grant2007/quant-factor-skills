@@ -1233,11 +1233,11 @@
  },
  {
   "factor_name": "dw_rpv",
-  "calc_expr": "待公式：RPV 的构造式未在公开摘要给出（原文 24 页，PDF 需登录），需人工取原文补齐",
+  "calc_expr": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
-  "direction": "positive",
+  "direction": "negative",
   "universe": "A股全市场（剔除ST/停牌/上市<60日）",
   "winsorize": "cross_sectional_mad_3sigma_daily",
   "neutralize": "industry+size（申万一级 + log流通市值）",
@@ -1245,15 +1245,15 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
   "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
-  "screening_status": "rejected"
+  "screening_status": "needs_human_review"
  },
  {
   "factor_name": "dw_gtr",
-  "calc_expr": "待公式：GTR 的构造式未在公开摘要给出（原文 24 页，PDF 需登录），需人工取原文补齐",
+  "calc_expr": "GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（月末计算，横截面市值中性化）",
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
-  "direction": "positive",
+  "direction": "negative",
   "universe": "A股全市场（剔除ST/停牌/上市<60日）",
   "winsorize": "cross_sectional_mad_3sigma_daily",
   "neutralize": "industry+size（申万一级 + log流通市值）",
@@ -1261,15 +1261,15 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
   "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
-  "screening_status": "rejected"
+  "screening_status": "needs_human_review"
  },
  {
   "factor_name": "dw_utd",
-  "calc_expr": "待公式：UTD 的构造式未在公开摘要给出（原文 24 页，PDF 需登录），需人工取原文补齐",
+  "calc_expr": "UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟成交量 / 流通股本 )（当日分钟换手率的标准差，月末回溯20交易日）",
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
-  "direction": "positive",
+  "direction": "negative",
   "universe": "A股全市场（剔除ST/停牌/上市<60日）",
   "winsorize": "cross_sectional_mad_3sigma_daily",
   "neutralize": "industry+size（申万一级 + log流通市值）",
@@ -1277,15 +1277,15 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
   "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
-  "screening_status": "rejected"
+  "screening_status": "needs_human_review"
  },
  {
   "factor_name": "dw_momentum_volume_adjusted",
-  "calc_expr": "待公式：动量因子切割 + 成交量修正（日内/隔夜高换手分组），摘要给出方向性结论但未给完整算式",
+  "calc_expr": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟成交量)，上午/下午各取最大的20%（各24分钟）作为聪明时段",
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
-  "direction": "positive",
+  "direction": "negative",
   "universe": "A股全市场（剔除ST/停牌/上市<60日）",
   "winsorize": "cross_sectional_mad_3sigma_daily",
   "neutralize": "industry+size（申万一级 + log流通市值）",
@@ -1293,15 +1293,15 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“求索动量因子”系列研究（五）：成交量对动量因子的修正——殊途同归的聪明版（样本外更新）",
   "source_url": "https://www.hibor.com.cn/data/1491c03a1bf6eda964dd86619cdeadb4.html",
-  "screening_status": "rejected"
+  "screening_status": "needs_human_review"
  },
  {
   "factor_name": "dw_candle_five_price_proxy",
-  "calc_expr": "待公式：以 K 线五个关键价位（O/H/L/C 及另一价）构造的全天涨跌代理变量，摘要未给算式",
+  "calc_expr": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
-  "direction": "positive",
+  "direction": "negative",
   "universe": "A股全市场（剔除ST/停牌/上市<60日）",
   "winsorize": "cross_sectional_mad_3sigma_daily",
   "neutralize": "industry+size（申万一级 + log流通市值）",
@@ -1309,7 +1309,7 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线",
   "source_url": "https://www.hibor.com.cn/data/5dd912d980863ef1d47028c8152240d5.html",
-  "screening_status": "rejected"
+  "screening_status": "needs_human_review"
  },
  {
   "factor_name": "dw_e2e_fundamental_nn",
@@ -1457,7 +1457,7 @@
  },
  {
   "factor_name": "hibor_6cebfdfe",
-  "calc_expr": "待公式：华福证券-由指数四维状态驱动宽基择时（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "calc_expr": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = 成交额占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，仅在基础仓位上额外压缩高估暴露",
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1469,7 +1469,7 @@
   "label_horizon": 20,
   "source_title": "华福证券-由指数四维状态驱动宽基择时",
   "source_url": "https://www.hibor.com.cn/data/37ff645786840dba7f6cd06a80f33a82.html",
-  "screening_status": "rejected"
+  "screening_status": "needs_human_review"
  },
  {
   "factor_name": "hibor_ad6e2bdf",

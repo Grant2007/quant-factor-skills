@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 10:20 UTC",
+ "generated_at": "2026-12-22 02:19 UTC",
  "dictionary": {
   "total": 119,
   "categories": {
@@ -12,18 +12,18 @@
    "流动性因子": 6
   },
   "statuses": {
-   "rejected": 85,
-   "needs_human_review": 32,
+   "rejected": 79,
+   "needs_human_review": 38,
    "qualified_candidate": 2
   },
   "dict_tiers": {
-   "dictionary_only": 85,
-   "candidate": 34
+   "dictionary_only": 79,
+   "candidate": 40
   },
   "evidence_tiers": {
-   "model_level_only": 85,
-   "single_factor_metric": 31,
-   "single_factor_portfolio": 3
+   "model_level_only": 79,
+   "single_factor_metric": 36,
+   "single_factor_portfolio": 4
   },
   "frequencies": {
    "日频": 96,
@@ -35,8 +35,8 @@
    "跨市场含A股": 11
   },
   "evidence_levels": {
-   "full_text": 75,
-   "prose_archive": 44
+   "full_text": 81,
+   "prose_archive": 38
   },
   "source_types": {
    "高校论文": 75,
@@ -4210,53 +4210,59 @@
    "category": "动量与反转因子",
    "hypothesis_tag": "券商研报-动量与反转",
    "source_type": "券商研报",
-   "direction": "positive",
-   "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
-   "calc_expr": "待公式：RPV 的构造式未在公开摘要给出（原文 24 页，PDF 需登录），需人工取原文补齐",
-   "raw_formula": "摘要未给出算式（原文：东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高，需取 PDF 正文）",
-   "normalized_formula": "待公式：dw_rpv（摘要仅给方向性结论）",
-   "definition": "RPV 价量因子（东吴「技术分析拥抱选股因子」系列）；摘要称「几乎没有发生回撤」，多空对冲净值创新高。",
+   "direction": "negative",
+   "direction_basis": "原文表4 自报月度IC均值 -0.028、RankIC -0.046 → 负向（因子值越低下期收益越高）",
+   "calc_expr": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
+   "raw_formula": "每日计算日内涨跌（收盘价减开盘价）、日内换手率（全天换手率减开盘集合竞价换手率），月末回看20个交易日求二者相关系数得CCOIV；每日计算隔夜涨跌（当日开盘价减前收盘价）并取前一日全天换手率，月末回看20个交易日求相关系数得COV；月末分别横截面标准化后，以标准化CCOIV减去标准化COV，再做市值中性化，得到RPV。",
+   "normalized_formula": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
+   "definition": "新价量相关性 RPV：日内价量相关（CCOIV）与隔夜价量相关（COV）之差，市值中性化后作为月度选股因子；因子值越低、下期收益越高（原文分组1－分组10 为正）。",
    "financial_logic": "东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。",
    "variables": [
     {
-     "symbol": "N/A",
-     "meaning": "摘要未给变量表，需查原文"
+     "symbol": "CCOIV",
+     "meaning": "日内涨跌与日内换手率的20日相关系数（月末计算）"
+    },
+    {
+     "symbol": "COV",
+     "meaning": "隔夜涨跌与前一日换手率的20日相关系数（月末计算）"
+    },
+    {
+     "symbol": "intraday_turnover",
+     "meaning": "全天换手率 − 开盘集合竞价换手率"
     }
    ],
    "frequency": "日频",
    "market": "A股",
-   "sample_period": "摘要未披露（需查原文）",
+   "sample_period": "2014-01 ~ 2026-10（月度调仓，全体A股，剔除ST/停牌/上市不足60个交易日次新股）",
    "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
    "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
    "authors_institution": "东吴证券 高子剑",
-   "evidence_tier": "model_level_only",
-   "evidence_level": "prose_archive",
-   "access_status": "public_prose_archive",
-   "screening_status": "rejected",
-   "dict_tier": "dictionary_only",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）",
-    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
-    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）"
    ],
    "open_issues": [
-    "RPV 公式未公开（慧博摘要），需取东吴原文"
+    "公式已从 PDF 正文补齐；尚需按本地面板落实现（集合竞价换手率字段）"
    ],
    "metrics": {
-    "ic_mean": null,
-    "rank_ic_mean": null,
-    "icir": null,
+    "ic_mean": -0.028,
+    "rank_ic_mean": -0.046,
+    "icir": -1.83,
     "t_stat": null,
-    "ls_return": null,
-    "quote": null
+    "ls_return": "15.20%（年化，月度胜率72.73%，最大回撤5.52%）",
+    "quote": "表4 新价量相关性 RPV 标准回测绩效指标（2014年1月至2026年10月）：月度IC均值 -0.028、年化ICIR -1.83、月度RankIC均值 -0.046、年化RankICIR -2.65、年化收益15.20%、最大回撤5.52%"
    },
-   "reproducibility": 74.0,
-   "research_quality": 70.0,
-   "score_grade": "B",
-   "score_final": 79.4,
-   "score_completeness": 0.59,
-   "review_priority": "P4"
+   "reproducibility": 84.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 87.4,
+   "score_completeness": 0.88,
+   "review_priority": "P1"
   },
   {
    "id": 79,
@@ -4264,53 +4270,55 @@
    "category": "动量与反转因子",
    "hypothesis_tag": "券商研报-动量与反转",
    "source_type": "券商研报",
-   "direction": "positive",
-   "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
-   "calc_expr": "待公式：GTR 的构造式未在公开摘要给出（原文 24 页，PDF 需登录），需人工取原文补齐",
-   "raw_formula": "摘要未给出算式（原文：东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高，需取 PDF 正文）",
-   "normalized_formula": "待公式：dw_gtr（摘要仅给方向性结论）",
-   "definition": "GTR 价量因子（东吴系列）；摘要称「几乎没有发生回撤」，多空对冲净值创新高。",
+   "direction": "negative",
+   "direction_basis": "原文表6 自报月度IC均值 -0.025、RankIC -0.039 → 负向",
+   "calc_expr": "GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（月末计算，横截面市值中性化）",
+   "raw_formula": "逐日计算换手率变化率，即当日换手率除以前一日换手率再减1。每月月底回溯过去20个交易日，计算日换手率变化率的标准差，并在月末横截面上做市值中性化，得到GTR。",
+   "normalized_formula": "GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（月末计算，横截面市值中性化）",
+   "definition": "换手率变化率的稳定 GTR：日换手率变化率的20日标准差，市值中性化后的月度选股因子。",
    "financial_logic": "东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。",
    "variables": [
     {
-     "symbol": "N/A",
-     "meaning": "摘要未给变量表，需查原文"
+     "symbol": "turnover_t",
+     "meaning": "当日换手率"
+    },
+    {
+     "symbol": "std_20d",
+     "meaning": "过去20个交易日的标准差（月末回溯）"
     }
    ],
    "frequency": "日频",
    "market": "A股",
-   "sample_period": "摘要未披露（需查原文）",
+   "sample_period": "2014-01 ~ 2026-10（月度调仓，全体A股，剔除ST/停牌/上市不足60个交易日次新股）",
    "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
    "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
    "authors_institution": "东吴证券 高子剑",
-   "evidence_tier": "model_level_only",
-   "evidence_level": "prose_archive",
-   "access_status": "public_prose_archive",
-   "screening_status": "rejected",
-   "dict_tier": "dictionary_only",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）",
-    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
-    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）"
    ],
    "open_issues": [
-    "GTR 公式未公开（慧博摘要），需取东吴原文"
+    "公式已从 PDF 正文补齐；尚需按本地面板落实现"
    ],
    "metrics": {
-    "ic_mean": null,
-    "rank_ic_mean": null,
-    "icir": null,
+    "ic_mean": -0.025,
+    "rank_ic_mean": -0.039,
+    "icir": -1.82,
     "t_stat": null,
-    "ls_return": null,
-    "quote": null
+    "ls_return": "11.84%（年化，月度胜率64.29%，最大回撤5.50%）",
+    "quote": "表6 换手率变化率的稳定 GTR 标准回测绩效指标（2014年1月至2026年10月）：月度IC均值 -0.025、年化ICIR -1.82、月度RankIC均值 -0.039、年化RankICIR -2.62、年化收益11.84%、最大回撤5.50%"
    },
-   "reproducibility": 74.0,
-   "research_quality": 70.0,
-   "score_grade": "B",
-   "score_final": 79.4,
-   "score_completeness": 0.59,
-   "review_priority": "P4"
+   "reproducibility": 84.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 87.4,
+   "score_completeness": 0.88,
+   "review_priority": "P1"
   },
   {
    "id": 80,
@@ -4318,53 +4326,55 @@
    "category": "动量与反转因子",
    "hypothesis_tag": "券商研报-动量与反转",
    "source_type": "券商研报",
-   "direction": "positive",
-   "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
-   "calc_expr": "待公式：UTD 的构造式未在公开摘要给出（原文 24 页，PDF 需登录），需人工取原文补齐",
-   "raw_formula": "摘要未给出算式（原文：东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高，需取 PDF 正文）",
-   "normalized_formula": "待公式：dw_utd（摘要仅给方向性结论）",
-   "definition": "UTD 价量因子（东吴系列）；摘要称「几乎没有发生回撤」，多空对冲净值创新高。",
+   "direction": "negative",
+   "direction_basis": "原文表12 自报月度IC均值 -0.041、RankIC -0.069 → 负向",
+   "calc_expr": "UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟成交量 / 流通股本 )（当日分钟换手率的标准差，月末回溯20交易日）",
+   "raw_formula": "每日用分钟成交量除以当日流通股本得到分钟换手率；计算当日分钟换手率的标准差得TurnVol_daily；每月月底回溯过去20个交易日，分别计算TurnVol_daily的均值和标准差，用20日标准差除以20日均值，并在月末横截面上做市值中性化，得到UTD。",
+   "normalized_formula": "UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟成交量 / 流通股本 )（当日分钟换手率的标准差，月末回溯20交易日）",
+   "definition": "换手率分布均匀度 UTD：日内分钟换手率标准差的20日均值调整后水平（20日std / 20日均值），市值中性化后的月度选股因子。",
    "financial_logic": "东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。",
    "variables": [
     {
-     "symbol": "N/A",
-     "meaning": "摘要未给变量表，需查原文"
+     "symbol": "TurnVol_daily",
+     "meaning": "当日分钟换手率（分钟成交量/流通股本）的标准差"
+    },
+    {
+     "symbol": "mean_20d / std_20d",
+     "meaning": "过去20个交易日的均值 / 标准差（月末回溯）"
     }
    ],
    "frequency": "日频",
    "market": "A股",
-   "sample_period": "摘要未披露（需查原文）",
+   "sample_period": "2014-01 ~ 2026-10（月度调仓，全体A股，剔除ST/停牌/上市不足60个交易日次新股）",
    "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
    "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
    "authors_institution": "东吴证券 高子剑",
-   "evidence_tier": "model_level_only",
-   "evidence_level": "prose_archive",
-   "access_status": "public_prose_archive",
-   "screening_status": "rejected",
-   "dict_tier": "dictionary_only",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）",
-    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
-    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）"
    ],
    "open_issues": [
-    "UTD 公式未公开（慧博摘要），需取东吴原文"
+    "公式已从 PDF 正文补齐；依赖分钟级成交量，本地真值面板目前仅日频，需另取分钟数据"
    ],
    "metrics": {
-    "ic_mean": null,
-    "rank_ic_mean": null,
-    "icir": null,
+    "ic_mean": -0.041,
+    "rank_ic_mean": -0.069,
+    "icir": -2.63,
     "t_stat": null,
-    "ls_return": null,
-    "quote": null
+    "ls_return": "19.83%（年化，月度胜率79.22%，最大回撤7.88%）",
+    "quote": "表12 换手率分布均匀度 UTD 标准回测绩效指标（2014年1月至2026年10月）：月度IC均值 -0.041、年化ICIR -2.63、月度RankIC均值 -0.069、年化RankICIR -3.91、年化收益19.83%、最大回撤7.88%"
    },
-   "reproducibility": 74.0,
-   "research_quality": 70.0,
-   "score_grade": "B",
-   "score_final": 79.4,
-   "score_completeness": 0.59,
-   "review_priority": "P4"
+   "reproducibility": 84.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 87.4,
+   "score_completeness": 0.88,
+   "review_priority": "P1"
   },
   {
    "id": 81,
@@ -4372,53 +4382,59 @@
    "category": "动量与反转因子",
    "hypothesis_tag": "券商研报-动量与反转",
    "source_type": "券商研报",
-   "direction": "positive",
-   "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
-   "calc_expr": "待公式：动量因子切割 + 成交量修正（日内/隔夜高换手分组），摘要给出方向性结论但未给完整算式",
-   "raw_formula": "摘要未给出算式（原文：东吴证券-“求索动量因子”系列研究（五）：成交量对动量因子的修正——殊途同归的聪明版（样本外更新），需取 PDF 正文）",
-   "normalized_formula": "待公式：dw_momentum_volume_adjusted（摘要仅给方向性结论）",
-   "definition": "东吴（高子剑）「求索动量因子」系列之五：把日内收益与隔夜收益按换手率分组——日内高换手→反转信号，前日高换手→隔夜动量信号。",
+   "direction": "negative",
+   "direction_basis": "原文表6 自报 IC -0.046、RankIC -0.070；正文按因子值最小的10%建组合 → 负向",
+   "calc_expr": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟成交量)，上午/下午各取最大的20%（各24分钟）作为聪明时段",
+   "raw_formula": "分钟“聪明”指标=|分钟股价涨跌幅|/分钟成交量的平方根；每个交易日上下午各筛选聪明指标最大的20%（各24分钟）作为聪明时段，用聪明时段成交量替代原上下午成交量，得到聪明换手率并切割上下午收益率得日内因子，标准化相加得day_smart；隔夜收益按前一交易日14:31-15:00换手率分5组，取第1组与第5组标准化后相减得night_1430；day_smart与night_1430标准化后相加得mom_1430_smart。",
+   "normalized_formula": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟成交量)，上午/下午各取最大的20%（各24分钟）作为聪明时段",
+   "definition": "殊途同归聪明版动量 mom_1430_smart：上午/下午“聪明时段”换手率切割的日内收益因子，与 14:31-15:00 换手率切割的隔夜因子，横截面标准化后等权相加的月度动量因子。",
    "financial_logic": "东吴量化「动量因子切割」研究基础上加入量信息：日内高换手率对应的日内收益提供反转信号，前一交易日高换手率对应的隔夜收益提供动量信号。本文寻找更有效特征加强动量信号。",
    "variables": [
     {
-     "symbol": "N/A",
-     "meaning": "摘要未给变量表，需查原文"
+     "symbol": "聪明指标",
+     "meaning": "|分钟涨跌幅| / sqrt(分钟成交量)，衡量单根分钟K线的知情交易强度"
+    },
+    {
+     "symbol": "day_smart",
+     "meaning": "聪明时段换手率切割得到的日内因子（上午＋下午标准化相加）"
+    },
+    {
+     "symbol": "night_1430",
+     "meaning": "14:31-15:00 换手率切割隔夜收益得到的隔夜因子（低换手组 − 高换手组）"
     }
    ],
    "frequency": "日频",
    "market": "A股",
-   "sample_period": "摘要未披露（需查原文）",
+   "sample_period": "2009-01-01 ~ 2026-05-29（IC 检验）；回测区间 2014-01-01 ~ 2026-05-29（全体A股，剔除ST/停牌/上市不足60个交易日次新股）",
    "source_title": "东吴证券-“求索动量因子”系列研究（五）：成交量对动量因子的修正——殊途同归的聪明版（样本外更新）",
    "source_url": "https://www.hibor.com.cn/data/1491c03a1bf6eda964dd86619cdeadb4.html",
    "authors_institution": "东吴证券 高子剑",
-   "evidence_tier": "model_level_only",
-   "evidence_level": "prose_archive",
-   "access_status": "public_prose_archive",
-   "screening_status": "rejected",
-   "dict_tier": "dictionary_only",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）",
-    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
-    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）"
    ],
    "open_issues": [
-    "切割阈值与加权方式未公开（慧博摘要），需取原文"
+    "公式已从 PDF 正文补齐；依赖分钟级行情（分钟成交量/涨跌幅、14:31-15:00 换手率），本地面板仅日频"
    ],
    "metrics": {
-    "ic_mean": null,
-    "rank_ic_mean": null,
-    "icir": null,
+    "ic_mean": -0.046,
+    "rank_ic_mean": -0.07,
+    "icir": -2.26,
     "t_stat": null,
-    "ls_return": null,
-    "quote": null
+    "ls_return": "21.44%（年化，月度胜率76.35%，最大回撤7.83%）",
+    "quote": "表6 改进前后日内因子、动量因子的10分组多空对冲绩效指标：mom_1430_smart IC -0.046、ICIR -2.26、RankIC -0.070、年化收益21.44%、最大回撤7.83%"
    },
-   "reproducibility": 82.0,
-   "research_quality": 70.0,
+   "reproducibility": 84.0,
+   "research_quality": 75.0,
    "score_grade": "A",
-   "score_final": 84.2,
-   "score_completeness": 0.59,
-   "review_priority": "P4"
+   "score_final": 87.4,
+   "score_completeness": 0.88,
+   "review_priority": "P1"
   },
   {
    "id": 82,
@@ -4426,53 +4442,59 @@
    "category": "动量与反转因子",
    "hypothesis_tag": "券商研报-动量与反转",
    "source_type": "券商研报",
-   "direction": "positive",
-   "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
-   "calc_expr": "待公式：以 K 线五个关键价位（O/H/L/C 及另一价）构造的全天涨跌代理变量，摘要未给算式",
-   "raw_formula": "摘要未给出算式（原文：东吴证券-“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线，需取 PDF 正文）",
-   "normalized_formula": "待公式：dw_candle_five_price_proxy（摘要仅给方向性结论）",
-   "definition": "东吴（高子剑）：用 K 线五价位替代「昨收→今收」作为全天涨跌代理，属「技术分析拥抱选股因子」系列第十七篇。",
+   "direction": "negative",
+   "direction_basis": "原文表5 自报月度IC均值 -0.049、RankIC -0.049，分组1（因子值最低）为多头 → 负向",
+   "calc_expr": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
+   "raw_formula": "KPLUS = PLUS − NRet = [(2C今 − H今 − L今) − (O今 − C昨)] / C昨；每月月底回溯过去20个交易日，计算每日KPLUS的平均值，再进行市值中性化，得到月度选股因子。",
+   "normalized_formula": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
+   "definition": "KPLUS：以今日收盘价与昨日收盘价为参照的五价影线差（PLUS）减去隔夜收益（NRet）的全天涨跌代理变量，20日均值后市值中性化，月度选股用。",
    "financial_logic": "传统日收益只用昨收与今收，难以刻画开盘后真实价格路径。本文在第二篇《上下影线，蜡烛好还是威廉好？》基础上，重新审视一根K线的五个关键价格（最高价、最低价…），构造全天涨跌的更好代理变量。",
    "variables": [
     {
-     "symbol": "N/A",
-     "meaning": "摘要未给变量表，需查原文"
+     "symbol": "C_t / O_t / H_t / L_t",
+     "meaning": "当日收盘/开盘/最高/最低价"
+    },
+    {
+     "symbol": "C_{t-1}",
+     "meaning": "前一交易日收盘价"
+    },
+    {
+     "symbol": "PLUS",
+     "meaning": "以今日收盘为参照的影线差：(2C今 − H今 − L今)/C昨"
     }
    ],
    "frequency": "日频",
    "market": "A股",
-   "sample_period": "摘要未披露（需查原文）",
+   "sample_period": "2014-01-01 ~ 2024-12-31（月度调仓，全体A股；参数敏感性另测40/60日窗口）",
    "source_title": "东吴证券-“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线",
    "source_url": "https://www.hibor.com.cn/data/5dd912d980863ef1d47028c8152240d5.html",
    "authors_institution": "东吴证券 高子剑",
-   "evidence_tier": "model_level_only",
-   "evidence_level": "prose_archive",
-   "access_status": "public_prose_archive",
-   "screening_status": "rejected",
-   "dict_tier": "dictionary_only",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）",
-    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
-    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）"
    ],
    "open_issues": [
-    "五价位的具体加权式未公开（慧博摘要），需取原文"
+    "公式已从 PDF 正文补齐；原文样本截至 2024-12-31，需本地重跑到最新交易日"
    ],
    "metrics": {
-    "ic_mean": null,
-    "rank_ic_mean": null,
-    "icir": null,
+    "ic_mean": -0.049,
+    "rank_ic_mean": -0.049,
+    "icir": -2.329,
     "t_stat": null,
-    "ls_return": null,
-    "quote": null
+    "ls_return": "25.87%（年化，月度胜率77.10%，最大回撤6.04%）",
+    "quote": "表5 KPLUS标准回测绩效指标（2014/01/01-2024/12/31）：月度IC均值 -0.049、年化ICIR -2.329、月度RankIC均值 -0.049、年化RankICIR -1.977、年化收益25.87%、最大回撤6.04%"
    },
-   "reproducibility": 82.0,
-   "research_quality": 70.0,
+   "reproducibility": 84.0,
+   "research_quality": 75.0,
    "score_grade": "A",
-   "score_final": 84.2,
-   "score_completeness": 0.59,
-   "review_priority": "P4"
+   "score_final": 87.4,
+   "score_completeness": 0.88,
+   "review_priority": "P1"
   },
   {
    "id": 83,
@@ -4964,50 +4986,67 @@
    "hypothesis_tag": "券商研报-动量与反转",
    "source_type": "券商研报",
    "direction": "positive",
-   "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
-   "calc_expr": "待公式：华福证券-由指数四维状态驱动宽基择时（慧博公开摘要未给完整算式，需 PDF 原文）",
-   "raw_formula": "摘要未给出算式（原文：华福证券-由指数四维状态驱动宽基择时，需取 PDF 正文）",
-   "normalized_formula": "待公式：hibor_6cebfdfe（摘要仅给方向性结论）",
-   "definition": "市场复盘：行情节奏与指标状态各异，宽基择时需以趋势确认为主线、结合多维信息。以沪深300为例，2014年6月以来的九个阶段既有短期急涨急跌，也有长周期上行和调整。2015年6月12日至8月26日下跌43.3%，历时52个交易日；2021年2月10日至2024年2月5日下跌44.9%，持续724个...",
+   "direction_basis": "原文为择时策略而非单因子：策略年化/夏普均高于指数基准（p41）→ 记为正向（票数越高、仓位越高）",
+   "calc_expr": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = 成交额占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，仅在基础仓位上额外压缩高估暴露",
+   "raw_formula": "表：四维状态刻画的因子构成与算法说明——趋势：均线位置 C/MA(m)-1；唐奇安通道位置 (C−LL)/(HH−LL)；广度：相对扩散指数 RDSI（个股收益高于中证全指成分同期收益中位数记1否则记0，再按指数内总市值权重加总）；拥挤：成交额占比 A_t/A_t^全A；波动：下行波动比 DR=下行波动/总波动；整体波幅 ATR=MA(TR,n)/C。合成规则：趋势、广度、拥挤度、波动各占一票，按有效票数形成空仓/半仓/满仓三档基础仓位；估值层不参与投票，在基础仓位之上按高估状态额外压缩仓位，形成最终每日仓位。",
+   "normalized_formula": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = 成交额占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，仅在基础仓位上额外压缩高估暴露",
+   "definition": "指数四维状态择时：趋势（均线位置、唐奇安通道位置）、广度（RDSI）、拥挤（成交额占比）、波动（下行波动比 DR、ATR 波幅）四个维度各投一票，按有效票数给出空仓/半仓/满仓三档基础仓位；估值层再按高估读数压缩仓位。原文对沪深300/中证500/中证1000/创业板指分别择时。",
    "financial_logic": "市场复盘：行情节奏与指标状态各异，宽基择时需以趋势确认为主线、结合多维信息。以沪深300为例，2014年6月以来的九个阶段既有短期急涨急跌，也有长周期上行和调整。2015年6月12日至8月26日下跌43.3%，历时52个交易日；2021年2月10日至2024年2月5日下跌44.9%，持续724个...",
    "variables": [
     {
-     "symbol": "N/A",
-     "meaning": "摘要未给变量表，需查原文"
+     "symbol": "C / MA(m)",
+     "meaning": "收盘价 / m日均线；C/MA(m)-1 衡量相对均线偏离"
+    },
+    {
+     "symbol": "LL / HH",
+     "meaning": "近窗口最低 / 最高收盘价（唐奇安通道上下沿）"
+    },
+    {
+     "symbol": "RDSI",
+     "meaning": "相对扩散指数：成分股跑赢中证全指中位数的市值加权占比"
+    },
+    {
+     "symbol": "DR",
+     "meaning": "下行波动 / 总波动"
+    },
+    {
+     "symbol": "ATR",
+     "meaning": "MA(TR,n)/C，真实波幅区间均值与当日收盘价之比"
     }
    ],
    "frequency": "日频",
    "market": "A股",
-   "sample_period": "摘要未披露（需查原文）",
+   "sample_period": "策略回测 2015-01-05 ~ 2026-11-20（日频信号，次日收盘执行；因子统计区间 2014-01-02 ~ 2026-09-30）",
    "source_title": "华福证券-由指数四维状态驱动宽基择时",
    "source_url": "https://www.hibor.com.cn/data/37ff645786840dba7f6cd06a80f33a82.html",
    "authors_institution": "华福证券 李杨，赵馨",
-   "evidence_tier": "model_level_only",
-   "evidence_level": "prose_archive",
-   "access_status": "public_prose_archive",
-   "screening_status": "rejected",
-   "dict_tier": "dictionary_only",
+   "evidence_tier": "single_factor_portfolio",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
    "review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）"
    ],
    "open_issues": [
-    "公式/变量表需原文确认（慧博 PDF 需登录）"
+    "公式已从 PDF 正文补齐（p9 算法表）；四条指数分别有一套阈值参数，需人工定 用哪一条",
+    "属择时/仓位策略（非横截面选股因子），evidence_tier=single_factor_portfolio；能否进八门需按截面口径另定"
    ],
    "metrics": {
     "ic_mean": null,
     "rank_ic_mean": null,
     "icir": null,
     "t_stat": null,
-    "ls_return": null,
-    "quote": null
+    "ls_return": "择时策略年化 8.90%/10.93%/12.28%/13.22%，夏普 0.875/0.734/0.794/0.730（沪深300/中证500/中证1000/创业板指，2015-01-05~2026-11-20）",
+    "quote": "p41 四指数择时策略与指数基准全区间业绩：沪深300 择时年化 8.90% / 基准 3.38%，夏普 0.875 vs 0.263，最大回撤 -17.52% vs -46.06%；中证500 10.93% vs 2.43%；中证1000 12.28% vs 0.37%；创业板指 13.22% vs 4.38%"
    },
-   "reproducibility": 82.0,
-   "research_quality": 70.0,
+   "reproducibility": 79.0,
+   "research_quality": 75.0,
    "score_grade": "A",
-   "score_final": 84.2,
-   "score_completeness": 0.59,
-   "review_priority": "P4"
+   "score_final": 84.4,
+   "score_completeness": 0.88,
+   "review_priority": "P2"
   },
   {
    "id": 93,
