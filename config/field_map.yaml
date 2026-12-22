@@ -1,0 +1,90 @@
+# field_map.yaml — 因子字典中文变量 → ASCII / qlib 字段名
+#
+# 背景（2026-12-22）：factor_dict.json 里 61 条 calc_expr 仍含中文变量名
+# （如「净利润(TTM) / 总市值」）。验证器的 formula_lab 侧需要 ASCII 字段名
+# （上游 runtime/l2/candidates.csv 的 formula / required_fields 就是 ASCII），
+# 所以这里做一层**确定性字段映射**：只换字段名，不发明公式、不改语义。
+#
+# 两个字段含义：
+#   token      规范 ASCII 字段名（写进 std_formula / required_fields）
+#   in_panel   本地真值面板（am-upstream/runtime/l2/validation_panel.parquet，
+#              12 列）是否直接可得；若 panel_expr 非空，表示可由面板列算出
+#
+# 面板现有列：date code close volume total_turnover limit_up limit_down
+#             circulation_a listed_date de_listed_date is_st is_suspended
+# 面板没有的（in_panel=false）→ 该因子进 std 后标 needs_data，等补数据源，
+# 不硬凑近似（尤其总市值：面板只有流通股本，不能拿流通市值冒充总市值）。
+version: 1
+
+fields:
+  # ---- 价量（本地面板直接可得） ----
+  股价:        {token: close,           in_panel: true,  panel_expr: close}
+  收盘价:      {token: close,           in_panel: true,  panel_expr: close}
+  成交量:      {token: volume,          in_panel: true,  panel_expr: volume}
+  成交额:      {token: total_turnover,  in_panel: true,  panel_expr: total_turnover}
+  流通股本:    {token: circulation_a,   in_panel: true,  panel_expr: circulation_a}
+  换手率:      {token: turnover_rate,   in_panel: true,  panel_expr: volume / circulation_a}
+  流通市值:    {token: float_mkt_cap,   in_panel: true,  panel_expr: close * circulation_a}
+  开盘价:      {token: open,            in_panel: false, panel_expr: ""}
+  最高价:      {token: high,            in_panel: false, panel_expr: ""}
+  最低价:      {token: low,             in_panel: false, panel_expr: ""}
+
+  # ---- 规模 / 估值（需外部财务或市值） ----
+  总市值:          {token: mkt_cap,           in_panel: false, panel_expr: ""}
+  每股净资产:      {token: bps,               in_panel: false, panel_expr: ""}
+  近12个月现金分红总额: {token: dividends_ttm, in_panel: false, panel_expr: ""}
+  过去12月现金分红: {token: dividends_ttm,     in_panel: false, panel_expr: ""}
+
+  # ---- 财务三表 ----
+  营业收入:      {token: revenue,             in_panel: false, panel_expr: ""}
+  主营业务收入:  {token: revenue,             in_panel: false, panel_expr: ""}
+  营业成本:      {token: operating_cost,      in_panel: false, panel_expr: ""}
+  净利润:        {token: net_income,          in_panel: false, panel_expr: ""}
+  归母净利润:    {token: net_income_attr,     in_panel: false, panel_expr: ""}
+  总资产:        {token: total_assets,        in_panel: false, panel_expr: ""}
+  平均总资产:    {token: total_assets_avg,    in_panel: false, panel_expr: ""}
+  总负债:        {token: total_liabilities,   in_panel: false, panel_expr: ""}
+  流动资产:      {token: current_assets,      in_panel: false, panel_expr: ""}
+  流动负债:      {token: current_liabilities, in_panel: false, panel_expr: ""}
+  归母净资产:    {token: equity_attr,         in_panel: false, panel_expr: ""}
+  经营活动现金流净额: {token: cfo,            in_panel: false, panel_expr: ""}
+  应收账款:      {token: receivables,         in_panel: false, panel_expr: ""}
+  毛利率:        {token: gross_margin,        in_panel: false, panel_expr: ""}
+  月度均值:      {token: monthly_mean,        in_panel: false, panel_expr: ""}
+
+# 常用 TTM 口径后缀：这些中文括注直接换成 _ttm 字段名
+ttm_suffix:
+  "(TTM)": "_ttm"
+  "（TTM）": "_ttm"
+
+# 原式里已经是 ASCII、但需要登记为「已知字段」的符号（否则会被判 unmapped）
+ascii_fields:
+  PB: {token: pb,           in_panel: false}
+  PE_TTM: {token: pe_ttm,   in_panel: false}
+  PE: {token: pe,           in_panel: false}
+  ROE: {token: roe,         in_panel: false}
+  ROA: {token: roa,         in_panel: false}
+  EPS: {token: eps,         in_panel: false}
+  turnover: {token: turnover_rate, in_panel: true}
+  turnover_t: {token: turnover_rate, in_panel: true}
+  r_d: {token: daily_return, in_panel: true}
+  r_i: {token: stock_return, in_panel: true}
+  r_m: {token: market_return, in_panel: false}
+
+# 描述性中文短语（非字段名，但要把中文换成 ASCII 才能进 formula_lab）
+phrases:
+  过去20个交易日: past_20d
+  过去3个月: past_3m
+  过去6个月: past_6m
+  过去12个月: past_12m
+  过去8季: past_8q
+  过去252日滚动: rolling_252d
+  月末计算: month_end
+  横截面市值中性化: cs_industry_mv_neutralize
+  月内累计收益率: monthly_cum_return
+  月内日收益率标准差: monthly_daily_ret_std
+  季度: quarterly
+  滞后一季度前向填充: lag_1q_ffill
+  季度销售净利率: net_margin
+  季度 ROE 均值: roe
+  仅: only_if

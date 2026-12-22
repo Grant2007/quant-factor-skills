@@ -12,6 +12,8 @@ DICT_COLUMNS = [
     "formula_normalized", "variables", "required_data", "frequency", "market",
     "sample_period", "source_type", "source_title", "source_url", "evidence_level",
     "screening_status", "needs_human_review", "review_reasons", "open_issues",
+    # 2026-12-22 标准化：中文变量 -> ASCII 字段名（config/field_map.yaml 的产物）
+    "std_status", "std_in_panel", "std_fields", "std_formula",
 ]
 
 FACTORLAB_COLUMNS = [
@@ -63,6 +65,8 @@ def export_dict_csv(records: List[Dict[str, Any]], path: Path) -> int:
                 "Y" if r.get("needs_human_review_reasons") else "N",
                 _flat_i18n(r.get("needs_human_review_reasons")),
                 _flat_i18n(r.get("open_issues")),
+                r.get("std_status"), r.get("std_in_panel"),
+                _flat_i18n(r.get("std_fields")), r.get("std_formula"),
             ])
     return len(records)
 
@@ -75,6 +79,11 @@ def export_factorlab(records: List[Dict[str, Any]], path: Path) -> int:
         rows.append({
             "factor_name": r["factor_name"],
             "calc_expr": r.get("calc_expr") or r.get("formula_versions", [{}])[0].get("normalized_formula"),
+            # 2026-12-22 标准化产物：下游 formula_lab 需要 ASCII 字段名
+            "std_formula": r.get("std_formula"),
+            "std_fields": r.get("std_fields") or [],
+            "std_status": r.get("std_status"),
+            "std_in_panel": r.get("std_in_panel"),
             "category": r.get("category"),
             "frequency": r.get("frequency"),
             "market": r.get("market"),

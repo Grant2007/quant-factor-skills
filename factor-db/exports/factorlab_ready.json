@@ -2,6 +2,13 @@
  {
   "factor_name": "book_to_price",
   "calc_expr": "B/P = 每股净资产 / 股价",
+  "std_formula": "B/P = bps / close",
+  "std_fields": [
+   "bps",
+   "close"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "日频",
   "market": "A股",
@@ -18,6 +25,13 @@
  {
   "factor_name": "sales_to_price",
   "calc_expr": "S/P = 主营业务收入(TTM) / 流通市值",
+  "std_formula": "S/P = revenue_ttm / float_mkt_cap",
+  "std_fields": [
+   "revenue_ttm",
+   "float_mkt_cap"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "日频",
   "market": "A股",
@@ -34,6 +48,13 @@
  {
   "factor_name": "earnings_yield",
   "calc_expr": "EP = 净利润(TTM) / 总市值",
+  "std_formula": "EP = net_income_ttm / mkt_cap",
+  "std_fields": [
+   "net_income_ttm",
+   "mkt_cap"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "日频",
   "market": "A股",
@@ -50,6 +71,13 @@
  {
   "factor_name": "dividend_yield",
   "calc_expr": "DY = 近12个月现金分红总额 / 总市值",
+  "std_formula": "DY = dividends_ttm / mkt_cap",
+  "std_fields": [
+   "dividends_ttm",
+   "mkt_cap"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "日频",
   "market": "A股",
@@ -66,6 +94,14 @@
  {
   "factor_name": "roa",
   "calc_expr": "ROA = 净利润(TTM) / 总资产",
+  "std_formula": "ROA = net_income_ttm / total_assets",
+  "std_fields": [
+   "net_income_ttm",
+   "total_assets",
+   "roa"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -82,6 +118,14 @@
  {
   "factor_name": "roe",
   "calc_expr": "ROE = 归母净利润(TTM) / 归母净资产",
+  "std_formula": "ROE = net_income_attr_ttm / equity_attr",
+  "std_fields": [
+   "net_income_attr_ttm",
+   "equity_attr",
+   "roe"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -98,6 +142,13 @@
  {
   "factor_name": "gross_margin",
   "calc_expr": "GM = (营业收入 - 营业成本) / 营业收入",
+  "std_formula": "GM = (revenue - operating_cost) / revenue",
+  "std_fields": [
+   "revenue",
+   "operating_cost"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -114,6 +165,13 @@
  {
   "factor_name": "net_margin",
   "calc_expr": "NM = 净利润(TTM) / 营业收入(TTM)",
+  "std_formula": "NM = net_income_ttm / revenue_ttm",
+  "std_fields": [
+   "revenue_ttm",
+   "net_income_ttm"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -130,6 +188,13 @@
  {
   "factor_name": "asset_turnover",
   "calc_expr": "AT = 营业收入(TTM) / 平均总资产",
+  "std_formula": "AT = revenue_ttm / total_assets_avg",
+  "std_fields": [
+   "revenue_ttm",
+   "total_assets_avg"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -146,6 +211,13 @@
  {
   "factor_name": "cfo_to_net_income",
   "calc_expr": "CFO/NI = 经营活动现金流净额(TTM) / 净利润(TTM)",
+  "std_formula": "CFO/NI = cfo_ttm / net_income_ttm",
+  "std_fields": [
+   "cfo_ttm",
+   "net_income_ttm"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -162,6 +234,10 @@
  {
   "factor_name": "percent_accruals",
   "calc_expr": "PACC = (NI_t - CFO_t) / |NI_t|",
+  "std_formula": "PACC = (NI_t - CFO_t) / |NI_t|",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -178,6 +254,13 @@
  {
   "factor_name": "receivables_to_profit",
   "calc_expr": "RTP = 应收账款 / 净利润",
+  "std_formula": "RTP = receivables / net_income",
+  "std_fields": [
+   "receivables",
+   "net_income"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -194,6 +277,14 @@
  {
   "factor_name": "working_capital_to_sales",
   "calc_expr": "WCS = (流动资产 - 流动负债) / 营业收入",
+  "std_formula": "WCS = (current_assets - current_liabilities) / revenue",
+  "std_fields": [
+   "revenue",
+   "current_assets",
+   "current_liabilities"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -210,6 +301,12 @@
  {
   "factor_name": "sales_growth",
   "calc_expr": "SG = 营业收入(TTM)_t / 营业收入(TTM)_{t-4} - 1",
+  "std_formula": "SG = revenue_ttm_t / revenue_ttm_{t-4} - 1",
+  "std_fields": [
+   "revenue_ttm"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "成长因子",
   "frequency": "日频",
   "market": "A股",
@@ -226,6 +323,12 @@
  {
   "factor_name": "earnings_growth",
   "calc_expr": "EG = 归母净利润(TTM)_t / 归母净利润(TTM)_{t-4} - 1",
+  "std_formula": "EG = net_income_attr_ttm_t / net_income_attr_ttm_{t-4} - 1",
+  "std_fields": [
+   "net_income_attr_ttm"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "成长因子",
   "frequency": "日频",
   "market": "A股",
@@ -242,6 +345,12 @@
  {
   "factor_name": "asset_growth",
   "calc_expr": "AG = 总资产_t / 总资产_{t-4} - 1",
+  "std_formula": "AG = total_assets_t / total_assets_{t-4} - 1",
+  "std_fields": [
+   "total_assets"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "成长因子",
   "frequency": "日频",
   "market": "A股",
@@ -258,6 +367,12 @@
  {
   "factor_name": "delta_gross_margin",
   "calc_expr": "ΔGM = 毛利率_t - 毛利率_{t-4}",
+  "std_formula": "ΔGM = gross_margin_t - gross_margin_{t-4}",
+  "std_fields": [
+   "gross_margin"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "成长因子",
   "frequency": "日频",
   "market": "A股",
@@ -274,6 +389,10 @@
  {
   "factor_name": "standardized_earnings_surprise",
   "calc_expr": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
+  "std_formula": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "成长因子",
   "frequency": "日频",
   "market": "A股",
@@ -290,6 +409,10 @@
  {
   "factor_name": "earnings_variability",
   "calc_expr": "EVOL = σ(ROE_t, 过去8季)",
+  "std_formula": "EVOL = σ(ROE_t, past_8q)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "成长因子",
   "frequency": "日频",
   "market": "A股",
@@ -306,6 +429,13 @@
  {
   "factor_name": "market_beta",
   "calc_expr": "BETA = Cov(r_i, r_m) / Var(r_m)（过去252日滚动）",
+  "std_formula": "BETA = Cov(r_i, r_m) / Var(r_m)（rolling_252d）",
+  "std_fields": [
+   "stock_return",
+   "market_return"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "低波动因子",
   "frequency": "日频",
   "market": "A股",
@@ -322,6 +452,13 @@
  {
   "factor_name": "debt_to_asset",
   "calc_expr": "LEV = 总负债 / 总资产",
+  "std_formula": "LEV = total_liabilities / total_assets",
+  "std_fields": [
+   "total_assets",
+   "total_liabilities"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -338,6 +475,13 @@
  {
   "factor_name": "current_ratio",
   "calc_expr": "CR = 流动资产 / 流动负债",
+  "std_formula": "CR = current_assets / current_liabilities",
+  "std_fields": [
+   "current_assets",
+   "current_liabilities"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -354,6 +498,12 @@
  {
   "factor_name": "momentum_12_1",
   "calc_expr": "MOM12_1 = 股价_{t-21} / 股价_{t-252} - 1",
+  "std_formula": "MOM12_1 = close_{t-21} / close_{t-252} - 1",
+  "std_fields": [
+   "close"
+  ],
+  "std_status": "ok",
+  "std_in_panel": true,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -370,6 +520,12 @@
  {
   "factor_name": "reversal_1m",
   "calc_expr": "REV1M = -(股价_t / 股价_{t-21} - 1)",
+  "std_formula": "REV1M = -(close_t / close_{t-21} - 1)",
+  "std_fields": [
+   "close"
+  ],
+  "std_status": "ok",
+  "std_in_panel": true,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -386,6 +542,10 @@
  {
   "factor_name": "bollinger_zscore",
   "calc_expr": "BBZ = (P - MA_20) / STD_20(P)",
+  "std_formula": "BBZ = (P - MA_20) / STD_20(P)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -402,6 +562,10 @@
  {
   "factor_name": "ppo",
   "calc_expr": "PPO = (EMA_12 - EMA_26) / EMA_26",
+  "std_formula": "PPO = (EMA_12 - EMA_26) / EMA_26",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -418,6 +582,12 @@
  {
   "factor_name": "lottery_max",
   "calc_expr": "MAX = max(r_d) 过去20个交易日（Bali 2011）",
+  "std_formula": "MAX = max(r_d) past_20d（Bali 2011）",
+  "std_fields": [
+   "daily_return"
+  ],
+  "std_status": "ok",
+  "std_in_panel": true,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -434,6 +604,10 @@
  {
   "factor_name": "inter_bp_mom",
   "calc_expr": "z(bp × momentum_12_1)",
+  "std_formula": "z(bp × momentum_12_1)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -450,6 +624,10 @@
  {
   "factor_name": "inter_bp_roa",
   "calc_expr": "z(bp × roa)",
+  "std_formula": "z(bp × roa)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -466,6 +644,10 @@
  {
   "factor_name": "inter_bp_gm",
   "calc_expr": "z(bp × gross_margin)",
+  "std_formula": "z(bp × gross_margin)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -482,6 +664,12 @@
  {
   "factor_name": "inter_gm_turnover",
   "calc_expr": "z(gross_margin × turnover)",
+  "std_formula": "z(gross_margin × turnover)",
+  "std_fields": [
+   "turnover_rate"
+  ],
+  "std_status": "ok",
+  "std_in_panel": true,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -498,6 +686,10 @@
  {
   "factor_name": "inter_beta_max",
   "calc_expr": "z(market_beta × lottery_max)",
+  "std_formula": "z(market_beta × lottery_max)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -514,6 +706,10 @@
  {
   "factor_name": "inter_mom_rev",
   "calc_expr": "z(momentum_12_1 × analyst_revision)",
+  "std_formula": "z(momentum_12_1 × analyst_revision)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -530,6 +726,10 @@
  {
   "factor_name": "inter_mom_sue",
   "calc_expr": "z(momentum_12_1 × standardized_earnings_surprise)",
+  "std_formula": "z(momentum_12_1 × standardized_earnings_surprise)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -546,6 +746,10 @@
  {
   "factor_name": "inter_max_strev",
   "calc_expr": "z(lottery_max × reversal_1m)",
+  "std_formula": "z(lottery_max × reversal_1m)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -562,6 +766,10 @@
  {
   "factor_name": "inter_mom_epsvol",
   "calc_expr": "z(momentum_12_1 × earnings_variability)",
+  "std_formula": "z(momentum_12_1 × earnings_variability)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -578,6 +786,10 @@
  {
   "factor_name": "inter_bp_sg",
   "calc_expr": "z(book_to_price × sales_growth)",
+  "std_formula": "z(book_to_price × sales_growth)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -594,6 +806,10 @@
  {
   "factor_name": "inter_sue_epsvol",
   "calc_expr": "z(standardized_earnings_surprise × earnings_variability)",
+  "std_formula": "z(standardized_earnings_surprise × earnings_variability)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -610,6 +826,10 @@
  {
   "factor_name": "inter_bp_cfo",
   "calc_expr": "z(book_to_price × cfo_to_net_income)",
+  "std_formula": "z(book_to_price × cfo_to_net_income)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -626,6 +846,10 @@
  {
   "factor_name": "lex_momentum",
   "calc_expr": "ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）",
+  "std_formula": "ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -642,6 +866,10 @@
  {
   "factor_name": "lex_realized_vol",
   "calc_expr": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）",
+  "std_formula": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "低波动因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -658,6 +886,10 @@
  {
   "factor_name": "lex_trend_slope",
   "calc_expr": "BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）",
+  "std_formula": "BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -674,6 +906,10 @@
  {
   "factor_name": "lex_trend_strength",
   "calc_expr": "RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）",
+  "std_formula": "RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -690,6 +926,10 @@
  {
   "factor_name": "lex_range_position",
   "calc_expr": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60}）",
+  "std_formula": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -706,6 +946,10 @@
  {
   "factor_name": "lex_updown_balance",
   "calc_expr": "CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）",
+  "std_formula": "CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -722,6 +966,10 @@
  {
   "factor_name": "lex_return_balance",
   "calc_expr": "SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）",
+  "std_formula": "SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -738,6 +986,10 @@
  {
   "factor_name": "lex_relative_volume",
   "calc_expr": "VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）",
+  "std_formula": "VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "流动性因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -754,6 +1006,10 @@
  {
   "factor_name": "lex_volume_variability",
   "calc_expr": "VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）",
+  "std_formula": "VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "流动性因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -770,6 +1026,10 @@
  {
   "factor_name": "lex_volume_trend",
   "calc_expr": "VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,20,30,60}）",
+  "std_formula": "VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "流动性因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -786,6 +1046,10 @@
  {
   "factor_name": "lex_price_volume_confirmation",
   "calc_expr": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
+  "std_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "跨市场含A股",
@@ -802,6 +1066,12 @@
  {
   "factor_name": "audit_book_to_price",
   "calc_expr": "BP = 1 / PB（仅 PB>0）",
+  "std_formula": "BP = 1 / PB（only_if PB>0）",
+  "std_fields": [
+   "pb"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "月频",
   "market": "A股",
@@ -818,6 +1088,13 @@
  {
   "factor_name": "audit_earnings_yield",
   "calc_expr": "EP = 1 / PE_TTM（仅 PE≠0）",
+  "std_formula": "EP = 1 / PE_TTM（only_if PE≠0）",
+  "std_fields": [
+   "pe_ttm",
+   "pe"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "月频",
   "market": "A股",
@@ -834,6 +1111,13 @@
  {
   "factor_name": "audit_dividend_yield",
   "calc_expr": "DY = 过去12月现金分红 / 总市值",
+  "std_formula": "DY = dividends_ttm / mkt_cap",
+  "std_fields": [
+   "dividends_ttm",
+   "mkt_cap"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "月频",
   "market": "A股",
@@ -850,6 +1134,10 @@
  {
   "factor_name": "audit_mom_12_1",
   "calc_expr": "MOM12_1 = close_{t-21}/close_{t-252} - 1",
+  "std_formula": "MOM12_1 = close_{t-21}/close_{t-252} - 1",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "月频",
   "market": "A股",
@@ -866,6 +1154,10 @@
  {
   "factor_name": "audit_mom_6_1",
   "calc_expr": "MOM6_1 = close_{t-21}/close_{t-126} - 1",
+  "std_formula": "MOM6_1 = close_{t-21}/close_{t-126} - 1",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "月频",
   "market": "A股",
@@ -882,6 +1174,10 @@
  {
   "factor_name": "audit_reversal_1m",
   "calc_expr": "REV1M = -(close_t/close_{t-21} - 1)",
+  "std_formula": "REV1M = -(close_t/close_{t-21} - 1)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "月频",
   "market": "A股",
@@ -898,6 +1194,10 @@
  {
   "factor_name": "audit_low_volatility",
   "calc_expr": "LOWVOL = -std(ret_63) * sqrt(252)",
+  "std_formula": "LOWVOL = -std(ret_63) * sqrt(252)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "低波动因子",
   "frequency": "月频",
   "market": "A股",
@@ -914,6 +1214,10 @@
  {
   "factor_name": "audit_small_size",
   "calc_expr": "SIZE = -log(float_market_cap)",
+  "std_formula": "SIZE = -log(float_market_cap)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "月频",
   "market": "A股",
@@ -930,6 +1234,12 @@
  {
   "factor_name": "audit_low_turnover",
   "calc_expr": "LOWTO = -turnover_t",
+  "std_formula": "LOWTO = -turnover_t",
+  "std_fields": [
+   "turnover_rate"
+  ],
+  "std_status": "ok",
+  "std_in_panel": true,
   "category": "流动性因子",
   "frequency": "月频",
   "market": "A股",
@@ -946,6 +1256,12 @@
  {
   "factor_name": "mo_pe",
   "calc_expr": "P/E 月度均值",
+  "std_formula": "P/E monthly_mean",
+  "std_fields": [
+   "monthly_mean"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "月频",
   "market": "A股",
@@ -962,6 +1278,12 @@
  {
   "factor_name": "mo_pb",
   "calc_expr": "P/B 月度均值",
+  "std_formula": "P/B monthly_mean",
+  "std_fields": [
+   "monthly_mean"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "月频",
   "market": "A股",
@@ -978,6 +1300,12 @@
  {
   "factor_name": "mo_ps",
   "calc_expr": "P/S 月度均值",
+  "std_formula": "P/S monthly_mean",
+  "std_fields": [
+   "monthly_mean"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "月频",
   "market": "A股",
@@ -994,6 +1322,12 @@
  {
   "factor_name": "mo_pcf",
   "calc_expr": "P/CF 月度均值",
+  "std_formula": "P/CF monthly_mean",
+  "std_fields": [
+   "monthly_mean"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "月频",
   "market": "A股",
@@ -1010,6 +1344,10 @@
  {
   "factor_name": "mo_return",
   "calc_expr": "月内累计收益率（剔除<10交易日的股票月）",
+  "std_formula": "monthly_cum_return（剔除<10交易日的股票月）",
+  "std_fields": [],
+  "std_status": "unmapped",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "月频",
   "market": "A股",
@@ -1026,6 +1364,12 @@
  {
   "factor_name": "mo_turnover",
   "calc_expr": "月度平均换手率",
+  "std_formula": "月度平均turnover_rate",
+  "std_fields": [
+   "turnover_rate"
+  ],
+  "std_status": "partial",
+  "std_in_panel": true,
   "category": "流动性因子",
   "frequency": "月频",
   "market": "A股",
@@ -1042,6 +1386,10 @@
  {
   "factor_name": "mo_volatility",
   "calc_expr": "月内日收益率标准差",
+  "std_formula": "monthly_daily_ret_std",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "低波动因子",
   "frequency": "月频",
   "market": "A股",
@@ -1058,6 +1406,10 @@
  {
   "factor_name": "mo_mom_3m",
   "calc_expr": "过去3个月累计收益",
+  "std_formula": "past_3m累计收益",
+  "std_fields": [],
+  "std_status": "unmapped",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "月频",
   "market": "A股",
@@ -1074,6 +1426,10 @@
  {
   "factor_name": "mo_mom_6m",
   "calc_expr": "过去6个月累计收益",
+  "std_formula": "past_6m累计收益",
+  "std_fields": [],
+  "std_status": "unmapped",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "月频",
   "market": "A股",
@@ -1090,6 +1446,10 @@
  {
   "factor_name": "mo_mom_12m",
   "calc_expr": "过去12个月累计收益",
+  "std_formula": "past_12m累计收益",
+  "std_fields": [],
+  "std_status": "unmapped",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "月频",
   "market": "A股",
@@ -1106,6 +1466,12 @@
  {
   "factor_name": "mo_roe",
   "calc_expr": "季度 ROE 均值，滞后一季度前向填充",
+  "std_formula": "roe，lag_1q_ffill",
+  "std_fields": [
+   "roe"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "月频",
   "market": "A股",
@@ -1122,6 +1488,10 @@
  {
   "factor_name": "mo_np_margin",
   "calc_expr": "季度销售净利率，滞后一季度前向填充",
+  "std_formula": "net_margin，lag_1q_ffill",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "月频",
   "market": "A股",
@@ -1138,6 +1508,12 @@
  {
   "factor_name": "mo_log_mcap",
   "calc_expr": "log(总市值)",
+  "std_formula": "log(mkt_cap)",
+  "std_fields": [
+   "mkt_cap"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "月频",
   "market": "A股",
@@ -1154,6 +1530,10 @@
  {
   "factor_name": "macd",
   "calc_expr": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
+  "std_formula": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1170,6 +1550,10 @@
  {
   "factor_name": "rsi",
   "calc_expr": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
+  "std_formula": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1186,6 +1570,10 @@
  {
   "factor_name": "kdj",
   "calc_expr": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D",
+  "std_formula": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D",
+  "std_fields": [],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1202,6 +1590,13 @@
  {
   "factor_name": "dividend_yield_rankic",
   "calc_expr": "DY = 近12个月现金分红总额 / 总市值（TTM 口径）",
+  "std_formula": "DY = dividends_ttm / mkt_cap（TTM 口径）",
+  "std_fields": [
+   "dividends_ttm",
+   "mkt_cap"
+  ],
+  "std_status": "partial",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "日频",
   "market": "A股",
@@ -1218,6 +1613,13 @@
  {
   "factor_name": "price_to_sales_ttm",
   "calc_expr": "PS = 总市值 / 营业收入(TTM)",
+  "std_formula": "PS = mkt_cap / revenue_ttm",
+  "std_fields": [
+   "revenue_ttm",
+   "mkt_cap"
+  ],
+  "std_status": "ok",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "日频",
   "market": "A股",
@@ -1234,6 +1636,12 @@
  {
   "factor_name": "dw_rpv",
   "calc_expr": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
+  "std_formula": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
+  "std_fields": [
+   "turnover_rate"
+  ],
+  "std_status": "partial",
+  "std_in_panel": true,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1250,6 +1658,12 @@
  {
   "factor_name": "dw_gtr",
   "calc_expr": "GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（月末计算，横截面市值中性化）",
+  "std_formula": "GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（month_end，cs_industry_mv_neutralize）",
+  "std_fields": [
+   "turnover_rate"
+  ],
+  "std_status": "ok",
+  "std_in_panel": true,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1266,6 +1680,14 @@
  {
   "factor_name": "dw_utd",
   "calc_expr": "UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟成交量 / 流通股本 )（当日分钟换手率的标准差，月末回溯20交易日）",
+  "std_formula": "UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟volume / circulation_a )（当日分钟turnover_rate的标准差，月末回溯20交易日）",
+  "std_fields": [
+   "circulation_a",
+   "volume",
+   "turnover_rate"
+  ],
+  "std_status": "partial",
+  "std_in_panel": true,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1282,6 +1704,12 @@
  {
   "factor_name": "dw_momentum_volume_adjusted",
   "calc_expr": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟成交量)，上午/下午各取最大的20%（各24分钟）作为聪明时段",
+  "std_formula": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟volume)，上午/下午各取最大的20%（各24分钟）作为聪明时段",
+  "std_fields": [
+   "volume"
+  ],
+  "std_status": "partial",
+  "std_in_panel": true,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1298,6 +1726,10 @@
  {
   "factor_name": "dw_candle_five_price_proxy",
   "calc_expr": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
+  "std_formula": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
+  "std_fields": [],
+  "std_status": "unmapped",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1314,6 +1746,10 @@
  {
   "factor_name": "dw_e2e_fundamental_nn",
   "calc_expr": "待公式：端到端神经网络（输入=Wind三表 600+ 原始科目，输出=因子得分），无显式解析式",
+  "std_formula": "待公式：端到端神经网络（输入=Wind三表 600+ 原始科目，输出=因子得分），无显式解析式",
+  "std_fields": [],
+  "std_status": "placeholder",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -1330,6 +1766,10 @@
  {
   "factor_name": "ct_state_regression_relative_advantage",
   "calc_expr": "残差 = 指标实际值 - 截面回归拟合值，回归自变量为价格状态（收益/区间位置/波动）",
+  "std_formula": "残差 = 指标实际值 - 截面回归拟合值，回归自变量为价格状态（收益/区间位置/波动）",
+  "std_fields": [],
+  "std_status": "unmapped",
+  "std_in_panel": false,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1346,6 +1786,10 @@
  {
   "factor_name": "hf_dividend_multi_factor_score",
   "calc_expr": "综合得分 = w1·分红可持续性 + w2·估值(不过热) + w3·低波动（三因子打分，权重摘要未给）",
+  "std_formula": "综合得分 = w1·分红可持续性 + w2·估值(不过热) + w3·低波动（三因子打分，权重摘要未给）",
+  "std_fields": [],
+  "std_status": "unmapped",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "日频",
   "market": "A股",
@@ -1362,6 +1806,10 @@
  {
   "factor_name": "ky_smart_money_factor",
   "calc_expr": "待公式：聪明钱因子（分钟/逐笔大单资金流方向加权），本系列 35 篇为深度学习增强版",
+  "std_formula": "待公式：聪明钱因子（分钟/逐笔大单资金流方向加权），本系列 35 篇为深度学习增强版",
+  "std_fields": [],
+  "std_status": "placeholder",
+  "std_in_panel": false,
   "category": "流动性因子",
   "frequency": "高频/逐笔(不适用中低频)",
   "market": "A股",
@@ -1378,6 +1826,15 @@
  {
   "factor_name": "hibor_924f158e",
   "calc_expr": "8类风格篮子（各自打分取前30%、篮子内等权）：价值=-PB；成长=净利同比+营收同比；质量=ROE+经营现金流/净利；红利=股息率；动量=12-1动量；小盘=-ln(总市值)；大盘=ln(总市值)；低波=-60日年化波动；综合得分 = w_赔率*赔率得分 + w_动量*动量得分 - w_风险*风险得分；赔率得分 = mean(pct_rank_8风格(PB近36期位置), pct_rank(ROE较近3期均值变化), pct_rank(经营现金流/净利))；动量得分 = 近12期已实现篮子收益复利排名；风险得分 = 换手率历史分位 + 流动性不足 + 小市值容量",
+  "std_formula": "8类风格篮子（各自打分取前30%、篮子内等权）：价值=-PB；成长=净利同比+营收同比；质量=ROE+经营现金流/净利；红利=股息率；动量=12-1动量；小盘=-ln(mkt_cap)；大盘=ln(mkt_cap)；低波=-60日年化波动；综合得分 = w_赔率*赔率得分 + w_动量*动量得分 - w_风险*风险得分；赔率得分 = mean(pct_rank_8风格(PB近36期位置), pct_rank(ROE较近3期均值变化), pct_rank(经营现金流/净利))；动量得分 = 近12期已实现篮子收益复利排名；风险得分 = turnover_rate历史分位 + 流动性不足 + 小市值容量",
+  "std_fields": [
+   "turnover_rate",
+   "mkt_cap",
+   "pb",
+   "roe"
+  ],
+  "std_status": "partial",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "日频",
   "market": "A股",
@@ -1394,6 +1851,10 @@
  {
   "factor_name": "hibor_f751d0a4",
   "calc_expr": "待公式：国金证券-大模型赋能投研系列之三十八：指数、板块与ETF分析Agent2.0，从基本面分析到择时轮动策略（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_formula": "待公式：国金证券-大模型赋能投研系列之三十八：指数、板块与ETF分析Agent2.0，从基本面分析到择时轮动策略（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_status": "placeholder",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -1410,6 +1871,14 @@
  {
   "factor_name": "hibor_d6d7fee4",
   "calc_expr": "成长组合 = 三因子合成（SUE, 分析师预期, PE变化）；SUE = (当期单季净利 - 上年同期单季净利) / std_8q(单季净利同比差)，截断[-5,5]；分析师预期 = mean(z(近6期一致预期EPS上修幅度), z(卖方评级上调比例))，归一到[0,1]，覆盖缺失填0.5；PE变化 = pct_change(PE_TTM, 1个月)，截断[-5,5] 后乘 -1（越小越优）",
+  "std_formula": "成长组合 = 三因子合成（SUE, 分析师预期, PE变化）；SUE = (当期单季净利 - 上年同期单季净利) / std_8q(单季净利同比差)，截断[-5,5]；分析师预期 = mean(z(近6期一致预期EPS上修幅度), z(卖方评级上调比例))，归一到[0,1]，覆盖缺失填0.5；PE变化 = pct_change(PE_TTM, 1个月)，截断[-5,5] 后乘 -1（越小越优）",
+  "std_fields": [
+   "pe_ttm",
+   "pe",
+   "eps"
+  ],
+  "std_status": "partial",
+  "std_in_panel": false,
   "category": "估值因子",
   "frequency": "日频",
   "market": "A股",
@@ -1426,6 +1895,12 @@
  {
   "factor_name": "hibor_6cebfdfe",
   "calc_expr": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = 成交额占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，仅在基础仓位上额外压缩高估暴露",
+  "std_formula": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = total_turnover占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，only_if在基础仓位上额外压缩高估暴露",
+  "std_fields": [
+   "total_turnover"
+  ],
+  "std_status": "partial",
+  "std_in_panel": true,
   "category": "动量与反转因子",
   "frequency": "日频",
   "market": "A股",
@@ -1442,6 +1917,12 @@
  {
   "factor_name": "hibor_ad6e2bdf",
   "calc_expr": "ESG复合因子 = 等权合成(成长, 估值, 分红, 质量, 波动率, ESG) 六个维度；成长: roe_ttm_mom = ROE季度环比增长率；质量: roe_mean_std = 过去三年ROE均值/标准差；分红: dividendratio_ttm = 过去12个月滚动股息率；估值: pb = 滚动市净率倒数, ps = 市销率倒数；波动率: std20 = 过去20日收益率标准差；ESG = WindESG 评分；股票池: 全A，剔除上市不满3个月/ST/停牌，月频，多头取前10%等权",
+  "std_formula": "ESG复合因子 = 等权合成(成长, 估值, 分红, 质量, 波动率, ESG) 六个维度；成长: roe_ttm_mom = ROEquarterly环比增长率；质量: roe_mean_std = 过去三年ROE均值/标准差；分红: dividendratio_ttm = past_12m滚动股息率；估值: pb = 滚动市净率倒数, ps = 市销率倒数；波动率: std20 = 过去20日收益率标准差；ESG = WindESG 评分；股票池: 全A，剔除上市不满3个月/ST/停牌，月频，多头取前10%等权",
+  "std_fields": [
+   "roe"
+  ],
+  "std_status": "partial",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -1458,6 +1939,10 @@
  {
   "factor_name": "hibor_7fca5139",
   "calc_expr": "待公式：江海证券-市场主要宽基指数、极端走势及股指期货表现——市场情绪及择时系列报告（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_formula": "待公式：江海证券-市场主要宽基指数、极端走势及股指期货表现——市场情绪及择时系列报告（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_status": "placeholder",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -1474,6 +1959,10 @@
  {
   "factor_name": "hibor_3e41f407",
   "calc_expr": "待公式：国金证券-量化行业配置：行业基本面与预期类因子表现回暖（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_formula": "待公式：国金证券-量化行业配置：行业基本面与预期类因子表现回暖（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_status": "placeholder",
+  "std_in_panel": false,
   "category": "盈利质量因子",
   "frequency": "日频",
   "market": "A股",
@@ -1490,6 +1979,10 @@
  {
   "factor_name": "hibor_9006f52d",
   "calc_expr": "待公式：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_formula": "待公式：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_status": "placeholder",
+  "std_in_panel": false,
   "category": "低波动因子",
   "frequency": "日频",
   "market": "A股",
@@ -1506,6 +1999,10 @@
  {
   "factor_name": "hibor_55a9c538",
   "calc_expr": "待公式：国金证券-大模型赋能投研系列之三十五：量化研究员Skills与策略自主迭代Agent（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_formula": "待公式：国金证券-大模型赋能投研系列之三十五：量化研究员Skills与策略自主迭代Agent（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_status": "placeholder",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -1522,6 +2019,10 @@
  {
   "factor_name": "hibor_2ac8fb20",
   "calc_expr": "待公式：财通证券-市场成交低迷，公募指增超额分化严重（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_formula": "待公式：财通证券-市场成交低迷，公募指增超额分化严重（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_status": "placeholder",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
@@ -1538,6 +2039,10 @@
  {
   "factor_name": "hibor_8865bfb1",
   "calc_expr": "综合评分 = rank_normalize( 0.25*成长景气 + 0.25*估值吸引力 + 0.25*趋势动量 + 0.25*成交微观结构 )，各模块先做横截面排名归一化；成长景气 = 盈利增长及预期变化类指标；估值吸引力 = EP（单季及TTM，含原始与历史标准化）+ FCF/EV + NCFP历史标准化；趋势动量 = 价格趋势强度与持续性类指标；成交微观结构 = 量价协同（放量上涨频次及涨跌阶段收益）+ 价格偏离（负向）+ 成交集聚（负向）；行业池 申万一级/二级，取前5名（一级）/前10名（二级）等权，月频或周频调仓",
+  "std_formula": "综合评分 = rank_normalize( 0.25*成长景气 + 0.25*估值吸引力 + 0.25*趋势动量 + 0.25*成交微观结构 )，各模块先做横截面排名归一化；成长景气 = 盈利增长及预期变化类指标；估值吸引力 = EP（单季及TTM，含原始与历史标准化）+ FCF/EV + NCFP历史标准化；趋势动量 = 价格趋势强度与持续性类指标；成交微观结构 = 量价协同（放量上涨频次及涨跌阶段收益）+ 价格偏离（负向）+ 成交集聚（负向）；行业池 申万一级/二级，取前5名（一级）/前10名（二级）等权，月频或周频调仓",
+  "std_fields": [],
+  "std_status": "unmapped",
+  "std_in_panel": false,
   "category": "特色因子",
   "frequency": "日频",
   "market": "A股",
