@@ -8799,7 +8799,7 @@
     "需按本地面板落实现（原文口径变量与本地字段映射）"
    ],
    "recommended_status": "needs_human_review",
-   "review_priority": "P3"
+   "review_priority": "P2"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
