@@ -27,6 +27,8 @@ from qfdb.store import Store  # noqa: E402
 
 CAND = ROOT / "data" / "raw" / "broker_candidates.json"
 OUT = ROOT / "data" / "raw" / "tracking_leads.json"
+# 2026-12-22：从因子字典改判过来的跟踪/观市类记录（见 demote_tracking_records.py）
+DEMOTED = ROOT / "data" / "raw" / "tracking_leads_demoted.json"
 
 # 因子/风格词汇表（只用于打标签，不推断结论）
 VOCAB = ("估值", "动量", "反转", "波动率", "低波", "换手", "流动性", "规模", "成长", "质量",
@@ -77,6 +79,17 @@ def build() -> list[dict]:
             "report_type": next((k for k in ("周报", "月报", "日报", "定期报告", "跟踪")
                                  if k in c["title"]), "定期跟踪"),
         })
+    # 2026-12-22：并入从因子字典改判过来的跟踪/观市类线索（demote_tracking_records.py 产出），
+    # 否则本脚本重跑会用「只取 is_diary=True」的结果把这 22 条覆盖掉。
+    if DEMOTED.exists():
+        try:
+            extra = json.loads(DEMOTED.read_text(encoding="utf-8"))
+        except Exception:
+            extra = []
+        have = {(l["date"], l["org"], l["title"]) for l in leads}
+        for l in extra:
+            if (l.get("date", ""), l.get("org", ""), l.get("title", "")) not in have:
+                leads.append(l)
     return leads
 
 
