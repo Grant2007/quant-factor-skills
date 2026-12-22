@@ -1,7 +1,7 @@
 ## hibor_8bebef30
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`3b9e87f34faacd59` ｜ **冻结**：2026-12-22T06:52:54Z
+- **版本**：broker_public_abstract ｜ **指纹**：`3b9e87f34faacd59` ｜ **冻结**：2026-12-22T06:59:32Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：84.2
 
 **投资逻辑**：摘要 公募基金仓位及行业配置高频探测 截至2026年12月18日，全市场主动权益基金平均仓位78.60%，较于上一周仓位小幅上升0.12%，较一个月前仓位小幅上升0.1...
@@ -29,7 +29,7 @@
 
 **血缘**：券商研报《西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时》（西南证券 郑琳琳，王天业，祝晨宇，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/6e3cd8990a955391a42df40666471095.html
 
-**冻结文件**：`factors/hibor_8bebef30.json` ｜ **记录 sha**：`e9e6ecaa4f4fa0f4`
+**冻结文件**：`factors/hibor_8bebef30.json` ｜ **记录 sha**：`12bc6efa4e65ed55`
 
 **待解决**：
 - 公式/变量表需原文确认（慧博 PDF 需登录）

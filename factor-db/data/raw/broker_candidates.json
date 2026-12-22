@@ -46,9 +46,9 @@
   "match_score": 0.029,
   "broker_key": "因子,量化,择时",
   "is_diary": false,
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周度量化信号",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周度量化信号+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "财信证券-三维情绪模型跟踪周报：情绪预期回落，低位修复节奏放缓",
@@ -80,9 +80,9 @@
   "match_score": 0.056,
   "broker_key": "因子,风格",
   "is_diary": true,
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+风格因子",
+  "is_factor_research": true
  },
  {
   "title": "东方证券-Smart Beta风格跟踪周报（截至2026年12月18日）",
@@ -97,9 +97,9 @@
   "match_score": 0.0,
   "broker_key": "风格",
   "is_diary": true,
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+风格因子",
+  "is_factor_research": true
  },
  {
   "title": "东吴证券-风格轮动周报：成长领涨，红利组合跑赢基准",
@@ -131,9 +131,9 @@
   "match_score": 0.053,
   "broker_key": "因子,多因子,选股,指增",
   "is_diary": true,
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "国信证券-主动量化策略周报：成长风格反弹，四大主动量化组合本周均战胜股基指数",
@@ -306,9 +306,9 @@
   "broker_key": "因子",
   "is_diary": true,
   "abstract_long": "投资要点 本报告统计时间为2026.12.07-2026.12.11。 A股震荡修复：在政策托底预期与外围扰动交织下，A股走出震荡修复行情，但结构性分化格局延续，三大指数涨跌互现。截至周五收盘，上证指数报3629.10点、周涨0.29%，深证成指周跌0.16%，创业板指周跌1...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+因子跟踪",
+  "is_factor_research": true
  },
  {
   "title": "东方证券-Smart Beta风格跟踪周报",
@@ -324,9 +324,9 @@
   "broker_key": "风格",
   "is_diary": true,
   "abstract_long": "摘要 1.本报告对Smart Beta风格因子、Smart Beta策略指数、Smart Beta组合配置的业绩表现做持续跟踪，覆盖期限包括过去1周、过去1月、过去3月、年初至今等不同时间长度。本报告的数据结果均为基于历史客观数据、结合定量模型分析得出，不含主观判断。 2.本...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+风格因子",
+  "is_factor_research": true
  },
  {
   "title": "财信证券-三维情绪模型跟踪周报：情绪预期快速提升，情绪温度上行幅度有限",
@@ -414,9 +414,9 @@
   "broker_key": "因子,风格",
   "is_diary": true,
   "abstract_long": "风格因子相关性 本周风格因子相关性结构较上周回摆：价值与波动率、Beta的负相关明显收窄，防御端对高弹性端的对冲属性减弱；流动性与波动率、Beta的正相关自高位回落，高暴露集聚降温；杠杆—非线性集聚小幅回落但仍偏高，动量与波动率、Beta的联动回升、独立性回摆，成长因子独立性未受扰动，...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+风格因子",
+  "is_factor_research": true
  },
  {
   "title": "东吴证券-风格轮动周报：价值表现占优，中小盘领涨",
@@ -468,9 +468,9 @@
   "broker_key": "因子,多因子,选股",
   "is_diary": true,
   "abstract_long": "国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益-0.16%，本年超额收益7.89%。 中证500指数增强组合本周超额收益-0.08%，本年超额收益8.19%。 中证1000指数增强组合本周超额收益1.09%，本年超额收益19.47%。 中...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "华福证券-由指数四维状态驱动宽基择时",
@@ -630,9 +630,9 @@
   "broker_key": "因子,量化,择时",
   "is_diary": false,
   "abstract_long": "公募基金仓位及行业配置高频探测 截至2026年12月4日，全市场主动权益基金平均仓位78.42%，较于上一周仓位小幅上升0.24%，较一个月前仓位小幅下降0.27%。 分行业来看，最近一周主动权益基金主要加仓传媒、电力设备及新能源、家电等行业，仓位分别上升0.18%、0.17...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周度量化信号",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周度量化信号+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时",
@@ -648,9 +648,9 @@
   "broker_key": "因子,量化,择时",
   "is_diary": false,
   "abstract_long": "公募基金仓位及行业配置高频探测 截至2026年12月4日，全市场主动权益基金平均仓位78.42%，较于上一周仓位小幅上升0.24%，较一个月前仓位小幅下降0.27%。 分行业来看，最近一周主动权益基金主要加仓传媒、电力设备及新能源、家电等行业，仓位分别上升0.18%、0.17...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周度量化信号",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周度量化信号+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "华福证券-高维宏观周期驱动风格、行业月报（2026/12）：11月风格组合上涨，12月等权配置红利、价值",
@@ -702,9 +702,9 @@
   "broker_key": "因子,风格",
   "is_diary": true,
   "abstract_long": "投资要点： 风格因子相关性 本周相关性结构出现边际变化，核心是价值与波动率、Beta的负相关明显走阔，防御端与高弹性端的反向联动增强；流动性与波动率、Beta的正相关同步抬升，高流动性、高波动、高Beta暴露集聚更紧，而动量在核心三角中的独立性边际抬升；杠杆和非线性集聚维持高...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+风格因子",
+  "is_factor_research": true
  },
  {
   "title": "东吴证券-金工定期报告：风格轮动周报，市场反弹分化，配置转向大盘价值",
@@ -756,8 +756,8 @@
   "broker_key": "因子,量化,行业配置",
   "is_diary": false,
   "abstract_long": "主要市场及行业指数表现 过去一个月，国内主要市场指数普涨，中证500、上证50、沪深300、国证2000、中证1000分别上涨4.89%、3.97%、3.23%、1.71%、1.68%。行业指数上涨偏多，在中信一级行业中有17个行业上涨，电子、计算机、家电、传媒、通信等行业指数涨幅靠前...",
-  "hit_type": "factor_mining",
-  "hit_type_reason": "title:因子",
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:因子表现",
   "is_factor_research": true
  },
  {
@@ -774,9 +774,9 @@
   "broker_key": "因子,多因子,选股",
   "is_diary": true,
   "abstract_long": "核心观点 国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益1.19%，本年超额收益8.07%。 中证500指数增强组合本周超额收益-0.96%，本年超额收益8.18%。 中证1000指数增强组合本周超额收益-0.98%，本年超额收益18.2...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "国信证券-主动量化策略周报：成长稳健组合年内排名主动股基前1/4分位点",
@@ -936,9 +936,9 @@
   "broker_key": "因子",
   "is_diary": true,
   "abstract_long": "投资要点 本报告统计时间为2026.11.23-2026.11.27。 A股放量反弹：上周A股周中回落后，在周五放量大幅反弹。沪指周三收盘跌破3500点，周五重回3600点上方，收于3606.49点，全周上涨2.06%，沪深两市日均成交有所上升。周五当日国常会提出完善资本市场...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+因子跟踪",
+  "is_factor_research": true
  },
  {
   "title": "国金证券-量化观市：超跌反弹行情下关注选股因子有效性变化",
@@ -990,9 +990,9 @@
   "broker_key": "风格",
   "is_diary": true,
   "abstract_long": "摘要 1.本报告对Smart Beta风格因子、Smart Beta策略指数、Smart Beta组合配置的业绩表现做持续跟踪，覆盖期限包括过去1周、过去1月、过去3月、年初至今等不同时间长度。本报告的数据结果均为基于历史客观数据、结合定量模型分析得出，不含主观判断。 2.本...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+风格因子",
+  "is_factor_research": true
  },
  {
   "title": "华西证券-主要宽基触发看多信号——量化技术分析择时观点",
@@ -1026,9 +1026,9 @@
   "broker_key": "因子,量化,择时",
   "is_diary": false,
   "abstract_long": "摘要 公募基金仓位及行业配置高频探测 截至2026年11月27日，全市场主动权益基金平均仓位77.95%，较于上一周仓位小幅下降0.25%，较一个月前仓位下降2.11%。 分行业来看，最近一周主动权益基金主要加仓银行、传媒、石油石化等行业，仓位分别上升0.16%、0...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周度量化信号",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周度量化信号+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "财信证券-三维情绪模型跟踪周报：情绪温度低位回暖，修复持续性仍待确认",
@@ -1080,9 +1080,9 @@
   "broker_key": "因子",
   "is_diary": true,
   "abstract_long": "Barra风格因子表现跟踪 通过对Barra风格因子2026年11月的收益测算可以发现：从大/小盘风格来看，市值因子录得了2.79%的收益。从价值/成长维度看，账面市值比因子录得了-0.04%的收益，成长因子录得了0.24%的收益，盈利预期因子录得了0.53%的收益。 开源交...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:月报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:月报+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "开源证券-资产配置月报（2026年12月）——金融工程定期",
@@ -1116,9 +1116,9 @@
   "broker_key": "因子,风格",
   "is_diary": true,
   "abstract_long": "投资要点： 风格因子相关性 本周相关性结构与上周基本一致，仅边际微调：价值因子负相关网络小幅走阔，波动率、Beta维持高位联动而动量独立性微升，杠杆、非线性相关性维持高位、盈利、市值基本持平，成长因子独立性未受扰动，整体未出现方向性切换 宽基池因子表现方面...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+风格因子",
+  "is_factor_research": true
  },
  {
   "title": "华西证券-债券指数技术分析择时观点",
@@ -1170,9 +1170,9 @@
   "broker_key": "因子,多因子,选股",
   "is_diary": true,
   "abstract_long": "国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益-0.59%，本年超额收益7.04%。 中证500指数增强组合本周超额收益-0.05%，本年超额收益8.93%。 中证1000指数增强组合本周超额收益-0.85%，本年超额收益18.88%。...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "光大证券-金融工程市场跟踪周报：政策资金托底，交易情绪积极转向",
@@ -1224,9 +1224,9 @@
   "broker_key": "因子",
   "is_diary": true,
   "abstract_long": "本周市场指数表现：截至2026-11-27，本周上证指数上涨2.06%，深证成指上涨5.44%，沪深300上涨2.74%，沉寂多日后市场迎来反弹，指数普涨双创涨幅较大。 从估值分位点来看，宽基指数中，上证指数PB近十年分位点为16.0%，深证成指近十年分位点为17.7%，沪深300近十...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "东吴证券-金工专题报告：深度学习系列之六，端到端基本面因子——跳出人工公式，从原始财务科目中学习增量信号",
@@ -1296,9 +1296,9 @@
   "broker_key": "因子,量化,择时",
   "is_diary": false,
   "abstract_long": "公募基金仓位及行业配置高频探测 截至2026年11月20日，全市场主动权益基金平均仓位78.16%，较于上一周仓位小幅下降0.38%，较一个月前仓位下降4.23%。 分行业来看，最近一周主动权益基金主要加仓家电、医药、机械等行业，仓位分别上升0.18%、0.12%、0.11%...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周度量化信号",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周度量化信号+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "国金证券-量化观市：轮动信号已切换至茅指数",
@@ -1368,9 +1368,9 @@
   "broker_key": "因子,风格",
   "is_diary": true,
   "abstract_long": "投资要点： 风格因子相关性 本周相关性结构未出现方向性切换，整体延续上周格局：波动率、动量、Beta三角与价值因子负相关网络均保持稳定，成长因子独立性未受扰动。边际变化集中在杠杆端:杠杆与非线性市值因子的集聚进一步走强、杠杆与流动性负相关继续加深，波动率与Beta的联动小幅强...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+风格因子",
+  "is_factor_research": true
  },
  {
   "title": "东吴证券-金工定期报告：风格轮动周报，价值相对占优，市值配置仍受约束",
@@ -1404,9 +1404,9 @@
   "broker_key": "因子,多因子,选股",
   "is_diary": true,
   "abstract_long": "核心观点 国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益-0.09%，本年超额收益7.39%。 中证500指数增强组合本周超额收益1.15%，本年超额收益8.54%。 中证1000指数增强组合本周超额收益3.46%，本年超额收益18.58...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "国信证券-主动量化策略周报：A股年内收益中位数跌幅超28%",
@@ -1602,9 +1602,9 @@
   "broker_key": "因子",
   "is_diary": false,
   "abstract_long": "公募基金仓位及行业配置高频探测：截至2026年11月13日，全市场主动权益基金平均仓位78.60%，较于上一周仓位基本没有变化。 分行业来看，最近一周主动权益基金主要加仓医药、商贸零售、纺织服装等行业，仓位分别上升0.15%、0.15%、0.13%；最近一周主动权益基金主要减仓电子、通...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周跟踪",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周跟踪+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "山西证券-金工因子周报：Barra风格因子市场追踪",
@@ -1620,9 +1620,9 @@
   "broker_key": "因子,风格",
   "is_diary": true,
   "abstract_long": "投资要点： 风格因子相关性 本周因子相关性结构出现结构性回调，主要体现在价值因子负相关网络的重新走阔与动量在核心三角中的边缘化。价值因子和动量因子网的负相关性较之前进一步走宽；动量与波动率及beta的相关性进一步下降，而波动率和beta的相关性维持高位。成长因子独立性未受扰动...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+风格因子",
+  "is_factor_research": true
  },
  {
   "title": "东方证券-Smart Beta风格跟踪周报（截至2026年11月13日）",
@@ -1638,9 +1638,9 @@
   "broker_key": "风格",
   "is_diary": true,
   "abstract_long": "摘要 1.本报告对Smart Beta风格因子、Smart Beta策略指数、Smart Beta组合配置的业绩表现做持续跟踪，覆盖期限包括过去1周、过去1月、过去3月、年初至今等不同时间长度。本报告的数据结果均为基于历史客观数据、结合定量模型分析得出，不含主观判断。 2.本...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+风格因子",
+  "is_factor_research": true
  },
  {
   "title": "华西证券-AI技术分析择时观点",
@@ -1710,9 +1710,9 @@
   "broker_key": "因子,多因子,选股,指增",
   "is_diary": true,
   "abstract_long": "国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益0.26%，本年超额收益7.58%。 中证500指数增强组合本周超额收益0.53%，本年超额收益8.02%。 中证1000指数增强组合本周超额收益0.93%，本年超额收益16.99%。 中证A...",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周报",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周报+因子表现",
+  "is_factor_research": true
  },
  {
   "title": "国信证券-主动量化策略周报：成长稳健组合年内排名主动股基前20%",

@@ -9704,8 +9704,8 @@
   "std_fields": [],
   "std_in_panel": false,
   "std_status": "placeholder",
-  "hit_type": "factor_mining",
-  "hit_type_reason": "title:因子",
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:因子表现",
   "is_factor_research": true
  },
  {
@@ -10328,9 +10328,9 @@
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
   "review_priority": "P4",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周度量化信号",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周度量化信号+因子表现",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_d0c3382f",
@@ -11144,9 +11144,9 @@
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
   "review_priority": "P4",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周度量化信号",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周度量化信号+因子表现",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_c2e9bfc0",
@@ -11246,9 +11246,9 @@
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
   "review_priority": "P4",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周度量化信号",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周度量化信号+因子表现",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_34fa0816",
@@ -11858,9 +11858,9 @@
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
   "review_priority": "P4",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周度量化信号",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周度量化信号+因子表现",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_996c1e27",
@@ -12164,9 +12164,9 @@
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
   "review_priority": "P4",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周度量化信号",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周度量化信号+因子表现",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_9e3cd76e",
@@ -12674,9 +12674,9 @@
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
   "review_priority": "P4",
-  "hit_type": "market_view",
-  "hit_type_reason": "title:周跟踪",
-  "is_factor_research": false
+  "hit_type": "factor_watch",
+  "hit_type_reason": "title:周跟踪+因子表现",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_e75aeec6",

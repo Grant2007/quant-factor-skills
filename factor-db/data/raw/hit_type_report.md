@@ -2,9 +2,10 @@
 
 | 类型 | 条数 |
 |---|---|
-| market_view | 82 |
-| factor_mining | 80 |
+| factor_mining | 78 |
+| market_view | 50 |
 | factor_repro | 43 |
+| factor_watch | 34 |
 | strategy | 30 |
 | other | 16 |
 | method | 9 |

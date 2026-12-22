@@ -91,7 +91,8 @@ def main() -> int:
 
     items = json.loads(Path(args.input).read_text(encoding="utf-8"))
     kept = items if args.all else [it for it in items
-                                   if it.get("hit_type") in (None, "factor_mining", "factor_repro")]
+                                   if it.get("hit_type") in (None, "factor_mining",
+                                                             "factor_repro", "factor_watch")]
     scored = []
     for it in kept:
         s, hits = score(it)

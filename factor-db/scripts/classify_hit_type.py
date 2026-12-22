@@ -8,8 +8,9 @@
 类型（hit_type）：
   factor_mining  因子挖掘：构造新因子 / 单因子检验 / 因子库
   factor_repro   因子复现：对已有因子复现、修正、样本外、失效检验
+  factor_watch   因子跟踪：定期报告里的因子表现监控 / 因子库清单（有因子清单表，可读）
   strategy       策略回测：择时、轮动、指增、组合优化、资产配置
-  market_view    观市 / 观点点评（量化观市、周度跟踪）
+  market_view    观市 / 观点点评（量化观市、周度跟踪，纯观点无因子表）
   method         方法论 / 模型（深度学习、大模型 Agent、微观结构工具）
   macro_industry 宏观 / 行业研究
   other          非因子类（其他学科误命中）
@@ -49,6 +50,13 @@ RULES: list[tuple[str, tuple[str, ...]]] = [
 WEEKLY_TITLE = ("观市", "周报", "周度跟踪", "周度量化信号", "跟踪周", "周跟踪", "月报", "日报",
                 "月度跟踪", "市场追踪", "定期跟踪")
 REPRO_TITLE = ("复现", "样本外", "因子失效", "因子衰减", "再检验")
+# 定期报告里带「因子清单 / 因子表现监控」的 → factor_watch（有因子表，值得读；
+# 张老师 2026-12-22 发的样板《高波动风格强势》就属此类，含 DFQ-2020 因子库清单表）
+INV_WATCH = ("因子库", "因子清单", "因子列表", "因子表现", "因子跟踪", "因子监控",
+             "因子暴露", "风格因子", "因子多空", "因子绩效")
+# 标题直接说「因子表现/因子跟踪/因子暴露」的，就是因子表现监控类（如张老师样板
+# 《高波动风格强势，短期反转因子表现突出》：无「周报」字样但通篇是因子表现表）
+PERF_TITLE = ("因子表现", "因子跟踪", "因子监控", "因子绩效", "因子暴露", "因子多空", "因子拥挤")
 
 
 def classify(title: str, abstract: str = "") -> tuple[str, str]:
@@ -59,7 +67,16 @@ def classify(title: str, abstract: str = "") -> tuple[str, str]:
     if not any(k in t for k in REPRO_TITLE):
         for kw in WEEKLY_TITLE:
             if kw in t:
+                blob = t + " " + a
+                for inv in INV_WATCH:
+                    if inv in blob:
+                        return "factor_watch", f"title:{kw}+{inv}"
                 return "market_view", f"title:{kw}"
+    # 无「周报」字样但标题点明因子表现/暴露的 → 同样是因子跟踪（样板研报即此类）
+    if not any(k in t for k in REPRO_TITLE):
+        for perf in PERF_TITLE:
+            if perf in t:
+                return "factor_watch", f"title:{perf}"
     for label, kws in RULES:
         for kw in kws:
             if kw in t:
@@ -71,8 +88,12 @@ def classify(title: str, abstract: str = "") -> tuple[str, str]:
     return "other", "no-rule-hit"
 
 
+FACTOR_CLASSES = ("factor_mining", "factor_repro", "factor_watch")
+
+
 def is_factor_research(hit_type: str) -> bool:
-    return hit_type in ("factor_mining", "factor_repro")
+    """可读因子类：挖掘 / 复现 / 跟踪（跟踪类含因子库清单表，如张老师发的样板研报）。"""
+    return hit_type in FACTOR_CLASSES
 
 
 def main() -> int:
