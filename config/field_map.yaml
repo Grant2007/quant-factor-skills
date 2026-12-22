@@ -7,11 +7,13 @@
 #
 # 两个字段含义：
 #   token      规范 ASCII 字段名（写进 std_formula / required_fields）
-#   in_panel   本地真值面板（am-upstream/runtime/l2/validation_panel.parquet，
-#              12 列）是否直接可得；若 panel_expr 非空，表示可由面板列算出
+#   in_panel   本地真值面板（am-upstream/runtime/l2/validation_panel.parquet）是否可得；
+#              若 panel_expr 非空，表示可由面板列算出
 #
-# 面板现有列：date code close volume total_turnover limit_up limit_down
+# 面板现有列（16）：date code close volume total_turnover limit_up limit_down
 #             circulation_a listed_date de_listed_date is_st is_suspended
+#             + 派生列（2026-12-22，am-upstream/scripts/add_panel_derived_cols.py）：
+#               turnover_rate float_mkt_cap daily_return stock_return
 # 面板没有的（in_panel=false）→ 该因子进 std 后标 needs_data，等补数据源，
 # 不硬凑近似（尤其总市值：面板只有流通股本，不能拿流通市值冒充总市值）。
 version: 1
