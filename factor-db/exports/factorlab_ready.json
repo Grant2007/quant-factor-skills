@@ -1494,13 +1494,13 @@
   "calc_expr": "P/E 月度均值",
   "std_formula": "P/E monthly_mean",
   "std_fields": [
-   "monthly_mean"
+   "pe"
   ],
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "8c7823d428ca50a8",
+  "frozen_at": "2026-12-22T06:23:12Z",
+  "record_sha256": "0759349d9485a907",
   "frozen_file": "factors/mo_pe.json",
   "category": "估值因子",
   "frequency": "月频",
@@ -1520,13 +1520,13 @@
   "calc_expr": "P/B 月度均值",
   "std_formula": "P/B monthly_mean",
   "std_fields": [
-   "monthly_mean"
+   "pb"
   ],
   "std_status": "ok",
-  "std_in_panel": false,
+  "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "555a513ea4bfd72f",
+  "frozen_at": "2026-12-22T06:23:12Z",
+  "record_sha256": "36a1a61064749d32",
   "frozen_file": "factors/mo_pb.json",
   "category": "估值因子",
   "frequency": "月频",
@@ -1546,13 +1546,13 @@
   "calc_expr": "P/S 月度均值",
   "std_formula": "P/S monthly_mean",
   "std_fields": [
-   "monthly_mean"
+   "ps"
   ],
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "0465b0725f9002fd",
+  "frozen_at": "2026-12-22T06:23:12Z",
+  "record_sha256": "7095b6e8d22ae2f5",
   "frozen_file": "factors/mo_ps.json",
   "category": "估值因子",
   "frequency": "月频",
@@ -1572,13 +1572,13 @@
   "calc_expr": "P/CF 月度均值",
   "std_formula": "P/CF monthly_mean",
   "std_fields": [
-   "monthly_mean"
+   "pcf"
   ],
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "02568cac7853a6d6",
+  "frozen_at": "2026-12-22T06:23:12Z",
+  "record_sha256": "78bee28cc67baf2f",
   "frozen_file": "factors/mo_pcf.json",
   "category": "估值因子",
   "frequency": "月频",

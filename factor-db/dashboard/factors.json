@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 06:17 UTC",
+ "generated_at": "2026-12-22 06:23 UTC",
  "dictionary": {
   "total": 124,
   "categories": {
@@ -3856,12 +3856,12 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [
-    "monthly_mean"
+    "pe"
    ],
    "std_formula": "P/E monthly_mean",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "8c7823d428ca50a8",
+   "frozen_at": "2026-12-22T06:23:12Z",
+   "record_sha256": "0759349d9485a907",
    "frozen_file": "factors/mo_pe.json"
   },
   {
@@ -3915,14 +3915,14 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
+   "std_in_panel": true,
    "std_fields": [
-    "monthly_mean"
+    "pb"
    ],
    "std_formula": "P/B monthly_mean",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "555a513ea4bfd72f",
+   "frozen_at": "2026-12-22T06:23:12Z",
+   "record_sha256": "36a1a61064749d32",
    "frozen_file": "factors/mo_pb.json"
   },
   {
@@ -3978,12 +3978,12 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [
-    "monthly_mean"
+    "ps"
    ],
    "std_formula": "P/S monthly_mean",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "0465b0725f9002fd",
+   "frozen_at": "2026-12-22T06:23:12Z",
+   "record_sha256": "7095b6e8d22ae2f5",
    "frozen_file": "factors/mo_ps.json"
   },
   {
@@ -4039,12 +4039,12 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [
-    "monthly_mean"
+    "pcf"
    ],
    "std_formula": "P/CF monthly_mean",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "02568cac7853a6d6",
+   "frozen_at": "2026-12-22T06:23:12Z",
+   "record_sha256": "78bee28cc67baf2f",
    "frozen_file": "factors/mo_pcf.json"
   },
   {

@@ -3,9 +3,9 @@
   "factor_name": "mo_pe",
   "slug": "mo_pe",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:23:12Z",
   "fingerprint": "8e6ae37557bfa5cb",
-  "record_sha256": "8c7823d428ca50a8",
+  "record_sha256": "0759349d9485a907",
   "frozen_file": "factors/mo_pe.json",
   "lineage": {
    "source_type": "高校论文",
@@ -113,7 +113,7 @@
   "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
   "std_formula": "P/E monthly_mean",
   "std_fields": [
-   "monthly_mean"
+   "pe"
   ],
   "std_in_panel": false,
   "std_status": "ok"

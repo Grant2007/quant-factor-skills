@@ -54,7 +54,6 @@ fields:
   经营活动现金流净额: {token: cfo,            in_panel: false, panel_expr: ""}
   应收账款:      {token: receivables,         in_panel: false, panel_expr: ""}
   毛利率:        {token: gross_margin,        in_panel: false, panel_expr: ""}
-  月度均值:      {token: monthly_mean,        in_panel: false, panel_expr: ""}
 
 # 常用 TTM 口径后缀：这些中文括注直接换成 _ttm 字段名
 ttm_suffix:
@@ -64,8 +63,12 @@ ttm_suffix:
 # 原式里已经是 ASCII、但需要登记为「已知字段」的符号（否则会被判 unmapped）
 ascii_fields:
   PB: {token: pb,           in_panel: true}
+  P/B: {token: pb,          in_panel: true}
   PE_TTM: {token: pe_ttm,   in_panel: true}
   PE: {token: pe,           in_panel: false}   # 面板只有 peTTM，静态 PE 无日频列，不硬凑
+  P/E: {token: pe,          in_panel: false}   # 同上（研报常写 P/E，与 PE 等价）
+  P/S: {token: ps,          in_panel: false}   # 面板只有 psTTM
+  P/CF: {token: pcf,        in_panel: false}   # 面板只有 pcfNcfTTM
   ROE: {token: roe,         in_panel: false}
   ROA: {token: roa,         in_panel: false}
   EPS: {token: eps,         in_panel: false}
@@ -84,6 +87,8 @@ phrases:
   过去8季: past_8q
   过去252日滚动: rolling_252d
   月末计算: month_end
+  # 窗口修饰词，不是数据列：替换成 ASCII 但不进 std_fields（否则 required_fields 会缺真字段）
+  月度均值: monthly_mean
   横截面市值中性化: cs_industry_mv_neutralize
   月内累计收益率: monthly_cum_return
   月内日收益率标准差: monthly_daily_ret_std
