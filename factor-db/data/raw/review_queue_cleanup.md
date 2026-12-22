@@ -2,13 +2,13 @@
 
 生成时间：2026-12-22（`scripts/close_legacy_reviews.py --apply`）
 
-- 当前 open：**86** 行；累计已结案 **183** 行（重跑幂等，closed=0）
+- 当前 open：**85** 行；累计已结案 **184** 行（重跑幂等，closed=0）
 
-## 1. 历史遗留：验证器已否决（screening=rejected）仍挂 open
+## 1. 历史遗留：因子已定案（rejected / qualified_candidate）仍挂 open
 
-累计结案 **156** 行 / 80 个因子。
-理由：这些因子已被 validator 硬门槛否决（缺可核对指标），人不必再逐条看；
-保留字典记录（`dict_tier=dictionary_only`，宽进口径），只把队列行标 resolved=1。
+累计结案 **157** 行 / 81 个因子（其中 1 行是八门跑完后升级的 nret_20）。
+理由：因子已有定论（验证器否决或八门通过），人不必再逐条看；
+未否决的保留字典记录，只把队列行标 resolved=1。
 
 ## 2. 复核理由已过时（写「没有显式公式」，但 std_status 已 ok）
 

@@ -41,11 +41,13 @@ def main() -> int:
 
     open_before = con.execute("SELECT COUNT(*) FROM review_queue WHERE resolved=0").fetchone()[0]
 
-    # 1) 历史遗留：已 rejected 的因子
+    # 1) 历史遗留：因子已定案（screening 不再是 needs_human_review）
+    #    2026-12-22 六期：原来只认 rejected；nret_20 跑完八门升成 qualified_candidate 后
+    #    它的 open 行（「需按本地 8 门重算再定级」）也就兑现了，同样该结案 → 改成通用判据。
     legacy = con.execute(
         """SELECT q.id, q.reason, f.factor_name FROM review_queue q
            JOIN factors f ON f.id = q.factor_id
-           WHERE q.resolved = 0 AND f.screening = 'rejected'"""
+           WHERE q.resolved = 0 AND f.screening <> 'needs_human_review'"""
     ).fetchall()
     legacy_ids = [r["id"] for r in legacy]
 
@@ -63,7 +65,7 @@ def main() -> int:
     stale_ids = [r["id"] for r in stale]
 
     print(f"open before = {open_before}")
-    print(f"[1] 已 rejected 因子的遗留 open 行: {len(legacy)} 行 / {len({r['factor_name'] for r in legacy})} 个因子")
+    print(f"[1] 已定案因子（screening≠needs_human_review）的遗留 open 行: {len(legacy)} 行 / {len({r['factor_name'] for r in legacy})} 个因子")
     print(f"[2] 理由过时（说缺公式但 std_status=ok）: {len(stale)} 行 -> {[r['factor_name'] for r in stale]}")
 
     if not args.apply:
@@ -81,13 +83,14 @@ def main() -> int:
     print(f"open after  = {open_after}  (closed {open_before - open_after})")
 
     # 累计口径（从库里现状数，不靠「本次差值」）—— 重跑第二次 closed=0 时报告也不会变空
+    # 判据与第 1 类一致：因子已定案（screening != needs_human_review）
     legacy_done = con.execute(
         """SELECT COUNT(*) FROM review_queue q JOIN factors f ON f.id=q.factor_id
-           WHERE q.resolved=1 AND f.screening='rejected'"""
+           WHERE q.resolved=1 AND f.screening <> 'needs_human_review'"""
     ).fetchone()[0]
     legacy_factors_done = con.execute(
         """SELECT COUNT(DISTINCT q.factor_id) FROM review_queue q JOIN factors f ON f.id=q.factor_id
-           WHERE q.resolved=1 AND f.screening='rejected'"""
+           WHERE q.resolved=1 AND f.screening <> 'needs_human_review'"""
     ).fetchone()[0]
     staledone_names = [
         row["factor_name"] for row in con.execute(
@@ -106,11 +109,11 @@ def main() -> int:
         "",
         f"- 当前 open：**{open_after}** 行；累计已结案 **{legacy_done + stale_done}** 行（重跑幂等，closed=0）",
         "",
-        "## 1. 历史遗留：验证器已否决（screening=rejected）仍挂 open",
+        f"## 1. 历史遗留：因子已定案（rejected / qualified_candidate）仍挂 open",
         "",
-        f"累计结案 **{legacy_done}** 行 / {legacy_factors_done} 个因子。",
-        "理由：这些因子已被 validator 硬门槛否决（缺可核对指标），人不必再逐条看；",
-        "保留字典记录（`dict_tier=dictionary_only`，宽进口径），只把队列行标 resolved=1。",
+        f"累计结案 **{legacy_done}** 行 / {legacy_factors_done} 个因子（其中 1 行是八门跑完后升级的 nret_20）。",
+        "理由：因子已有定论（验证器否决或八门通过），人不必再逐条看；",
+        "未否决的保留字典记录，只把队列行标 resolved=1。",
         "",
         "## 2. 复核理由已过时（写「没有显式公式」，但 std_status 已 ok）",
         "",

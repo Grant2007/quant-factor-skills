@@ -1,21 +1,22 @@
 # 人工复核分诊（只读，确定性规则）
 
-待复核因子：**42** 条（screening_status=needs_human_review，占字典 124 条的 34%）
-review_queue 未结案行：240 行 / 122 条因子
-其中真·待复核：84 行；历史遗留（已 rejected 仍挂 open）：156 行 / 80 条因子
+待复核因子：**43** 条（screening_status=needs_human_review，占字典 130 条的 33%）
+review_queue 未结案行：85 行 / 43 条因子
+其中真·待复核：85 行；历史遗留（已 rejected 仍挂 open）：0 行 / 0 条因子
 
 ## 主动作分布
 
 | 主动作 | 条数 | 机器可代做 |
 |---|---|---|
 | 实证仅模型层 | 22 | 是 |
-| 公式缺失 | 15 | 否 |
+| 公式缺失 | 11 | 否 |
+| 其他 | 5 | 否 |
 | 参数不明 | 3 | 否 |
 | 疑似重复 | 2 | 否 |
 
-机器可代做：22 条；必须人工：20 条
+机器可代做：22 条；必须人工：21 条
 
-**理由可能已过时**（公式已补齐 / 全文已拿到 / 面板已可算）：16 条 —— 这些可以直接复核结案
+**理由可能已过时**（公式已补齐 / 全文已拿到 / 面板已可算）：20 条 —— 这些可以直接复核结案
 
 ## 复核标准（五条判定）
 
@@ -31,14 +32,15 @@ review_queue 未结案行：240 行 / 122 条因子
 
 **结案动作**：改 `screening_status` 后跑 `score_dict.py --sync-db` → `freeze_factors.py` → `export_all.py`，并把 `review_queue.resolved` 置 1。
 
-优先级：{'P1': 16, 'P2': 18, 'P3': 8}
+优先级：{'P1': 21, 'P2': 14, 'P3': 8}
 
 ## 建议执行顺序
 
-### P1（16 条）
+### P1（21 条）
 
 | 因子 | 主动作 | 机器 | 阻塞 | 门槛 |
 |---|---|---|---|---|
+| amihud_20 | 其他 | 否 | Z | 人工给结论 |
 | dividend_yield_rankic | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | dw_candle_five_price_proxy | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | dw_gtr | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
@@ -47,26 +49,26 @@ review_queue 未结案行：240 行 / 122 条因子
 | dw_utd | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | hibor_8865bfb1 | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | hibor_d6d7fee4 | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
+| intraday_rev_20 | 其他 | 否 | Z | 人工给结论 |
 | kdj | 参数不明 | 否 | E | 参数写入 formula_versions 或 open_issues 注销 |
 | macd | 参数不明 | 否 | E | 参数写入 formula_versions 或 open_issues 注销 |
 | rsi | 参数不明 | 否 | E | 参数写入 formula_versions 或 open_issues 注销 |
+| turnover_20 | 其他 | 否 | Z | 人工给结论 |
+| turnover_change | 其他 | 否 | Z | 人工给结论 |
+| turnover_vol_60 | 其他 | 否 | Z | 人工给结论 |
 | mo_log_mcap | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_pb | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_pcf | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_pe | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_ps | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 
-### P2（18 条）
+### P2（14 条）
 
 | 因子 | 主动作 | 机器 | 阻塞 | 门槛 |
 |---|---|---|---|---|
 | hibor_6cebfdfe | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | hibor_924f158e | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | hibor_ad6e2bdf | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
-| lottery_max | 公式缺失 | 否 | A | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
-| momentum_12_1 | 公式缺失 | 否 | A | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
-| reversal_1m | 公式缺失 | 否 | A | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
-| standardized_earnings_surprise | 公式缺失 | 否 | A | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | lex_momentum | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
 | lex_price_volume_confirmation | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
 | lex_range_position | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
@@ -94,5 +96,5 @@ review_queue 未结案行：240 行 / 122 条因子
 
 ## 历史遗留结案建议
 
-156 行 open 落在 **已 rejected** 的 80 条因子上（验证器自动否决，人不必再看）。建议在复核流程第 0 步批量标 resolved=1，理由「auto-rejected by validator」。
+0 行 open 落在 **已 rejected** 的 0 条因子上（验证器自动否决，人不必再看）。建议在复核流程第 0 步批量标 resolved=1，理由「auto-rejected by validator」。
 

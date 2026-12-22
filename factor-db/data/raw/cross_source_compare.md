@@ -6,7 +6,7 @@
 
 | | 我方 factor_dict | factor-catalog | getFactorFromPaper |
 |---|---|---|---|
-| 条数 | 124 | 1125（精选 48）| 60 |
+| 条数 | 130 | 1125（精选 48）| 60 |
 | 名字语言 | 全英文 snake_case（0 条含中文）| 976/1125 是中文名 | 全中文名 |
 | 命名风格 | `lottery_max` / `audit_low_turnover` | `MAXRET_20` / `TURNOVER_20` | `最大日收益（21 日）` |
 | 主键 | `factor_name` + `_fingerprint` | `factor`（tier/rank_in_tier）| `factor_id`（LIT_ 前缀）|
@@ -15,7 +15,7 @@
 | 分级 | `dict_tier` + `screening_status` + `review_priority` | `tier` A20/B40/C1065 | `trust_tier` 全 C |
 | 类别体系 | 7 类（我方：估值/盈利质量/成长/动量反转/低波动/流动性/特色）| 以「技术/…」细分 12+ 类为主 | 5 类（技术/风险/基本面/基础/情绪）|
 
-**精确字符串归一命中**：我方↔catalog 仅 **0** 条，我方↔getFactorFromPaper **0** 条 —— 所以跨源对照必须做概念级映射（下表），字符串匹配会得出「没重叠」的假结论。
+**精确字符串归一命中**：我方↔catalog 仅 **6** 条，我方↔getFactorFromPaper **0** 条 —— 所以跨源对照必须做概念级映射（下表），字符串匹配会得出「没重叠」的假结论。
 
 ## 二、同因子对照（概念级，已核对公式）
 
