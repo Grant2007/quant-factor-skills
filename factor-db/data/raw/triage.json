@@ -238,6 +238,37 @@
   ]
  },
  {
+  "arxiv_id": "1511.01824v1",
+  "title": "Positive skewness, anti-leverage, reverse volatility asymmetry, and short sale constraints: Evidence from the Chinese markets",
+  "abstract": "There are some statistical anomalies in the Chinese stock market, i.e., positive return skewness, anti-leverage effect (positive returns induce higher volatility than negative returns); and reverse volatility asymmetry (contemporaneous return-volatility correlation is positive). In this paper, we first confirm the existence of these anomalies using daily firm-level stock return data on the raw returns, excess returns and normalized excess returns. We empirically show that the asymmetry response of investors to news is one cause of the statistical anomalies if short sales are constrained. Then in the context of slow adoption of security lending policy, we conduct panel analysis and empirically verify that the lifting of short sale constraints leads to significantly less skewness, less anti-leverage effect and less reverse volatility asymmetry. Positive skewness is a feature of lottery. Investors are encouraged to bet on the upside lottery like potentials in the Chinese markets where the stocks skew more to the upside when short sales are constrained.",
+  "published": "2015-11-05T17:35:20Z",
+  "updated": "2015-11-05T17:35:20Z",
+  "authors": [
+   "Liang Wu",
+   "Jingyi Luo",
+   "Yingkai Tang",
+   "Gregory Bardes"
+  ],
+  "categories": [
+   "q-fin.GN"
+  ],
+  "url": "http://arxiv.org/abs/1511.01824v1",
+  "pdf": "https://arxiv.org/pdf/1511.01824v1",
+  "found_by": [
+   "all:\"Chinese stock market\" AND all:anomaly",
+   "abs:\"anomaly\" AND abs:\"Chinese\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:statistical anomalies",
+  "is_factor_research": true,
+  "triage_score": 16,
+  "triage_hits": [
+   "+6×1:chinese stock market",
+   "+3×3:anomalies",
+   "+1×1:panel"
+  ]
+ },
+ {
   "arxiv_id": "2112.03170v1",
   "title": "A revised comparison between FF five-factor model and three-factor model,based on China's A-share market",
   "abstract": "In allusion to some contradicting results in existing research, this paper selects China's latest stock data from 2005 to 2020 for empirical analysis. By choosing this periods' data, we avoid the periods of China's significant stock market reforms to reduce the impact of the government's policy on the factor effect. In this paper, the redundant factors (HML, CMA) are orthogonalized, and the regression analysis of 5*5 portfolio of Size-B/M and Size-Inv is carried out with these two orthogonalized factors. It found that the HML and the CMA are still significant in many portfolios, indicating that they have a strong explanatory ability, which is also consistent with the results of GRS test. All these show that the five-factor model has a better ability to explain the excess return rate. In the concrete analysis, this paper uses the methods of the five-factor 25-group portfolio returns calculation, the five-factor regression analysis, the orthogonal treatment, the five-factor 25-group regression and the GRS test to more comprehensively explain the excellent explanatory ability of the five-factor model to the excess return. Then, we analyze the possible reasons for the strong explanatory ability of the HML, CMA and RMW from the aspects of price to book ratio, turnover rate and correlation coefficient. We also give a detailed explanation of the results, and analyze the changes of China's stock market policy and investors' investment style recent years. Finally, this paper attempts to put forward some useful suggestions on the development of asset pricing model and China's stock market.",
@@ -696,6 +727,37 @@
    "+6×1:a share",
    "+2×1:factor",
    "-1×2:dataset"
+  ]
+ },
+ {
+  "arxiv_id": "2308.00702v1",
+  "title": "An Empirical Study on the Holiday Effect of China's Time-Honored Companies",
+  "abstract": "The stock segment of China's time-honored brand enterprises has an important position in our securities stock market. The holiday effect is one of the market anomalies that occur in the securities market, which refers to the phenomenon that the stock market has significantly different returns than other trading days around festivals. The study of the holiday effect of China's time-honored brand enterprises can provide fresh ideas for the revitalization of our time-honored brands and the revitalization of time-honored enterprises. This paper takes listed companies of China's time-honored brand enterprises as the research object and focuses on the impact of the holiday effect on listed companies of China's time-honored brands with the help of the event study, and empirically analyses the changes in the return of listed companies of China time-honored brands during the Spring Festival period from 2012 to 2021. The empirical results reveal that: the time-honored brand concept stocks have a significant post-holiday effect during the Chinese New Year period, the time-honored alcoholic beverage enterprises are more sensitive to the Chinese New Year reflection, while the holiday effect of the time-honored pharmaceutical manufacturing enterprises is not significant.",
+  "published": "2023-06-29T09:33:15Z",
+  "updated": "2023-06-29T09:33:15Z",
+  "authors": [
+   "Xianyang Li",
+   "Jiayi Xu",
+   "Haoxuan Xu",
+   "Yunxuan Ma",
+   "Yu Zhong",
+   "Lei Wang"
+  ],
+  "categories": [
+   "q-fin.GN"
+  ],
+  "url": "http://arxiv.org/abs/2308.00702v1",
+  "pdf": "https://arxiv.org/pdf/2308.00702v1",
+  "found_by": [
+   "abs:\"anomaly\" AND abs:\"Chinese\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:market anomalies",
+  "is_factor_research": true,
+  "triage_score": 5,
+  "triage_hits": [
+   "+3×1:anomalies",
+   "+2×1:ic "
   ]
  },
  {

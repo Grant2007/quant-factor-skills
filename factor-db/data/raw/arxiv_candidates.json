@@ -653,9 +653,9 @@
   "found_by": [
    "abs:\"anomaly\" AND abs:\"Chinese\""
   ],
-  "hit_type": "other",
-  "hit_type_reason": "no-rule-hit",
-  "is_factor_research": false
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:market anomalies",
+  "is_factor_research": true
  },
  {
   "arxiv_id": "2307.08649v1",
@@ -872,8 +872,8 @@
    "all:\"Chinese stock market\" AND all:anomaly",
    "abs:\"anomaly\" AND abs:\"Chinese\""
   ],
-  "hit_type": "other",
-  "hit_type_reason": "no-rule-hit",
-  "is_factor_research": false
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:statistical anomalies",
+  "is_factor_research": true
  }
 ]

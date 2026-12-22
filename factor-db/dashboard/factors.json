@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 06:50 UTC",
+ "generated_at": "2026-12-22 06:52 UTC",
  "dictionary": {
   "total": 124,
   "categories": {
@@ -44,13 +44,13 @@
   },
   "hit_types": {
    "factor_repro": 40,
-   "factor_mining": 53,
+   "factor_mining": 46,
    "method": 4,
    "strategy": 14,
-   "market_view": 7,
+   "market_view": 14,
    "other": 6
   },
-  "factor_research": 93
+  "factor_research": 86
  },
  "factors": [
   {
@@ -6619,9 +6619,9 @@
    "category": "特色因子",
    "hypothesis_tag": "券商研报-特色",
    "source_type": "券商研报",
-   "hit_type": "factor_mining",
-   "hit_type_reason": "title:因子",
-   "is_factor_research": true,
+   "hit_type": "market_view",
+   "hit_type_reason": "title:周度量化信号",
+   "is_factor_research": false,
    "direction": "positive",
    "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
    "calc_expr": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
@@ -6672,8 +6672,8 @@
    "std_fields": [],
    "std_formula": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
    "frozen_version": "broker_public_abstract",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "0bbd044bfcc5d7cc",
+   "frozen_at": "2026-12-22T06:52:54Z",
+   "record_sha256": "e9e6ecaa4f4fa0f4",
    "frozen_file": "factors/hibor_8bebef30.json"
   },
   {
@@ -6872,7 +6872,7 @@
    "hypothesis_tag": "券商研报-特色",
    "source_type": "券商研报",
    "hit_type": "market_view",
-   "hit_type_reason": "title:情绪",
+   "hit_type_reason": "title:定期跟踪",
    "is_factor_research": false,
    "direction": "positive",
    "direction_basis": "慧博公开摘要含「看多」措辞（择时/信号类）；direction=positive 按原文措辞记录，待 PDF 正文核实",
@@ -6924,8 +6924,8 @@
    "std_fields": [],
    "std_formula": "待公式：华福证券-另类投资策略定期跟踪：A股情绪回暖，黄金看多因素增加（慧博公开摘要未给完整算式，需 PDF 原文）",
    "frozen_version": "broker_public_abstract",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "fc4450ecd0b9755e",
+   "frozen_at": "2026-12-22T06:52:54Z",
+   "record_sha256": "114f715463fc4de4",
    "frozen_file": "factors/hibor_604126a9.json"
   },
   {
@@ -7123,9 +7123,9 @@
    "category": "特色因子",
    "hypothesis_tag": "券商研报-特色",
    "source_type": "券商研报",
-   "hit_type": "factor_mining",
-   "hit_type_reason": "title:因子",
-   "is_factor_research": true,
+   "hit_type": "market_view",
+   "hit_type_reason": "title:周度量化信号",
+   "is_factor_research": false,
    "direction": "positive",
    "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
    "calc_expr": "待公式：西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
@@ -7176,8 +7176,8 @@
    "std_fields": [],
    "std_formula": "待公式：西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
    "frozen_version": "broker_public_abstract",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "633f5e48d396efbc",
+   "frozen_at": "2026-12-22T06:52:54Z",
+   "record_sha256": "770ad9030e74c6d7",
    "frozen_file": "factors/hibor_dff4debb.json"
   },
   {
@@ -7186,9 +7186,9 @@
    "category": "特色因子",
    "hypothesis_tag": "券商研报-特色",
    "source_type": "券商研报",
-   "hit_type": "factor_mining",
-   "hit_type_reason": "title:因子",
-   "is_factor_research": true,
+   "hit_type": "market_view",
+   "hit_type_reason": "title:周度量化信号",
+   "is_factor_research": false,
    "direction": "positive",
    "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
    "calc_expr": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
@@ -7239,8 +7239,8 @@
    "std_fields": [],
    "std_formula": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
    "frozen_version": "broker_public_abstract",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "17eeb8160a6beea0",
+   "frozen_at": "2026-12-22T06:52:54Z",
+   "record_sha256": "f400bf64e2280bd5",
    "frozen_file": "factors/hibor_c2e9bfc0.json"
   },
   {
@@ -7438,9 +7438,9 @@
    "category": "特色因子",
    "hypothesis_tag": "券商研报-特色",
    "source_type": "券商研报",
-   "hit_type": "factor_mining",
-   "hit_type_reason": "title:因子",
-   "is_factor_research": true,
+   "hit_type": "market_view",
+   "hit_type_reason": "title:观市",
+   "is_factor_research": false,
    "direction": "positive",
    "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
    "calc_expr": "待公式：国金证券-量化观市：超跌反弹行情下关注选股因子有效性变化（慧博公开摘要未给完整算式，需 PDF 原文）",
@@ -7491,8 +7491,8 @@
    "std_fields": [],
    "std_formula": "待公式：国金证券-量化观市：超跌反弹行情下关注选股因子有效性变化（慧博公开摘要未给完整算式，需 PDF 原文）",
    "frozen_version": "broker_public_abstract",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "54b744e5387c03dd",
+   "frozen_at": "2026-12-22T06:52:54Z",
+   "record_sha256": "1c0fc8727febfd7d",
    "frozen_file": "factors/hibor_91b6d593.json"
   },
   {
@@ -7564,9 +7564,9 @@
    "category": "特色因子",
    "hypothesis_tag": "券商研报-特色",
    "source_type": "券商研报",
-   "hit_type": "factor_mining",
-   "hit_type_reason": "title:因子",
-   "is_factor_research": true,
+   "hit_type": "market_view",
+   "hit_type_reason": "title:周度量化信号",
+   "is_factor_research": false,
    "direction": "positive",
    "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
    "calc_expr": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
@@ -7617,8 +7617,8 @@
    "std_fields": [],
    "std_formula": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
    "frozen_version": "broker_public_abstract",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "b997e056fc6b08fe",
+   "frozen_at": "2026-12-22T06:52:54Z",
+   "record_sha256": "ef5f04ccd911dae3",
    "frozen_file": "factors/hibor_54649b0a.json"
   },
   {
@@ -7753,9 +7753,9 @@
    "category": "特色因子",
    "hypothesis_tag": "券商研报-特色",
    "source_type": "券商研报",
-   "hit_type": "factor_mining",
-   "hit_type_reason": "title:因子",
-   "is_factor_research": true,
+   "hit_type": "market_view",
+   "hit_type_reason": "title:周度量化信号",
+   "is_factor_research": false,
    "direction": "positive",
    "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
    "calc_expr": "待公式：西南证券-周度量化信号跟踪（11.16~11.20）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
@@ -7806,8 +7806,8 @@
    "std_fields": [],
    "std_formula": "待公式：西南证券-周度量化信号跟踪（11.16~11.20）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
    "frozen_version": "broker_public_abstract",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "d8f833d3557c0899",
+   "frozen_at": "2026-12-22T06:52:54Z",
+   "record_sha256": "68a6e53a2f51cd5b",
    "frozen_file": "factors/hibor_e809c129.json"
   },
   {
@@ -8068,9 +8068,9 @@
    "category": "特色因子",
    "hypothesis_tag": "券商研报-特色",
    "source_type": "券商研报",
-   "hit_type": "factor_mining",
-   "hit_type_reason": "title:因子",
-   "is_factor_research": true,
+   "hit_type": "market_view",
+   "hit_type_reason": "title:周跟踪",
+   "is_factor_research": false,
    "direction": "positive",
    "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
    "calc_expr": "待公式：西南证券-因子表现跟踪与基金仓位探测周跟踪：因子表现跟踪与基金仓位高频探测（慧博公开摘要未给完整算式，需 PDF 原文）",
@@ -8121,8 +8121,8 @@
    "std_fields": [],
    "std_formula": "待公式：西南证券-因子表现跟踪与基金仓位探测周跟踪：因子表现跟踪与基金仓位高频探测（慧博公开摘要未给完整算式，需 PDF 原文）",
    "frozen_version": "broker_public_abstract",
-   "frozen_at": "2026-12-22T06:48:42Z",
-   "record_sha256": "58064acbcc7635f6",
+   "frozen_at": "2026-12-22T06:52:54Z",
+   "record_sha256": "4a8c6046d6d4e585",
    "frozen_file": "factors/hibor_461460d7.json"
   },
   {

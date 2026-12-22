@@ -32,7 +32,8 @@ RULES: list[tuple[str, tuple[str, ...]]] = [
     ("factor_repro", ("复现", "样本外", "因子失效", "因子衰减", "修正", "改进", "再检验",
                       "replicat", "out-of-sample", "revisit", "re-examin")),
     ("factor_mining", ("因子", "多因子", "单因子", "因子库", "因子挖掘", "选股因子",
-                       "factor", "alpha factor", "因子构造", "新因子")),
+                       "factor", "alpha factor", "因子构造", "新因子",
+                       "market anomalies", "statistical anomalies")),
     ("market_view", ("观市", "周度跟踪", "周报", "月报", "日报", "情绪", "点评", "展望",
                      "策略周观点", "跟踪周")),
     ("strategy", ("择时", "轮动", "指数增强", "指增", "资产配置", "行业配置", "组合优化",
@@ -44,10 +45,21 @@ RULES: list[tuple[str, tuple[str, ...]]] = [
 ]
 
 
+# 标题就是「周报 / 观市 / 跟踪」的：讲的是因子表现与仓位跟踪，不是因子挖掘（张老师 2026-12-22）
+WEEKLY_TITLE = ("观市", "周报", "周度跟踪", "周度量化信号", "跟踪周", "周跟踪", "月报", "日报",
+                "月度跟踪", "市场追踪", "定期跟踪")
+REPRO_TITLE = ("复现", "样本外", "因子失效", "因子衰减", "再检验")
+
+
 def classify(title: str, abstract: str = "") -> tuple[str, str]:
     """返回 (hit_type, reason)。只看标题+摘要，标题权重更高（先判标题）。"""
     t = (title or "").lower()
     a = (abstract or "").lower()
+    # 先把「定期跟踪/周报」从因子挖掘里摘出来（否则标题含「因子周报」会被判成挖掘）
+    if not any(k in t for k in REPRO_TITLE):
+        for kw in WEEKLY_TITLE:
+            if kw in t:
+                return "market_view", f"title:{kw}"
     for label, kws in RULES:
         for kw in kws:
             if kw in t:
