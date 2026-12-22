@@ -1787,7 +1787,7 @@
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "recommended_status": "needs_human_review",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1796,7 +1796,7 @@
   "score_grade": "A",
   "score_final": 85.4,
   "score_evidence_completeness": 0.88,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
   "std_formula": "P/E monthly_mean",
   "std_fields": [
@@ -1889,7 +1889,7 @@
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "recommended_status": "needs_human_review",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1898,7 +1898,7 @@
   "score_grade": "A",
   "score_final": 85.4,
   "score_evidence_completeness": 0.88,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
   "std_formula": "P/B monthly_mean",
   "std_fields": [
@@ -1991,7 +1991,7 @@
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "recommended_status": "needs_human_review",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2000,7 +2000,7 @@
   "score_grade": "A",
   "score_final": 85.4,
   "score_evidence_completeness": 0.88,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
   "std_formula": "P/S monthly_mean",
   "std_fields": [
@@ -2093,7 +2093,7 @@
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "recommended_status": "needs_human_review",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -2102,7 +2102,7 @@
   "score_grade": "A",
   "score_final": 85.4,
   "score_evidence_completeness": 0.88,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
   "std_formula": "P/CF monthly_mean",
   "std_fields": [
@@ -2310,7 +2310,7 @@
   "std_fields": [
    "turnover_rate"
   ],
-  "std_in_panel": false,
+  "std_in_panel": true,
   "std_status": "partial",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:factor",
@@ -2999,7 +2999,7 @@
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
    "recommended_status": "needs_human_review",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -3008,7 +3008,7 @@
   "score_grade": "A",
   "score_final": 85.4,
   "score_evidence_completeness": 0.88,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
   "std_formula": "log(mkt_cap)",
   "std_fields": [
@@ -6862,14 +6862,14 @@
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
    "recommended_status": "rejected",
-   "review_priority": "P4"
+   "review_priority": "P3"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 80.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4",
+  "review_priority": "P3",
   "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
   "std_formula": "BP = 1 / PB（only_if PB>0）",
   "std_fields": [
@@ -6964,14 +6964,14 @@
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
    "recommended_status": "rejected",
-   "review_priority": "P4"
+   "review_priority": "P3"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 80.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4",
+  "review_priority": "P3",
   "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
   "std_formula": "EP = 1 / PE_TTM（only_if PE≠0）",
   "std_fields": [
@@ -7071,14 +7071,14 @@
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
    "recommended_status": "rejected",
-   "review_priority": "P4"
+   "review_priority": "P3"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 80.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4",
+  "review_priority": "P3",
   "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
   "std_formula": "DY = dividends_ttm / mkt_cap",
   "std_fields": [
@@ -7174,14 +7174,14 @@
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
    "recommended_status": "rejected",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
   "std_formula": "MOM12_1 = close_{t-21}/close_{t-252} - 1",
   "std_fields": [],
@@ -7274,14 +7274,14 @@
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
    "recommended_status": "rejected",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
   "std_formula": "MOM6_1 = close_{t-21}/close_{t-126} - 1",
   "std_fields": [],
@@ -7374,14 +7374,14 @@
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
    "recommended_status": "rejected",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
   "std_formula": "REV1M = -(close_t/close_{t-21} - 1)",
   "std_fields": [],
@@ -7474,14 +7474,14 @@
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
    "recommended_status": "rejected",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
   "std_formula": "LOWVOL = -std(ret_63) * sqrt(252)",
   "std_fields": [],
@@ -7574,14 +7574,14 @@
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
    "recommended_status": "rejected",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
   "std_formula": "SIZE = -log(float_market_cap)",
   "std_fields": [],
@@ -7674,14 +7674,14 @@
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
    "recommended_status": "rejected",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
   "std_formula": "LOWTO = -turnover_t",
   "std_fields": [
@@ -7788,14 +7788,14 @@
     "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文"
    ],
    "recommended_status": "needs_human_review",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "score_grade": "A",
   "score_final": 85.4,
   "score_evidence_completeness": 0.74,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "投资要点 股息率具备一定收益排序能力，纯高息组合取得历史超额 2015年至2026年Q3，沪深300、中证500和中证1000三大指数股息率因子平均RankIC依次为0.093、0.061、0.063。我们构建的对应沪深300、中证500、中证1000的纯高息组合TOP10年...",
   "std_formula": "DY = dividends_ttm / mkt_cap（TTM 口径）",
   "std_fields": [
@@ -8035,7 +8035,7 @@
   "std_fields": [
    "turnover_rate"
   ],
-  "std_in_panel": false,
+  "std_in_panel": true,
   "std_status": "partial",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:因子",
@@ -8259,7 +8259,7 @@
    "volume",
    "turnover_rate"
   ],
-  "std_in_panel": false,
+  "std_in_panel": true,
   "std_status": "partial",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:因子",
@@ -8377,7 +8377,7 @@
   "std_fields": [
    "volume"
   ],
-  "std_in_panel": false,
+  "std_in_panel": true,
   "std_status": "partial",
   "hit_type": "factor_repro",
   "hit_type_reason": "title:样本外",
@@ -9371,7 +9371,7 @@
   "std_fields": [
    "total_turnover"
   ],
-  "std_in_panel": false,
+  "std_in_panel": true,
   "std_status": "partial",
   "hit_type": "strategy",
   "hit_type_reason": "title:择时",

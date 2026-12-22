@@ -1,8 +1,8 @@
 ## audit_mom_12_1
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`b7bfaf5234f25d8b` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P2 ｜ **得分**：85.0
+- **版本**：paper_definition ｜ **指纹**：`b7bfaf5234f25d8b` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：85.0
 
 **投资逻辑**：12-1个月中期动量，越大代表越强中期动量。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
 
@@ -31,7 +31,7 @@ MOM12_1 = close_{t-21}/close_{t-252} - 1
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_mom_12_1.json` ｜ **记录 sha**：`7e82f361922df21f`
+**冻结文件**：`factors/audit_mom_12_1.json` ｜ **记录 sha**：`c276312ddc59f601`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR

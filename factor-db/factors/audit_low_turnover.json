@@ -3,9 +3,9 @@
   "factor_name": "audit_low_turnover",
   "slug": "audit_low_turnover",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:48:42Z",
+  "frozen_at": "2026-12-22T07:32:06Z",
   "fingerprint": "7627f523cb9a203b",
-  "record_sha256": "d9beb4f5183a93ef",
+  "record_sha256": "142f6d16effbd712",
   "frozen_file": "factors/audit_low_turnover.json",
   "lineage": {
    "source_type": "高校论文",
@@ -102,14 +102,14 @@
     "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
    ],
    "recommended_status": "rejected",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "dictionary_only",
   "score_grade": "A",
   "score_final": 85.0,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
   "std_formula": "LOWTO = -turnover_t",
   "std_fields": [

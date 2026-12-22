@@ -102,8 +102,10 @@ def normalize(expr: str, mp: dict) -> tuple[str, list[str], bool, str]:
         in_panel = False
     if CJK.search(out):
         status = "partial" if used else "unmapped"
-        # 公式里还有中文变量 → 字段清单不完整，不能声称「面板可得」
-        in_panel = False
+        # 2026-12-22 用户「稍微放宽」：partial 不再一律当作面板不可得。
+        # 只要已登记的字段全部落在本地真值面板（in_panel 逐字段判过），就仍认
+        # std_in_panel=true —— 残留的中文只是窗口/修饰短语（如「月末回溯20交易日」），
+        # 不是缺字段。unmapped（一个字段都没认出）保持 false，仍不虚报。
     else:
         status = "ok"
     return out, used, in_panel, status

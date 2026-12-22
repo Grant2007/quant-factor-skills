@@ -3,9 +3,9 @@
   "factor_name": "dividend_yield_rankic",
   "slug": "dividend_yield_rankic",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T06:48:42Z",
+  "frozen_at": "2026-12-22T07:32:06Z",
   "fingerprint": "df0a744047a119b7",
-  "record_sha256": "1ef20b4fae8d9c5f",
+  "record_sha256": "c324ae5550f5fcde",
   "frozen_file": "factors/dividend_yield_rankic.json",
   "lineage": {
    "source_type": "券商研报",
@@ -114,14 +114,14 @@
     "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文"
    ],
    "recommended_status": "needs_human_review",
-   "review_priority": "P2"
+   "review_priority": "P1"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
   "score_grade": "A",
   "score_final": 85.4,
   "score_evidence_completeness": 0.74,
-  "review_priority": "P2",
+  "review_priority": "P1",
   "abstract": "投资要点 股息率具备一定收益排序能力，纯高息组合取得历史超额 2015年至2026年Q3，沪深300、中证500和中证1000三大指数股息率因子平均RankIC依次为0.093、0.061、0.063。我们构建的对应沪深300、中证500、中证1000的纯高息组合TOP10年...",
   "std_formula": "DY = dividends_ttm / mkt_cap（TTM 口径）",
   "std_fields": [

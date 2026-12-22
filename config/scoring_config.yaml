@@ -46,10 +46,12 @@ grading_thresholds:
 # 复核优先级阈值（validator 用来排「人工复核顺序」，不是准入闸）
 # 2026-12-21 实测 119 条 composite（0.6 可复现性 + 0.4 研究质量）只落在 73.2~84.0，
 # 用 grading_thresholds 分档会得出 P1=3 / P2=116（几乎无区分度），故按实测分布另设阈值。
+# 2026-12-22 用户「稍微放宽」：P1 79.0→78.0、P3 74.0→73.0（P2 维持 77.4）。
+#   实测 124 条：P1 43→55 / P2 32→20 / P3 10→14 / P4 39→35（占位符仍强制 P4 不变）。
 review_priority_thresholds:
-  P1: 79.0
+  P1: 78.0
   P2: 77.4
-  P3: 74.0
+  P3: 73.0
 
 # 统一口径的学科世界排名路由（QS World University Rankings by Subject）
 discipline_routing:

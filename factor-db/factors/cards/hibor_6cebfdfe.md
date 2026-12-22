@@ -1,7 +1,7 @@
 ## hibor_6cebfdfe
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`b379a70bd7f4f110` ｜ **冻结**：2026-12-22T06:48:42Z
+- **版本**：paper_definition ｜ **指纹**：`b379a70bd7f4f110` ｜ **冻结**：2026-12-22T07:32:06Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：84.4
 
 **投资逻辑**：市场复盘：行情节奏与指标状态各异，宽基择时需以趋势确认为主线、结合多维信息。以沪深300为例，2014年6月以来的九个阶段既有短期急涨急跌，也有长周期上行和调整。2015年6月12日至8月26日下跌43.3%，历时52个交易日；2021年2月10日至2024年2月5日下跌44.9%，持续724个...
@@ -14,7 +14,7 @@
 四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = 成交额占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，仅在基础仓位上额外压缩高估暴露
 ```
 
-- 标准化（ASCII）：`四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = total_turnover占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，only_if在基础仓位上额外压缩高估暴露`（partial，面板可得：False）
+- 标准化（ASCII）：`四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = total_turnover占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，only_if在基础仓位上额外压缩高估暴露`（partial，面板可得：True）
 
 - 字段：total_turnover
 
@@ -37,7 +37,7 @@
 
 **血缘**：券商研报《华福证券-由指数四维状态驱动宽基择时》（华福证券 李杨，赵馨，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/37ff645786840dba7f6cd06a80f33a82.html
 
-**冻结文件**：`factors/hibor_6cebfdfe.json` ｜ **记录 sha**：`ce56c89d7c68a520`
+**冻结文件**：`factors/hibor_6cebfdfe.json` ｜ **记录 sha**：`5bdddac3d5d5982e`
 
 **待解决**：
 - 公式已从 PDF 正文补齐（p9 算法表）；四条指数分别有一套阈值参数，需人工定 用哪一条

@@ -87,8 +87,8 @@ AT = 营业收入(TTM) / 平均总资产
 ## audit_book_to_price
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`eeb3ea32aeaea4f6` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：80.2
+- **版本**：paper_definition ｜ **指纹**：`eeb3ea32aeaea4f6` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P3 ｜ **得分**：80.2
 
 **投资逻辑**：账面市值比，等权打分中越大代表越多账面价值。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
 
@@ -119,7 +119,7 @@ BP = 1 / PB（仅 PB>0）
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_book_to_price.json` ｜ **记录 sha**：`d59be8c328f2f493`
+**冻结文件**：`factors/audit_book_to_price.json` ｜ **记录 sha**：`edd43b455740a02a`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -127,8 +127,8 @@ BP = 1 / PB（仅 PB>0）
 ## audit_dividend_yield
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`ab6b809d0ae2d0cd` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：80.2
+- **版本**：paper_definition ｜ **指纹**：`ab6b809d0ae2d0cd` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P3 ｜ **得分**：80.2
 
 **投资逻辑**：股息率，越大代表越高股息。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
 
@@ -160,7 +160,7 @@ DY = 过去12月现金分红 / 总市值
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_dividend_yield.json` ｜ **记录 sha**：`e5697afc250b9c1a`
+**冻结文件**：`factors/audit_dividend_yield.json` ｜ **记录 sha**：`a75efe08da6d5d32`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -168,8 +168,8 @@ DY = 过去12月现金分红 / 总市值
 ## audit_earnings_yield
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`54fe067a949ba75a` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：80.2
+- **版本**：paper_definition ｜ **指纹**：`54fe067a949ba75a` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P3 ｜ **得分**：80.2
 
 **投资逻辑**：盈利收益率，越大代表越高 TTM 盈利收益率。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
 
@@ -200,7 +200,7 @@ EP = 1 / PE_TTM（仅 PE≠0）
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_earnings_yield.json` ｜ **记录 sha**：`eb05b43111e242a8`
+**冻结文件**：`factors/audit_earnings_yield.json` ｜ **记录 sha**：`538493cb64e1da04`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -208,8 +208,8 @@ EP = 1 / PE_TTM（仅 PE≠0）
 ## audit_low_turnover
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`7627f523cb9a203b` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P2 ｜ **得分**：85.0
+- **版本**：paper_definition ｜ **指纹**：`7627f523cb9a203b` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：85.0
 
 **投资逻辑**：低换手：越大代表当前换手越低。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
 
@@ -240,7 +240,7 @@ LOWTO = -turnover_t
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_low_turnover.json` ｜ **记录 sha**：`d9beb4f5183a93ef`
+**冻结文件**：`factors/audit_low_turnover.json` ｜ **记录 sha**：`142f6d16effbd712`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -248,8 +248,8 @@ LOWTO = -turnover_t
 ## audit_low_volatility
 
 - **分类**：低波动因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`4f75f592502eed2f` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P2 ｜ **得分**：85.0
+- **版本**：paper_definition ｜ **指纹**：`4f75f592502eed2f` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：85.0
 
 **投资逻辑**：低波动：越大代表越低历史波动。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
 
@@ -278,7 +278,7 @@ LOWVOL = -std(ret_63) * sqrt(252)
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_low_volatility.json` ｜ **记录 sha**：`b82d1304f764c6b2`
+**冻结文件**：`factors/audit_low_volatility.json` ｜ **记录 sha**：`d8efda25b6ab66ca`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -286,8 +286,8 @@ LOWVOL = -std(ret_63) * sqrt(252)
 ## audit_mom_12_1
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`b7bfaf5234f25d8b` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P2 ｜ **得分**：85.0
+- **版本**：paper_definition ｜ **指纹**：`b7bfaf5234f25d8b` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：85.0
 
 **投资逻辑**：12-1个月中期动量，越大代表越强中期动量。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
 
@@ -316,7 +316,7 @@ MOM12_1 = close_{t-21}/close_{t-252} - 1
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_mom_12_1.json` ｜ **记录 sha**：`7e82f361922df21f`
+**冻结文件**：`factors/audit_mom_12_1.json` ｜ **记录 sha**：`c276312ddc59f601`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -324,8 +324,8 @@ MOM12_1 = close_{t-21}/close_{t-252} - 1
 ## audit_mom_6_1
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`bc5b53fd45f80758` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P2 ｜ **得分**：85.0
+- **版本**：paper_definition ｜ **指纹**：`bc5b53fd45f80758` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：85.0
 
 **投资逻辑**：6-1个月中期动量。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
 
@@ -354,7 +354,7 @@ MOM6_1 = close_{t-21}/close_{t-126} - 1
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_mom_6_1.json` ｜ **记录 sha**：`943c3034c86fed21`
+**冻结文件**：`factors/audit_mom_6_1.json` ｜ **记录 sha**：`61e6969ee5c8c8a5`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -362,8 +362,8 @@ MOM6_1 = close_{t-21}/close_{t-126} - 1
 ## audit_reversal_1m
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`72328ca864b25c0d` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P2 ｜ **得分**：85.0
+- **版本**：paper_definition ｜ **指纹**：`72328ca864b25c0d` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：85.0
 
 **投资逻辑**：1个月反转，越大代表越弱近期表现。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
 
@@ -392,7 +392,7 @@ REV1M = -(close_t/close_{t-21} - 1)
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_reversal_1m.json` ｜ **记录 sha**：`7c46951857cbec78`
+**冻结文件**：`factors/audit_reversal_1m.json` ｜ **记录 sha**：`d8994c1086e74aac`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -400,8 +400,8 @@ REV1M = -(close_t/close_{t-21} - 1)
 ## audit_small_size
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`26b50455660d9158` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P2 ｜ **得分**：85.0
+- **版本**：paper_definition ｜ **指纹**：`26b50455660d9158` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：85.0
 
 **投资逻辑**：小市值：越大代表越小流通市值。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
 
@@ -430,7 +430,7 @@ SIZE = -log(float_market_cap)
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_small_size.json` ｜ **记录 sha**：`847bdebe25ce0d67`
+**冻结文件**：`factors/audit_small_size.json` ｜ **记录 sha**：`d5435dbf52ef54d5`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -759,8 +759,8 @@ DY = 近12个月现金分红总额 / 总市值
 ## dividend_yield_rankic
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`df0a744047a119b7` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：85.4
+- **版本**：broker_public_abstract ｜ **指纹**：`df0a744047a119b7` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：股息率具备一定收益排序能力。2015年至2026年Q3，沪深300、中证500和中证1000三大指数股息率因子平均RankIC依次为0.093、0.061、0.063；纯高息组合TOP10年化超额显著。
 
@@ -792,7 +792,7 @@ DY = 近12个月现金分红总额 / 总市值（TTM 口径）
 
 **血缘**：券商研报《源达信息-股息率因子的收益特征与两阶段策略：高股息选股中的动量筛选与组合表现》（源达信息 吴起涤，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/787fa4fbf4ce16d424228a9fcc408a9b.html
 
-**冻结文件**：`factors/dividend_yield_rankic.json` ｜ **记录 sha**：`1ef20b4fae8d9c5f`
+**冻结文件**：`factors/dividend_yield_rankic.json` ｜ **记录 sha**：`c324ae5550f5fcde`
 
 **待解决**：
 - 公式/变量表需原文确认（慧博 PDF 需登录）
@@ -920,7 +920,7 @@ GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（月末计算
 ## dw_momentum_volume_adjusted
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`441467c891e88984` ｜ **冻结**：2026-12-22T06:48:42Z
+- **版本**：paper_definition ｜ **指纹**：`441467c891e88984` ｜ **冻结**：2026-12-22T07:32:06Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：东吴量化「动量因子切割」研究基础上加入量信息：日内高换手率对应的日内收益提供反转信号，前一交易日高换手率对应的隔夜收益提供动量信号。本文寻找更有效特征加强动量信号。
@@ -933,7 +933,7 @@ GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（月末计算
 mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟成交量)，上午/下午各取最大的20%（各24分钟）作为聪明时段
 ```
 
-- 标准化（ASCII）：`mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟volume)，上午/下午各取最大的20%（各24分钟）作为聪明时段`（partial，面板可得：False）
+- 标准化（ASCII）：`mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟volume)，上午/下午各取最大的20%（各24分钟）作为聪明时段`（partial，面板可得：True）
 
 - 字段：volume
 
@@ -954,7 +954,7 @@ mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret)
 
 **血缘**：券商研报《东吴证券-“求索动量因子”系列研究（五）：成交量对动量因子的修正——殊途同归的聪明版（样本外更新）》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/1491c03a1bf6eda964dd86619cdeadb4.html
 
-**冻结文件**：`factors/dw_momentum_volume_adjusted.json` ｜ **记录 sha**：`bfe8ff6d49c50bb7`
+**冻结文件**：`factors/dw_momentum_volume_adjusted.json` ｜ **记录 sha**：`5572caf77f24587e`
 
 **待解决**：
 - 公式已从 PDF 正文补齐；依赖分钟级行情（分钟成交量/涨跌幅、14:31-15:00 换手率），本地面板仅日频
@@ -962,7 +962,7 @@ mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret)
 ## dw_rpv
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`660c11de53a4ff37` ｜ **冻结**：2026-12-22T06:48:42Z
+- **版本**：paper_definition ｜ **指纹**：`660c11de53a4ff37` ｜ **冻结**：2026-12-22T07:32:06Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。
@@ -975,7 +975,7 @@ mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret)
 RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）
 ```
 
-- 标准化（ASCII）：`RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）`（partial，面板可得：False）
+- 标准化（ASCII）：`RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）`（partial，面板可得：True）
 
 - 字段：turnover_rate
 
@@ -996,7 +996,7 @@ RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html
 
-**冻结文件**：`factors/dw_rpv.json` ｜ **记录 sha**：`fb42855bd4c64917`
+**冻结文件**：`factors/dw_rpv.json` ｜ **记录 sha**：`11fcb086f074635d`
 
 **待解决**：
 - 公式已从 PDF 正文补齐；尚需按本地面板落实现（集合竞价换手率字段）
@@ -1004,7 +1004,7 @@ RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_
 ## dw_utd
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`b9f90f562dcf2094` ｜ **冻结**：2026-12-22T06:48:42Z
+- **版本**：paper_definition ｜ **指纹**：`b9f90f562dcf2094` ｜ **冻结**：2026-12-22T07:32:06Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。
@@ -1017,7 +1017,7 @@ RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_
 UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟成交量 / 流通股本 )（当日分钟换手率的标准差，月末回溯20交易日）
 ```
 
-- 标准化（ASCII）：`UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟volume / circulation_a )（当日分钟turnover_rate的标准差，月末回溯20交易日）`（partial，面板可得：False）
+- 标准化（ASCII）：`UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟volume / circulation_a )（当日分钟turnover_rate的标准差，月末回溯20交易日）`（partial，面板可得：True）
 
 - 字段：circulation_a, volume, turnover_rate
 
@@ -1037,7 +1037,7 @@ UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html
 
-**冻结文件**：`factors/dw_utd.json` ｜ **记录 sha**：`a0e540c6097a01c0`
+**冻结文件**：`factors/dw_utd.json` ｜ **记录 sha**：`8286282d8ab432f6`
 
 **待解决**：
 - 公式已从 PDF 正文补齐；依赖分钟级成交量，本地真值面板目前仅日频，需另取分钟数据
@@ -1711,7 +1711,7 @@ GM = (营业收入 - 营业成本) / 营业收入
 ## hibor_6cebfdfe
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`b379a70bd7f4f110` ｜ **冻结**：2026-12-22T06:48:42Z
+- **版本**：paper_definition ｜ **指纹**：`b379a70bd7f4f110` ｜ **冻结**：2026-12-22T07:32:06Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：84.4
 
 **投资逻辑**：市场复盘：行情节奏与指标状态各异，宽基择时需以趋势确认为主线、结合多维信息。以沪深300为例，2014年6月以来的九个阶段既有短期急涨急跌，也有长周期上行和调整。2015年6月12日至8月26日下跌43.3%，历时52个交易日；2021年2月10日至2024年2月5日下跌44.9%，持续724个...
@@ -1724,7 +1724,7 @@ GM = (营业收入 - 营业成本) / 营业收入
 四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = 成交额占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，仅在基础仓位上额外压缩高估暴露
 ```
 
-- 标准化（ASCII）：`四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = total_turnover占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，only_if在基础仓位上额外压缩高估暴露`（partial，面板可得：False）
+- 标准化（ASCII）：`四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = total_turnover占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，only_if在基础仓位上额外压缩高估暴露`（partial，面板可得：True）
 
 - 字段：total_turnover
 
@@ -1747,7 +1747,7 @@ GM = (营业收入 - 营业成本) / 营业收入
 
 **血缘**：券商研报《华福证券-由指数四维状态驱动宽基择时》（华福证券 李杨，赵馨，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/37ff645786840dba7f6cd06a80f33a82.html
 
-**冻结文件**：`factors/hibor_6cebfdfe.json` ｜ **记录 sha**：`ce56c89d7c68a520`
+**冻结文件**：`factors/hibor_6cebfdfe.json` ｜ **记录 sha**：`5bdddac3d5d5982e`
 
 **待解决**：
 - 公式已从 PDF 正文补齐（p9 算法表）；四条指数分别有一套阈值参数，需人工定 用哪一条
@@ -3748,8 +3748,8 @@ BETA = Cov(r_i, r_m) / Var(r_m)（过去252日滚动）
 ## mo_log_mcap
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`695de54769a32a37` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：85.4
+- **版本**：paper_definition ｜ **指纹**：`695de54769a32a37` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Size 组：SHAP 第2（16.4%），小市值效应。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
@@ -3780,7 +3780,7 @@ log(总市值)
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_log_mcap.json` ｜ **记录 sha**：`ec45bf4595502c33`
+**冻结文件**：`factors/mo_log_mcap.json` ｜ **记录 sha**：`ae3529c37cb26337`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -3940,8 +3940,8 @@ log(总市值)
 ## mo_pb
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`3c386d3532543e1a` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：85.4
+- **版本**：paper_definition ｜ **指纹**：`3c386d3532543e1a` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Valuation 组：低 P/B 价值溢价。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
@@ -3972,7 +3972,7 @@ P/B 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_pb.json` ｜ **记录 sha**：`d6bfd6cd8f3442e3`
+**冻结文件**：`factors/mo_pb.json` ｜ **记录 sha**：`16b326e1fdcec8f3`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -3980,8 +3980,8 @@ P/B 月度均值
 ## mo_pcf
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`5493f0a9f045cd9e` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：85.4
+- **版本**：paper_definition ｜ **指纹**：`5493f0a9f045cd9e` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Valuation 组：低 P/CF 现金流估值。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
@@ -4012,7 +4012,7 @@ P/CF 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_pcf.json` ｜ **记录 sha**：`a4e3512931b20e4f`
+**冻结文件**：`factors/mo_pcf.json` ｜ **记录 sha**：`46c1a79156dedd04`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4020,8 +4020,8 @@ P/CF 月度均值
 ## mo_pe
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`8e6ae37557bfa5cb` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：85.4
+- **版本**：paper_definition ｜ **指纹**：`8e6ae37557bfa5cb` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Valuation 组：低 P/E 长期跑赢（价值溢价）。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
@@ -4052,7 +4052,7 @@ P/E 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_pe.json` ｜ **记录 sha**：`6845cbfc07633175`
+**冻结文件**：`factors/mo_pe.json` ｜ **记录 sha**：`4b1e2eb03dd63280`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4060,8 +4060,8 @@ P/E 月度均值
 ## mo_ps
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`4b41570e188b3758` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：85.4
+- **版本**：paper_definition ｜ **指纹**：`4b41570e188b3758` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Valuation 组：低 P/S 收入估值。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
@@ -4092,7 +4092,7 @@ P/S 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_ps.json` ｜ **记录 sha**：`5aae57749d678425`
+**冻结文件**：`factors/mo_ps.json` ｜ **记录 sha**：`a78a09f6b7634551`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4178,7 +4178,7 @@ P/S 月度均值
 ## mo_turnover
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`bb63e6a8d83d2ecc` ｜ **冻结**：2026-12-22T06:48:42Z
+- **版本**：paper_definition ｜ **指纹**：`bb63e6a8d83d2ecc` ｜ **冻结**：2026-12-22T07:32:06Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Behavioral 组：SHAP 排名第1（16.5%），高换手伴随后续低收益。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4191,7 +4191,7 @@ P/S 月度均值
 月度平均换手率
 ```
 
-- 标准化（ASCII）：`月度平均turnover_rate`（partial，面板可得：False）
+- 标准化（ASCII）：`月度平均turnover_rate`（partial，面板可得：True）
 
 - 字段：turnover_rate
 
@@ -4210,7 +4210,7 @@ P/S 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_turnover.json` ｜ **记录 sha**：`f2b589ca9f9be41e`
+**冻结文件**：`factors/mo_turnover.json` ｜ **记录 sha**：`72e117dbd22d887a`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对

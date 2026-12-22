@@ -1,8 +1,8 @@
 ## dividend_yield_rankic
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`df0a744047a119b7` ｜ **冻结**：2026-12-22T06:48:42Z
-- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：85.4
+- **版本**：broker_public_abstract ｜ **指纹**：`df0a744047a119b7` ｜ **冻结**：2026-12-22T07:32:06Z
+- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：股息率具备一定收益排序能力。2015年至2026年Q3，沪深300、中证500和中证1000三大指数股息率因子平均RankIC依次为0.093、0.061、0.063；纯高息组合TOP10年化超额显著。
 
@@ -34,7 +34,7 @@ DY = 近12个月现金分红总额 / 总市值（TTM 口径）
 
 **血缘**：券商研报《源达信息-股息率因子的收益特征与两阶段策略：高股息选股中的动量筛选与组合表现》（源达信息 吴起涤，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/787fa4fbf4ce16d424228a9fcc408a9b.html
 
-**冻结文件**：`factors/dividend_yield_rankic.json` ｜ **记录 sha**：`1ef20b4fae8d9c5f`
+**冻结文件**：`factors/dividend_yield_rankic.json` ｜ **记录 sha**：`c324ae5550f5fcde`
 
 **待解决**：
 - 公式/变量表需原文确认（慧博 PDF 需登录）

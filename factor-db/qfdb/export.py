@@ -14,6 +14,9 @@ DICT_COLUMNS = [
     # 2026-12-22 张老师反馈：命中类型（因子挖掘/复现/观市/行业/方法…），下游只看因子类
     "hit_type", "is_factor_research",
     "screening_status", "needs_human_review", "review_reasons", "open_issues",
+    # 2026-12-22 复核优先级（validator 产出，按 composite 分档；占位符强制 P4）。
+    # 加进导出：这轮「稍微放宽」正是调它，导出侧要看得见。
+    "review_priority",
     # 2026-12-22 标准化：中文变量 -> ASCII 字段名（config/field_map.yaml 的产物）
     "std_status", "std_in_panel", "std_fields", "std_formula",
     # 2026-12-22 ⑥ 正式入库：冻结版本 / 冻结时间 / 记录 sha（来自 factors/LINEAGE.json）
@@ -71,6 +74,7 @@ def export_dict_csv(records: List[Dict[str, Any]], path: Path) -> int:
                 "Y" if r.get("needs_human_review_reasons") else "N",
                 _flat_i18n(r.get("needs_human_review_reasons")),
                 _flat_i18n(r.get("open_issues")),
+                r.get("review_priority"),
                 r.get("std_status"), r.get("std_in_panel"),
                 _flat_i18n(r.get("std_fields")), r.get("std_formula"),
                 # ⑥ 正式入库：冻结信息由 export_all 从 factors/LINEAGE.json 合并进来
