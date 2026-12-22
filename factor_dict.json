@@ -2244,7 +2244,7 @@
   "std_fields": [
    "turnover_rate"
   ],
-  "std_in_panel": true,
+  "std_in_panel": false,
   "std_status": "partial"
  },
  {
@@ -7804,7 +7804,7 @@
   "std_fields": [
    "turnover_rate"
   ],
-  "std_in_panel": true,
+  "std_in_panel": false,
   "std_status": "partial"
  },
  {
@@ -8022,7 +8022,7 @@
    "volume",
    "turnover_rate"
   ],
-  "std_in_panel": true,
+  "std_in_panel": false,
   "std_status": "partial"
  },
  {
@@ -8137,7 +8137,7 @@
   "std_fields": [
    "volume"
   ],
-  "std_in_panel": true,
+  "std_in_panel": false,
   "std_status": "partial"
  },
  {
@@ -9104,7 +9104,7 @@
   "std_fields": [
    "total_turnover"
   ],
-  "std_in_panel": true,
+  "std_in_panel": false,
   "std_status": "partial"
  },
  {

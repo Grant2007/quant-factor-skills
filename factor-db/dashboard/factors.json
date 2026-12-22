@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 06:10 UTC",
+ "generated_at": "2026-12-22 06:17 UTC",
  "dictionary": {
   "total": 124,
   "categories": {
@@ -4157,14 +4157,14 @@
    "score_completeness": 0.88,
    "review_priority": "P3",
    "std_status": "partial",
-   "std_in_panel": true,
+   "std_in_panel": false,
    "std_fields": [
     "turnover_rate"
    ],
    "std_formula": "月度平均turnover_rate",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "ec1a6a0800948a63",
+   "frozen_at": "2026-12-22T06:17:28Z",
+   "record_sha256": "22cfc3511f8641b1",
    "frozen_file": "factors/mo_turnover.json"
   },
   {
@@ -4974,14 +4974,14 @@
    "score_completeness": 0.88,
    "review_priority": "P1",
    "std_status": "partial",
-   "std_in_panel": true,
+   "std_in_panel": false,
    "std_fields": [
     "turnover_rate"
    ],
    "std_formula": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "a52b55ce3994f79c",
+   "frozen_at": "2026-12-22T06:17:28Z",
+   "record_sha256": "70d949c258887388",
    "frozen_file": "factors/dw_rpv.json"
   },
   {
@@ -5106,7 +5106,7 @@
    "score_completeness": 0.88,
    "review_priority": "P1",
    "std_status": "partial",
-   "std_in_panel": true,
+   "std_in_panel": false,
    "std_fields": [
     "circulation_a",
     "volume",
@@ -5114,8 +5114,8 @@
    ],
    "std_formula": "UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟volume / circulation_a )（当日分钟turnover_rate的标准差，月末回溯20交易日）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "d3e786659386e86f",
+   "frozen_at": "2026-12-22T06:17:28Z",
+   "record_sha256": "74d59a99e8a3c35c",
    "frozen_file": "factors/dw_utd.json"
   },
   {
@@ -5178,14 +5178,14 @@
    "score_completeness": 0.88,
    "review_priority": "P1",
    "std_status": "partial",
-   "std_in_panel": true,
+   "std_in_panel": false,
    "std_fields": [
     "volume"
    ],
    "std_formula": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟volume)，上午/下午各取最大的20%（各24分钟）作为聪明时段",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "eb0f856788c8c212",
+   "frozen_at": "2026-12-22T06:17:28Z",
+   "record_sha256": "ec06adb4d3b9902e",
    "frozen_file": "factors/dw_momentum_volume_adjusted.json"
   },
   {
@@ -5787,14 +5787,14 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "partial",
-   "std_in_panel": true,
+   "std_in_panel": false,
    "std_fields": [
     "total_turnover"
    ],
    "std_formula": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = total_turnover占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，only_if在基础仓位上额外压缩高估暴露",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "6286072dfaf0e891",
+   "frozen_at": "2026-12-22T06:17:28Z",
+   "record_sha256": "9fbf0c07dde47497",
    "frozen_file": "factors/hibor_6cebfdfe.json"
   },
   {

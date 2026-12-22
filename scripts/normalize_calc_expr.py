@@ -102,6 +102,8 @@ def normalize(expr: str, mp: dict) -> tuple[str, list[str], bool, str]:
         in_panel = False
     if CJK.search(out):
         status = "partial" if used else "unmapped"
+        # 公式里还有中文变量 → 字段清单不完整，不能声称「面板可得」
+        in_panel = False
     else:
         status = "ok"
     return out, used, in_panel, status
