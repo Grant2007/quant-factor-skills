@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "factor_name": "cfo_to_net_income",
+  "slug": "cfo_to_net_income",
+  "frozen_version": "standard_definition_from_name",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "263b74e5ae255f37",
+  "record_sha256": "777e8c0584ac7e02",
+  "frozen_file": "factors/cfo_to_net_income.json",
+  "lineage": {
+   "source_type": "高校论文",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "263b74e5ae255f37"
+  }
+ },
+ "record": {
+  "factor_name": "cfo_to_net_income",
+  "category": "盈利质量因子",
+  "hypothesis_tag": "cross_sectional_anomaly",
+  "source_type": "高校论文",
+  "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+  "authors_institution": "Junchi Shen",
+  "source_url": "https://arxiv.org/abs/2607.20168",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "现金流覆盖利润越高，盈利质量越高（Sloan 应计对立面）。",
+  "definition": "现金流覆盖利润越高，盈利质量越高（Sloan 应计对立面）。",
+  "calc_expr": "CFO/NI = 经营活动现金流净额(TTM) / 净利润(TTM)",
+  "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "formula_versions": [
+   {
+    "version_label": "standard_definition_from_name",
+    "raw_formula": "CFO/NI = 经营活动现金流净额(TTM) / 净利润(TTM)",
+    "normalized_formula": "CFO/NI = 经营活动现金流净额(TTM) / 净利润(TTM)",
+    "source_page_table": "arXiv:2607.20168 §3.1, Table 1 (p.5)"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CFO",
+    "meaning": "经营活动现金流净额TTM"
+   },
+   {
+    "symbol": "NI",
+    "meaning": "净利润TTM"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "日度收盘价/成交量/换手率/流通市值（交易所快照）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度利润表/资产负债表/现金流量表（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "source_quote": "论文未给出该特征的单因子IC（Table 3 为模型层 mean IC 0.0477~0.0499）；仅 §3.3 报告 momentum×surprise 池化IC +0.022、lottery×reversal -0.021"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "原文未给出该特征的显式公式，字段定义需人工补齐",
+   "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+  ],
+  "open_issues": [
+   "论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径"
+  ],
+  "evidence_tier": "model_level_only",
+  "_fingerprint": "263b74e5ae255f37",
+  "validator_report": {
+   "factor_name": "cfo_to_net_income",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "原文未给出该特征的显式公式，字段定义需人工补齐",
+    "实证指标为模型层（非该单因子），需补单因子 IC/分层检验后方可升级为合格候选"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P1"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.2,
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P1",
+  "abstract": "Do quantum kernels improve cross-sectional stock return prediction? We run a controlled horse race on the Chinese A-share market in which a quantum fidelity kernel, a projected quantum kernel, and a classical RBF control share identical training subsamples, solver, and tuning budgets, so that only the kernel is exchanged. On the main evaluation -- a point-in-time universe and 170 walk-forward windows (2012-2025) -- no quantum advantage exists: the fidelity kernel is indistinguishable from its RBF control ($Δ$IC $=+0.005$, $p=0.42$), and a $2\\times2$ design crossing kernel type with training budget (a Nystrom extension to the full ~38,000-observation windows) shows quantum kernels matching, but never beating, equal-budget linear models; after family-wise correction no pairwise difference among eleven models is significant, with point estimates favoring penalized linear regressions throughout. We then document how the opposite conclusion arises: a 60-window evaluation on a universe screened with full-sample information makes the same quantum kernel appear dominant on stability criteria and significantly better than neural baselines. Interaction characteristics from the anomalies literature help nothing, quantum or classical; a widened bandwidth grid reveals an interior optimum rather than the near-classical endpoint a coarse grid suggests; and the geometric difference, while large throughout ($g \\gg 1$), does not predict out-of-sample gains ($ρ=-0.20$). We propose protocol standards -- kernel-swap controls, budget-equalized comparisons, point-in-time universes, and multiplicity-robust inference -- for empirical claims of quantum advantage in finance.",
+  "std_formula": "CFO/NI = cfo_ttm / net_income_ttm",
+  "std_fields": [
+   "cfo_ttm",
+   "net_income_ttm"
+  ],
+  "std_in_panel": false,
+  "std_status": "ok"
+ }
+}

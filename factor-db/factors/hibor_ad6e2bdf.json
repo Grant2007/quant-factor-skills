@@ -1,0 +1,146 @@
+{
+ "meta": {
+  "factor_name": "hibor_ad6e2bdf",
+  "slug": "hibor_ad6e2bdf",
+  "frozen_version": "paper_definition",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "b8227db1c82afbed",
+  "record_sha256": "111a1834c9b4dae7",
+  "frozen_file": "factors/hibor_ad6e2bdf.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "西南证券-ESG投资现状分析及多因子选股策略跟踪",
+   "source_url": "https://www.hibor.com.cn/data/d0dde2d65bd4d5b72bad2b7a10f87167.html",
+   "authors_institution": "西南证券 郑琳琳，祝晨宇",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "西南证券《ESG投资现状分析及多因子选股策略跟踪》PDF p11 表3「多因子分类及描述」、p11 §2.1 ESG股票池、p15 §2.2 ESG复合多因子 + 表8",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "b8227db1c82afbed"
+  }
+ },
+ "record": {
+  "factor_name": "hibor_ad6e2bdf",
+  "category": "特色因子",
+  "hypothesis_tag": "券商研报-特色",
+  "source_type": "券商研报",
+  "source_title": "西南证券-ESG投资现状分析及多因子选股策略跟踪",
+  "authors_institution": "西南证券 郑琳琳，祝晨宇",
+  "source_url": "https://www.hibor.com.cn/data/d0dde2d65bd4d5b72bad2b7a10f87167.html",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "我国ESG发展呈现出一种自上而下的特点，主要由监管机构推动企业实施ESG相关实践。在推动ESG发展的众多因素中，政策起到了至关重要的作用。目前国内的ESG评级框架基本一致，主要从风险暴露和风险管理能力两方面进行评价。 不同ESG评级标准覆盖度跟踪：根据万得数据库，富时罗素、商道融绿、盟...",
+  "definition": "ESG 复合多因子：以 WindESG 评分作为 ESG 因子，与成长（ROE 环比）、估值（PB、PS 等权）、分红（TTM 股息率）、质量（三年 ROE 均值/标准差）、波动率（20日收益标准差）六个维度等权合成；另设“以 ESG 评级筛选股票池 + 多因子综合得分选股”的用法。",
+  "calc_expr": "ESG复合因子 = 等权合成(成长, 估值, 分红, 质量, 波动率, ESG) 六个维度；成长: roe_ttm_mom = ROE季度环比增长率；质量: roe_mean_std = 过去三年ROE均值/标准差；分红: dividendratio_ttm = 过去12个月滚动股息率；估值: pb = 滚动市净率倒数, ps = 市销率倒数；波动率: std20 = 过去20日收益率标准差；ESG = WindESG 评分；股票池: 全A，剔除上市不满3个月/ST/停牌，月频，多头取前10%等权",
+  "direction": "positive",
+  "direction_basis": "p13-15 自报 IC 均为正（复合因子 IC 0.0692 / 0.0657）→ 正向（因子值越高、下期收益越高）",
+  "formula_versions": [
+   {
+    "version_label": "paper_definition",
+    "raw_formula": "p11 表3 多因子分类及描述：成长 ROE环比 roe_ttm_mom（ROE季度环比增长率）；质量 ROE均值比标准差 roe_mean_std（过去三年 ROE 均值/标准差）；分红 股息率 TTM dividendratio_ttm（过去 12 个月的滚动股息率）；估值 PB pb（滚动市净率倒数）；PS ps（市销率倒数）；波动率 20日波动 std20（过去 20 日收益率标准差）。p11 正文：估值因子中的 PS 和 PB 等权求和后构成估值大类因子；调仓频次月频；回测 2018年4月至2026年11月。p15 §2.2：以 WindESG 评分作为 ESG 因子，分别将“成长、估值、分红、质量、波动率、ESG”六个维度因子等权合成，构建 ESG 复合因子；多头组合为截面股票池因子得分排名前 10%、等权。",
+    "normalized_formula": "ESG复合因子 = 等权合成(成长, 估值, 分红, 质量, 波动率, ESG) 六个维度；成长: roe_ttm_mom = ROE季度环比增长率；质量: roe_mean_std = 过去三年ROE均值/标准差；分红: dividendratio_ttm = 过去12个月滚动股息率；估值: pb = 滚动市净率倒数, ps = 市销率倒数；波动率: std20 = 过去20日收益率标准差；ESG = WindESG 评分；股票池: 全A，剔除上市不满3个月/ST/停牌，月频，多头取前10%等权",
+    "source_page_table": "西南证券《ESG投资现状分析及多因子选股策略跟踪》PDF p11 表3「多因子分类及描述」、p11 §2.1 ESG股票池、p15 §2.2 ESG复合多因子 + 表8"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "roe_ttm_mom",
+    "meaning": "ROE 季度环比增长率（成长）"
+   },
+   {
+    "symbol": "roe_mean_std",
+    "meaning": "过去三年 ROE 均值 / ROE 标准差（质量）"
+   },
+   {
+    "symbol": "dividendratio_ttm",
+    "meaning": "过去 12 个月滚动股息率（分红）"
+   },
+   {
+    "symbol": "pb / ps",
+    "meaning": "滚动市净率倒数 / 市销率倒数，等权求和成估值大类因子"
+   },
+   {
+    "symbol": "std20",
+    "meaning": "过去 20 日收益率标准差（波动率）"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "WindESG 评级/评分（第三方 ESG 数据）",
+    "data_category": "另类数据",
+    "availability": "需付费终端/另类库"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2018-04 ~ 2026-11（月频调仓；全A，剔除上市不满3个月/ST/停牌）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "ic_mean": 0.0692,
+   "icir": 0.41,
+   "long_short_annual_return": "ESG等权因子（无ESG）年化 11.48%、年化超额 3.33%；（有ESG）年化 12.89%、年化超额 4.77%（2018.04~2026.11，月频）",
+   "turnover": "0.25X（复合因子换手率，原文表8）",
+   "source_quote": "p15 表8 ESG复合因子回测结果：ESG等权因子-无ESG IC 0.0692***、ICIR 0.41、年化 11.48%、最大回撤 23.91%、年化超额 3.33%、换手率 0.25X；有ESG IC 0.0657***、ICIR 0.41、年化 12.89%、最大回撤 21.16%、年化超额 4.77%"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式已从 PDF 正文补齐（见 formula_versions 出处页码），需按本地数据映射确认",
+   "periodicity_and_stability": "待人工评估：原文报告 2014-01 起月度 IC 序列，未给分年度稳定性细节",
+   "capacity_and_tradability": "待人工评估：原文未披露换手率/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 76.5,
+   "summary": "factor_scorer v2.3 打分：76.5（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 80.0,
+   "summary": "factor_scorer v2.3 打分：80.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "单因子 IC 为作者自报（未独立复现）",
+   "需按本地面板落实现（原文口径变量与本地字段映射）"
+  ],
+  "open_issues": [
+   "公式已从 PDF 正文补齐（p11 表3 与 p15 §2.2）；六个子因子在 p13-14 表4 有各自 IC，可拆为子因子另行入账",
+   "ESG 评分依赖 WindESG（第三方评级，本地无该字段）"
+  ],
+  "_fingerprint": "b8227db1c82afbed",
+  "evidence_tier": "single_factor_metric",
+  "abstract": "我国ESG发展呈现出一种自上而下的特点，主要由监管机构推动企业实施ESG相关实践。在推动ESG发展的众多因素中，政策起到了至关重要的作用。目前国内的ESG评级框架基本一致，主要从风险暴露和风险管理能力两方面进行评价。 不同ESG评级标准覆盖度跟踪：根据万得数据库，富时罗素、商道融绿、盟...",
+  "validator_report": {
+   "factor_name": "hibor_ad6e2bdf",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）",
+    "部分所需数据依赖付费终端/另类库或待确认，需人工核实本地数据映射"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "score_grade": "A",
+  "score_final": 84.9,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2",
+  "std_formula": "ESG复合因子 = 等权合成(成长, 估值, 分红, 质量, 波动率, ESG) 六个维度；成长: roe_ttm_mom = ROEquarterly环比增长率；质量: roe_mean_std = 过去三年ROE均值/标准差；分红: dividendratio_ttm = past_12m滚动股息率；估值: pb = 滚动市净率倒数, ps = 市销率倒数；波动率: std20 = 过去20日收益率标准差；ESG = WindESG 评分；股票池: 全A，剔除上市不满3个月/ST/停牌，月频，多头取前10%等权",
+  "std_fields": [
+   "roe"
+  ],
+  "std_in_panel": false,
+  "std_status": "partial"
+ }
+}

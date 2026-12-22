@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "factor_name": "price_to_sales_ttm",
+  "slug": "price_to_sales_ttm",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "f449bd4ac2e7285a",
+  "record_sha256": "e1242c776b7c8efd",
+  "frozen_file": "factors/price_to_sales_ttm.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "源达信息-金融工程研究：基于小费雪市销率理论的因子检测与组合策略研究",
+   "source_url": "https://www.hibor.com.cn/data/613091f969a9462991981d5e53bc1a40.html",
+   "authors_institution": "源达信息 吴起涤",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博详情页摘要（2026-11-27，15页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "f449bd4ac2e7285a"
+  }
+ },
+ "record": {
+  "factor_name": "price_to_sales_ttm",
+  "category": "估值因子",
+  "hypothesis_tag": "券商研报-估值",
+  "source_type": "券商研报",
+  "source_title": "源达信息-金融工程研究：基于小费雪市销率理论的因子检测与组合策略研究",
+  "authors_institution": "源达信息 吴起涤",
+  "source_url": "https://www.hibor.com.cn/data/613091f969a9462991981d5e53bc1a40.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "市销率因子定义：市销率＝总市值÷营业收入（TTM）＝股价÷每股营业收入（TTM）。小费雪《超级强势股》认为营业收入比利润更难被会计政策扭曲，是更可靠的估值之锚。",
+  "definition": "源达信息（吴起涤）转述小费雪「超级强势股」市销率理论：市销率=总市值/营业收入(TTM)。摘要明确给出公式，属 prose 级但公式可核实。",
+  "calc_expr": "PS = 总市值 / 营业收入(TTM)",
+  "direction": "negative",
+  "direction_basis": "摘要给的是 PS 定义式（越小越便宜）；direction=negative 指 PS 本身，若按 S/P 倒数打分则方向为正向 —— 这里统一按 calc_expr 的 PS 记 negative，避免与公式符号打架",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "市销率 = 总市值 ÷ 营业收入（TTM）= 股价 ÷ 每股营业收入（TTM）",
+    "normalized_formula": "PS = MV / REV_TTM = P / SPS_TTM（PS 越小越便宜，故 direction=negative：直接用 PS 打分则取负）",
+    "source_page_table": "慧博详情页摘要（2026-11-27，15页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "MV",
+    "meaning": "总市值"
+   },
+   {
+    "symbol": "REV_TTM",
+    "meaning": "营业收入TTM"
+   },
+   {
+    "symbol": "P",
+    "meaning": "股价"
+   },
+   {
+    "symbol": "SPS_TTM",
+    "meaning": "每股营业收入TTM"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_quote": "摘要给出市销率定义与组合策略结论，未给单因子 IC 数值",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）",
+   "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+   "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "f449bd4ac2e7285a",
+  "evidence_tier": "model_level_only",
+  "validator_report": {
+   "factor_name": "price_to_sales_ttm",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P3"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P3",
+  "abstract": "投资要点 市销率因子的定义 本文选取市销率作为因子构建选股策略，其定义为：市销率＝总市值÷营业收入（TTM）＝股价÷每股营业收入（TTM）。市销率由肯尼斯·费雪在《超级强势股》中系统提出：营业收入比利润更难被会计政策扭曲、更贴近企业经营本源，是更可靠的估值之锚。低市销率意味着...",
+  "std_formula": "PS = mkt_cap / revenue_ttm",
+  "std_fields": [
+   "revenue_ttm",
+   "mkt_cap"
+  ],
+  "std_in_panel": false,
+  "std_status": "ok"
+ }
+}

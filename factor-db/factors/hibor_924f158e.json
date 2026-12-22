@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "factor_name": "hibor_924f158e",
+  "slug": "hibor_924f158e",
+  "frozen_version": "paper_definition",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "f8b963140d541362",
+  "record_sha256": "4d2609cd43460e81",
+  "frozen_file": "factors/hibor_924f158e.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "华西证券-风格轮动选股策略",
+   "source_url": "https://www.hibor.com.cn/data/5340e19b61c04879e0802d2e3b5c3f50.html",
+   "authors_institution": "华西证券 杨国平",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "华西证券《风格轮动选股策略》PDF p7「8类风格篮子」表、p6 组合设置、p8 配置评分、p17 分年度超额",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "f8b963140d541362"
+  }
+ },
+ "record": {
+  "factor_name": "hibor_924f158e",
+  "category": "估值因子",
+  "hypothesis_tag": "券商研报-估值",
+  "source_type": "券商研报",
+  "source_title": "华西证券-风格轮动选股策略",
+  "authors_institution": "华西证券 杨国平",
+  "source_url": "https://www.hibor.com.cn/data/5340e19b61c04879e0802d2e3b5c3f50.html",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "市场风格存在切换，单一风格难以持续占优 随着经济周期、流动性与投资者风险偏好的变化，价值、成长、红利、小盘等风格会呈现不同的阶段性表现。长期固定持有某一风格，可能经历较长时间的相对落后。 结合赔率、趋势与风险，动态调整配置方向 过去表现较强的风格可能延续趋势，也可能...",
+  "definition": "风格轮动选股：先按 8 类风格规则各自选股成篮（前 30%、篮子内等权），再按赔率、动量、风险三因子算综合得分，取前 3 个风格线性赋权合并为股票组合；月度调仓，单风格权重上限 40%。",
+  "calc_expr": "8类风格篮子（各自打分取前30%、篮子内等权）：价值=-PB；成长=净利同比+营收同比；质量=ROE+经营现金流/净利；红利=股息率；动量=12-1动量；小盘=-ln(总市值)；大盘=ln(总市值)；低波=-60日年化波动；综合得分 = w_赔率*赔率得分 + w_动量*动量得分 - w_风险*风险得分；赔率得分 = mean(pct_rank_8风格(PB近36期位置), pct_rank(ROE较近3期均值变化), pct_rank(经营现金流/净利))；动量得分 = 近12期已实现篮子收益复利排名；风险得分 = 换手率历史分位 + 流动性不足 + 小市值容量",
+  "direction": "positive",
+  "direction_basis": "p17 四个股票池组合年化超额均为正（6.07%~9.78%）→ 正向（综合得分越高越优）",
+  "formula_versions": [
+   {
+    "version_label": "paper_definition",
+    "raw_formula": "p7 表：价值 −PB；成长 净利同比 + 营收同比；质量 ROE + 经营现金流/净利；红利 股息率；动量 12-1 动量；小盘 −ln(总市值)；大盘 ln(总市值)；低波 −60日年化波动。p6：按 8 类风格分别打分，各取前 30%，篮子内部等权；月度调仓，按排名取前 k=3 线性赋权，单风格上限 40%。p8：综合得分 = 赔率权重 × 赔率得分 + 动量权重 × 动量得分 − 风险权重 × 风险得分。p9 赔率：PB 在近 36 期历史中的位置、ROE 相对近 3 期均值的变化、经营现金流与净利的关系，分别在 8 个风格中百分位排名后取平均；p10 动量：近 12 期已实现篮子收益复利排名；风险：换手率历史分位、流动性不足、容量压力。",
+    "normalized_formula": "8类风格篮子（各自打分取前30%、篮子内等权）：价值=-PB；成长=净利同比+营收同比；质量=ROE+经营现金流/净利；红利=股息率；动量=12-1动量；小盘=-ln(总市值)；大盘=ln(总市值)；低波=-60日年化波动；综合得分 = w_赔率*赔率得分 + w_动量*动量得分 - w_风险*风险得分；赔率得分 = mean(pct_rank_8风格(PB近36期位置), pct_rank(ROE较近3期均值变化), pct_rank(经营现金流/净利))；动量得分 = 近12期已实现篮子收益复利排名；风险得分 = 换手率历史分位 + 流动性不足 + 小市值容量",
+    "source_page_table": "华西证券《风格轮动选股策略》PDF p7「8类风格篮子」表、p6 组合设置、p8 配置评分、p17 分年度超额"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "赔率得分",
+    "meaning": "PB 近36期分位、ROE 较近3期均值变化、经营现金流/净利 三项百分位排名在 8 风格中取平均"
+   },
+   {
+    "symbol": "动量得分",
+    "meaning": "近 12 期已实现风格篮子收益复利后的风格间排名"
+   },
+   {
+    "symbol": "风险得分",
+    "meaning": "换手率历史分位 + 流动性不足 + 小市值容量压力"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2015-01-01 ~ 2026-11-30（月度调仓；沪深300/中证500/中证1000/中证全指四个股票池）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "long_short_annual_return": "年化超额 6.07%/7.30%/9.78%/9.10%（沪深300/中证500/中证1000/中证全指），年化收益 7.60%/8.61%/9.41%/10.56%（2015-01-01~2026-11-30）",
+   "source_quote": "p17 分年度超额收益表：累计收益 138.02%/165.83%/189.95%/227.96%，年化收益 7.60%/8.61%/9.41%/10.56%，年化超额 6.07%/7.30%/9.78%/9.10%"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式已从 PDF 正文补齐（见 formula_versions 出处页码），需按本地数据映射确认",
+   "periodicity_and_stability": "待人工评估：原文报告 2014-01 起月度 IC 序列，未给分年度稳定性细节",
+   "capacity_and_tradability": "待人工评估：原文未披露换手率/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "单因子 IC 为作者自报（未独立复现）",
+   "需按本地面板落实现（原文口径变量与本地字段映射）"
+  ],
+  "open_issues": [
+   "公式已从 PDF 正文补齐（p7 篮子公式表、p8 评分式）；赔率/动量/风险三权重具体数值需查原文参数表",
+   "原文只给组合绩效（年化超额），无单因子 IC，evidence_tier=single_factor_portfolio"
+  ],
+  "_fingerprint": "f8b963140d541362",
+  "evidence_tier": "single_factor_portfolio",
+  "abstract": "市场风格存在切换，单一风格难以持续占优 随着经济周期、流动性与投资者风险偏好的变化，价值、成长、红利、小盘等风格会呈现不同的阶段性表现。长期固定持有某一风格，可能经历较长时间的相对落后。 结合赔率、趋势与风险，动态调整配置方向 过去表现较强的风格可能延续趋势，也可能...",
+  "validator_report": {
+   "factor_name": "hibor_924f158e",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "score_grade": "A",
+  "score_final": 84.4,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2",
+  "std_formula": "8类风格篮子（各自打分取前30%、篮子内等权）：价值=-PB；成长=净利同比+营收同比；质量=ROE+经营现金流/净利；红利=股息率；动量=12-1动量；小盘=-ln(mkt_cap)；大盘=ln(mkt_cap)；低波=-60日年化波动；综合得分 = w_赔率*赔率得分 + w_动量*动量得分 - w_风险*风险得分；赔率得分 = mean(pct_rank_8风格(PB近36期位置), pct_rank(ROE较近3期均值变化), pct_rank(经营现金流/净利))；动量得分 = 近12期已实现篮子收益复利排名；风险得分 = turnover_rate历史分位 + 流动性不足 + 小市值容量",
+  "std_fields": [
+   "turnover_rate",
+   "mkt_cap",
+   "pb",
+   "roe"
+  ],
+  "std_in_panel": false,
+  "std_status": "partial"
+ }
+}

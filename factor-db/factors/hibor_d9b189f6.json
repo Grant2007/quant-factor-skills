@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "factor_name": "hibor_d9b189f6",
+  "slug": "hibor_d9b189f6",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "883448be5f1eaf76",
+  "record_sha256": "8b4f15a39c769ecb",
+  "frozen_file": "factors/hibor_d9b189f6.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "华福证券-12月行业配置重点推荐周期板块——行业配置策略月度报告（2026/12）",
+   "source_url": "https://www.hibor.com.cn/data/702f5a96e0d5699595891dcf2dac29af.html",
+   "authors_institution": "华福证券 李杨，何佳玮，熊颖瑜",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博摘要（2026-12-04，16页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "883448be5f1eaf76"
+  }
+ },
+ "record": {
+  "factor_name": "hibor_d9b189f6",
+  "category": "低波动因子",
+  "hypothesis_tag": "券商研报-低波动",
+  "source_type": "券商研报",
+  "source_title": "华福证券-12月行业配置重点推荐周期板块——行业配置策略月度报告（2026/12）",
+  "authors_institution": "华福证券 李杨，何佳玮，熊颖瑜",
+  "source_url": "https://www.hibor.com.cn/data/702f5a96e0d5699595891dcf2dac29af.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "宏观驱动策略 自2016年3月初至2026年11月30日，综合模型超额年化收益率3.88%，超额波动率7.57%，信息比率0.51，最大回撤16.29%，IC均值4.02%，ICIR15.25%，年化换手3.29倍。模型在2026年12月份推荐的行业包括建材、基础化工、通信、电子、国防...",
+  "definition": "宏观驱动策略 自2016年3月初至2026年11月30日，综合模型超额年化收益率3.88%，超额波动率7.57%，信息比率0.51，最大回撤16.29%，IC均值4.02%，ICIR15.25%，年化换手3.29倍。模型在2026年12月份推荐的行业包括建材、基础化工、通信、电子、国防...",
+  "calc_expr": "待公式：华福证券-12月行业配置重点推荐周期板块——行业配置策略月度报告（2026/12）（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：华福证券-12月行业配置重点推荐周期板块——行业配置策略月度报告（2026/12），需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_d9b189f6（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-04，16页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "883448be5f1eaf76",
+  "evidence_tier": "model_level_only",
+  "abstract": "宏观驱动策略 自2016年3月初至2026年11月30日，综合模型超额年化收益率3.88%，超额波动率7.57%，信息比率0.51，最大回撤16.29%，IC均值4.02%，ICIR15.25%，年化换手3.29倍。模型在2026年12月份推荐的行业包括建材、基础化工、通信、电子、国防...",
+  "validator_report": {
+   "factor_name": "hibor_d9b189f6",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P4"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "std_formula": "待公式：华福证券-12月行业配置重点推荐周期板块——行业配置策略月度报告（2026/12）（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "placeholder",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P4"
+ }
+}

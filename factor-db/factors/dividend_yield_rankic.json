@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "factor_name": "dividend_yield_rankic",
+  "slug": "dividend_yield_rankic",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "df0a744047a119b7",
+  "record_sha256": "4814ef4e90e39e04",
+  "frozen_file": "factors/dividend_yield_rankic.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "源达信息-股息率因子的收益特征与两阶段策略：高股息选股中的动量筛选与组合表现",
+   "source_url": "https://www.hibor.com.cn/data/787fa4fbf4ce16d424228a9fcc408a9b.html",
+   "authors_institution": "源达信息 吴起涤",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博详情页摘要（2026-11-27，12页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "df0a744047a119b7"
+  }
+ },
+ "record": {
+  "factor_name": "dividend_yield_rankic",
+  "category": "估值因子",
+  "hypothesis_tag": "券商研报-估值",
+  "source_type": "券商研报",
+  "source_title": "源达信息-股息率因子的收益特征与两阶段策略：高股息选股中的动量筛选与组合表现",
+  "authors_institution": "源达信息 吴起涤",
+  "source_url": "https://www.hibor.com.cn/data/787fa4fbf4ce16d424228a9fcc408a9b.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "股息率具备一定收益排序能力。2015年至2026年Q3，沪深300、中证500和中证1000三大指数股息率因子平均RankIC依次为0.093、0.061、0.063；纯高息组合TOP10年化超额显著。",
+  "definition": "源达信息（吴起涤）：股息率因子 2015—2026Q3 在沪深300/中证500/中证1000 平均 RankIC 0.093 / 0.061 / 0.063；两阶段策略＝先按股息率初筛，再用动量筛选。",
+  "calc_expr": "DY = 近12个月现金分红总额 / 总市值（TTM 口径）",
+  "direction": "positive",
+  "direction_basis": "摘要自报 RankIC 0.093/0.061/0.063（均为正）→ 正向；有数字可比对，与第一轮的 IC 符号规则一致",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "股息率因子 = 最近一年现金分红 / 总市值",
+    "normalized_formula": "DY = D_12m / MV",
+    "source_page_table": "慧博详情页摘要（2026-11-27，12页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "D_12m",
+    "meaning": "最近12个月累计现金分红"
+   },
+   {
+    "symbol": "MV",
+    "meaning": "总市值"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor_metric",
+   "rank_ic_mean": 0.093,
+   "rank_ic_by_universe": {
+    "沪深300": 0.093,
+    "中证500": 0.061,
+    "中证1000": 0.063
+   },
+   "source_quote": "慧博详情页摘要：2015年至2026年Q3 三大指数股息率因子平均RankIC依次为0.093、0.061、0.063",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 84.0,
+   "summary": "factor_scorer v2.3 打分：84.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）",
+   "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "df0a744047a119b7",
+  "evidence_tier": "single_factor_metric",
+  "validator_report": {
+   "factor_name": "dividend_yield_rankic",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "score_grade": "A",
+  "score_final": 85.4,
+  "score_evidence_completeness": 0.74,
+  "review_priority": "P2",
+  "abstract": "投资要点 股息率具备一定收益排序能力，纯高息组合取得历史超额 2015年至2026年Q3，沪深300、中证500和中证1000三大指数股息率因子平均RankIC依次为0.093、0.061、0.063。我们构建的对应沪深300、中证500、中证1000的纯高息组合TOP10年...",
+  "std_formula": "DY = dividends_ttm / mkt_cap（TTM 口径）",
+  "std_fields": [
+   "dividends_ttm",
+   "mkt_cap"
+  ],
+  "std_in_panel": false,
+  "std_status": "partial"
+ }
+}

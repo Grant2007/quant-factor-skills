@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "factor_name": "ct_state_regression_relative_advantage",
+  "slug": "ct_state_regression_relative_advantage",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "d83b1b73cb78180f",
+  "record_sha256": "c1008dc71b5dbbf1",
+  "frozen_file": "factors/ct_state_regression_relative_advantage.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "财通证券-金融工程专题报告：从价格状态识别量价因子的相对优势",
+   "source_url": "https://www.hibor.com.cn/data/a251520e36f3e1c08146f1224dd86d37.html",
+   "authors_institution": "财通证券 缪铃凯，姚远超",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博详情页摘要（2026-11-17，26页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "d83b1b73cb78180f"
+  }
+ },
+ "record": {
+  "factor_name": "ct_state_regression_relative_advantage",
+  "category": "动量与反转因子",
+  "hypothesis_tag": "券商研报-动量与反转",
+  "source_type": "券商研报",
+  "source_title": "财通证券-金融工程专题报告：从价格状态识别量价因子的相对优势",
+  "authors_institution": "财通证券 缪铃凯，姚远超",
+  "source_url": "https://www.hibor.com.cn/data/a251520e36f3e1c08146f1224dd86d37.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "相同收益、区间位置与波动可能来自不同价格过程。本文用当期截面回归估计指标在给定价格状态下的通常水平，再从实际值与拟合值偏离中提取相对优势，把短期反转、中期动量与低波动纳入同一框架。",
+  "definition": "财通（缪铃凯、姚远超）：以「价格状态」为条件做当期截面回归，用残差衡量指标相对优势，统一处理 20 日反转、中期动量与低波动三类指标。",
+  "calc_expr": "残差 = 指标实际值 - 截面回归拟合值，回归自变量为价格状态（收益/区间位置/波动）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "相对优势 = y - E[y | 价格状态]（当期截面回归残差）",
+    "normalized_formula": "resid = y_i - yhat_i, yhat 来自 cross-section regression on (ret, range_pos, vol)",
+    "source_page_table": "慧博详情页摘要（2026-11-17，26页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "y",
+    "meaning": "待检验量价指标（反转/动量/低波）"
+   },
+   {
+    "symbol": "价格状态",
+    "meaning": "收益+区间位置+波动三维度"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）",
+   "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+   "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+  ],
+  "open_issues": [
+   "回归窗口/标准化细节未公开（慧博摘要），需取原文"
+  ],
+  "_fingerprint": "d83b1b73cb78180f",
+  "evidence_tier": "model_level_only",
+  "validator_report": {
+   "factor_name": "ct_state_regression_relative_advantage",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P3"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P3",
+  "abstract": "以状态回归框架改善传统因子：相同的收益、区间位置和波动，可能来自不同的价格过程，直接排序容易混入选股含义不同的股票。我们用当期截面回归估计指标在给定价格状态下的通常水平，再从实际值与拟合值的偏离中提取相对优势，将短期反转、中期动量与低波动纳入同一研究框架。 三类因子的构造：反转以20日...",
+  "std_formula": "残差 = 指标实际值 - 截面回归拟合值，回归自变量为价格状态（收益/区间位置/波动）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "unmapped"
+ }
+}

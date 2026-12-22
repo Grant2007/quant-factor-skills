@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "factor_name": "dw_candle_five_price_proxy",
+  "slug": "dw_candle_five_price_proxy",
+  "frozen_version": "paper_definition",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "2bb7ab00f03cdb0b",
+  "record_sha256": "9b647e100bfb5f2b",
+  "frozen_file": "factors/dw_candle_five_price_proxy.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "东吴证券-“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线",
+   "source_url": "https://www.hibor.com.cn/data/5dd912d980863ef1d47028c8152240d5.html",
+   "authors_institution": "东吴证券 高子剑",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "东吴证券《“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线》PDF p8 §4.1 因子构造",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "2bb7ab00f03cdb0b"
+  }
+ },
+ "record": {
+  "factor_name": "dw_candle_five_price_proxy",
+  "category": "动量与反转因子",
+  "hypothesis_tag": "券商研报-动量与反转",
+  "source_type": "券商研报",
+  "source_title": "东吴证券-“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线",
+  "authors_institution": "东吴证券 高子剑",
+  "source_url": "https://www.hibor.com.cn/data/5dd912d980863ef1d47028c8152240d5.html",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "传统日收益只用昨收与今收，难以刻画开盘后真实价格路径。本文在第二篇《上下影线，蜡烛好还是威廉好？》基础上，重新审视一根K线的五个关键价格（最高价、最低价…），构造全天涨跌的更好代理变量。",
+  "definition": "KPLUS：以今日收盘价与昨日收盘价为参照的五价影线差（PLUS）减去隔夜收益（NRet）的全天涨跌代理变量，20日均值后市值中性化，月度选股用。",
+  "calc_expr": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
+  "direction": "negative",
+  "direction_basis": "原文表5 自报月度IC均值 -0.049、RankIC -0.049，分组1（因子值最低）为多头 → 负向",
+  "formula_versions": [
+   {
+    "version_label": "paper_definition",
+    "raw_formula": "KPLUS = PLUS − NRet = [(2C今 − H今 − L今) − (O今 − C昨)] / C昨；每月月底回溯过去20个交易日，计算每日KPLUS的平均值，再进行市值中性化，得到月度选股因子。",
+    "normalized_formula": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
+    "source_page_table": "东吴证券《“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线》PDF p8 §4.1 因子构造"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "C_t / O_t / H_t / L_t",
+    "meaning": "当日收盘/开盘/最高/最低价"
+   },
+   {
+    "symbol": "C_{t-1}",
+    "meaning": "前一交易日收盘价"
+   },
+   {
+    "symbol": "PLUS",
+    "meaning": "以今日收盘为参照的影线差：(2C今 − H今 − L今)/C昨"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2014-01-01 ~ 2024-12-31（月度调仓，全体A股；参数敏感性另测40/60日窗口）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "ic_mean": -0.049,
+   "rank_ic_mean": -0.049,
+   "icir": -2.329,
+   "long_short_annual_return": "25.87%（年化，月度胜率77.10%，最大回撤6.04%）",
+   "source_quote": "表5 KPLUS标准回测绩效指标（2014/01/01-2024/12/31）：月度IC均值 -0.049、年化ICIR -2.329、月度RankIC均值 -0.049、年化RankICIR -1.977、年化收益25.87%、最大回撤6.04%"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式已从 PDF 正文补齐（见 formula_versions 出处页码），需按本地数据映射确认",
+   "periodicity_and_stability": "待人工评估：原文报告 2014-01 起月度 IC 序列，未给分年度稳定性细节",
+   "capacity_and_tradability": "待人工评估：原文未披露换手率/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 84.0,
+   "summary": "factor_scorer v2.3 打分：84.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "单因子 IC 为作者自报（未独立复现）",
+   "需按本地面板落实现（原文口径变量与本地字段映射）"
+  ],
+  "open_issues": [
+   "公式已从 PDF 正文补齐；原文样本截至 2024-12-31，需本地重跑到最新交易日"
+  ],
+  "_fingerprint": "2bb7ab00f03cdb0b",
+  "evidence_tier": "single_factor_metric",
+  "validator_report": {
+   "factor_name": "dw_candle_five_price_proxy",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P1"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "score_grade": "A",
+  "score_final": 87.4,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1",
+  "abstract": "研究结论 前言：传统日收益率只使用昨日收盘价和今日收盘价，能够概括全天净涨跌，却难以刻画开盘后真实发生的价格路径。本篇报告中，东吴量化在以往“技术分析拥抱选股因子”系列研究第二篇《上下影线，蜡烛好还是威廉好？》对K线影线的研究的基础上，重新审视一根K线中的五个关键价格，尝试从最高价、最...",
+  "std_formula": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "unmapped"
+ }
+}

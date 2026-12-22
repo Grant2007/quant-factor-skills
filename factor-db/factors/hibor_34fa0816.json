@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "factor_name": "hibor_34fa0816",
+  "slug": "hibor_34fa0816",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "f5dd10ac6c7661ca",
+  "record_sha256": "e7f0550e57555c3a",
+  "frozen_file": "factors/hibor_34fa0816.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "国金证券-量化配置视野：AI模型12月提升恒生指数和德国DAX配置比例",
+   "source_url": "https://www.hibor.com.cn/data/d7d41ed6dffb151cb6405648caddecfe.html",
+   "authors_institution": "国金证券 高智威，胡正阳，聂博洋",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博摘要（2026-12-06，12页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "f5dd10ac6c7661ca"
+  }
+ },
+ "record": {
+  "factor_name": "hibor_34fa0816",
+  "category": "特色因子",
+  "hypothesis_tag": "券商研报-特色",
+  "source_type": "券商研报",
+  "source_title": "国金证券-量化配置视野：AI模型12月提升恒生指数和德国DAX配置比例",
+  "authors_institution": "国金证券 高智威，胡正阳，聂博洋",
+  "source_url": "https://www.hibor.com.cn/data/d7d41ed6dffb151cb6405648caddecfe.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "市场概况 11月国内权益指数走势分化。中证500上涨4.89%，上证50上涨3.97%，沪深300上涨3.23%，万得全A上涨2.89%，中证1000上涨1.68%，中证2000上涨1.08%，万得微盘股下跌4.34%。债券中，国债(7-10年)上涨0.48%，国债(3-5年)上涨0....",
+  "definition": "市场概况 11月国内权益指数走势分化。中证500上涨4.89%，上证50上涨3.97%，沪深300上涨3.23%，万得全A上涨2.89%，中证1000上涨1.68%，中证2000上涨1.08%，万得微盘股下跌4.34%。债券中，国债(7-10年)上涨0.48%，国债(3-5年)上涨0....",
+  "calc_expr": "待公式：国金证券-量化配置视野：AI模型12月提升恒生指数和德国DAX配置比例（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：国金证券-量化配置视野：AI模型12月提升恒生指数和德国DAX配置比例，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_34fa0816（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-06，12页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "f5dd10ac6c7661ca",
+  "evidence_tier": "model_level_only",
+  "abstract": "市场概况 11月国内权益指数走势分化。中证500上涨4.89%，上证50上涨3.97%，沪深300上涨3.23%，万得全A上涨2.89%，中证1000上涨1.68%，中证2000上涨1.08%，万得微盘股下跌4.34%。债券中，国债(7-10年)上涨0.48%，国债(3-5年)上涨0....",
+  "validator_report": {
+   "factor_name": "hibor_34fa0816",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P4"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "std_formula": "待公式：国金证券-量化配置视野：AI模型12月提升恒生指数和德国DAX配置比例（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "placeholder",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P4"
+ }
+}

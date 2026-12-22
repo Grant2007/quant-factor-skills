@@ -1,0 +1,38 @@
+## mo_mom_3m
+
+- **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
+- **版本**：paper_definition ｜ **指纹**：`121f464dbb2ff8f1` ｜ **冻结**：2026-12-22T05:31:19Z
+- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
+
+**投资逻辑**：Behavioral 组：中期动量。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
+
+**定义**：Behavioral 组：中期动量。
+
+**公式**
+
+```
+过去3个月累计收益
+```
+
+- 标准化（ASCII）：`past_3m累计收益`（unmapped，面板可得：False）
+
+- 原始式：`3-month momentum`
+- 出处：arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)
+
+**变量**
+
+| 符号 | 含义 | 窗口/滞后 |
+|---|---|---|
+| P | 复权价 | - |
+
+**数据需求**：日度收盘价/成交量/换手率/流通市值（交易所快照）, 季度利润表/资产负债表/现金流量表（按公告日 PIT 合并）
+
+**自报指标出处**：§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数
+
+**血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
+
+**冻结文件**：`factors/mo_mom_3m.json` ｜ **记录 sha**：`9bdcd62178d49c63`
+
+**待解决**：
+- rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
+

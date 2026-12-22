@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "factor_name": "hibor_6cebfdfe",
+  "slug": "hibor_6cebfdfe",
+  "frozen_version": "paper_definition",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "b379a70bd7f4f110",
+  "record_sha256": "6286072dfaf0e891",
+  "frozen_file": "factors/hibor_6cebfdfe.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "华福证券-由指数四维状态驱动宽基择时",
+   "source_url": "https://www.hibor.com.cn/data/37ff645786840dba7f6cd06a80f33a82.html",
+   "authors_institution": "华福证券 李杨，赵馨",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "华福证券《由指数四维状态驱动宽基择时》PDF p9「四维状态刻画的因子构成与算法说明」表、p35 策略总体框架",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "b379a70bd7f4f110"
+  }
+ },
+ "record": {
+  "factor_name": "hibor_6cebfdfe",
+  "category": "动量与反转因子",
+  "hypothesis_tag": "券商研报-动量与反转",
+  "source_type": "券商研报",
+  "source_title": "华福证券-由指数四维状态驱动宽基择时",
+  "authors_institution": "华福证券 李杨，赵馨",
+  "source_url": "https://www.hibor.com.cn/data/37ff645786840dba7f6cd06a80f33a82.html",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "市场复盘：行情节奏与指标状态各异，宽基择时需以趋势确认为主线、结合多维信息。以沪深300为例，2014年6月以来的九个阶段既有短期急涨急跌，也有长周期上行和调整。2015年6月12日至8月26日下跌43.3%，历时52个交易日；2021年2月10日至2024年2月5日下跌44.9%，持续724个...",
+  "definition": "指数四维状态择时：趋势（均线位置、唐奇安通道位置）、广度（RDSI）、拥挤（成交额占比）、波动（下行波动比 DR、ATR 波幅）四个维度各投一票，按有效票数给出空仓/半仓/满仓三档基础仓位；估值层再按高估读数压缩仓位。原文对沪深300/中证500/中证1000/创业板指分别择时。",
+  "calc_expr": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = 成交额占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，仅在基础仓位上额外压缩高估暴露",
+  "direction": "positive",
+  "direction_basis": "原文为择时策略而非单因子：策略年化/夏普均高于指数基准（p41）→ 记为正向（票数越高、仓位越高）",
+  "formula_versions": [
+   {
+    "version_label": "paper_definition",
+    "raw_formula": "表：四维状态刻画的因子构成与算法说明——趋势：均线位置 C/MA(m)-1；唐奇安通道位置 (C−LL)/(HH−LL)；广度：相对扩散指数 RDSI（个股收益高于中证全指成分同期收益中位数记1否则记0，再按指数内总市值权重加总）；拥挤：成交额占比 A_t/A_t^全A；波动：下行波动比 DR=下行波动/总波动；整体波幅 ATR=MA(TR,n)/C。合成规则：趋势、广度、拥挤度、波动各占一票，按有效票数形成空仓/半仓/满仓三档基础仓位；估值层不参与投票，在基础仓位之上按高估状态额外压缩仓位，形成最终每日仓位。",
+    "normalized_formula": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = 成交额占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，仅在基础仓位上额外压缩高估暴露",
+    "source_page_table": "华福证券《由指数四维状态驱动宽基择时》PDF p9「四维状态刻画的因子构成与算法说明」表、p35 策略总体框架"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "C / MA(m)",
+    "meaning": "收盘价 / m日均线；C/MA(m)-1 衡量相对均线偏离"
+   },
+   {
+    "symbol": "LL / HH",
+    "meaning": "近窗口最低 / 最高收盘价（唐奇安通道上下沿）"
+   },
+   {
+    "symbol": "RDSI",
+    "meaning": "相对扩散指数：成分股跑赢中证全指中位数的市值加权占比"
+   },
+   {
+    "symbol": "DR",
+    "meaning": "下行波动 / 总波动"
+   },
+   {
+    "symbol": "ATR",
+    "meaning": "MA(TR,n)/C，真实波幅区间均值与当日收盘价之比"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "指数日频行情与成分股权重（收盘/最高/最低、成交额、流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "策略回测 2015-01-05 ~ 2026-11-20（日频信号，次日收盘执行；因子统计区间 2014-01-02 ~ 2026-09-30）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "long_short_annual_return": "择时策略年化 8.90%/10.93%/12.28%/13.22%，夏普 0.875/0.734/0.794/0.730（沪深300/中证500/中证1000/创业板指，2015-01-05~2026-11-20）",
+   "source_quote": "p41 四指数择时策略与指数基准全区间业绩：沪深300 择时年化 8.90% / 基准 3.38%，夏普 0.875 vs 0.263，最大回撤 -17.52% vs -46.06%；中证500 10.93% vs 2.43%；中证1000 12.28% vs 0.37%；创业板指 13.22% vs 4.38%"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式已从 PDF 正文补齐（见 formula_versions 出处页码），需按本地数据映射确认",
+   "periodicity_and_stability": "待人工评估：原文报告 2014-01 起月度 IC 序列，未给分年度稳定性细节",
+   "capacity_and_tradability": "待人工评估：原文未披露换手率/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "单因子 IC 为作者自报（未独立复现）",
+   "需按本地面板落实现（原文口径变量与本地字段映射）"
+  ],
+  "open_issues": [
+   "公式已从 PDF 正文补齐（p9 算法表）；四条指数分别有一套阈值参数，需人工定 用哪一条",
+   "属择时/仓位策略（非横截面选股因子），evidence_tier=single_factor_portfolio；能否进八门需按截面口径另定"
+  ],
+  "_fingerprint": "b379a70bd7f4f110",
+  "evidence_tier": "single_factor_portfolio",
+  "abstract": "市场复盘：行情节奏与指标状态各异，宽基择时需以趋势确认为主线、结合多维信息。以沪深300为例，2014年6月以来的九个阶段既有短期急涨急跌，也有长周期上行和调整。2015年6月12日至8月26日下跌43.3%，历时52个交易日；2021年2月10日至2024年2月5日下跌44.9%，持续724个...",
+  "validator_report": {
+   "factor_name": "hibor_6cebfdfe",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "score_grade": "A",
+  "score_final": 84.4,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2",
+  "std_formula": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = total_turnover占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，only_if在基础仓位上额外压缩高估暴露",
+  "std_fields": [
+   "total_turnover"
+  ],
+  "std_in_panel": true,
+  "std_status": "partial"
+ }
+}

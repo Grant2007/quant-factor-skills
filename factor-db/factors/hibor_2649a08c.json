@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "factor_name": "hibor_2649a08c",
+  "slug": "hibor_2649a08c",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "2840640416ab4fcd",
+  "record_sha256": "11f595b5cff71ca4",
+  "frozen_file": "factors/hibor_2649a08c.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "开源证券-金融工程定期：港股量化，11月组合超额0.15%，12月组合维持大盘价值",
+   "source_url": "https://www.hibor.com.cn/data/1655388beb7d96c8931c3acbcffb49ec.html",
+   "authors_institution": "开源证券 魏建榕，傅开波",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博摘要（2026-12-03，9页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "2840640416ab4fcd"
+  }
+ },
+ "record": {
+  "factor_name": "hibor_2649a08c",
+  "category": "特色因子",
+  "hypothesis_tag": "券商研报-特色",
+  "source_type": "券商研报",
+  "source_title": "开源证券-金融工程定期：港股量化，11月组合超额0.15%，12月组合维持大盘价值",
+  "authors_institution": "开源证券 魏建榕，傅开波",
+  "source_url": "https://www.hibor.com.cn/data/1655388beb7d96c8931c3acbcffb49ec.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "港股市场11月概览：成交放量回升，板块极致分化 2026年以来（截至11月30日），恒生指数累计下跌10.6%，上证指数下跌7.4%。横向对比全球市场，2026年以来美股表现依旧亮眼，标普500与纳斯达克分别累计上涨7.5%和5.3%；而恒生科技指数受美债收益率高企以及互联网和车企盈利...",
+  "definition": "港股市场11月概览：成交放量回升，板块极致分化 2026年以来（截至11月30日），恒生指数累计下跌10.6%，上证指数下跌7.4%。横向对比全球市场，2026年以来美股表现依旧亮眼，标普500与纳斯达克分别累计上涨7.5%和5.3%；而恒生科技指数受美债收益率高企以及互联网和车企盈利...",
+  "calc_expr": "待公式：开源证券-金融工程定期：港股量化，11月组合超额0.15%，12月组合维持大盘价值（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：开源证券-金融工程定期：港股量化，11月组合超额0.15%，12月组合维持大盘价值，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_2649a08c（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-03，9页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.79,
+   "summary": "factor_scorer v2.3 打分：75.79（缺失项：['periodicity_and_stability', 'bias_and_rigor_control']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "2840640416ab4fcd",
+  "evidence_tier": "model_level_only",
+  "abstract": "港股市场11月概览：成交放量回升，板块极致分化 2026年以来（截至11月30日），恒生指数累计下跌10.6%，上证指数下跌7.4%。横向对比全球市场，2026年以来美股表现依旧亮眼，标普500与纳斯达克分别累计上涨7.5%和5.3%；而恒生科技指数受美债收益率高企以及互联网和车企盈利...",
+  "validator_report": {
+   "factor_name": "hibor_2649a08c",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P4"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "std_formula": "待公式：开源证券-金融工程定期：港股量化，11月组合超额0.15%，12月组合维持大盘价值（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "placeholder",
+  "score_grade": "A",
+  "score_final": 86.52,
+  "score_evidence_completeness": 0.65,
+  "review_priority": "P4"
+ }
+}

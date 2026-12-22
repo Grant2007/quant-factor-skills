@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "factor_name": "rsi",
+  "slug": "rsi",
+  "frozen_version": "paper_definition",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "abce833e8087401f",
+  "record_sha256": "05218149dc1c61ba",
+  "frozen_file": "factors/rsi.json",
+  "lineage": {
+   "source_type": "高校论文",
+   "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2510.21147",
+   "authors_institution": "Chujun He; Zhonghao Huang; Xiangguo Li; Ye Luo; Kewei Ma; Yuxuan Xiong (HKU); Xiaowei Zhang; Mingyang Zhao (HKUST)",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "arXiv:2510.21147 §2.1 (p.10)",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "abce833e8087401f"
+  }
+ },
+ "record": {
+  "factor_name": "rsi",
+  "category": "动量与反转因子",
+  "hypothesis_tag": "technical_indicator",
+  "source_type": "高校论文",
+  "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
+  "authors_institution": "Chujun He; Zhonghao Huang; Xiangguo Li; Ye Luo; Kewei Ma; Yuxuan Xiong (HKU); Xiaowei Zhang; Mingyang Zhao (HKUST)",
+  "source_url": "https://arxiv.org/abs/2510.21147",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "超买超卖：RSI 高位代表上涨动能过度，低位代表超卖。 该文仅将其作为 Technical agent 的日度输入（原文只列名称，未给参数细节），需人工确认窗口口径。",
+  "definition": "超买超卖：RSI 高位代表上涨动能过度，低位代表超卖。",
+  "calc_expr": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
+  "formula_versions": [
+   {
+    "version_label": "paper_definition",
+    "raw_formula": "RSI = 100 - 100/(1 + avg_gain/avg_loss) over 14 days",
+    "normalized_formula": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
+    "source_page_table": "arXiv:2510.21147 §2.1 (p.10)"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "close",
+    "meaning": "收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "日度收盘价/成交量/换手率/流通市值（交易所快照）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度利润表/资产负债表/现金流量表（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "CSI 300 成分股；日频；多智能体框架（Macro/Fundamental/Technical/Report/News + Portfolio RL），无单因子IC披露",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "long_short_annual_return": "测试期 AR 0.64%, Sharpe 0.05 (Table 3, CSI300)",
+   "source_quote": "§2.1 列名；Table 3 单指标策略测试期绩效（CSI300，训练/测试划分见 §4）"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 85.0,
+   "summary": "factor_scorer v2.3 打分：85.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
+  ],
+  "open_issues": [
+   "原文只列指标名称，参数（14日RSI / 9,12,26 MACD / 9,3,3 KDJ）为通用默认值，需人工确认"
+  ],
+  "evidence_tier": "single_factor_portfolio",
+  "_fingerprint": "abce833e8087401f",
+  "validator_report": {
+   "factor_name": "rsi",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P1"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 86.0,
+  "score_evidence_completeness": 0.74,
+  "review_priority": "P1",
+  "abstract": "We present a multi-agent, AI-driven framework for fundamental investing that integrates macro indicators, industry-level and firm-specific information to construct optimized equity portfolios. The architecture comprises: (i) a Macro agent that dynamically screens and weights sectors based on evolving economic indicators and industry performance; (ii) four firm-level agents -- Fundamental, Technical, Report, and News -- that conduct in-depth analyses of individual firms to ensure both breadth and depth of coverage; (iii) a Portfolio agent that uses reinforcement learning to combine the agent outputs into a unified policy to generate the trading strategy; and (iv) a Risk Control agent that adjusts portfolio positions in response to market volatility. We evaluate the system on the constituents by the CSI 300 Index of China's A-share market and find that it consistently outperforms standard benchmarks and a state-of-the-art multi-agent trading system on risk-adjusted returns and drawdown control. Our core contribution is a hierarchical multi-agent design that links top-down macro screening with bottom-up fundamental analysis, offering a robust and extensible approach to factor-based portfolio construction.",
+  "std_formula": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "ok"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "factor_name": "lex_price_volume_confirmation",
+  "slug": "lex_price_volume_confirmation",
+  "frozen_version": "paper_definition",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "53bad80929f378a9",
+  "record_sha256": "4583fdda5a01b470",
+  "frozen_file": "factors/lex_price_volume_confirmation.json",
+  "lineage": {
+   "source_type": "高校论文",
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417",
+   "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "53bad80929f378a9"
+  }
+ },
+ "record": {
+  "factor_name": "lex_price_volume_confirmation",
+  "category": "特色因子",
+  "hypothesis_tag": "anchor_descriptor",
+  "source_type": "高校论文",
+  "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+  "authors_institution": "Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)",
+  "source_url": "https://arxiv.org/abs/2612.23417",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "量价确认：低=量价背离，高=量价同向确认；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。",
+  "definition": "量价确认：低=量价背离，高=量价同向确认",
+  "calc_expr": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
+  "formula_versions": [
+   {
+    "version_label": "paper_definition",
+    "raw_formula": "CORD_h = Corr(c_t/c_{t-1}, log(1+v_t/v_{t-1}))",
+    "normalized_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h",
+    "source_page_table": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "c",
+    "meaning": "收盘价"
+   },
+   {
+    "symbol": "v",
+    "meaning": "成交量"
+   },
+   {
+    "symbol": "h",
+    "meaning": "回看窗口"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "日度收盘价/成交量/换手率/流通市值（交易所快照）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度利润表/资产负债表/现金流量表（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "跨市场含A股",
+  "sample_period": "CSI 300 与 S&P 500; 测试期 2022–2024; 日频; 标签为未来5日收益（t+1收盘建仓，t+5收盘平仓）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "rank_ic_mean": 0.0773,
+   "source_quote": "Table 2：LEXICON CSI 300 RankIC 0.0773、RankICIR 0.4326（模型层，非单描述符）；单一描述符IC未报告"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+  ],
+  "open_issues": [
+   "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "53bad80929f378a9",
+  "validator_report": {
+   "factor_name": "lex_price_volume_confirmation",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "B",
+  "score_final": 79.4,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2",
+  "abstract": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
+  "std_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "ok"
+ }
+}

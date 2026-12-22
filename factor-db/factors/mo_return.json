@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "factor_name": "mo_return",
+  "slug": "mo_return",
+  "frozen_version": "paper_definition",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "0aa80ca3cd24981e",
+  "record_sha256": "2c1bcbb25000207d",
+  "frozen_file": "factors/mo_return.json",
+  "lineage": {
+   "source_type": "高校论文",
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843",
+   "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "0aa80ca3cd24981e"
+  }
+ },
+ "record": {
+  "factor_name": "mo_return",
+  "category": "动量与反转因子",
+  "hypothesis_tag": "ml_feature",
+  "source_type": "高校论文",
+  "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+  "authors_institution": "Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)",
+  "source_url": "https://arxiv.org/abs/2606.12843",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "Behavioral 组：短期反转/动量混合。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。",
+  "definition": "Behavioral 组：短期反转/动量混合。",
+  "calc_expr": "月内累计收益率（剔除<10交易日的股票月）",
+  "formula_versions": [
+   {
+    "version_label": "paper_definition",
+    "raw_formula": "Monthly return",
+    "normalized_formula": "月内累计收益率（剔除<10交易日的股票月）",
+    "source_page_table": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "r",
+    "meaning": "日收益率"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "日度收盘价/成交量/换手率/流通市值（交易所快照）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度利润表/资产负债表/现金流量表（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "月频",
+  "market": "A股",
+  "sample_period": "2009-01 ~ 2019-12 (月度面板, 3,199股 / 254,854 股月, 116个月); XGBoost 55个月样本外; mean AUC 0.547, rank IC 0.119, ICIR 1.12 (t=8.26)",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "long_short_annual_return": null,
+   "rank_ic_mean": 0.119,
+   "icir": 1.12,
+   "t_stat": 8.26,
+   "source_quote": "§IV.A：55个月样本外 mean rank IC 0.119、ICIR 1.12 (t=8.26)；Table IV 给出该特征 SHAP 与单变量回归系数"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 78.0,
+   "summary": "factor_scorer v2.3 打分：78.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "实证指标为模型层而非单因子，需人工以单因子回测校准"
+  ],
+  "open_issues": [
+   "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "0aa80ca3cd24981e",
+  "validator_report": {
+   "factor_name": "mo_return",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "实证指标为模型层而非单因子，需人工以单因子回测校准"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P3"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "direction": "positive",
+  "direction_basis": "论文未报告该因子 IC；方向按构造定义记为正向（得分越高越优，待原文核实）",
+  "score_grade": "A",
+  "score_final": 81.8,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P3",
+  "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
+  "std_formula": "monthly_cum_return（剔除<10交易日的股票月）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "unmapped"
+ }
+}

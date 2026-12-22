@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "factor_name": "inter_mom_sue",
+  "slug": "inter_mom_sue",
+  "frozen_version": "paper_definition",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "feaecccec6ae34ed",
+  "record_sha256": "920eee23cf000304",
+  "frozen_file": "factors/inter_mom_sue.json",
+  "lineage": {
+   "source_type": "高校论文",
+   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+   "source_url": "https://arxiv.org/abs/2607.20168",
+   "authors_institution": "Junchi Shen",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "feaecccec6ae34ed"
+  }
+ },
+ "record": {
+  "factor_name": "inter_mom_sue",
+  "category": "特色因子",
+  "hypothesis_tag": "interaction",
+  "source_type": "高校论文",
+  "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+  "authors_institution": "Junchi Shen",
+  "source_url": "https://arxiv.org/abs/2607.20168",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "Momentum × earnings surprise 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Chan et al. (1996)）。",
+  "definition": "Momentum × earnings surprise：两个标准化特征的横截面乘积（momentum_12_1 × standardized_earnings_surprise）",
+  "calc_expr": "z(momentum_12_1 × standardized_earnings_surprise)",
+  "formula_versions": [
+   {
+    "version_label": "paper_definition",
+    "raw_formula": "mom × sue",
+    "normalized_formula": "z_a × z_b, 其中 z 为日内横截面标准化后截尾于±3σ: momentum_12_1 × standardized_earnings_surprise",
+    "source_page_table": "arXiv:2607.20168 §3.3, Table 2 (p.6)"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "z_a",
+    "meaning": "第一个标准化特征"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "第二个标准化特征"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "日度收盘价/成交量/换手率/流通市值（交易所快照）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度利润表/资产负债表/现金流量表（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2010-01 ~ 2026-03 (daily); PIT top-450 float-cap A-share pool; label = 20-trading-day forward return",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "ic_mean": 0.022,
+   "source_quote": "§3.3：momentum×surprise 池化 IC +0.022（成分 -0.029 / +0.007）；lottery×reversal -0.021（成分 +0.08 / +0.08）"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 79.0,
+   "summary": "factor_scorer v2.3 打分：79.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
+  "open_issues": [
+   "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "feaecccec6ae34ed",
+  "validator_report": {
+   "factor_name": "inter_mom_sue",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [],
+   "recommended_status": "qualified_candidate",
+   "review_priority": "P2"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "direction": "positive",
+  "direction_basis": "论文 §3.3 自报池化 IC = +0.022 → 正向（论文对交互项按窗口 IC 定向）",
+  "score_grade": "A",
+  "score_final": 84.4,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P2",
+  "abstract": "Do quantum kernels improve cross-sectional stock return prediction? We run a controlled horse race on the Chinese A-share market in which a quantum fidelity kernel, a projected quantum kernel, and a classical RBF control share identical training subsamples, solver, and tuning budgets, so that only the kernel is exchanged. On the main evaluation -- a point-in-time universe and 170 walk-forward windows (2012-2025) -- no quantum advantage exists: the fidelity kernel is indistinguishable from its RBF control ($Δ$IC $=+0.005$, $p=0.42$), and a $2\\times2$ design crossing kernel type with training budget (a Nystrom extension to the full ~38,000-observation windows) shows quantum kernels matching, but never beating, equal-budget linear models; after family-wise correction no pairwise difference among eleven models is significant, with point estimates favoring penalized linear regressions throughout. We then document how the opposite conclusion arises: a 60-window evaluation on a universe screened with full-sample information makes the same quantum kernel appear dominant on stability criteria and significantly better than neural baselines. Interaction characteristics from the anomalies literature help nothing, quantum or classical; a widened bandwidth grid reveals an interior optimum rather than the near-classical endpoint a coarse grid suggests; and the geometric difference, while large throughout ($g \\gg 1$), does not predict out-of-sample gains ($ρ=-0.20$). We propose protocol standards -- kernel-swap controls, budget-equalized comparisons, point-in-time universes, and multiplicity-robust inference -- for empirical claims of quantum advantage in finance.",
+  "std_formula": "z(momentum_12_1 × standardized_earnings_surprise)",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "ok"
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "factor_name": "dw_momentum_volume_adjusted",
+  "slug": "dw_momentum_volume_adjusted",
+  "frozen_version": "paper_definition",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "441467c891e88984",
+  "record_sha256": "eb0f856788c8c212",
+  "frozen_file": "factors/dw_momentum_volume_adjusted.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "东吴证券-“求索动量因子”系列研究（五）：成交量对动量因子的修正——殊途同归的聪明版（样本外更新）",
+   "source_url": "https://www.hibor.com.cn/data/1491c03a1bf6eda964dd86619cdeadb4.html",
+   "authors_institution": "东吴证券 高子剑",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "东吴证券《“求索动量因子”系列研究（五）：成交量对动量因子的修正》PDF p8/p13/p15/p22-23（§1.2、§1.3.5、§2、§3.2）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "441467c891e88984"
+  }
+ },
+ "record": {
+  "factor_name": "dw_momentum_volume_adjusted",
+  "category": "动量与反转因子",
+  "hypothesis_tag": "券商研报-动量与反转",
+  "source_type": "券商研报",
+  "source_title": "东吴证券-“求索动量因子”系列研究（五）：成交量对动量因子的修正——殊途同归的聪明版（样本外更新）",
+  "authors_institution": "东吴证券 高子剑",
+  "source_url": "https://www.hibor.com.cn/data/1491c03a1bf6eda964dd86619cdeadb4.html",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "东吴量化「动量因子切割」研究基础上加入量信息：日内高换手率对应的日内收益提供反转信号，前一交易日高换手率对应的隔夜收益提供动量信号。本文寻找更有效特征加强动量信号。",
+  "definition": "殊途同归聪明版动量 mom_1430_smart：上午/下午“聪明时段”换手率切割的日内收益因子，与 14:31-15:00 换手率切割的隔夜因子，横截面标准化后等权相加的月度动量因子。",
+  "calc_expr": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟成交量)，上午/下午各取最大的20%（各24分钟）作为聪明时段",
+  "direction": "negative",
+  "direction_basis": "原文表6 自报 IC -0.046、RankIC -0.070；正文按因子值最小的10%建组合 → 负向",
+  "formula_versions": [
+   {
+    "version_label": "paper_definition",
+    "raw_formula": "分钟“聪明”指标=|分钟股价涨跌幅|/分钟成交量的平方根；每个交易日上下午各筛选聪明指标最大的20%（各24分钟）作为聪明时段，用聪明时段成交量替代原上下午成交量，得到聪明换手率并切割上下午收益率得日内因子，标准化相加得day_smart；隔夜收益按前一交易日14:31-15:00换手率分5组，取第1组与第5组标准化后相减得night_1430；day_smart与night_1430标准化后相加得mom_1430_smart。",
+    "normalized_formula": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟成交量)，上午/下午各取最大的20%（各24分钟）作为聪明时段",
+    "source_page_table": "东吴证券《“求索动量因子”系列研究（五）：成交量对动量因子的修正》PDF p8/p13/p15/p22-23（§1.2、§1.3.5、§2、§3.2）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "聪明指标",
+    "meaning": "|分钟涨跌幅| / sqrt(分钟成交量)，衡量单根分钟K线的知情交易强度"
+   },
+   {
+    "symbol": "day_smart",
+    "meaning": "聪明时段换手率切割得到的日内因子（上午＋下午标准化相加）"
+   },
+   {
+    "symbol": "night_1430",
+    "meaning": "14:31-15:00 换手率切割隔夜收益得到的隔夜因子（低换手组 − 高换手组）"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "A股分钟行情（分钟成交量/涨跌幅、分时段换手率）",
+    "data_category": "行情量价",
+    "availability": "待确认"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2009-01-01 ~ 2026-05-29（IC 检验）；回测区间 2014-01-01 ~ 2026-05-29（全体A股，剔除ST/停牌/上市不足60个交易日次新股）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "ic_mean": -0.046,
+   "rank_ic_mean": -0.07,
+   "icir": -2.26,
+   "long_short_annual_return": "21.44%（年化，月度胜率76.35%，最大回撤7.83%）",
+   "source_quote": "表6 改进前后日内因子、动量因子的10分组多空对冲绩效指标：mom_1430_smart IC -0.046、ICIR -2.26、RankIC -0.070、年化收益21.44%、最大回撤7.83%"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式已从 PDF 正文补齐（见 formula_versions 出处页码），需按本地数据映射确认",
+   "periodicity_and_stability": "待人工评估：原文报告 2014-01 起月度 IC 序列，未给分年度稳定性细节",
+   "capacity_and_tradability": "待人工评估：原文未披露换手率/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 84.0,
+   "summary": "factor_scorer v2.3 打分：84.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "单因子 IC 为作者自报（未独立复现）",
+   "需按本地面板落实现（原文口径变量与本地字段映射）"
+  ],
+  "open_issues": [
+   "公式已从 PDF 正文补齐；依赖分钟级行情（分钟成交量/涨跌幅、14:31-15:00 换手率），本地面板仅日频"
+  ],
+  "_fingerprint": "441467c891e88984",
+  "evidence_tier": "single_factor_metric",
+  "validator_report": {
+   "factor_name": "dw_momentum_volume_adjusted",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）",
+    "部分所需数据依赖付费终端/另类库或待确认，需人工核实本地数据映射"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P1"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "score_grade": "A",
+  "score_final": 87.4,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1",
+  "abstract": "研究结论 前言：东吴量化在以往“动量因子切割”研究的基础上，加入“量”的信息，发现日内与隔夜的价量关系，蕴藏着不同的特征与逻辑：日内高换手率对应的日内收益提供反转信号，而前一交易日高换手率对应的隔夜收益提供动量信号。本篇报告尝试在此基础上，寻找更加有效的特征来加强动量因子的信号。...",
+  "std_formula": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟volume)，上午/下午各取最大的20%（各24分钟）作为聪明时段",
+  "std_fields": [
+   "volume"
+  ],
+  "std_in_panel": true,
+  "std_status": "partial"
+ }
+}

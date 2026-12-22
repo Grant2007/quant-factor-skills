@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "factor_name": "ky_smart_money_factor",
+  "slug": "ky_smart_money_factor",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "0dda31bb04e8cf63",
+  "record_sha256": "b4b4d6ce105a53ce",
+  "frozen_file": "factors/ky_smart_money_factor.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "开源证券-市场微观结构研究系列（35）：高频alpha挖掘，AI赋能深度学习框架搭建",
+   "source_url": "https://www.hibor.com.cn/data/82c981ad385a8c625688d4b5d4f89ada.html",
+   "authors_institution": "开源证券 魏建榕，盛少成",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博详情页摘要（2026-12-16，20页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "0dda31bb04e8cf63"
+  }
+ },
+ "record": {
+  "factor_name": "ky_smart_money_factor",
+  "category": "流动性因子",
+  "hypothesis_tag": "券商研报-流动性",
+  "source_type": "券商研报",
+  "source_title": "开源证券-市场微观结构研究系列（35）：高频alpha挖掘，AI赋能深度学习框架搭建",
+  "authors_institution": "开源证券 魏建榕，盛少成",
+  "source_url": "https://www.hibor.com.cn/data/82c981ad385a8c625688d4b5d4f89ada.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "开源金工「聪明钱因子」系列：以聪明钱因子为例，把 AI 工具贯穿因子改进全过程；本篇将深度学习框架应用于分钟至逐笔的高频数据挖掘。",
+  "definition": "开源证券（魏建榕、盛少成）「市场微观结构研究系列（35）」：聪明钱因子 + 深度学习框架，从分钟至逐笔数据挖掘高频 alpha。",
+  "calc_expr": "待公式：聪明钱因子（分钟/逐笔大单资金流方向加权），本系列 35 篇为深度学习增强版",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：开源证券-市场微观结构研究系列（35）：高频alpha挖掘，AI赋能深度学习框架搭建，需取 PDF 正文）",
+    "normalized_formula": "待公式：ky_smart_money_factor（摘要仅给方向性结论）",
+    "source_page_table": "慧博详情页摘要（2026-12-16，20页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "高频/逐笔(不适用中低频)",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_quote": "摘要未给数值；属高频策略",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 54.79,
+   "summary": "factor_scorer v2.3 打分：54.79（缺失项：['periodicity_and_stability', 'bias_and_rigor_control']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级",
+   "需 Level-2/逐笔数据，中低频适配性待评估",
+   "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+   "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+  ],
+  "open_issues": [
+   "高频/逐笔因子，按 SKILL 02 需标注对中低频库的适用性（可能不合规）",
+   "公式未公开（慧博摘要）"
+  ],
+  "_fingerprint": "0dda31bb04e8cf63",
+  "evidence_tier": "model_level_only",
+  "validator_report": {
+   "factor_name": "ky_smart_money_factor",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）",
+    "因子依赖高频/逐笔数据，不符合 A 股中低频因子库定位"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级",
+    "需 Level-2/逐笔数据，中低频适配性待评估",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P4"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "score_grade": "C",
+  "score_final": 61.12,
+  "score_evidence_completeness": 0.65,
+  "review_priority": "P4",
+  "abstract": "AI赋能深度学习网络模块构建 随着AI技术快速发展，量化因子的研究方式也在不断升级。在《聪明钱3.0：AI赋能从分钟至逐笔的精细切割》中，我们以“聪明钱因子”为例，尝试将AI工具贯穿因子改进全过程，构建从思路形成到因子输出的完整工作流。 本篇报告中，我们尝试将其应用在深度学习...",
+  "std_formula": "待公式：聪明钱因子（分钟/逐笔大单资金流方向加权），本系列 35 篇为深度学习增强版",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "placeholder"
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "factor_name": "dw_rpv",
+  "slug": "dw_rpv",
+  "frozen_version": "paper_definition",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "660c11de53a4ff37",
+  "record_sha256": "a52b55ce3994f79c",
+  "frozen_file": "factors/dw_rpv.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
+   "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
+   "authors_institution": "东吴证券 高子剑",
+   "evidence_level": "full_text",
+   "access_status": "open_fulltext",
+   "formula_page": "东吴证券《“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》PDF p10 §5.1 因子构造",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "660c11de53a4ff37"
+  }
+ },
+ "record": {
+  "factor_name": "dw_rpv",
+  "category": "动量与反转因子",
+  "hypothesis_tag": "券商研报-动量与反转",
+  "source_type": "券商研报",
+  "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
+  "authors_institution": "东吴证券 高子剑",
+  "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
+  "access_status": "open_fulltext",
+  "evidence_level": "full_text",
+  "financial_logic": "东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。",
+  "definition": "新价量相关性 RPV：日内价量相关（CCOIV）与隔夜价量相关（COV）之差，市值中性化后作为月度选股因子；因子值越低、下期收益越高（原文分组1－分组10 为正）。",
+  "calc_expr": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
+  "direction": "negative",
+  "direction_basis": "原文表4 自报月度IC均值 -0.028、RankIC -0.046 → 负向（因子值越低下期收益越高）",
+  "formula_versions": [
+   {
+    "version_label": "paper_definition",
+    "raw_formula": "每日计算日内涨跌（收盘价减开盘价）、日内换手率（全天换手率减开盘集合竞价换手率），月末回看20个交易日求二者相关系数得CCOIV；每日计算隔夜涨跌（当日开盘价减前收盘价）并取前一日全天换手率，月末回看20个交易日求相关系数得COV；月末分别横截面标准化后，以标准化CCOIV减去标准化COV，再做市值中性化，得到RPV。",
+    "normalized_formula": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
+    "source_page_table": "东吴证券《“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》PDF p10 §5.1 因子构造"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CCOIV",
+    "meaning": "日内涨跌与日内换手率的20日相关系数（月末计算）"
+   },
+   {
+    "symbol": "COV",
+    "meaning": "隔夜涨跌与前一日换手率的20日相关系数（月末计算）"
+   },
+   {
+    "symbol": "intraday_turnover",
+    "meaning": "全天换手率 − 开盘集合竞价换手率"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2014-01 ~ 2026-10（月度调仓，全体A股，剔除ST/停牌/上市不足60个交易日次新股）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "ic_mean": -0.028,
+   "rank_ic_mean": -0.046,
+   "icir": -1.83,
+   "long_short_annual_return": "15.20%（年化，月度胜率72.73%，最大回撤5.52%）",
+   "source_quote": "表4 新价量相关性 RPV 标准回测绩效指标（2014年1月至2026年10月）：月度IC均值 -0.028、年化ICIR -1.83、月度RankIC均值 -0.046、年化RankICIR -2.65、年化收益15.20%、最大回撤5.52%"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式已从 PDF 正文补齐（见 formula_versions 出处页码），需按本地数据映射确认",
+   "periodicity_and_stability": "待人工评估：原文报告 2014-01 起月度 IC 序列，未给分年度稳定性细节",
+   "capacity_and_tradability": "待人工评估：原文未披露换手率/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 84.0,
+   "summary": "factor_scorer v2.3 打分：84.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "单因子 IC 为作者自报（未独立复现）",
+   "需按本地面板落实现（原文口径变量与本地字段映射）"
+  ],
+  "open_issues": [
+   "公式已从 PDF 正文补齐；尚需按本地面板落实现（集合竞价换手率字段）"
+  ],
+  "_fingerprint": "660c11de53a4ff37",
+  "evidence_tier": "single_factor_metric",
+  "validator_report": {
+   "factor_name": "dw_rpv",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "单因子 IC 为作者自报（未独立复现）",
+    "需按本地面板落实现（原文口径变量与本地字段映射）"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P1"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "score_grade": "A",
+  "score_final": 87.4,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1",
+  "abstract": "研究结论 本月小贴士：今年上半年，多数价量类的选股因子，均面临幅度较大的回撤。然而，进入下半年，所有发生回撤的价量类选股因子，都已经收复失地，多空对冲净值曲线再创新高。而RPV、GTR和UTD，这三个价量类选股因子，更是几乎没有发生回撤。 本期更新：本报告对STR、TPS、S...",
+  "std_formula": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
+  "std_fields": [
+   "turnover_rate"
+  ],
+  "std_in_panel": true,
+  "std_status": "partial"
+ }
+}

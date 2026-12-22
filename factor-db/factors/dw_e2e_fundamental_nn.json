@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "factor_name": "dw_e2e_fundamental_nn",
+  "slug": "dw_e2e_fundamental_nn",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "abd5d62cfd2c2657",
+  "record_sha256": "f06aafa73530e444",
+  "frozen_file": "factors/dw_e2e_fundamental_nn.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "东吴证券-金工专题报告：深度学习系列之六，端到端基本面因子——跳出人工公式，从原始财务科目中学习增量信号",
+   "source_url": "https://www.hibor.com.cn/data/5ed15ec518d31600f3a880f185ee3975.html",
+   "authors_institution": "东吴证券 于明明，周金铭",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博详情页摘要（2026-11-27，43页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "abd5d62cfd2c2657"
+  }
+ },
+ "record": {
+  "factor_name": "dw_e2e_fundamental_nn",
+  "category": "盈利质量因子",
+  "hypothesis_tag": "券商研报-盈利质量",
+  "source_type": "券商研报",
+  "source_title": "东吴证券-金工专题报告：深度学习系列之六，端到端基本面因子——跳出人工公式，从原始财务科目中学习增量信号",
+  "authors_institution": "东吴证券 于明明，周金铭",
+  "source_url": "https://www.hibor.com.cn/data/5ed15ec518d31600f3a880f185ee3975.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "人工基本面因子的信息在公式写定时即已确定。本文把科目选择与组合方式交给神经网络，从 Wind 三表中按覆盖率筛出 600+ 科目，学习原始财务科目中的增量信号。",
+  "definition": "东吴（于明明、周金铭）深度学习系列之六：端到端基本面因子，跳出手工公式，直接学原始财务科目。",
+  "calc_expr": "待公式：端到端神经网络（输入=Wind三表 600+ 原始科目，输出=因子得分），无显式解析式",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要仅给定性方向（无 IC 数值可比对）；按原文措辞记录，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：东吴证券-金工专题报告：深度学习系列之六，端到端基本面因子——跳出人工公式，从原始财务科目中学习增量信号，需取 PDF 正文）",
+    "normalized_formula": "待公式：dw_e2e_fundamental_nn（摘要仅给方向性结论）",
+    "source_page_table": "慧博详情页摘要（2026-11-27，43页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_quote": "摘要未给 IC/Sharpe 数值；仅说明从 600+ 科目学习增量信号",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）",
+   "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+   "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+  ],
+  "open_issues": [
+   "网络结构与训练细节未公开（慧博摘要）",
+   "神经网络因子不可用 calc_expr 单行表达，需存模型卡"
+  ],
+  "_fingerprint": "abd5d62cfd2c2657",
+  "evidence_tier": "model_level_only",
+  "validator_report": {
+   "factor_name": "dw_e2e_fundamental_nn",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）",
+    "证据为 prose 级（慧博公开摘要/详情页），未取得 PDF 全文",
+    "实证指标为模型层（非该单因子），需补单因子 IC 后方可升级"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P4"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P4",
+  "abstract": "人工基本面因子能承载的信息在公式写定时就已确定，本文尝试把科目选择与组合方式交给神经网络学习。常见的基本面因子由研究者挑选科目、写定比值或增速公式，信息集中在净利润、营业收入、股东权益等少数核心科目上；即使改用神经网络合成，网络能学的也只是既有公式之间的组合。本文从Wind三表中仅按覆盖率筛出6...",
+  "std_formula": "待公式：端到端神经网络（输入=Wind三表 600+ 原始科目，输出=因子得分），无显式解析式",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "placeholder"
+ }
+}

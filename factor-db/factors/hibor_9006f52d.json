@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "factor_name": "hibor_9006f52d",
+  "slug": "hibor_9006f52d",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "80ef3c59a529432c",
+  "record_sha256": "c5b3e870fc06e966",
+  "frozen_file": "factors/hibor_9006f52d.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略",
+   "source_url": "https://www.hibor.com.cn/data/1c8746d92d74f01cdca0da46825c5ba2.html",
+   "authors_institution": "开源证券 魏建榕，蒋韬",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博摘要（2026-12-05，26页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "80ef3c59a529432c"
+  }
+ },
+ "record": {
+  "factor_name": "hibor_9006f52d",
+  "category": "低波动因子",
+  "hypothesis_tag": "券商研报-低波动",
+  "source_type": "券商研报",
+  "source_title": "开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略",
+  "authors_institution": "开源证券 魏建榕，蒋韬",
+  "source_url": "https://www.hibor.com.cn/data/1c8746d92d74f01cdca0da46825c5ba2.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "近年来美股美债择时必要性提升 近年来高通胀中枢抬升、主要央行货币政策频繁切换，美股与美债市场收益波动较大，股债相关性亦波动较大。鉴于此，本文从宏观角度出发，探究宏观事件对资产价格的影响，构建美股、美债择时框架，对两类资产分别设置交易信号，并构建综合的股债择时组合。 经济增长、...",
+  "definition": "近年来美股美债择时必要性提升 近年来高通胀中枢抬升、主要央行货币政策频繁切换，美股与美债市场收益波动较大，股债相关性亦波动较大。鉴于此，本文从宏观角度出发，探究宏观事件对资产价格的影响，构建美股、美债择时框架，对两类资产分别设置交易信号，并构建综合的股债择时组合。 经济增长、...",
+  "calc_expr": "待公式：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_9006f52d（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-05，26页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.79,
+   "summary": "factor_scorer v2.3 打分：75.79（缺失项：['periodicity_and_stability', 'bias_and_rigor_control']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "80ef3c59a529432c",
+  "evidence_tier": "model_level_only",
+  "abstract": "近年来美股美债择时必要性提升 近年来高通胀中枢抬升、主要央行货币政策频繁切换，美股与美债市场收益波动较大，股债相关性亦波动较大。鉴于此，本文从宏观角度出发，探究宏观事件对资产价格的影响，构建美股、美债择时框架，对两类资产分别设置交易信号，并构建综合的股债择时组合。 经济增长、...",
+  "validator_report": {
+   "factor_name": "hibor_9006f52d",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P4"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "score_grade": "A",
+  "score_final": 86.52,
+  "score_evidence_completeness": 0.65,
+  "review_priority": "P4",
+  "std_formula": "待公式：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "placeholder"
+ }
+}

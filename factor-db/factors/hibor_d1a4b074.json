@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "factor_name": "hibor_d1a4b074",
+  "slug": "hibor_d1a4b074",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "0f159afc521774e8",
+  "record_sha256": "f98e87b288aacc97",
+  "frozen_file": "factors/hibor_d1a4b074.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "华西证券-主要宽基触发看多信号——量化技术分析择时观点",
+   "source_url": "https://www.hibor.com.cn/data/84f38003c00f8a17bcb96ff1920767f0.html",
+   "authors_institution": "华西证券 张立宁，杨国平",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博摘要（2026-12-01，7页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "0f159afc521774e8"
+  }
+ },
+ "record": {
+  "factor_name": "hibor_d1a4b074",
+  "category": "特色因子",
+  "hypothesis_tag": "券商研报-特色",
+  "source_type": "券商研报",
+  "source_title": "华西证券-主要宽基触发看多信号——量化技术分析择时观点",
+  "authors_institution": "华西证券 张立宁，杨国平",
+  "source_url": "https://www.hibor.com.cn/data/84f38003c00f8a17bcb96ff1920767f0.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "主要宽基指数 沪深300、上证指数中长线看多信号于2026/11/30日发出，分别结束了8月31日、9月24日以来的下跌信号状态。 当前两个指数价格均站上基准均线，技术形态健康得分也越过恢复线，价格与形态条件同时满足，触发看多。 银行行业指数 银行指数看多...",
+  "definition": "主要宽基指数 沪深300、上证指数中长线看多信号于2026/11/30日发出，分别结束了8月31日、9月24日以来的下跌信号状态。 当前两个指数价格均站上基准均线，技术形态健康得分也越过恢复线，价格与形态条件同时满足，触发看多。 银行行业指数 银行指数看多...",
+  "calc_expr": "待公式：华西证券-主要宽基触发看多信号——量化技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要含「看多」措辞（择时/信号类）；direction=positive 按原文措辞记录，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：华西证券-主要宽基触发看多信号——量化技术分析择时观点，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_d1a4b074（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-01，7页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "0f159afc521774e8",
+  "evidence_tier": "model_level_only",
+  "abstract": "主要宽基指数 沪深300、上证指数中长线看多信号于2026/11/30日发出，分别结束了8月31日、9月24日以来的下跌信号状态。 当前两个指数价格均站上基准均线，技术形态健康得分也越过恢复线，价格与形态条件同时满足，触发看多。 银行行业指数 银行指数看多...",
+  "validator_report": {
+   "factor_name": "hibor_d1a4b074",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P4"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "std_formula": "待公式：华西证券-主要宽基触发看多信号——量化技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "placeholder",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P4"
+ }
+}

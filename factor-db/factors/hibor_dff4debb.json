@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "factor_name": "hibor_dff4debb",
+  "slug": "hibor_dff4debb",
+  "frozen_version": "broker_public_abstract",
+  "frozen_at": "2026-12-22T05:31:19Z",
+  "fingerprint": "96b99b1430d5ae87",
+  "record_sha256": "f87e12dd6ee5815b",
+  "frozen_file": "factors/hibor_dff4debb.json",
+  "lineage": {
+   "source_type": "券商研报",
+   "source_title": "西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时",
+   "source_url": "https://www.hibor.com.cn/data/ae5236f8b3b74942075e27bc75350b99.html",
+   "authors_institution": "西南证券 郑琳琳，王天业，祝晨宇",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "formula_page": "慧博摘要（2026-12-07，12页）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "96b99b1430d5ae87"
+  }
+ },
+ "record": {
+  "factor_name": "hibor_dff4debb",
+  "category": "特色因子",
+  "hypothesis_tag": "券商研报-特色",
+  "source_type": "券商研报",
+  "source_title": "西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时",
+  "authors_institution": "西南证券 郑琳琳，王天业，祝晨宇",
+  "source_url": "https://www.hibor.com.cn/data/ae5236f8b3b74942075e27bc75350b99.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "公募基金仓位及行业配置高频探测 截至2026年12月4日，全市场主动权益基金平均仓位78.42%，较于上一周仓位小幅上升0.24%，较一个月前仓位小幅下降0.27%。 分行业来看，最近一周主动权益基金主要加仓传媒、电力设备及新能源、家电等行业，仓位分别上升0.18%、0.17...",
+  "definition": "公募基金仓位及行业配置高频探测 截至2026年12月4日，全市场主动权益基金平均仓位78.42%，较于上一周仓位小幅上升0.24%，较一个月前仓位小幅下降0.27%。 分行业来看，最近一周主动权益基金主要加仓传媒、电力设备及新能源、家电等行业，仓位分别上升0.18%、0.17...",
+  "calc_expr": "待公式：西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_dff4debb（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-07，12页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "96b99b1430d5ae87",
+  "evidence_tier": "model_level_only",
+  "abstract": "公募基金仓位及行业配置高频探测 截至2026年12月4日，全市场主动权益基金平均仓位78.42%，较于上一周仓位小幅上升0.24%，较一个月前仓位小幅下降0.27%。 分行业来看，最近一周主动权益基金主要加仓传媒、电力设备及新能源、家电等行业，仓位分别上升0.18%、0.17...",
+  "validator_report": {
+   "factor_name": "hibor_dff4debb",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P4"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "std_formula": "待公式：西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "placeholder",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P4"
+ }
+}
