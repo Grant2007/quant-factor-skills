@@ -1,5 +1,39 @@
 [
  {
+  "arxiv_id": "2612.30481v1",
+  "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+  "abstract": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement. The first stage constructs a parent-factor library through hypothesis generation, factor evaluation, trajectory evolution, and knowledge accumulation. The second stage employs Pairwise Factor Feedback Refinement (PFFR), which shifts the focus from factor-level selection toward modification-level feedback. By generating localized modifications of existing factors and evaluating the resulting child factors relative to their parents under a unified protocol, PFFR associates specific modifications with changes in predictive performance. Successful modification patterns and failure experiences are progressively distilled into reusable natural language refinement skills that guide subsequent factor optimization. A validation-based selection mechanism identifies the skill used for final refinement without updating the underlying language model parameters. We evaluate AlphaResearch against 16 baselines on the CSI300, CSI500, and CSI800 stock universes within the Chinese A-share market, considering both predictive quality and downstream strategy performance, where AlphaResearch achieves the best overall performance with annualized returns of 4.87%, 10.96%, and 10.21%, respectively. Ablation studies further confirm that PFFR-driven by pairwise evaluation and experience accumulation -- consistently delivers substantial improvements across all three stock universes.",
+  "published": "2026-12-18T10:40:28Z",
+  "updated": "2026-12-18T10:40:28Z",
+  "authors": [
+   "Zhehao Yin",
+   "Yifei Li",
+   "Wencheng Wu",
+   "Yishuo Zhang",
+   "Jie Yan"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.CE"
+  ],
+  "url": "http://arxiv.org/abs/2612.30481v1",
+  "pdf": "https://arxiv.org/pdf/2612.30481v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "triage_score": 38,
+  "triage_hits": [
+   "+6×1:a-share",
+   "+4×1:csi300",
+   "+2×3:factor",
+   "+2×2:factors",
+   "+2×3:predict",
+   "+2×3:ic ",
+   "+6:strong/(factor (list|library|zoo|"
+  ]
+ },
+ {
   "arxiv_id": "2104.12484v1",
   "title": "Constructing long-short stock portfolio with a new listwise learn-to-rank algorithm",
   "abstract": "Factor strategies have gained growing popularity in industry with the fast development of machine learning. Usually, multi-factors are fed to an algorithm for some cross-sectional return predictions, which are further used to construct a long-short portfolio. Instead of predicting the value of the stock return, emerging studies predict a ranked stock list using the mature learn-to-rank technology. In this study, we propose a new listwise learn-to-rank loss function which aims to emphasize both the top and the bottom of a rank list. Our loss function, motivated by the long-short strategy, is endogenously shift-invariant and can be viewed as a direct generalization of ListMLE. Under different transformation functions, our loss can lead to consistency with binary classification loss or permutation level 0-1 loss. A probabilistic explanation for our model is also given as a generalized Plackett-Luce model. Based on a dataset of 68 factors in China A-share market from 2006 to 2019, our empirical study has demonstrated the strength of our method which achieves an out-of-sample annual return of 38% with the Sharpe ratio being 2.",
@@ -455,6 +489,36 @@
   ]
  },
  {
+  "arxiv_id": "2612.30212v1",
+  "title": "UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation",
+  "abstract": "Transferring human dexterous manipulation to diverse robot hands is challenging because each morphology needs distinct joint trajectories for the same interaction. Departing from pose-centric transfer, we observe that object motion and temporal contact evolution are more consistent across morphologies than joint trajectories. We propose UniHand2Rob, which factorizes manipulation into a shared object-centric interaction representation and morphology-specific motion realization. The shared representation is a latent space anchored by object motion and contact evolution. HandVAE establishes a reference by projecting human hand parameters, object trajectories, and geometry-derived contact sequences into this space. Morphology-specific RobotVAEs map paired qpos trajectories into the same space and align them with the reference, associating distinct joint motions with a common interaction structure. Within this shared space, CP-Flow generates complete object-centric latent trajectories conditioned on task text, object geometry, prescribed object motion, and contact proposals. RobotVAE decoders then realize them as morphology-specific qpos trajectories. Experiments on three HOI datasets with six trained hand morphologies, seventh-hand adaptation, and execution in simulation and on a real robot validate this factorization through improved motion fidelity and contact preservation.",
+  "published": "2026-12-18T07:26:56Z",
+  "updated": "2026-12-18T07:26:56Z",
+  "authors": [
+   "Zixun Jiao",
+   "Tianqi Shen",
+   "Fuqing Duan",
+   "Ning An"
+  ],
+  "categories": [
+   "cs.RO",
+   "cs.AI"
+  ],
+  "url": "http://arxiv.org/abs/2612.30212v1",
+  "pdf": "https://arxiv.org/pdf/2612.30212v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "triage_score": 15,
+  "triage_hits": [
+   "+6×1:a share",
+   "+2×2:factor",
+   "+2×3:ic ",
+   "-1×1:dataset"
+  ]
+ },
+ {
   "arxiv_id": "2510.12183v1",
   "title": "L2-relaxation for Economic Prediction",
   "abstract": "We leverage an ensemble of many regressors, the number of which can exceed the sample size, for economic prediction. An underlying latent factor structure implies a dense regression model with highly correlated covariates. We propose the L2-relaxation method for estimating the regression coefficients and extrapolating the out-of-sample (OOS) outcomes. This framework can be applied to policy evaluation using the panel data approach (PDA), where we further establish inference for the average treatment effect. In addition, we extend the traditional single unit setting in PDA to allow for many treated units with a short post-treatment period. Monte Carlo simulations demonstrate that our approach exhibits excellent finite sample performance for both OOS prediction and policy evaluation. We illustrate our method with two empirical examples: (i) predicting China's producer price index growth rate and evaluating the effect of real estate regulations, and (ii) estimating the impact of Brexit on the stock returns of British and European companies.",
@@ -505,6 +569,60 @@
   "triage_hits": [
    "+6×1:a share",
    "+2×2:factor",
+   "+2×1:ic "
+  ]
+ },
+ {
+  "arxiv_id": "2612.29153v1",
+  "title": "Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion",
+  "abstract": "Expanding a trained network without changing its current predictions is useful when additional capacity is needed but restarting training is undesirable. In this setting, however, adding new parameters is not enough: the added directions should complement the inherited model, and they should be parameterized in coordinates that the optimizer can use effectively. Existing growth and conditioning methods typically address these two issues separately. We introduce Sketch-Schur-OST, a function-preserving network expansion method that treats representation and optimization geometry jointly. The key idea is to use a single conditional Schur metric to determine which candidate directions add information beyond the inherited tangent space, how they should be transported relative to the existing parameters, and how the resulting coordinates should be conditioned through a full SPD architectural gate. We show that the construction preserves the inherited function at insertion, separates support creation from conditioning, and yields an exact factorization of the corresponding damped calibration metric. We further develop a shared-sketch formulation and a row-space dual that make the method practical without materializing the full joint Jacobian-candidate design, while making explicit the conditions under which the sketch guarantees apply. Across controlled growth experiments, the unified construction consistently improves finite-budget optimization relative to matched ungated and sequential alternatives, with gains that persist across coordinate budgets, longer training horizons, adaptive optimization, heterogeneous candidate banks, and larger inherited models. The results also clarify the limits of the approach: aggressive undersketching can fall outside the certified regime, and stronger architectures may remain preferable when retraining from scratch is allowed.",
+  "published": "2026-12-17T17:05:51Z",
+  "updated": "2026-12-17T17:05:51Z",
+  "authors": [
+   "Nazanin Ahmadi Daryakenari",
+   "George Em Karniadakis"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.NE"
+  ],
+  "url": "http://arxiv.org/abs/2612.29153v1",
+  "pdf": "https://arxiv.org/pdf/2612.29153v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "triage_score": 12,
+  "triage_hits": [
+   "+6×1:a share",
+   "+2×1:factor",
+   "+2×1:predict",
+   "+2×1:ic "
+  ]
+ },
+ {
+  "arxiv_id": "2612.29695v1",
+  "title": "When Does a Charge Move Cargo? A Control-Based Framework for Demurrage and Detention Above Compensatory Cost",
+  "abstract": "Demurrage and detention charges are justified as incentives for freight fluidity, yet regulators lack a test of how far they may exceed compensatory cost. This paper develops a control-based framework for that test. Each charged day is classified as actionable, when the billed party can move the container, or blocked, when it cannot, operationalizing the Commission's controllable and uncontrollable factors. A model of pickup, precaution and carrier capacity yields four results. Charges on blocked days are transfers unless they change earlier precaution. The efficient blocked-day charge never exceeds compensatory cost; it falls with the merchant's own cost of delay and is zero when only the carrier can prevent the delay. When the blocked-day payment is a share of the tariff and the carrier has more preventive leverage than the merchant, raising the tariff can lengthen dwell, so feasible fees can have an upper limit. Operational limits and free time set a floor on dwell that no fee can breach. Compensatory cost is measured as the change in a carrier's optimal repositioning cost when a return is delayed. Partial pass-through to the party dispatching the move raises the required fee in proportion when blocked-day payments are independent of the tariff, but under a linked payment it can eliminate every feasible fee. A synthetic numerical study, including an empty-container detention case, computes the minimum fee meeting a stated target, the robust fee across scenarios and cases with no feasible fee. Results depend on assumed behavioral parameters; a validation design is specified.",
+  "published": "2026-12-17T21:35:04Z",
+  "updated": "2026-12-17T21:35:04Z",
+  "authors": [
+   "Sivalingam Thangavel"
+  ],
+  "categories": [
+   "econ.TH"
+  ],
+  "url": "http://arxiv.org/abs/2612.29695v1",
+  "pdf": "https://arxiv.org/pdf/2612.29695v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "triage_score": 12,
+  "triage_hits": [
+   "+6×1:a share",
+   "+2×1:factor",
+   "+2×1:factors",
    "+2×1:ic "
   ]
  },
@@ -676,6 +794,57 @@
    "+4×1:csi 300",
    "+2×1:predict",
    "+2×1:ic "
+  ]
+ },
+ {
+  "arxiv_id": "2612.31443v1",
+  "title": "Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs",
+  "abstract": "Edge databases must coordinate replica freshness, consistency requirements, and governance restrictions despite intermittent connectivity. This study specifies an Edge-Aware Database Management System (EA-DBMS) architecture centered on the Policy-Aware Distributed Edge Catalog (PADEC). Its architectural novelty within the reviewed literature is a shared metadata interface connecting these constraints to operator placement, local transaction admission, and reintegration. This design provides a basis for keeping permitted operations local during outages and combining authorized results across sites under explicit contracts. A worked example demonstrates how joint filtering rejects prohibited and stale candidates. The analysis formalizes policy-constrained operator placement and distinguishes NP-hard general cases from three subclasses admitting polynomial-time exact solutions. A reproducible analytical evaluation derives conditional latency trade-offs from published measurements, documented proxies, and explicit assumptions. At a 10 ms proxy catalog cost, local reads benefit in one of four paired network scenarios at the low end of the published execution-time range. Under baseline assumptions, reductive aggregation becomes beneficial above approximately 401 kB per window at a reduction factor of 0.189. In the modeled mixture, global coordination reduces the mean-latency advantage. The design targets industrial telemetry, disconnected local processing, and data-residency-constrained analytics, with catalog lookup cost and matched edge-cloud execution times as priorities for empirical evaluation.",
+  "published": "2026-12-18T14:26:06Z",
+  "updated": "2026-12-18T14:26:06Z",
+  "authors": [
+   "Denys Tsomenko",
+   "Taras Panchenko"
+  ],
+  "categories": [
+   "cs.DB"
+  ],
+  "url": "http://arxiv.org/abs/2612.31443v1",
+  "pdf": "https://arxiv.org/pdf/2612.31443v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "triage_score": 8,
+  "triage_hits": [
+   "+6×1:a share",
+   "+2×1:factor"
+  ]
+ },
+ {
+  "arxiv_id": "2612.31185v1",
+  "title": "Hidden Transform Reuse as a Risk Factor for Multi-Exposure Face Template Linkage",
+  "abstract": "Cancelable face templates are typically evaluated one record at a time, but in practice, an attacker may gain access to multiple protected records belonging to the same person. This study investigates whether the reuse of hidden transforms across multiple records increases linkage risk when attackers are trained on paired examples drawn from the same transform pool, using identity-disjoint training and testing. We evaluate IoM-GRP and PolyProtect on the MOBIO and SCface datasets under a fixed evaluation setup, considering one to ten exposures across three key scenarios: fresh keys, a shared key, and recurring transform pools. Across 672 trained endpoints, all eight prespecified pool-of-four comparisons show significant increases in linkage performance as the number of exposures grows, whereas all 56 fresh-key endpoints remain consistent with chance-level performance. Additional experiments using independently generated transform pools on MOBIO and FEI, together with exploratory BioHash experiments on MOBIO, FEI, LFW, and SCface, further demonstrate that the effect varies across datasets and protection mechanisms. Notably, increasing the transform pool size does not consistently reduce linkage risk. Finally, we introduce a key-scope reuse bound as a data-free indicator that can help identify potential implementation weaknesses during security audits. The utility of fresh-key configurations and the extent of linkage risk in real-world deployments remain open questions.",
+  "published": "2026-12-18T17:21:23Z",
+  "updated": "2026-12-18T17:21:23Z",
+  "authors": [
+   "Luigi Colluto",
+   "Manish Raj Moriche",
+   "Sani M. Abdullahi"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "url": "http://arxiv.org/abs/2612.31185v1",
+  "pdf": "https://arxiv.org/pdf/2612.31185v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor"
+  ],
+  "triage_score": 6,
+  "triage_hits": [
+   "+6×1:a share",
+   "+2×1:factor",
+   "-1×2:dataset"
   ]
  },
  {
