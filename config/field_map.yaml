@@ -61,9 +61,9 @@ ttm_suffix:
 
 # 原式里已经是 ASCII、但需要登记为「已知字段」的符号（否则会被判 unmapped）
 ascii_fields:
-  PB: {token: pb,           in_panel: false}
-  PE_TTM: {token: pe_ttm,   in_panel: false}
-  PE: {token: pe,           in_panel: false}
+  PB: {token: pb,           in_panel: true}
+  PE_TTM: {token: pe_ttm,   in_panel: true}
+  PE: {token: pe,           in_panel: true}
   ROE: {token: roe,         in_panel: false}
   ROA: {token: roa,         in_panel: false}
   EPS: {token: eps,         in_panel: false}

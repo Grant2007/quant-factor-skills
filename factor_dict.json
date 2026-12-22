@@ -6677,7 +6677,7 @@
   "std_fields": [
    "pb"
   ],
-  "std_in_panel": false,
+  "std_in_panel": true,
   "std_status": "ok"
  },
  {
@@ -6777,7 +6777,7 @@
    "pe_ttm",
    "pe"
   ],
-  "std_in_panel": false,
+  "std_in_panel": true,
   "std_status": "ok"
  },
  {

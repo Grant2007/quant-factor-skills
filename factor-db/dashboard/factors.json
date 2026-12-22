@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 05:38 UTC",
+ "generated_at": "2026-12-22 06:07 UTC",
  "dictionary": {
   "total": 124,
   "categories": {
@@ -3301,14 +3301,14 @@
    "score_completeness": 0.59,
    "review_priority": "P4",
    "std_status": "ok",
-   "std_in_panel": false,
+   "std_in_panel": true,
    "std_fields": [
     "pb"
    ],
    "std_formula": "BP = 1 / PB（only_if PB>0）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "d5243a3e18ae357f",
+   "frozen_at": "2026-12-22T06:07:51Z",
+   "record_sha256": "22d778c26396f6ac",
    "frozen_file": "factors/audit_book_to_price.json"
   },
   {
@@ -3363,15 +3363,15 @@
    "score_completeness": 0.59,
    "review_priority": "P4",
    "std_status": "ok",
-   "std_in_panel": false,
+   "std_in_panel": true,
    "std_fields": [
     "pe_ttm",
     "pe"
    ],
    "std_formula": "EP = 1 / PE_TTM（only_if PE≠0）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T05:31:19Z",
-   "record_sha256": "135aa71dc6c81d3f",
+   "frozen_at": "2026-12-22T06:07:51Z",
+   "record_sha256": "c511aaa9d415beaf",
    "frozen_file": "factors/audit_earnings_yield.json"
   },
   {

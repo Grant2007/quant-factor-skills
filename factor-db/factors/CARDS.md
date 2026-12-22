@@ -87,7 +87,7 @@ AT = 营业收入(TTM) / 平均总资产
 ## audit_book_to_price
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`eeb3ea32aeaea4f6` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：paper_definition ｜ **指纹**：`eeb3ea32aeaea4f6` ｜ **冻结**：2026-12-22T06:07:51Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：80.2
 
 **投资逻辑**：账面市值比，等权打分中越大代表越多账面价值。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
@@ -100,7 +100,7 @@ AT = 营业收入(TTM) / 平均总资产
 BP = 1 / PB（仅 PB>0）
 ```
 
-- 标准化（ASCII）：`BP = 1 / PB（only_if PB>0）`（ok，面板可得：False）
+- 标准化（ASCII）：`BP = 1 / PB（only_if PB>0）`（ok，面板可得：True）
 
 - 字段：pb
 
@@ -119,7 +119,7 @@ BP = 1 / PB（仅 PB>0）
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_book_to_price.json` ｜ **记录 sha**：`d5243a3e18ae357f`
+**冻结文件**：`factors/audit_book_to_price.json` ｜ **记录 sha**：`22d778c26396f6ac`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -168,7 +168,7 @@ DY = 过去12月现金分红 / 总市值
 ## audit_earnings_yield
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`54fe067a949ba75a` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：paper_definition ｜ **指纹**：`54fe067a949ba75a` ｜ **冻结**：2026-12-22T06:07:51Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：80.2
 
 **投资逻辑**：盈利收益率，越大代表越高 TTM 盈利收益率。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
@@ -181,7 +181,7 @@ DY = 过去12月现金分红 / 总市值
 EP = 1 / PE_TTM（仅 PE≠0）
 ```
 
-- 标准化（ASCII）：`EP = 1 / PE_TTM（only_if PE≠0）`（ok，面板可得：False）
+- 标准化（ASCII）：`EP = 1 / PE_TTM（only_if PE≠0）`（ok，面板可得：True）
 
 - 字段：pe_ttm, pe
 
@@ -200,7 +200,7 @@ EP = 1 / PE_TTM（仅 PE≠0）
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_earnings_yield.json` ｜ **记录 sha**：`135aa71dc6c81d3f`
+**冻结文件**：`factors/audit_earnings_yield.json` ｜ **记录 sha**：`c511aaa9d415beaf`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
