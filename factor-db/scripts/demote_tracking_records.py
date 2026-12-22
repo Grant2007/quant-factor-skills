@@ -145,9 +145,20 @@ def main() -> int:
     n_f = store.conn.execute("SELECT COUNT(*) FROM factors").fetchone()[0]
     print(f"tracking_leads inserted {ins}, total {n_tl} | factors deleted {len(del_ids)}, left {n_f}")
 
-    OUT.write_text(json.dumps(leads, ensure_ascii=False, indent=1) + "\n",
+    # 3) 归档清单：按 lead_key 合并，重跑（此时字典里已无这 22 条）不得把档案冲成空
+    existing = []
+    if OUT.exists():
+        existing = json.loads(OUT.read_text(encoding="utf-8")) or []
+    merged = {lead_key(l): l for l in existing}
+    new_keys = 0
+    for l in leads:
+        k = lead_key(l)
+        if k not in merged:
+            new_keys += 1
+        merged[k] = l
+    OUT.write_text(json.dumps(list(merged.values()), ensure_ascii=False, indent=1) + "\n",
                    encoding="utf-8", newline="\n")
-    print("->", OUT)
+    print(f"archive: +{new_keys} new, total {len(merged)} -> {OUT}")
     return 0
 
 

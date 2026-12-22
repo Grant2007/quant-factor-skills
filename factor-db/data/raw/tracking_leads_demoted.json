@@ -1,1 +1,367 @@
-[]
+[
+ {
+  "date": "2026-12-17",
+  "org": "华福证券",
+  "title": "华福证券-另类投资策略定期跟踪：A股情绪回暖，黄金看多因素增加",
+  "author": "王程畅，李杨",
+  "pages": 23,
+  "url": "https://www.hibor.com.cn/data/7d3857d87bd02600eb6a0f48e469c24d.html",
+  "factor_vocab": [
+   "流动性",
+   "情绪"
+  ],
+  "metric_quotes": [],
+  "abstract": "核心观点：A股情绪指数抬升，港股情绪指数下降，上证50、沪深300、中证500和中证1000的VIX下降，对A股的择时仓位为看多。最近一周“煤炭”、“建材”、“商贸零售”、“房地产”和“交通运输”行业的机构关注度在提升。当前家电和食品饮料行业处于触发拥挤指标阈值的状态（流动性）。2026年12月...",
+  "report_type": "跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_604126a9",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-15",
+  "org": "国金证券",
+  "title": "国金证券-量化观市：GPT~6.3 Astra发布，音视频理解与长任务能力增强",
+  "author": "高智威，胡正阳",
+  "pages": 12,
+  "url": "https://www.hibor.com.cn/data/47c94d2f908aa97d6a4afad7d3131906.html",
+  "factor_vocab": [],
+  "metric_quotes": [],
+  "abstract": "摘要 过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为-0.42%、-1.39%、1.64%和1.46%。中信行业指数跌多涨少。计算机、食品饮料、综合金融、国防军工、电子等10个行业指数上涨，其中计算机行业指数涨幅最大,周涨幅达5.47%。石油石化、...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_7655819b",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-09",
+  "org": "国金证券",
+  "title": "国金证券-主动量化组合跟踪：11月机器学习沪深300指增策略表现出色",
+  "author": "高智威",
+  "pages": 13,
+  "url": "https://www.hibor.com.cn/data/e560be38b4df0fcda468f1a1061621ce.html",
+  "factor_vocab": [
+   "动量",
+   "反转",
+   "波动率",
+   "技术"
+  ],
+  "metric_quotes": [],
+  "abstract": "国证2000指数增强策略 经过因子测试与筛选，包括技术、反转、特异波动率等在内的因子在国证2000指数成分股上均有较好表现，我们所合成的各个大类因子也基本起到了较好的提升效果。11月增强因子IC转负。国证2000指数增强策略的11月收益率为-1.89%，超额收益率为-3.59%。从长期...",
+  "report_type": "跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_97bfeca7",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-08",
+  "org": "国金证券",
+  "title": "国金证券-量化观市：MiniMax M4发布，重回国产大模型第一梯队",
+  "author": "高智威，胡正阳",
+  "pages": 12,
+  "url": "https://www.hibor.com.cn/data/d270199996123c3346699227a1d26e69.html",
+  "factor_vocab": [],
+  "metric_quotes": [],
+  "abstract": "摘要 过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为-0.42%、-1.39%、1.64%和1.46%。中信行业指数跌多涨少。计算机、食品饮料、综合金融、国防军工、电子等10个行业指数上涨，其中计算机行业指数涨幅最大，周涨幅达5.47%。通信、传媒...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_137936ad",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-07",
+  "org": "西南证券",
+  "title": "西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时",
+  "author": "郑琳琳，王天业，祝晨宇",
+  "pages": 12,
+  "url": "https://www.hibor.com.cn/data/ae5236f8b3b74942075e27bc75350b99.html",
+  "factor_vocab": [],
+  "metric_quotes": [],
+  "abstract": "公募基金仓位及行业配置高频探测 截至2026年12月4日，全市场主动权益基金平均仓位78.42%，较于上一周仓位小幅上升0.24%，较一个月前仓位小幅下降0.27%。 分行业来看，最近一周主动权益基金主要加仓传媒、电力设备及新能源、家电等行业，仓位分别上升0.18%、0.17...",
+  "report_type": "跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_dff4debb",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-07",
+  "org": "西南证券",
+  "title": "西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时",
+  "author": "郑琳琳，王天业，祝晨宇",
+  "pages": 12,
+  "url": "https://www.hibor.com.cn/data/bc15b3d5833777032fa2db6147182937.html",
+  "factor_vocab": [],
+  "metric_quotes": [],
+  "abstract": "公募基金仓位及行业配置高频探测 截至2026年12月4日，全市场主动权益基金平均仓位78.42%，较于上一周仓位小幅上升0.24%，较一个月前仓位小幅下降0.27%。 分行业来看，最近一周主动权益基金主要加仓传媒、电力设备及新能源、家电等行业，仓位分别上升0.18%、0.17...",
+  "report_type": "跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_c2e9bfc0",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-06",
+  "org": "国金证券",
+  "title": "国金证券-量化配置视野：AI模型12月提升恒生指数和德国DAX配置比例",
+  "author": "高智威，胡正阳，聂博洋",
+  "pages": 12,
+  "url": "https://www.hibor.com.cn/data/d7d41ed6dffb151cb6405648caddecfe.html",
+  "factor_vocab": [],
+  "metric_quotes": [],
+  "abstract": "市场概况 11月国内权益指数走势分化。中证500上涨4.89%，上证50上涨3.97%，沪深300上涨3.23%，万得全A上涨2.89%，中证1000上涨1.68%，中证2000上涨1.08%，万得微盘股下跌4.34%。债券中，国债(7-10年)上涨0.48%，国债(3-5年)上涨0....",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_34fa0816",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-04",
+  "org": "华福证券",
+  "title": "华福证券-12月行业配置重点推荐周期板块——行业配置策略月度报告（2026/12）",
+  "author": "李杨，何佳玮，熊颖瑜",
+  "pages": 16,
+  "url": "https://www.hibor.com.cn/data/702f5a96e0d5699595891dcf2dac29af.html",
+  "factor_vocab": [
+   "波动率",
+   "换手"
+  ],
+  "metric_quotes": [],
+  "abstract": "宏观驱动策略 自2016年3月初至2026年11月30日，综合模型超额年化收益率3.88%，超额波动率7.57%，信息比率0.51，最大回撤16.29%，IC均值4.02%，ICIR15.25%，年化换手3.29倍。模型在2026年12月份推荐的行业包括建材、基础化工、通信、电子、国防...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_d9b189f6",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-03",
+  "org": "开源证券",
+  "title": "开源证券-金融工程定期：港股量化，11月组合超额0.15%，12月组合维持大盘价值",
+  "author": "魏建榕，傅开波",
+  "pages": 9,
+  "url": "https://www.hibor.com.cn/data/1655388beb7d96c8931c3acbcffb49ec.html",
+  "factor_vocab": [
+   "盈利",
+   "价值"
+  ],
+  "metric_quotes": [],
+  "abstract": "港股市场11月概览：成交放量回升，板块极致分化 2026年以来（截至11月30日），恒生指数累计下跌10.6%，上证指数下跌7.4%。横向对比全球市场，2026年以来美股表现依旧亮眼，标普500与纳斯达克分别累计上涨7.5%和5.3%；而恒生科技指数受美债收益率高企以及互联网和车企盈利...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_2649a08c",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-01",
+  "org": "国金证券",
+  "title": "国金证券-量化观市：超跌反弹行情下关注选股因子有效性变化",
+  "author": "高智威，胡正阳",
+  "pages": 12,
+  "url": "https://www.hibor.com.cn/data/412b5ef809e5e6b29a251ae554e50939.html",
+  "factor_vocab": [],
+  "metric_quotes": [],
+  "abstract": "过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为1.75%、2.76%、5.15%和5.93%。中信行业指数涨多跌少。通信、电子、计算机、机械、国防军工等23个行业指数上涨，其中通信行业指数涨幅最大,周涨幅达16.92%。电力及公用事业、煤炭、交通运输、银行、...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_91b6d593",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-01",
+  "org": "华西证券",
+  "title": "华西证券-主要宽基触发看多信号——量化技术分析择时观点",
+  "author": "张立宁，杨国平",
+  "pages": 7,
+  "url": "https://www.hibor.com.cn/data/84f38003c00f8a17bcb96ff1920767f0.html",
+  "factor_vocab": [
+   "技术"
+  ],
+  "metric_quotes": [],
+  "abstract": "主要宽基指数 沪深300、上证指数中长线看多信号于2026/11/30日发出，分别结束了8月31日、9月24日以来的下跌信号状态。 当前两个指数价格均站上基准均线，技术形态健康得分也越过恢复线，价格与形态条件同时满足，触发看多。 银行行业指数 银行指数看多...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_d1a4b074",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-12-01",
+  "org": "西南证券",
+  "title": "西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时",
+  "author": "郑琳琳，王天业，祝晨宇",
+  "pages": 12,
+  "url": "https://www.hibor.com.cn/data/391b936a4118ed3d224524a9830e938b.html",
+  "factor_vocab": [],
+  "metric_quotes": [],
+  "abstract": "摘要 公募基金仓位及行业配置高频探测 截至2026年11月27日，全市场主动权益基金平均仓位77.95%，较于上一周仓位小幅下降0.25%，较一个月前仓位下降2.11%。 分行业来看，最近一周主动权益基金主要加仓银行、传媒、石油石化等行业，仓位分别上升0.16%、0...",
+  "report_type": "跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_54649b0a",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-11-30",
+  "org": "华西证券",
+  "title": "华西证券-债券指数技术分析择时观点",
+  "author": "张立宁，杨国平",
+  "pages": 8,
+  "url": "https://www.hibor.com.cn/data/a5a3c9939b115c56ec15367b458ff8f0.html",
+  "factor_vocab": [
+   "技术"
+  ],
+  "metric_quotes": [],
+  "abstract": "中证综合债净价指数 指数看空信号于2026/11/13发出，信号发出当天短中期上行结构转弱、均线支撑失守，形态层面的支撑逐一失效。 未来转入看多需要满足收盘收复基准均线、技术形态健康得分越过恢复线等条件。当前技术形态健康得分高于恢复线，但价格条件未满足，仍保持看空信号。...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_996c1e27",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-11-24",
+  "org": "国金证券",
+  "title": "国金证券-量化掘基系列之四十九：小微盘修复孕育配置机遇，抽样复制不输增强",
+  "author": "高智威",
+  "pages": 16,
+  "url": "https://www.hibor.com.cn/data/60a70eda286f93756b6f425162ea6eb1.html",
+  "factor_vocab": [
+   "资金"
+  ],
+  "metric_quotes": [],
+  "abstract": "存量博弈下，历史修复阶段的小微盘表现 11月16日至20日，中证全指下跌6.19%，A股整体处于调整阶段。在存量资金为主、领涨行业尚不明朗的环境下，可先观察主要宽基能否企稳，再看上涨是否扩展到更多行业和个股。若市场企稳回升、上涨范围扩大，小微盘相较大盘有望展现更强的修复弹性。...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_ae1177c9",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-11-24",
+  "org": "西南证券",
+  "title": "西南证券-周度量化信号跟踪（11.16~11.20）：因子表现、基金仓位及A股择时",
+  "author": "郑琳琳，王天业，祝晨宇",
+  "pages": 12,
+  "url": "https://www.hibor.com.cn/data/4b9e27a84c35c1290dae1ddb2e008f30.html",
+  "factor_vocab": [],
+  "metric_quotes": [],
+  "abstract": "公募基金仓位及行业配置高频探测 截至2026年11月20日，全市场主动权益基金平均仓位78.16%，较于上一周仓位小幅下降0.38%，较一个月前仓位下降4.23%。 分行业来看，最近一周主动权益基金主要加仓家电、医药、机械等行业，仓位分别上升0.18%、0.12%、0.11%...",
+  "report_type": "跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_e809c129",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-11-24",
+  "org": "国金证券",
+  "title": "国金证券-量化观市：轮动信号已切换至茅指数",
+  "author": "高智威，胡正阳",
+  "pages": 13,
+  "url": "https://www.hibor.com.cn/data/1283b6247f95308f4ddc41970ffa57e2.html",
+  "factor_vocab": [],
+  "metric_quotes": [],
+  "abstract": "摘要 过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为0.4%、-1.53%、-7.09%和-11.14%。中信行业指数跌多涨少。银行、家电、食品饮料、交通运输、非银行金融等6个行业指数上涨，其中银行行业指数涨幅最大,周涨幅达3.21%。计算机、通信...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_9e3cd76e",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-11-18",
+  "org": "国金证券",
+  "title": "国金证券-行业轮动双周度跟踪：以科技为主，辅以医药周期",
+  "author": "高鹤文，冯思诗",
+  "pages": 1,
+  "url": "https://www.hibor.com.cn/data/d13ce9ba1cbee98040bd62b1927eb045.html",
+  "factor_vocab": [
+   "动量",
+   "换手",
+   "行业轮动",
+   "预期",
+   "超预期"
+  ],
+  "metric_quotes": [],
+  "abstract": "截至2026/11/13，本期模型以科技（通信、电子、计算机）为主，辅以医药（医药生物）与周期（房地产、有色金属)。通信的得分主要来自业绩超预期，现价仍明显低于成本，换手回升是唯一拖累;电子同由业绩超预期驱动，短期动量回暖，无明显短板。计算机换手率降幅全场最大，但一致预期与业绩超预期仅微幅为正，...",
+  "report_type": "跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_e1ec05e7",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-11-18",
+  "org": "开源证券",
+  "title": "开源证券-金融工程定期：11月转债配置，市场回撤释放估值压力，关注偏债低估风格",
+  "author": "魏建榕",
+  "pages": 11,
+  "url": "https://www.hibor.com.cn/data/6ba81844ce99dece60664bdacbae56b4.html",
+  "factor_vocab": [
+   "估值",
+   "风格"
+  ],
+  "metric_quotes": [],
+  "abstract": "截至2026年11月16日，近1月可转债等权指数（889033.WI）下跌2.88%，可转债高价指数（889041.WI）下跌5.06%，中价指数（889042.WI）下跌1.55%，低价指数（889043.WI）下跌2.39%，可转债正股等权指数（889035.WI）下跌5.20%。...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_6710cd74",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-11-16",
+  "org": "华西证券",
+  "title": "华西证券-债券指数技术分析择时观点",
+  "author": "张立宁，杨国平",
+  "pages": 8,
+  "url": "https://www.hibor.com.cn/data/51ff86bb1bd1e834bc3a7844d1a9137d.html",
+  "factor_vocab": [
+   "技术"
+  ],
+  "metric_quotes": [],
+  "abstract": "中证综合债净价指数 指数看空信号于2026/11/13发出，信号发出当天短中期上行结构转弱、均线支撑失守，形态层面的支撑逐一失效。 未来转入看多需要冷静期已满、收盘收复基准均线、技术形态健康得分越过恢复线三者同时成立。当前技术形态健康得分高于恢复线，但价格条件未满足，且冷静期...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_35be6f44",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-11-16",
+  "org": "西南证券",
+  "title": "西南证券-因子表现跟踪与基金仓位探测周跟踪：因子表现跟踪与基金仓位高频探测",
+  "author": "郑琳琳，祝晨宇",
+  "pages": 15,
+  "url": "https://www.hibor.com.cn/data/c3ff47f8b90384bc02562cb7d3a39021.html",
+  "factor_vocab": [],
+  "metric_quotes": [],
+  "abstract": "公募基金仓位及行业配置高频探测：截至2026年11月13日，全市场主动权益基金平均仓位78.60%，较于上一周仓位基本没有变化。 分行业来看，最近一周主动权益基金主要加仓医药、商贸零售、纺织服装等行业，仓位分别上升0.15%、0.15%、0.13%；最近一周主动权益基金主要减仓电子、通...",
+  "report_type": "跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_461460d7",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-11-15",
+  "org": "华西证券",
+  "title": "华西证券-AI技术分析择时观点",
+  "author": "张立宁，杨国平",
+  "pages": 9,
+  "url": "https://www.hibor.com.cn/data/80cee73ef6fa37d2797222c25beeea7d.html",
+  "factor_vocab": [
+   "技术"
+  ],
+  "metric_quotes": [],
+  "abstract": "银行行业指数 银行指数看多信号于2026/7/15发出。当日银行指数价格站上5日、10日均线确认短期强势，成交量温和放大，短中期趋势全面转多。 当前银行指数价格在均线上方3.8%、技术形态健康得分分位数99%，远高于弱势区域门槛，两个条件看空均未满足，继续保持看多。...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_e75aeec6",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ },
+ {
+  "date": "2026-11-11",
+  "org": "国金证券",
+  "title": "国金证券-量化掘基系列之四十八：创新药全球价值重估，商业化兑现开启新周期",
+  "author": "高智威，甘坛焕，聂博洋",
+  "pages": 25,
+  "url": "https://www.hibor.com.cn/data/7316cd978ef2c28dc5384d08045f5921.html",
+  "factor_vocab": [
+   "价值"
+  ],
+  "metric_quotes": [],
+  "abstract": "投资要点： 供给端：前沿管线储备与三重效率优势，构筑中国创新药全球竞争力。国内创新药研发已从单一小分子、PD-1单抗拓展至ADC、双抗、多肽、小核酸、CAR-T等多元平台，在研管线合计占全球同类近三分之一，其中ADC管线数量居全球首位。效率壁垒同样难以复制：IND审评时限缩短至30日，...",
+  "report_type": "定期跟踪",
+  "demoted_from_factor_dict": true,
+  "demoted_factor_name": "hibor_c8aa39d1",
+  "demoted_reason": "跟踪/观市类研报：慧博摘要只给当期数值、无因子公式（待公式占位）"
+ }
+]

@@ -229,6 +229,11 @@ def backfill_review_priority(records: List[Dict[str, Any]]) -> int:
         if rep and rep.get("review_priority") and r.get("review_priority") != rep["review_priority"]:
             r["review_priority"] = rep["review_priority"]
             n += 1
+        # 2026-12-22：vocab 快照也要跟着真源走，否则 validator_report 里留的是打分前的旧值
+        if rep and rep.get("review_priority"):
+            vr = r.get("validator_report")
+            if isinstance(vr, dict) and vr.get("review_priority") != rep["review_priority"]:
+                vr["review_priority"] = rep["review_priority"]
     return n
 
 
