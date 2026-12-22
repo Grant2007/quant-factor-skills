@@ -42,6 +42,22 @@ def main():
     store = Store(ROOT / "data" / "candidates.db"
                   )
     recs = store.all_records()
+    # ⑥ 正式入库：把 factors/LINEAGE.json 的冻结信息合并进记录（只在内存里做投影，
+    # 不回写 DB —— 冻结是 ⑥ 的产物，真源仍是 factor_dict.json + factors/）
+    lin_path = ROOT / "factors" / "LINEAGE.json"
+    if lin_path.exists():
+        try:
+            entries = json.loads(lin_path.read_text(encoding="utf-8")).get("entries", [])
+            by_name = {e["factor_name"]: e for e in entries}
+            for r in recs:
+                e = by_name.get(r["factor_name"])
+                if e:
+                    r["frozen_version"] = e.get("frozen_version")
+                    r["frozen_at"] = e.get("frozen_at")
+                    r["record_sha256"] = e.get("record_sha256")
+                    r["frozen_file"] = e.get("frozen_file")
+        except Exception as exc:      # 冻结文件损坏不该挡住导出
+            print("LINEAGE 读取失败，跳过冻结字段:", exc)
     n = export_dict_csv(recs, ROOT / "exports" / "因子字典_候选.csv")
     m = export_factorlab(recs, ROOT / "exports" / "factorlab_ready.json")
     out = ROOT / "dashboard" / "factors.json"

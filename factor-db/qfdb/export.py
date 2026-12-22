@@ -14,6 +14,8 @@ DICT_COLUMNS = [
     "screening_status", "needs_human_review", "review_reasons", "open_issues",
     # 2026-12-22 标准化：中文变量 -> ASCII 字段名（config/field_map.yaml 的产物）
     "std_status", "std_in_panel", "std_fields", "std_formula",
+    # 2026-12-22 ⑥ 正式入库：冻结版本 / 冻结时间 / 记录 sha（来自 factors/LINEAGE.json）
+    "frozen_version", "frozen_at", "record_sha256", "frozen_file",
 ]
 
 FACTORLAB_COLUMNS = [
@@ -67,6 +69,9 @@ def export_dict_csv(records: List[Dict[str, Any]], path: Path) -> int:
                 _flat_i18n(r.get("open_issues")),
                 r.get("std_status"), r.get("std_in_panel"),
                 _flat_i18n(r.get("std_fields")), r.get("std_formula"),
+                # ⑥ 正式入库：冻结信息由 export_all 从 factors/LINEAGE.json 合并进来
+                r.get("frozen_version"), r.get("frozen_at"),
+                r.get("record_sha256"), r.get("frozen_file"),
             ])
     return len(records)
 
@@ -84,6 +89,11 @@ def export_factorlab(records: List[Dict[str, Any]], path: Path) -> int:
             "std_fields": r.get("std_fields") or [],
             "std_status": r.get("std_status"),
             "std_in_panel": r.get("std_in_panel"),
+            # ⑥ 正式入库：冻结版本信息（来自 factors/LINEAGE.json）
+            "frozen_version": r.get("frozen_version"),
+            "frozen_at": r.get("frozen_at"),
+            "record_sha256": r.get("record_sha256"),
+            "frozen_file": r.get("frozen_file"),
             "category": r.get("category"),
             "frequency": r.get("frequency"),
             "market": r.get("market"),

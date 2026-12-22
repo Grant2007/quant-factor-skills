@@ -63,6 +63,11 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
             "std_in_panel": r.get("std_in_panel"),
             "std_fields": r.get("std_fields") or [],
             "std_formula": r.get("std_formula"),
+            # 2026-12-22 ⑥ 正式入库：冻结版本 / 冻结时间 / 记录 sha（来自 factors/LINEAGE.json）
+            "frozen_version": r.get("frozen_version"),
+            "frozen_at": r.get("frozen_at"),
+            "record_sha256": r.get("record_sha256"),
+            "frozen_file": r.get("frozen_file"),
         })
 
     payload = {

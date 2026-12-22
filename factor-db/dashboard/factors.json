@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 05:35 UTC",
+ "generated_at": "2026-12-22 05:38 UTC",
  "dictionary": {
   "total": 124,
   "categories": {
@@ -105,7 +105,11 @@
     "bps",
     "close"
    ],
-   "std_formula": "B/P = bps / close"
+   "std_formula": "B/P = bps / close",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "df8a985b6a8b32b8",
+   "frozen_file": "factors/book_to_price.json"
   },
   {
    "id": 2,
@@ -168,7 +172,11 @@
     "revenue_ttm",
     "float_mkt_cap"
    ],
-   "std_formula": "S/P = revenue_ttm / float_mkt_cap"
+   "std_formula": "S/P = revenue_ttm / float_mkt_cap",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "f677611a10eea7b4",
+   "frozen_file": "factors/sales_to_price.json"
   },
   {
    "id": 3,
@@ -231,7 +239,11 @@
     "net_income_ttm",
     "mkt_cap"
    ],
-   "std_formula": "EP = net_income_ttm / mkt_cap"
+   "std_formula": "EP = net_income_ttm / mkt_cap",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "4e649850b0fda307",
+   "frozen_file": "factors/earnings_yield.json"
   },
   {
    "id": 4,
@@ -294,7 +306,11 @@
     "dividends_ttm",
     "mkt_cap"
    ],
-   "std_formula": "DY = dividends_ttm / mkt_cap"
+   "std_formula": "DY = dividends_ttm / mkt_cap",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "ef06c74739523cb3",
+   "frozen_file": "factors/dividend_yield.json"
   },
   {
    "id": 5,
@@ -358,7 +374,11 @@
     "total_assets",
     "roa"
    ],
-   "std_formula": "ROA = net_income_ttm / total_assets"
+   "std_formula": "ROA = net_income_ttm / total_assets",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "93ca9b48d1937639",
+   "frozen_file": "factors/roa.json"
   },
   {
    "id": 6,
@@ -422,7 +442,11 @@
     "equity_attr",
     "roe"
    ],
-   "std_formula": "ROE = net_income_attr_ttm / equity_attr"
+   "std_formula": "ROE = net_income_attr_ttm / equity_attr",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "7b8232bc65f1de63",
+   "frozen_file": "factors/roe.json"
   },
   {
    "id": 7,
@@ -485,7 +509,11 @@
     "revenue",
     "operating_cost"
    ],
-   "std_formula": "GM = (revenue - operating_cost) / revenue"
+   "std_formula": "GM = (revenue - operating_cost) / revenue",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "b63f2b5697f0be31",
+   "frozen_file": "factors/gross_margin.json"
   },
   {
    "id": 8,
@@ -548,7 +576,11 @@
     "revenue_ttm",
     "net_income_ttm"
    ],
-   "std_formula": "NM = net_income_ttm / revenue_ttm"
+   "std_formula": "NM = net_income_ttm / revenue_ttm",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "8bc912dbbb1673e9",
+   "frozen_file": "factors/net_margin.json"
   },
   {
    "id": 9,
@@ -611,7 +643,11 @@
     "revenue_ttm",
     "total_assets_avg"
    ],
-   "std_formula": "AT = revenue_ttm / total_assets_avg"
+   "std_formula": "AT = revenue_ttm / total_assets_avg",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "ac7f62f8d1d32ee8",
+   "frozen_file": "factors/asset_turnover.json"
   },
   {
    "id": 10,
@@ -674,7 +710,11 @@
     "cfo_ttm",
     "net_income_ttm"
    ],
-   "std_formula": "CFO/NI = cfo_ttm / net_income_ttm"
+   "std_formula": "CFO/NI = cfo_ttm / net_income_ttm",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "777e8c0584ac7e02",
+   "frozen_file": "factors/cfo_to_net_income.json"
   },
   {
    "id": 11,
@@ -734,7 +774,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "PACC = (NI_t - CFO_t) / |NI_t|"
+   "std_formula": "PACC = (NI_t - CFO_t) / |NI_t|",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "8983eff1a2db8dac",
+   "frozen_file": "factors/percent_accruals.json"
   },
   {
    "id": 12,
@@ -797,7 +841,11 @@
     "receivables",
     "net_income"
    ],
-   "std_formula": "RTP = receivables / net_income"
+   "std_formula": "RTP = receivables / net_income",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "6b567c38825d0c71",
+   "frozen_file": "factors/receivables_to_profit.json"
   },
   {
    "id": 13,
@@ -865,7 +913,11 @@
     "current_assets",
     "current_liabilities"
    ],
-   "std_formula": "WCS = (current_assets - current_liabilities) / revenue"
+   "std_formula": "WCS = (current_assets - current_liabilities) / revenue",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "26f86d844811e154",
+   "frozen_file": "factors/working_capital_to_sales.json"
   },
   {
    "id": 14,
@@ -923,7 +975,11 @@
    "std_fields": [
     "revenue_ttm"
    ],
-   "std_formula": "SG = revenue_ttm_t / revenue_ttm_{t-4} - 1"
+   "std_formula": "SG = revenue_ttm_t / revenue_ttm_{t-4} - 1",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "27f85d4cf15fb942",
+   "frozen_file": "factors/sales_growth.json"
   },
   {
    "id": 15,
@@ -981,7 +1037,11 @@
    "std_fields": [
     "net_income_attr_ttm"
    ],
-   "std_formula": "EG = net_income_attr_ttm_t / net_income_attr_ttm_{t-4} - 1"
+   "std_formula": "EG = net_income_attr_ttm_t / net_income_attr_ttm_{t-4} - 1",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "779d69b03681eb18",
+   "frozen_file": "factors/earnings_growth.json"
   },
   {
    "id": 16,
@@ -1039,7 +1099,11 @@
    "std_fields": [
     "total_assets"
    ],
-   "std_formula": "AG = total_assets_t / total_assets_{t-4} - 1"
+   "std_formula": "AG = total_assets_t / total_assets_{t-4} - 1",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "f1e826b83845852a",
+   "frozen_file": "factors/asset_growth.json"
   },
   {
    "id": 17,
@@ -1097,7 +1161,11 @@
    "std_fields": [
     "gross_margin"
    ],
-   "std_formula": "ΔGM = gross_margin_t - gross_margin_{t-4}"
+   "std_formula": "ΔGM = gross_margin_t - gross_margin_{t-4}",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "a26159752b5462a7",
+   "frozen_file": "factors/delta_gross_margin.json"
   },
   {
    "id": 18,
@@ -1156,7 +1224,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})"
+   "std_formula": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "977b128f095b5a9d",
+   "frozen_file": "factors/standardized_earnings_surprise.json"
   },
   {
    "id": 19,
@@ -1212,7 +1284,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "EVOL = σ(ROE_t, past_8q)"
+   "std_formula": "EVOL = σ(ROE_t, past_8q)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "99d92287b9cb27f4",
+   "frozen_file": "factors/earnings_variability.json"
   },
   {
    "id": 20,
@@ -1275,7 +1351,11 @@
     "stock_return",
     "market_return"
    ],
-   "std_formula": "BETA = Cov(r_i, r_m) / Var(r_m)（rolling_252d）"
+   "std_formula": "BETA = Cov(r_i, r_m) / Var(r_m)（rolling_252d）",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "6c13a545713431b4",
+   "frozen_file": "factors/market_beta.json"
   },
   {
    "id": 21,
@@ -1338,7 +1418,11 @@
     "total_assets",
     "total_liabilities"
    ],
-   "std_formula": "LEV = total_liabilities / total_assets"
+   "std_formula": "LEV = total_liabilities / total_assets",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "ac0b4d3ca6e0751a",
+   "frozen_file": "factors/debt_to_asset.json"
   },
   {
    "id": 22,
@@ -1401,7 +1485,11 @@
     "current_assets",
     "current_liabilities"
    ],
-   "std_formula": "CR = current_assets / current_liabilities"
+   "std_formula": "CR = current_assets / current_liabilities",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "1761dc650ff0d830",
+   "frozen_file": "factors/current_ratio.json"
   },
   {
    "id": 23,
@@ -1458,7 +1546,11 @@
    "std_fields": [
     "close"
    ],
-   "std_formula": "MOM12_1 = close_{t-21} / close_{t-252} - 1"
+   "std_formula": "MOM12_1 = close_{t-21} / close_{t-252} - 1",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "e40a6f0e341734b7",
+   "frozen_file": "factors/momentum_12_1.json"
   },
   {
    "id": 24,
@@ -1515,7 +1607,11 @@
    "std_fields": [
     "close"
    ],
-   "std_formula": "REV1M = -(close_t / close_{t-21} - 1)"
+   "std_formula": "REV1M = -(close_t / close_{t-21} - 1)",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "367b6bd872684da1",
+   "frozen_file": "factors/reversal_1m.json"
   },
   {
    "id": 25,
@@ -1575,7 +1671,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "BBZ = (P - MA_20) / STD_20(P)"
+   "std_formula": "BBZ = (P - MA_20) / STD_20(P)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "a202ddc15305bfa0",
+   "frozen_file": "factors/bollinger_zscore.json"
   },
   {
    "id": 26,
@@ -1631,7 +1731,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "PPO = (EMA_12 - EMA_26) / EMA_26"
+   "std_formula": "PPO = (EMA_12 - EMA_26) / EMA_26",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "6bfc48984ca0f2c0",
+   "frozen_file": "factors/ppo.json"
   },
   {
    "id": 27,
@@ -1688,7 +1792,11 @@
    "std_fields": [
     "daily_return"
    ],
-   "std_formula": "MAX = max(r_d) past_20d（Bali 2011）"
+   "std_formula": "MAX = max(r_d) past_20d（Bali 2011）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "b3596001a30d92ee",
+   "frozen_file": "factors/lottery_max.json"
   },
   {
    "id": 28,
@@ -1747,7 +1855,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(bp × momentum_12_1)"
+   "std_formula": "z(bp × momentum_12_1)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "5dd52da79292279b",
+   "frozen_file": "factors/inter_bp_mom.json"
   },
   {
    "id": 29,
@@ -1806,7 +1918,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(bp × roa)"
+   "std_formula": "z(bp × roa)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "e11f0a59887d2093",
+   "frozen_file": "factors/inter_bp_roa.json"
   },
   {
    "id": 30,
@@ -1865,7 +1981,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(bp × gross_margin)"
+   "std_formula": "z(bp × gross_margin)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "a2045dc56bb0d062",
+   "frozen_file": "factors/inter_bp_gm.json"
   },
   {
    "id": 31,
@@ -1926,7 +2046,11 @@
    "std_fields": [
     "turnover_rate"
    ],
-   "std_formula": "z(gross_margin × turnover)"
+   "std_formula": "z(gross_margin × turnover)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "5609ef117374cdc1",
+   "frozen_file": "factors/inter_gm_turnover.json"
   },
   {
    "id": 32,
@@ -1985,7 +2109,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(market_beta × lottery_max)"
+   "std_formula": "z(market_beta × lottery_max)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "080d19090bec74e5",
+   "frozen_file": "factors/inter_beta_max.json"
   },
   {
    "id": 33,
@@ -2044,7 +2172,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(momentum_12_1 × analyst_revision)"
+   "std_formula": "z(momentum_12_1 × analyst_revision)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "971dc1d37d41d14a",
+   "frozen_file": "factors/inter_mom_rev.json"
   },
   {
    "id": 34,
@@ -2101,7 +2233,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(momentum_12_1 × standardized_earnings_surprise)"
+   "std_formula": "z(momentum_12_1 × standardized_earnings_surprise)",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "920eee23cf000304",
+   "frozen_file": "factors/inter_mom_sue.json"
   },
   {
    "id": 35,
@@ -2158,7 +2294,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(lottery_max × reversal_1m)"
+   "std_formula": "z(lottery_max × reversal_1m)",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "c5dbbbb29e50982a",
+   "frozen_file": "factors/inter_max_strev.json"
   },
   {
    "id": 36,
@@ -2217,7 +2357,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(momentum_12_1 × earnings_variability)"
+   "std_formula": "z(momentum_12_1 × earnings_variability)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "7ddb59668920053d",
+   "frozen_file": "factors/inter_mom_epsvol.json"
   },
   {
    "id": 37,
@@ -2276,7 +2420,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(book_to_price × sales_growth)"
+   "std_formula": "z(book_to_price × sales_growth)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "c337b9de302804d1",
+   "frozen_file": "factors/inter_bp_sg.json"
   },
   {
    "id": 38,
@@ -2335,7 +2483,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(standardized_earnings_surprise × earnings_variability)"
+   "std_formula": "z(standardized_earnings_surprise × earnings_variability)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "d3b68af960bf3684",
+   "frozen_file": "factors/inter_sue_epsvol.json"
   },
   {
    "id": 39,
@@ -2394,7 +2546,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "z(book_to_price × cfo_to_net_income)"
+   "std_formula": "z(book_to_price × cfo_to_net_income)",
+   "frozen_version": "standard_definition_from_name",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "5ccb06b6ff2ad5bb",
+   "frozen_file": "factors/inter_bp_cfo.json"
   },
   {
    "id": 40,
@@ -2453,7 +2609,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）"
+   "std_formula": "ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "81382ffd4506ec66",
+   "frozen_file": "factors/lex_momentum.json"
   },
   {
    "id": 41,
@@ -2512,7 +2672,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）"
+   "std_formula": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "2e44e7f516d42a9e",
+   "frozen_file": "factors/lex_realized_vol.json"
   },
   {
    "id": 42,
@@ -2571,7 +2735,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）"
+   "std_formula": "BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "ff660e0325b1c766",
+   "frozen_file": "factors/lex_trend_slope.json"
   },
   {
    "id": 43,
@@ -2630,7 +2798,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）"
+   "std_formula": "RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "275adc6899bf31e4",
+   "frozen_file": "factors/lex_trend_strength.json"
   },
   {
    "id": 44,
@@ -2693,7 +2865,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60}）"
+   "std_formula": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "48e42531253cb59e",
+   "frozen_file": "factors/lex_range_position.json"
   },
   {
    "id": 45,
@@ -2748,7 +2924,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）"
+   "std_formula": "CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "411bbac567aecfbf",
+   "frozen_file": "factors/lex_updown_balance.json"
   },
   {
    "id": 46,
@@ -2807,7 +2987,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）"
+   "std_formula": "SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "4e00e0b649e78142",
+   "frozen_file": "factors/lex_return_balance.json"
   },
   {
    "id": 47,
@@ -2866,7 +3050,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）"
+   "std_formula": "VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "98062e4791f5040e",
+   "frozen_file": "factors/lex_relative_volume.json"
   },
   {
    "id": 48,
@@ -2925,7 +3113,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）"
+   "std_formula": "VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "eb766bec4d92fef5",
+   "frozen_file": "factors/lex_volume_variability.json"
   },
   {
    "id": 49,
@@ -2984,7 +3176,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,20,30,60}）"
+   "std_formula": "VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "e436db7494c01b02",
+   "frozen_file": "factors/lex_volume_trend.json"
   },
   {
    "id": 50,
@@ -3047,7 +3243,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）"
+   "std_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "4583fdda5a01b470",
+   "frozen_file": "factors/lex_price_volume_confirmation.json"
   },
   {
    "id": 51,
@@ -3105,7 +3305,11 @@
    "std_fields": [
     "pb"
    ],
-   "std_formula": "BP = 1 / PB（only_if PB>0）"
+   "std_formula": "BP = 1 / PB（only_if PB>0）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "d5243a3e18ae357f",
+   "frozen_file": "factors/audit_book_to_price.json"
   },
   {
    "id": 52,
@@ -3164,7 +3368,11 @@
     "pe_ttm",
     "pe"
    ],
-   "std_formula": "EP = 1 / PE_TTM（only_if PE≠0）"
+   "std_formula": "EP = 1 / PE_TTM（only_if PE≠0）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "135aa71dc6c81d3f",
+   "frozen_file": "factors/audit_earnings_yield.json"
   },
   {
    "id": 53,
@@ -3227,7 +3435,11 @@
     "dividends_ttm",
     "mkt_cap"
    ],
-   "std_formula": "DY = dividends_ttm / mkt_cap"
+   "std_formula": "DY = dividends_ttm / mkt_cap",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "2eafe90d0fa99e64",
+   "frozen_file": "factors/audit_dividend_yield.json"
   },
   {
    "id": 54,
@@ -3283,7 +3495,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "MOM12_1 = close_{t-21}/close_{t-252} - 1"
+   "std_formula": "MOM12_1 = close_{t-21}/close_{t-252} - 1",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "64c8c9d55ef935da",
+   "frozen_file": "factors/audit_mom_12_1.json"
   },
   {
    "id": 55,
@@ -3339,7 +3555,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "MOM6_1 = close_{t-21}/close_{t-126} - 1"
+   "std_formula": "MOM6_1 = close_{t-21}/close_{t-126} - 1",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "193aa38407efcd88",
+   "frozen_file": "factors/audit_mom_6_1.json"
   },
   {
    "id": 56,
@@ -3395,7 +3615,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "REV1M = -(close_t/close_{t-21} - 1)"
+   "std_formula": "REV1M = -(close_t/close_{t-21} - 1)",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "a7c1d7fb671d13b0",
+   "frozen_file": "factors/audit_reversal_1m.json"
   },
   {
    "id": 57,
@@ -3451,7 +3675,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "LOWVOL = -std(ret_63) * sqrt(252)"
+   "std_formula": "LOWVOL = -std(ret_63) * sqrt(252)",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "59124b838f80790b",
+   "frozen_file": "factors/audit_low_volatility.json"
   },
   {
    "id": 58,
@@ -3507,7 +3735,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "SIZE = -log(float_market_cap)"
+   "std_formula": "SIZE = -log(float_market_cap)",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "e1273cdd2e7a7318",
+   "frozen_file": "factors/audit_small_size.json"
   },
   {
    "id": 59,
@@ -3565,7 +3797,11 @@
    "std_fields": [
     "turnover_rate"
    ],
-   "std_formula": "LOWTO = -turnover_t"
+   "std_formula": "LOWTO = -turnover_t",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "27ada9f670b9e090",
+   "frozen_file": "factors/audit_low_turnover.json"
   },
   {
    "id": 60,
@@ -3622,7 +3858,11 @@
    "std_fields": [
     "monthly_mean"
    ],
-   "std_formula": "P/E monthly_mean"
+   "std_formula": "P/E monthly_mean",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "8c7823d428ca50a8",
+   "frozen_file": "factors/mo_pe.json"
   },
   {
    "id": 61,
@@ -3679,7 +3919,11 @@
    "std_fields": [
     "monthly_mean"
    ],
-   "std_formula": "P/B monthly_mean"
+   "std_formula": "P/B monthly_mean",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "555a513ea4bfd72f",
+   "frozen_file": "factors/mo_pb.json"
   },
   {
    "id": 62,
@@ -3736,7 +3980,11 @@
    "std_fields": [
     "monthly_mean"
    ],
-   "std_formula": "P/S monthly_mean"
+   "std_formula": "P/S monthly_mean",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "0465b0725f9002fd",
+   "frozen_file": "factors/mo_ps.json"
   },
   {
    "id": 63,
@@ -3793,7 +4041,11 @@
    "std_fields": [
     "monthly_mean"
    ],
-   "std_formula": "P/CF monthly_mean"
+   "std_formula": "P/CF monthly_mean",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "02568cac7853a6d6",
+   "frozen_file": "factors/mo_pcf.json"
   },
   {
    "id": 64,
@@ -3848,7 +4100,11 @@
    "std_status": "unmapped",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "monthly_cum_return（剔除<10交易日的股票月）"
+   "std_formula": "monthly_cum_return（剔除<10交易日的股票月）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "2c1bcbb25000207d",
+   "frozen_file": "factors/mo_return.json"
   },
   {
    "id": 65,
@@ -3905,7 +4161,11 @@
    "std_fields": [
     "turnover_rate"
    ],
-   "std_formula": "月度平均turnover_rate"
+   "std_formula": "月度平均turnover_rate",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "ec1a6a0800948a63",
+   "frozen_file": "factors/mo_turnover.json"
   },
   {
    "id": 66,
@@ -3960,7 +4220,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "monthly_daily_ret_std"
+   "std_formula": "monthly_daily_ret_std",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "08ed69c9945de5f1",
+   "frozen_file": "factors/mo_volatility.json"
   },
   {
    "id": 67,
@@ -4015,7 +4279,11 @@
    "std_status": "unmapped",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "past_3m累计收益"
+   "std_formula": "past_3m累计收益",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "9bdcd62178d49c63",
+   "frozen_file": "factors/mo_mom_3m.json"
   },
   {
    "id": 68,
@@ -4070,7 +4338,11 @@
    "std_status": "unmapped",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "past_6m累计收益"
+   "std_formula": "past_6m累计收益",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "2a79aa06f80a45d0",
+   "frozen_file": "factors/mo_mom_6m.json"
   },
   {
    "id": 69,
@@ -4125,7 +4397,11 @@
    "std_status": "unmapped",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "past_12m累计收益"
+   "std_formula": "past_12m累计收益",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "a24e54de013c6959",
+   "frozen_file": "factors/mo_mom_12m.json"
   },
   {
    "id": 70,
@@ -4182,7 +4458,11 @@
    "std_fields": [
     "roe"
    ],
-   "std_formula": "roe，lag_1q_ffill"
+   "std_formula": "roe，lag_1q_ffill",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "f37ae98d1a691a9f",
+   "frozen_file": "factors/mo_roe.json"
   },
   {
    "id": 71,
@@ -4237,7 +4517,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "net_margin，lag_1q_ffill"
+   "std_formula": "net_margin，lag_1q_ffill",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "3d0558c36cdfa8a4",
+   "frozen_file": "factors/mo_np_margin.json"
   },
   {
    "id": 72,
@@ -4294,7 +4578,11 @@
    "std_fields": [
     "mkt_cap"
    ],
-   "std_formula": "log(mkt_cap)"
+   "std_formula": "log(mkt_cap)",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "cecde43fd4e2dfd4",
+   "frozen_file": "factors/mo_log_mcap.json"
   },
   {
    "id": 73,
@@ -4349,7 +4637,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL"
+   "std_formula": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "fc42f8185eee2cf5",
+   "frozen_file": "factors/macd.json"
   },
   {
    "id": 74,
@@ -4404,7 +4696,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)"
+   "std_formula": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "05218149dc1c61ba",
+   "frozen_file": "factors/rsi.json"
   },
   {
    "id": 75,
@@ -4467,7 +4763,11 @@
    "std_status": "ok",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D"
+   "std_formula": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "495aedf7c885b9f0",
+   "frozen_file": "factors/kdj.json"
   },
   {
    "id": 76,
@@ -4531,7 +4831,11 @@
     "dividends_ttm",
     "mkt_cap"
    ],
-   "std_formula": "DY = dividends_ttm / mkt_cap（TTM 口径）"
+   "std_formula": "DY = dividends_ttm / mkt_cap（TTM 口径）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "4814ef4e90e39e04",
+   "frozen_file": "factors/dividend_yield_rankic.json"
   },
   {
    "id": 77,
@@ -4604,7 +4908,11 @@
     "revenue_ttm",
     "mkt_cap"
    ],
-   "std_formula": "PS = mkt_cap / revenue_ttm"
+   "std_formula": "PS = mkt_cap / revenue_ttm",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "e1242c776b7c8efd",
+   "frozen_file": "factors/price_to_sales_ttm.json"
   },
   {
    "id": 78,
@@ -4670,7 +4978,11 @@
    "std_fields": [
     "turnover_rate"
    ],
-   "std_formula": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）"
+   "std_formula": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "a52b55ce3994f79c",
+   "frozen_file": "factors/dw_rpv.json"
   },
   {
    "id": 79,
@@ -4732,7 +5044,11 @@
    "std_fields": [
     "turnover_rate"
    ],
-   "std_formula": "GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（month_end，cs_industry_mv_neutralize）"
+   "std_formula": "GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（month_end，cs_industry_mv_neutralize）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "d3163dc7248ab588",
+   "frozen_file": "factors/dw_gtr.json"
   },
   {
    "id": 80,
@@ -4796,7 +5112,11 @@
     "volume",
     "turnover_rate"
    ],
-   "std_formula": "UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟volume / circulation_a )（当日分钟turnover_rate的标准差，月末回溯20交易日）"
+   "std_formula": "UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol_daily = std( 分钟volume / circulation_a )（当日分钟turnover_rate的标准差，月末回溯20交易日）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "d3e786659386e86f",
+   "frozen_file": "factors/dw_utd.json"
   },
   {
    "id": 81,
@@ -4862,7 +5182,11 @@
    "std_fields": [
     "volume"
    ],
-   "std_formula": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟volume)，上午/下午各取最大的20%（各24分钟）作为聪明时段"
+   "std_formula": "mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret) + z(pm_tr_smart_pm_ret); night_1430 = z(part1) - z(part5); 聪明指标 = abs(分钟涨跌幅) / sqrt(分钟volume)，上午/下午各取最大的20%（各24分钟）作为聪明时段",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "eb0f856788c8c212",
+   "frozen_file": "factors/dw_momentum_volume_adjusted.json"
   },
   {
    "id": 82,
@@ -4926,7 +5250,11 @@
    "std_status": "unmapped",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )"
+   "std_formula": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "9b647e100bfb5f2b",
+   "frozen_file": "factors/dw_candle_five_price_proxy.json"
   },
   {
    "id": 83,
@@ -4985,7 +5313,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：端到端神经网络（输入=Wind三表 600+ 原始科目，输出=因子得分），无显式解析式"
+   "std_formula": "待公式：端到端神经网络（输入=Wind三表 600+ 原始科目，输出=因子得分），无显式解析式",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "f06aafa73530e444",
+   "frozen_file": "factors/dw_e2e_fundamental_nn.json"
   },
   {
    "id": 84,
@@ -5047,7 +5379,11 @@
    "std_status": "unmapped",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "残差 = 指标实际值 - 截面回归拟合值，回归自变量为价格状态（收益/区间位置/波动）"
+   "std_formula": "残差 = 指标实际值 - 截面回归拟合值，回归自变量为价格状态（收益/区间位置/波动）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "c1008dc71b5dbbf1",
+   "frozen_file": "factors/ct_state_regression_relative_advantage.json"
   },
   {
    "id": 85,
@@ -5105,7 +5441,11 @@
    "std_status": "unmapped",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "综合得分 = w1·分红可持续性 + w2·估值(不过热) + w3·低波动（三因子打分，权重摘要未给）"
+   "std_formula": "综合得分 = w1·分红可持续性 + w2·估值(不过热) + w3·低波动（三因子打分，权重摘要未给）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "11e660bf3b97c7c6",
+   "frozen_file": "factors/hf_dividend_multi_factor_score.json"
   },
   {
    "id": 86,
@@ -5165,7 +5505,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：聪明钱因子（分钟/逐笔大单资金流方向加权），本系列 35 篇为深度学习增强版"
+   "std_formula": "待公式：聪明钱因子（分钟/逐笔大单资金流方向加权），本系列 35 篇为深度学习增强版",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "b4b4d6ce105a53ce",
+   "frozen_file": "factors/ky_smart_money_factor.json"
   },
   {
    "id": 88,
@@ -5235,7 +5579,11 @@
     "pb",
     "roe"
    ],
-   "std_formula": "8类风格篮子（各自打分取前30%、篮子内等权）：价值=-PB；成长=净利同比+营收同比；质量=ROE+经营现金流/净利；红利=股息率；动量=12-1动量；小盘=-ln(mkt_cap)；大盘=ln(mkt_cap)；低波=-60日年化波动；综合得分 = w_赔率*赔率得分 + w_动量*动量得分 - w_风险*风险得分；赔率得分 = mean(pct_rank_8风格(PB近36期位置), pct_rank(ROE较近3期均值变化), pct_rank(经营现金流/净利))；动量得分 = 近12期已实现篮子收益复利排名；风险得分 = turnover_rate历史分位 + 流动性不足 + 小市值容量"
+   "std_formula": "8类风格篮子（各自打分取前30%、篮子内等权）：价值=-PB；成长=净利同比+营收同比；质量=ROE+经营现金流/净利；红利=股息率；动量=12-1动量；小盘=-ln(mkt_cap)；大盘=ln(mkt_cap)；低波=-60日年化波动；综合得分 = w_赔率*赔率得分 + w_动量*动量得分 - w_风险*风险得分；赔率得分 = mean(pct_rank_8风格(PB近36期位置), pct_rank(ROE较近3期均值变化), pct_rank(经营现金流/净利))；动量得分 = 近12期已实现篮子收益复利排名；风险得分 = turnover_rate历史分位 + 流动性不足 + 小市值容量",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "4d2609cd43460e81",
+   "frozen_file": "factors/hibor_924f158e.json"
   },
   {
    "id": 89,
@@ -5291,7 +5639,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-大模型赋能投研系列之三十八：指数、板块与ETF分析Agent2.0，从基本面分析到择时轮动策略（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-大模型赋能投研系列之三十八：指数、板块与ETF分析Agent2.0，从基本面分析到择时轮动策略（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "70a6207227e242a6",
+   "frozen_file": "factors/hibor_f751d0a4.json"
   },
   {
    "id": 91,
@@ -5360,7 +5712,11 @@
     "pe",
     "eps"
    ],
-   "std_formula": "成长组合 = 三因子合成（SUE, 分析师预期, PE变化）；SUE = (当期单季净利 - 上年同期单季净利) / std_8q(单季净利同比差)，截断[-5,5]；分析师预期 = mean(z(近6期一致预期EPS上修幅度), z(卖方评级上调比例))，归一到[0,1]，覆盖缺失填0.5；PE变化 = pct_change(PE_TTM, 1个月)，截断[-5,5] 后乘 -1（越小越优）"
+   "std_formula": "成长组合 = 三因子合成（SUE, 分析师预期, PE变化）；SUE = (当期单季净利 - 上年同期单季净利) / std_8q(单季净利同比差)，截断[-5,5]；分析师预期 = mean(z(近6期一致预期EPS上修幅度), z(卖方评级上调比例))，归一到[0,1]，覆盖缺失填0.5；PE变化 = pct_change(PE_TTM, 1个月)，截断[-5,5] 后乘 -1（越小越优）",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "51b671d525c83690",
+   "frozen_file": "factors/hibor_d6d7fee4.json"
   },
   {
    "id": 92,
@@ -5435,7 +5791,11 @@
    "std_fields": [
     "total_turnover"
    ],
-   "std_formula": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = total_turnover占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，only_if在基础仓位上额外压缩高估暴露"
+   "std_formula": "四维投票 → 基础仓位（空仓/半仓/满仓三档）；票源：趋势 = MA位置 C/MA(m)-1 与 唐奇安通道位置 (C-LL)/(HH-LL)；广度 = RDSI = Σ_i MV_i * 1[ret_i > median(ret_中证全指)] / Σ_i MV_i；拥挤 = total_turnover占比 A_t / A_t(全A)；波动 = 下行波动比 DR = 下行波动/总波动、整体波幅 ATR = MA(TR,n)/C；估值层不投票，only_if在基础仓位上额外压缩高估暴露",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "6286072dfaf0e891",
+   "frozen_file": "factors/hibor_6cebfdfe.json"
   },
   {
    "id": 93,
@@ -5510,7 +5870,11 @@
    "std_fields": [
     "roe"
    ],
-   "std_formula": "ESG复合因子 = 等权合成(成长, 估值, 分红, 质量, 波动率, ESG) 六个维度；成长: roe_ttm_mom = ROEquarterly环比增长率；质量: roe_mean_std = 过去三年ROE均值/标准差；分红: dividendratio_ttm = past_12m滚动股息率；估值: pb = 滚动市净率倒数, ps = 市销率倒数；波动率: std20 = 过去20日收益率标准差；ESG = WindESG 评分；股票池: 全A，剔除上市不满3个月/ST/停牌，月频，多头取前10%等权"
+   "std_formula": "ESG复合因子 = 等权合成(成长, 估值, 分红, 质量, 波动率, ESG) 六个维度；成长: roe_ttm_mom = ROEquarterly环比增长率；质量: roe_mean_std = 过去三年ROE均值/标准差；分红: dividendratio_ttm = past_12m滚动股息率；估值: pb = 滚动市净率倒数, ps = 市销率倒数；波动率: std20 = 过去20日收益率标准差；ESG = WindESG 评分；股票池: 全A，剔除上市不满3个月/ST/停牌，月频，多头取前10%等权",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "111a1834c9b4dae7",
+   "frozen_file": "factors/hibor_ad6e2bdf.json"
   },
   {
    "id": 96,
@@ -5566,7 +5930,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：江海证券-市场主要宽基指数、极端走势及股指期货表现——市场情绪及择时系列报告（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：江海证券-市场主要宽基指数、极端走势及股指期货表现——市场情绪及择时系列报告（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "6ff24853191b829a",
+   "frozen_file": "factors/hibor_7fca5139.json"
   },
   {
    "id": 100,
@@ -5622,7 +5990,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-量化行业配置：行业基本面与预期类因子表现回暖（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-量化行业配置：行业基本面与预期类因子表现回暖（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "b17f9210a77d6eef",
+   "frozen_file": "factors/hibor_3e41f407.json"
   },
   {
    "id": 101,
@@ -5678,7 +6050,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "c5b3e870fc06e966",
+   "frozen_file": "factors/hibor_9006f52d.json"
   },
   {
    "id": 103,
@@ -5734,7 +6110,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-大模型赋能投研系列之三十五：量化研究员Skills与策略自主迭代Agent（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-大模型赋能投研系列之三十五：量化研究员Skills与策略自主迭代Agent（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "fa0abe0d94247957",
+   "frozen_file": "factors/hibor_55a9c538.json"
   },
   {
    "id": 112,
@@ -5790,7 +6170,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：财通证券-市场成交低迷，公募指增超额分化严重（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：财通证券-市场成交低迷，公募指增超额分化严重（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "317fa4aca55d163d",
+   "frozen_file": "factors/hibor_2ac8fb20.json"
   },
   {
    "id": 118,
@@ -5860,7 +6244,11 @@
    "std_status": "unmapped",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "综合评分 = rank_normalize( 0.25*成长景气 + 0.25*估值吸引力 + 0.25*趋势动量 + 0.25*成交微观结构 )，各模块先做横截面排名归一化；成长景气 = 盈利增长及预期变化类指标；估值吸引力 = EP（单季及TTM，含原始与历史标准化）+ FCF/EV + NCFP历史标准化；趋势动量 = 价格趋势强度与持续性类指标；成交微观结构 = 量价协同（放量上涨频次及涨跌阶段收益）+ 价格偏离（负向）+ 成交集聚（负向）；行业池 申万一级/二级，取前5名（一级）/前10名（二级）等权，月频或周频调仓"
+   "std_formula": "综合评分 = rank_normalize( 0.25*成长景气 + 0.25*估值吸引力 + 0.25*趋势动量 + 0.25*成交微观结构 )，各模块先做横截面排名归一化；成长景气 = 盈利增长及预期变化类指标；估值吸引力 = EP（单季及TTM，含原始与历史标准化）+ FCF/EV + NCFP历史标准化；趋势动量 = 价格趋势强度与持续性类指标；成交微观结构 = 量价协同（放量上涨频次及涨跌阶段收益）+ 价格偏离（负向）+ 成交集聚（负向）；行业池 申万一级/二级，取前5名（一级）/前10名（二级）等权，月频或周频调仓",
+   "frozen_version": "paper_definition",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "ae86cf60673bbd62",
+   "frozen_file": "factors/hibor_8865bfb1.json"
   },
   {
    "id": 120,
@@ -5916,7 +6304,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-量化观市：Gemini Helium发布，提升多智能体并行效率（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-量化观市：Gemini Helium发布，提升多智能体并行效率（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "28c8002ef5c68d41",
+   "frozen_file": "factors/hibor_45ca8e9d.json"
   },
   {
    "id": 121,
@@ -5972,7 +6364,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "d1a1f7ca93aa8952",
+   "frozen_file": "factors/hibor_8bebef30.json"
   },
   {
    "id": 122,
@@ -6028,7 +6424,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：东吴证券-“技术分析拥抱选股因子”2026年11月更新：强弱有季，方向不变——量价因子的月度效应（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：东吴证券-“技术分析拥抱选股因子”2026年11月更新：强弱有季，方向不变——量价因子的月度效应（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "0f680c18aeb6b1ef",
+   "frozen_file": "factors/hibor_d0c3382f.json"
   },
   {
    "id": 123,
@@ -6084,7 +6484,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：西南证券-因子选股系列：收益共振与网络中心性因子研究（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：西南证券-因子选股系列：收益共振与网络中心性因子研究（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "128d36a30633c0a0",
+   "frozen_file": "factors/hibor_2df0d385.json"
   },
   {
    "id": 124,
@@ -6140,7 +6544,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：开源证券-金融工程定期：12月转债配置，市场估值持续下行，关注偏股低估风格（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：开源证券-金融工程定期：12月转债配置，市场估值持续下行，关注偏股低估风格（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "b618f73fa5aae033",
+   "frozen_file": "factors/hibor_b354f3dc.json"
   },
   {
    "id": 125,
@@ -6196,7 +6604,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：华福证券-另类投资策略定期跟踪：A股情绪回暖，黄金看多因素增加（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：华福证券-另类投资策略定期跟踪：A股情绪回暖，黄金看多因素增加（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "ee204752ac46b302",
+   "frozen_file": "factors/hibor_604126a9.json"
   },
   {
    "id": 126,
@@ -6252,7 +6664,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-量化观市：GPT~6.3 Astra发布，音视频理解与长任务能力增强（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-量化观市：GPT~6.3 Astra发布，音视频理解与长任务能力增强（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "99071aabc1836777",
+   "frozen_file": "factors/hibor_7655819b.json"
   },
   {
    "id": 127,
@@ -6308,7 +6724,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-主动量化组合跟踪：11月机器学习沪深300指增策略表现出色（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-主动量化组合跟踪：11月机器学习沪深300指增策略表现出色（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "853a3349b3f3a7cb",
+   "frozen_file": "factors/hibor_97bfeca7.json"
   },
   {
    "id": 128,
@@ -6364,7 +6784,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-量化观市：MiniMax M4发布，重回国产大模型第一梯队（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-量化观市：MiniMax M4发布，重回国产大模型第一梯队（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "40f730db24bd4d35",
+   "frozen_file": "factors/hibor_137936ad.json"
   },
   {
    "id": 129,
@@ -6420,7 +6844,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "f87e12dd6ee5815b",
+   "frozen_file": "factors/hibor_dff4debb.json"
   },
   {
    "id": 130,
@@ -6476,7 +6904,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "6d17e8ea553404aa",
+   "frozen_file": "factors/hibor_c2e9bfc0.json"
   },
   {
    "id": 131,
@@ -6532,7 +6964,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-量化配置视野：AI模型12月提升恒生指数和德国DAX配置比例（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-量化配置视野：AI模型12月提升恒生指数和德国DAX配置比例（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "e7f0550e57555c3a",
+   "frozen_file": "factors/hibor_34fa0816.json"
   },
   {
    "id": 132,
@@ -6588,7 +7024,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：华福证券-12月行业配置重点推荐周期板块——行业配置策略月度报告（2026/12）（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：华福证券-12月行业配置重点推荐周期板块——行业配置策略月度报告（2026/12）（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "8b4f15a39c769ecb",
+   "frozen_file": "factors/hibor_d9b189f6.json"
   },
   {
    "id": 133,
@@ -6644,7 +7084,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：开源证券-金融工程定期：港股量化，11月组合超额0.15%，12月组合维持大盘价值（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：开源证券-金融工程定期：港股量化，11月组合超额0.15%，12月组合维持大盘价值（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "11f595b5cff71ca4",
+   "frozen_file": "factors/hibor_2649a08c.json"
   },
   {
    "id": 134,
@@ -6700,7 +7144,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-量化观市：超跌反弹行情下关注选股因子有效性变化（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-量化观市：超跌反弹行情下关注选股因子有效性变化（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "78b6681c0aa1cbdd",
+   "frozen_file": "factors/hibor_91b6d593.json"
   },
   {
    "id": 135,
@@ -6756,7 +7204,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：华西证券-主要宽基触发看多信号——量化技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：华西证券-主要宽基触发看多信号——量化技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "f98e87b288aacc97",
+   "frozen_file": "factors/hibor_d1a4b074.json"
   },
   {
    "id": 136,
@@ -6812,7 +7264,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "ca2db453d372bbb7",
+   "frozen_file": "factors/hibor_54649b0a.json"
   },
   {
    "id": 137,
@@ -6868,7 +7324,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：华西证券-债券指数技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：华西证券-债券指数技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "85f6b7f9e949d24b",
+   "frozen_file": "factors/hibor_996c1e27.json"
   },
   {
    "id": 138,
@@ -6924,7 +7384,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-量化掘基系列之四十九：小微盘修复孕育配置机遇，抽样复制不输增强（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-量化掘基系列之四十九：小微盘修复孕育配置机遇，抽样复制不输增强（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "daf99f6373fb2a15",
+   "frozen_file": "factors/hibor_ae1177c9.json"
   },
   {
    "id": 139,
@@ -6980,7 +7444,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：西南证券-周度量化信号跟踪（11.16~11.20）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：西南证券-周度量化信号跟踪（11.16~11.20）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "14ae2d3887b2e708",
+   "frozen_file": "factors/hibor_e809c129.json"
   },
   {
    "id": 140,
@@ -7036,7 +7504,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-量化观市：轮动信号已切换至茅指数（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-量化观市：轮动信号已切换至茅指数（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "e7efd8326b0fca80",
+   "frozen_file": "factors/hibor_9e3cd76e.json"
   },
   {
    "id": 141,
@@ -7092,7 +7564,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-行业轮动双周度跟踪：以科技为主，辅以医药周期（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-行业轮动双周度跟踪：以科技为主，辅以医药周期（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "d18cef4b18a566ea",
+   "frozen_file": "factors/hibor_e1ec05e7.json"
   },
   {
    "id": 142,
@@ -7148,7 +7624,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：开源证券-金融工程定期：11月转债配置，市场回撤释放估值压力，关注偏债低估风格（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：开源证券-金融工程定期：11月转债配置，市场回撤释放估值压力，关注偏债低估风格（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "0b2ee7c1ab4717fd",
+   "frozen_file": "factors/hibor_6710cd74.json"
   },
   {
    "id": 143,
@@ -7204,7 +7684,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：华西证券-债券指数技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：华西证券-债券指数技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "63c80c9267efaa14",
+   "frozen_file": "factors/hibor_35be6f44.json"
   },
   {
    "id": 144,
@@ -7260,7 +7744,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：西南证券-因子表现跟踪与基金仓位探测周跟踪：因子表现跟踪与基金仓位高频探测（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：西南证券-因子表现跟踪与基金仓位探测周跟踪：因子表现跟踪与基金仓位高频探测（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "79ec83b22b715fa9",
+   "frozen_file": "factors/hibor_461460d7.json"
   },
   {
    "id": 145,
@@ -7316,7 +7804,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：华西证券-AI技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：华西证券-AI技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "53e9ebc6a0cbb0fb",
+   "frozen_file": "factors/hibor_e75aeec6.json"
   },
   {
    "id": 146,
@@ -7372,7 +7864,11 @@
    "std_status": "placeholder",
    "std_in_panel": false,
    "std_fields": [],
-   "std_formula": "待公式：国金证券-量化掘基系列之四十八：创新药全球价值重估，商业化兑现开启新周期（慧博公开摘要未给完整算式，需 PDF 原文）"
+   "std_formula": "待公式：国金证券-量化掘基系列之四十八：创新药全球价值重估，商业化兑现开启新周期（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-22T05:31:19Z",
+   "record_sha256": "5386ed2e3ae771d7",
+   "frozen_file": "factors/hibor_c8aa39d1.json"
   }
  ],
  "papers": [

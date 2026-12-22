@@ -110,6 +110,7 @@ function detail(x) {
       <div class="k">标准化公式</div><div class="mono">${esc(x.normalized_formula)}</div>
       <div class="k">ASCII 字段公式</div><div class="mono">${esc(x.std_formula || "-")}${x.std_status ? ` <span class="tag">${esc(x.std_status)}</span>` : ""}${x.std_in_panel === true ? ` <span class="tag">面板可得</span>` : ""}${(x.std_fields && x.std_fields.length) ? `<br><span class="mono">字段：${esc(x.std_fields.join(", "))}</span>` : ""}</div>
       <div class="k">变量</div><div>${vars}</div>
+      <div class="k">冻结版本</div><div><span class="mono">${esc(x.frozen_version || "-")}</span>${x.frozen_at ? ` <span class="tag">${esc(x.frozen_at)}</span>` : ""}${x.record_sha256 ? `<br><span class="mono">记录 sha：${esc(x.record_sha256)}</span>` : ""}${x.frozen_file ? `<br><span class="mono">${esc(x.frozen_file)}</span>` : ""}</div>
       <div class="k">金融逻辑</div><div>${esc(x.financial_logic)}</div>
       <div class="k">样本期</div><div>${esc(x.sample_period)}</div>
       <div class="k">来源</div><div>${esc(x.source_title)}<br><span class="mono">${esc(x.source_url)}</span> · ${esc(x.authors_institution)}</div>
