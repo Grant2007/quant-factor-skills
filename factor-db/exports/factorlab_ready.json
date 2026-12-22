@@ -1298,10 +1298,10 @@
    "pe"
   ],
   "std_status": "ok",
-  "std_in_panel": true,
+  "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:07:51Z",
-  "record_sha256": "c511aaa9d415beaf",
+  "frozen_at": "2026-12-22T06:10:17Z",
+  "record_sha256": "135aa71dc6c81d3f",
   "frozen_file": "factors/audit_earnings_yield.json",
   "category": "估值因子",
   "frequency": "月频",

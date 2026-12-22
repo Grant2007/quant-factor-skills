@@ -3,9 +3,9 @@
   "factor_name": "audit_earnings_yield",
   "slug": "audit_earnings_yield",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:07:51Z",
+  "frozen_at": "2026-12-22T06:10:17Z",
   "fingerprint": "54fe067a949ba75a",
-  "record_sha256": "c511aaa9d415beaf",
+  "record_sha256": "135aa71dc6c81d3f",
   "frozen_file": "factors/audit_earnings_yield.json",
   "lineage": {
    "source_type": "高校论文",
@@ -116,7 +116,7 @@
    "pe_ttm",
    "pe"
   ],
-  "std_in_panel": true,
+  "std_in_panel": false,
   "std_status": "ok"
  }
 }

@@ -6777,7 +6777,7 @@
    "pe_ttm",
    "pe"
   ],
-  "std_in_panel": true,
+  "std_in_panel": false,
   "std_status": "ok"
  },
  {

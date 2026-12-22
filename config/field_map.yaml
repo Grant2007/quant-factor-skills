@@ -63,7 +63,7 @@ ttm_suffix:
 ascii_fields:
   PB: {token: pb,           in_panel: true}
   PE_TTM: {token: pe_ttm,   in_panel: true}
-  PE: {token: pe,           in_panel: true}
+  PE: {token: pe,           in_panel: false}   # 面板只有 peTTM，静态 PE 无日频列，不硬凑
   ROE: {token: roe,         in_panel: false}
   ROA: {token: roa,         in_panel: false}
   EPS: {token: eps,         in_panel: false}
