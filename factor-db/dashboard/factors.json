@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 10:01 UTC",
+ "generated_at": "2026-12-22 10:08 UTC",
  "dictionary": {
   "total": 130,
   "categories": {
@@ -8744,7 +8744,7 @@
   "n_factors": 130,
   "n_categories": 7,
   "n_sources": 50,
-  "n_review_open": 246,
+  "n_review_open": 86,
   "n_runs": 4
  },
  "tracking": [

@@ -56,6 +56,10 @@ STEPS = {
     # 必须排在 score --sync-db 之前：sqlite 是导出真源，标签要先进字典再进库。
     "hit_type": ("classify_hit_type.py", ["--apply", "--dict", "../factor_dict.json", "--report"]),
     "score": ("../../scripts/score_dict.py", ["--sync-db"]),
+    # 2026-12-22 五期：review_queue 卫生（已 rejected 因子仍挂 open 的遗留行 + 理由已过时的行）
+    # 只动 review_queue.resolved，不改字典；幂等（只对 resolved=0 操作）。放在 freeze/export
+    # 之前，这样看板 stats.n_review_open 拿到的是清理后的数字。
+    "review_clean": ("close_legacy_reviews.py", ["--apply"]),
     # 2026-12-22：⑥ 正式入库三件交付物（冻结版本 / 血缘 / 因子卡）。幂等：记录未变则沿用旧 frozen_at
     "freeze": ("freeze_factors.py", []),
     "export": ("export_all.py", []),
@@ -99,7 +103,7 @@ def main() -> int:
     if args.broker:
         plan += ["broker", "broker_enrich"]
     plan += ["broker_tracking", "broker_pool", "ingest", "ingest2", "normalize",
-             "catalog_gaps", "hit_type", "score", "freeze", "export"]
+             "catalog_gaps", "hit_type", "score", "review_clean", "freeze", "export"]
 
     print("plan:", " -> ".join(plan))
     if args.dry_run:
