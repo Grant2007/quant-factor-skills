@@ -519,6 +519,37 @@
   ]
  },
  {
+  "arxiv_id": "2612.33618v1",
+  "title": "Beyond Correctness: Measuring Reasoning Diversity in Large Language Models",
+  "abstract": "Reasoning benchmarks are evaluated primarily with correctness-based metrics such as pass@k, which measure whether a model can solve a problem but not whether its solutions use different strategies, e.g., solving a quadratic equation by factoring or by the quadratic formula. We study this overlooked dimension as reasoning diversity: the ability to solve the same problem in multiple valid ways. Automatic metrics mostly capture surface variation, while human and LLM judgments require a new inference per solution and yield no shared strategy representation. We instead learn a strategy-organized embedding space. We introduce the Mathematical Reasoning Strategies corpus (MaRS), 7,626 solutions labeled under a shared taxonomy of 71 strategies, and use it to train an encoder that represents solutions by strategy rather than problem content or surface form. Our encoder outperforms all embedding baselines within problems and substantially improves cross-problem retrieval and clustering, generalizing to unseen problems with one encoding pass per solution. Using it to study diversity across ten LLMs, we find that post-training narrows strategy diversity, scale does not restore it, and the largest observed decline occurs during direct preference optimization (DPO). Together, these results establish strategy-level diversity as a transferable complement to correctness.",
+  "published": "2026-12-20T20:17:11Z",
+  "updated": "2026-12-20T20:17:11Z",
+  "authors": [
+   "Itai Mondshine",
+   "Ido Amos",
+   "Liat Ein-Dor",
+   "Guy Uziel",
+   "Ateret Anaby Tavor",
+   "Roy Schwartz"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "url": "http://arxiv.org/abs/2612.33618v1",
+  "pdf": "https://arxiv.org/pdf/2612.33618v1",
+  "found_by": [
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "triage_score": 14,
+  "triage_hits": [
+   "+6×1:a share",
+   "+2×1:factor",
+   "+2×3:ic "
+  ]
+ },
+ {
   "arxiv_id": "2510.12183v1",
   "title": "L2-relaxation for Economic Prediction",
   "abstract": "We leverage an ensemble of many regressors, the number of which can exceed the sample size, for economic prediction. An underlying latent factor structure implies a dense regression model with highly correlated covariates. We propose the L2-relaxation method for estimating the regression coefficients and extrapolating the out-of-sample (OOS) outcomes. This framework can be applied to policy evaluation using the panel data approach (PDA), where we further establish inference for the average treatment effect. In addition, we extend the traditional single unit setting in PDA to allow for many treated units with a short post-treatment period. Monte Carlo simulations demonstrate that our approach exhibits excellent finite sample performance for both OOS prediction and policy evaluation. We illustrate our method with two empirical examples: (i) predicting China's producer price index growth rate and evaluating the effect of real estate regulations, and (ii) estimating the impact of Brexit on the stock returns of British and European companies.",
@@ -819,6 +850,33 @@
   "triage_hits": [
    "+6×1:a share",
    "+2×1:factor"
+  ]
+ },
+ {
+  "arxiv_id": "2612.33029v1",
+  "title": "ShiftBench: Why the Type of Shift Matters in Continual Reinforcement Learning",
+  "abstract": "Continual reinforcement learning agents face distinct forms of non-stationarity, from changing reward objectives to shifting environment dynamics and cross-game transitions. Existing benchmarks often conflate what changes across tasks with the task information provided to the agent, leaving it unclear which factor accounts for observed performance differences. We introduce ShiftBench, a diagnostic benchmark that isolates these two dimensions on a shared recurrent Q-learning backbone. ShiftBench pairs four fixed task streams (the cumulative-reward, disjoint-reward, and environment-shift Craftax streams and a recurring MinAtar stream) with three task-information protocols (task-aware, task-unaware, and task-agnostic). Across this grid, we evaluate replay-based, parameter-based, and option- and skill-guided methods under a unified training and evaluation pipeline. Diagnostic comparisons indicate that method rankings do not transfer reliably across shift types, and that providing task identifiers can improve final performance under one shift while degrading it under another. Rankings also depend on evaluation design, reversing between immediate phase-end performance and final return as well as under different weightings of repeated tasks. ShiftBench provides a controlled foundation for diagnosing how continual reinforcement learning methods respond to distinct shifts, information regimes, and evaluation choices.",
+  "published": "2026-12-20T08:49:11Z",
+  "updated": "2026-12-20T08:49:11Z",
+  "authors": [
+   "Haosen Shi",
+   "Changnan Xiao",
+   "Sinno Jialin Pan"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "url": "http://arxiv.org/abs/2612.33029v1",
+  "pdf": "https://arxiv.org/pdf/2612.33029v1",
+  "found_by": [
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "triage_score": 8,
+  "triage_hits": [
+   "+6×1:a share",
+   "+2×1:factor",
+   "+2×2:ic ",
+   "-4:method/(transformer|gnn|graph neu"
   ]
  },
  {

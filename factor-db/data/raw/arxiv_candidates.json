@@ -1,5 +1,50 @@
 [
   {
+    "arxiv_id": "2612.33618v1",
+    "title": "Beyond Correctness: Measuring Reasoning Diversity in Large Language Models",
+    "abstract": "Reasoning benchmarks are evaluated primarily with correctness-based metrics such as pass@k, which measure whether a model can solve a problem but not whether its solutions use different strategies, e.g., solving a quadratic equation by factoring or by the quadratic formula. We study this overlooked dimension as reasoning diversity: the ability to solve the same problem in multiple valid ways. Automatic metrics mostly capture surface variation, while human and LLM judgments require a new inference per solution and yield no shared strategy representation. We instead learn a strategy-organized embedding space. We introduce the Mathematical Reasoning Strategies corpus (MaRS), 7,626 solutions labeled under a shared taxonomy of 71 strategies, and use it to train an encoder that represents solutions by strategy rather than problem content or surface form. Our encoder outperforms all embedding baselines within problems and substantially improves cross-problem retrieval and clustering, generalizing to unseen problems with one encoding pass per solution. Using it to study diversity across ten LLMs, we find that post-training narrows strategy diversity, scale does not restore it, and the largest observed decline occurs during direct preference optimization (DPO). Together, these results establish strategy-level diversity as a transferable complement to correctness.",
+    "published": "2026-12-20T20:17:11Z",
+    "updated": "2026-12-20T20:17:11Z",
+    "authors": [
+      "Itai Mondshine",
+      "Ido Amos",
+      "Liat Ein-Dor",
+      "Guy Uziel",
+      "Ateret Anaby Tavor",
+      "Roy Schwartz"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "url": "http://arxiv.org/abs/2612.33618v1",
+    "pdf": "https://arxiv.org/pdf/2612.33618v1",
+    "found_by": [
+      "abs:\"A-share\" AND abs:\"factor\""
+    ]
+  },
+  {
+    "arxiv_id": "2612.33029v1",
+    "title": "ShiftBench: Why the Type of Shift Matters in Continual Reinforcement Learning",
+    "abstract": "Continual reinforcement learning agents face distinct forms of non-stationarity, from changing reward objectives to shifting environment dynamics and cross-game transitions. Existing benchmarks often conflate what changes across tasks with the task information provided to the agent, leaving it unclear which factor accounts for observed performance differences. We introduce ShiftBench, a diagnostic benchmark that isolates these two dimensions on a shared recurrent Q-learning backbone. ShiftBench pairs four fixed task streams (the cumulative-reward, disjoint-reward, and environment-shift Craftax streams and a recurring MinAtar stream) with three task-information protocols (task-aware, task-unaware, and task-agnostic). Across this grid, we evaluate replay-based, parameter-based, and option- and skill-guided methods under a unified training and evaluation pipeline. Diagnostic comparisons indicate that method rankings do not transfer reliably across shift types, and that providing task identifiers can improve final performance under one shift while degrading it under another. Rankings also depend on evaluation design, reversing between immediate phase-end performance and final return as well as under different weightings of repeated tasks. ShiftBench provides a controlled foundation for diagnosing how continual reinforcement learning methods respond to distinct shifts, information regimes, and evaluation choices.",
+    "published": "2026-12-20T08:49:11Z",
+    "updated": "2026-12-20T08:49:11Z",
+    "authors": [
+      "Haosen Shi",
+      "Changnan Xiao",
+      "Sinno Jialin Pan"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "url": "http://arxiv.org/abs/2612.33029v1",
+    "pdf": "https://arxiv.org/pdf/2612.33029v1",
+    "found_by": [
+      "abs:\"A-share\" AND abs:\"factor\""
+    ]
+  },
+  {
     "arxiv_id": "2612.31185v1",
     "title": "Hidden Transform Reuse as a Risk Factor for Multi-Exposure Face Template Linkage",
     "abstract": "Cancelable face templates are typically evaluated one record at a time, but in practice, an attacker may gain access to multiple protected records belonging to the same person. This study investigates whether the reuse of hidden transforms across multiple records increases linkage risk when attackers are trained on paired examples drawn from the same transform pool, using identity-disjoint training and testing. We evaluate IoM-GRP and PolyProtect on the MOBIO and SCface datasets under a fixed evaluation setup, considering one to ten exposures across three key scenarios: fresh keys, a shared key, and recurring transform pools. Across 672 trained endpoints, all eight prespecified pool-of-four comparisons show significant increases in linkage performance as the number of exposures grows, whereas all 56 fresh-key endpoints remain consistent with chance-level performance. Additional experiments using independently generated transform pools on MOBIO and FEI, together with exploratory BioHash experiments on MOBIO, FEI, LFW, and SCface, further demonstrate that the effect varies across datasets and protection mechanisms. Notably, increasing the transform pool size does not consistently reduce linkage risk. Finally, we introduce a key-scope reuse bound as a data-free indicator that can help identify potential implementation weaknesses during security audits. The utility of fresh-key configurations and the extent of linkage risk in real-world deployments remain open questions.",

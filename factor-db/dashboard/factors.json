@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 03:27 UTC",
+ "generated_at": "2026-12-22 05:35 UTC",
  "dictionary": {
   "total": 124,
   "categories": {
@@ -7425,6 +7425,20 @@
   "n_runs": 3
  },
  "tracking": [
+  {
+   "date": "2026-12-22",
+   "org": "财信证券",
+   "title": "财信证券-行业轮动模型跟踪周报：政策导向下的信安、汽车、地产等行业机会",
+   "report_type": "周报",
+   "pages": 7,
+   "url": "https://www.hibor.com.cn/data/aca26ea378ca44f3df204956487aac29.html",
+   "factor_vocab": [
+    "行业轮动",
+    "资金"
+   ],
+   "metric_quotes": [],
+   "abstract": "行业短期资金投资阶段：根据申万一级行业成交集中度分析，当前市场行业状态呈现结构化特征。截至2026年12月18日，高拥挤区（风险提示）：家用电器、计算机、汽车、通信、机械设备处..."
+  },
   {
    "date": "2026-12-21",
    "org": "财信证券",
