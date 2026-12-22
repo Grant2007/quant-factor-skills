@@ -1,0 +1,9 @@
+factor_id,zh_name,our_category,formula_panel_fields,required_fields,computable_now,note
+AMIHUD_20,20日Amihud非流动性,流动性因子,mean20(|daily_return| / total_turnover),"daily_return, total_turnover",Y,面板有日收益与成交额，可直接算
+TURNOVER_20,20日平均换手率,流动性因子,mean20(turnover_rate),turnover_rate,Y,面板有换手率；我方 audit_low_turnover 只用了当日值（-turnover_t）
+TURNOVER_CHANGE,短长周期换手率偏离,流动性因子,mean20(turnover_rate)/mean252(turnover_rate) - 1,turnover_rate,Y,同上，纯窗口运算
+TURNOVER_VOL_60,60日换手率变异系数,流动性因子,std60(turnover_rate)/mean60(turnover_rate),turnover_rate,Y,同上
+NRET_20,隔夜收益动量（20日）,动量与反转因子,mean20(open/prev_close - 1),"open, prev_close",Y,依赖 2026-12-22 新补的 open/prev_close 两列
+INTRADAY_REV_20,日内收益反转（20日）,动量与反转因子,-mean20(close/open - 1),"open, close",Y,依赖新补的 open 列
+AMPLITUDE_20,高低价振幅（20日）,低波动因子,mean20((high - low)/prev_close),"high, low, prev_close",N,面板缺 high/low → 暂不可补，列出待补字段
+IVOL_60_MKT,市场模型特质波动率（60日）,低波动因子,std60(OLS残差: daily_return ~ index_return)*sqrt(252),"daily_return, index_return",N,面板缺指数收益 → 暂不可补
