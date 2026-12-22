@@ -54,7 +54,9 @@ def tmp_dict(tmp_path: Path) -> Path:
 def test_dictionary_invariants():
     """字典本体的一致性：无重复、分级与状态对得上、指纹可复算。"""
     d = json.loads(DICT.read_text(encoding="utf-8"))
-    assert len(d) == 97, f"字典条数变了: {len(d)}"
+    assert len(d) == 124, f"字典条数变了: {len(d)}"
+    # 124 = 97（119 − 22 条跟踪/观市占位改判到 tracking_leads 表）+ 27 条候选池非跟踪类研报
+    # （2026-12-22 broker_pool_to_records.py --apply：is_diary=False 且不在字典的研报）
     # 97 = 119 条 − 22 条跟踪/观市类占位记录（2026-12-22 改判到 tracking_leads 表，
     # 见 factor-db/scripts/demote_tracking_records.py）；删掉的是没公式的跟踪类，不是真因子。
     fps = [r["_fingerprint"] for r in d]

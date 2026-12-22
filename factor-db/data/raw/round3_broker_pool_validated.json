@@ -1,5 +1,450 @@
 [
  {
+  "factor_name": "hibor_45ca8e9d",
+  "category": "特色因子",
+  "hypothesis_tag": "券商研报-特色",
+  "source_type": "券商研报",
+  "source_title": "国金证券-量化观市：Gemini Helium发布，提升多智能体并行效率",
+  "authors_institution": "国金证券 高智威，胡正阳",
+  "source_url": "https://www.hibor.com.cn/data/e09ec86fecf6bb08d025c37dfbe83162.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "摘要 过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为-0.40%、0.11%、-0.13%、-0.08%。中信行业指数中，通信、汽车、...",
+  "definition": "摘要 过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为-0.40%、0.11%、-0.13%、-0.08%。中信行业指数中，通信、汽车、...",
+  "calc_expr": "待公式：国金证券-量化观市：Gemini Helium发布，提升多智能体并行效率（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：国金证券-量化观市：Gemini Helium发布，提升多智能体并行效率，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_45ca8e9d（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-22，12页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "64e359defdb5f271",
+  "evidence_tier": "model_level_only",
+  "abstract": "摘要 过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为-0.40%、0.11%、-0.13%、-0.08%。中信行业指数中，通信、汽车、...",
+  "validator_report": {
+   "factor_name": "hibor_45ca8e9d",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": null
+  }
+ },
+ {
+  "factor_name": "hibor_8bebef30",
+  "category": "特色因子",
+  "hypothesis_tag": "券商研报-特色",
+  "source_type": "券商研报",
+  "source_title": "西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时",
+  "authors_institution": "西南证券 郑琳琳，王天业，祝晨宇",
+  "source_url": "https://www.hibor.com.cn/data/6e3cd8990a955391a42df40666471095.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "摘要 公募基金仓位及行业配置高频探测 截至2026年12月18日，全市场主动权益基金平均仓位78.60%，较于上一周仓位小幅上升0.12%，较一个月前仓位小幅上升0.1...",
+  "definition": "摘要 公募基金仓位及行业配置高频探测 截至2026年12月18日，全市场主动权益基金平均仓位78.60%，较于上一周仓位小幅上升0.12%，较一个月前仓位小幅上升0.1...",
+  "calc_expr": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_8bebef30（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-21，11页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "3b9e87f34faacd59",
+  "evidence_tier": "model_level_only",
+  "abstract": "摘要 公募基金仓位及行业配置高频探测 截至2026年12月18日，全市场主动权益基金平均仓位78.60%，较于上一周仓位小幅上升0.12%，较一个月前仓位小幅上升0.1...",
+  "validator_report": {
+   "factor_name": "hibor_8bebef30",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": null
+  }
+ },
+ {
+  "factor_name": "hibor_d0c3382f",
+  "category": "动量与反转因子",
+  "hypothesis_tag": "券商研报-动量与反转",
+  "source_type": "券商研报",
+  "source_title": "东吴证券-“技术分析拥抱选股因子”2026年11月更新：强弱有季，方向不变——量价因子的月度效应",
+  "authors_institution": "东吴证券 高子剑",
+  "source_url": "https://www.hibor.com.cn/data/dd96d6a9d4e7dfecc96b5d224929cd9f.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "研究结论 本月小贴士：我们统计14个量价类选股因子的分月ICIR与RankICIR。4月和9月是因子表现最强的两个月份，2月和5月相对偏弱；但RankICIR中位数全年保持...",
+  "definition": "研究结论 本月小贴士：我们统计14个量价类选股因子的分月ICIR与RankICIR。4月和9月是因子表现最强的两个月份，2月和5月相对偏弱；但RankICIR中位数全年保持...",
+  "calc_expr": "待公式：东吴证券-“技术分析拥抱选股因子”2026年11月更新：强弱有季，方向不变——量价因子的月度效应（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：东吴证券-“技术分析拥抱选股因子”2026年11月更新：强弱有季，方向不变——量价因子的月度效应，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_d0c3382f（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-18，29页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "d59892fed3209cab",
+  "evidence_tier": "model_level_only",
+  "abstract": "研究结论 本月小贴士：我们统计14个量价类选股因子的分月ICIR与RankICIR。4月和9月是因子表现最强的两个月份，2月和5月相对偏弱；但RankICIR中位数全年保持...",
+  "validator_report": {
+   "factor_name": "hibor_d0c3382f",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": null
+  }
+ },
+ {
+  "factor_name": "hibor_2df0d385",
+  "category": "特色因子",
+  "hypothesis_tag": "券商研报-特色",
+  "source_type": "券商研报",
+  "source_title": "西南证券-因子选股系列：收益共振与网络中心性因子研究",
+  "authors_institution": "西南证券 郑琳琳，盛宝丹",
+  "source_url": "https://www.hibor.com.cn/data/58855bf35247b03ecb802fbd8a506155.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "本文从市场共同信息与股票间联动关系出发，将全市场股票视为相互关联的网络系统，构建“个股收益共振因子”（PC1）与“股票关联中心性因子”（Katz）。 PC1基于收益加权二阶...",
+  "definition": "本文从市场共同信息与股票间联动关系出发，将全市场股票视为相互关联的网络系统，构建“个股收益共振因子”（PC1）与“股票关联中心性因子”（Katz）。 PC1基于收益加权二阶...",
+  "calc_expr": "待公式：西南证券-因子选股系列：收益共振与网络中心性因子研究（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：西南证券-因子选股系列：收益共振与网络中心性因子研究，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_2df0d385（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-18，21页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "63d4c0a95d41ff0a",
+  "evidence_tier": "model_level_only",
+  "abstract": "本文从市场共同信息与股票间联动关系出发，将全市场股票视为相互关联的网络系统，构建“个股收益共振因子”（PC1）与“股票关联中心性因子”（Katz）。 PC1基于收益加权二阶...",
+  "validator_report": {
+   "factor_name": "hibor_2df0d385",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": null
+  }
+ },
+ {
+  "factor_name": "hibor_b354f3dc",
+  "category": "估值因子",
+  "hypothesis_tag": "券商研报-估值",
+  "source_type": "券商研报",
+  "source_title": "开源证券-金融工程定期：12月转债配置，市场估值持续下行，关注偏股低估风格",
+  "authors_institution": "开源证券 魏建榕",
+  "source_url": "https://www.hibor.com.cn/data/b7a305d0c54b58994035d6188a93111a.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "截至2026年12月16日，近1月可转债等权指数（889033.WI）下跌1.49%，可转债高价指数（889041.WI）下跌0.26%，中价指数（889042.WI）下跌0....",
+  "definition": "截至2026年12月16日，近1月可转债等权指数（889033.WI）下跌1.49%，可转债高价指数（889041.WI）下跌0.26%，中价指数（889042.WI）下跌0....",
+  "calc_expr": "待公式：开源证券-金融工程定期：12月转债配置，市场估值持续下行，关注偏股低估风格（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：开源证券-金融工程定期：12月转债配置，市场估值持续下行，关注偏股低估风格，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_b354f3dc（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-18，11页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "895ea08d6e4c431e",
+  "evidence_tier": "model_level_only",
+  "abstract": "截至2026年12月16日，近1月可转债等权指数（889033.WI）下跌1.49%，可转债高价指数（889041.WI）下跌0.26%，中价指数（889042.WI）下跌0....",
+  "validator_report": {
+   "factor_name": "hibor_b354f3dc",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": null
+  }
+ },
+ {
   "factor_name": "hibor_604126a9",
   "category": "特色因子",
   "hypothesis_tag": "券商研报-特色",
@@ -13,7 +458,7 @@
   "definition": "核心观点：A股情绪指数抬升，港股情绪指数下降，上证50、沪深300、中证500和中证1000的VIX下降，对A股的择时仓位为看多。最近一周“煤炭”、“建材”、“商贸零售”、“房地产”和“交通运输”行业的机构关注度在提升。当前家电和食品饮料行业处于触发拥挤指标阈值的状态（流动性）。2026年12月...",
   "calc_expr": "待公式：华福证券-另类投资策略定期跟踪：A股情绪回暖，黄金看多因素增加（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要含「看多」措辞（择时/信号类）；direction=positive 按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -89,184 +534,6 @@
   }
  },
  {
-  "factor_name": "hibor_924f158e",
-  "category": "估值因子",
-  "hypothesis_tag": "券商研报-估值",
-  "source_type": "券商研报",
-  "source_title": "华西证券-风格轮动选股策略",
-  "authors_institution": "华西证券 杨国平",
-  "source_url": "https://www.hibor.com.cn/data/5340e19b61c04879e0802d2e3b5c3f50.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "市场风格存在切换，单一风格难以持续占优 随着经济周期、流动性与投资者风险偏好的变化，价值、成长、红利、小盘等风格会呈现不同的阶段性表现。长期固定持有某一风格，可能经历较长时间的相对落后。 结合赔率、趋势与风险，动态调整配置方向 过去表现较强的风格可能延续趋势，也可能...",
-  "definition": "市场风格存在切换，单一风格难以持续占优 随着经济周期、流动性与投资者风险偏好的变化，价值、成长、红利、小盘等风格会呈现不同的阶段性表现。长期固定持有某一风格，可能经历较长时间的相对落后。 结合赔率、趋势与风险，动态调整配置方向 过去表现较强的风格可能延续趋势，也可能...",
-  "calc_expr": "待公式：华西证券-风格轮动选股策略（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：华西证券-风格轮动选股策略，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_924f158e（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-12-17，20页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "68347e8ceb13ac53",
-  "evidence_tier": "model_level_only",
-  "abstract": "市场风格存在切换，单一风格难以持续占优 随着经济周期、流动性与投资者风险偏好的变化，价值、成长、红利、小盘等风格会呈现不同的阶段性表现。长期固定持有某一风格，可能经历较长时间的相对落后。 结合赔率、趋势与风险，动态调整配置方向 过去表现较强的风格可能延续趋势，也可能...",
-  "validator_report": {
-   "factor_name": "hibor_924f158e",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
-  "factor_name": "hibor_f751d0a4",
-  "category": "盈利质量因子",
-  "hypothesis_tag": "券商研报-盈利质量",
-  "source_type": "券商研报",
-  "source_title": "国金证券-大模型赋能投研系列之三十八：指数、板块与ETF分析Agent2.0，从基本面分析到择时轮动策略",
-  "authors_institution": "国金证券 高智威，聂博洋",
-  "source_url": "https://www.hibor.com.cn/data/f0170191b9cad2d700fd72320edb177f.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "基于研报信息蒸馏的指数基本面分析体系 我们借助大模型对指数投资价值报告、行业研究报告及个股深度报告进行信息蒸馏，分别从研报要点聚类、价值实现路径及投资决策问题三个角度提炼初步研究框架，通过框架评价、合成及复核，构建指数基本面研究框架库。其中，行业主题指数围绕产业链各环节的供需关系、竞争...",
-  "definition": "基于研报信息蒸馏的指数基本面分析体系 我们借助大模型对指数投资价值报告、行业研究报告及个股深度报告进行信息蒸馏，分别从研报要点聚类、价值实现路径及投资决策问题三个角度提炼初步研究框架，通过框架评价、合成及复核，构建指数基本面研究框架库。其中，行业主题指数围绕产业链各环节的供需关系、竞争...",
-  "calc_expr": "待公式：国金证券-大模型赋能投研系列之三十八：指数、板块与ETF分析Agent2.0，从基本面分析到择时轮动策略（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：国金证券-大模型赋能投研系列之三十八：指数、板块与ETF分析Agent2.0，从基本面分析到择时轮动策略，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_f751d0a4（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-12-16，30页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "e2f9230e51e8c195",
-  "evidence_tier": "model_level_only",
-  "abstract": "基于研报信息蒸馏的指数基本面分析体系 我们借助大模型对指数投资价值报告、行业研究报告及个股深度报告进行信息蒸馏，分别从研报要点聚类、价值实现路径及投资决策问题三个角度提炼初步研究框架，通过框架评价、合成及复核，构建指数基本面研究框架库。其中，行业主题指数围绕产业链各环节的供需关系、竞争...",
-  "validator_report": {
-   "factor_name": "hibor_f751d0a4",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
   "factor_name": "hibor_7655819b",
   "category": "特色因子",
   "hypothesis_tag": "券商研报-特色",
@@ -280,7 +547,7 @@
   "definition": "摘要 过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为-0.42%、-1.39%、1.64%和1.46%。中信行业指数跌多涨少。计算机、食品饮料、综合金融、国防军工、电子等10个行业指数上涨，其中计算机行业指数涨幅最大,周涨幅达5.47%。石油石化、...",
   "calc_expr": "待公式：国金证券-量化观市：GPT~6.3 Astra发布，音视频理解与长任务能力增强（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -356,273 +623,6 @@
   }
  },
  {
-  "factor_name": "hibor_d6d7fee4",
-  "category": "估值因子",
-  "hypothesis_tag": "券商研报-估值",
-  "source_type": "券商研报",
-  "source_title": "光大证券-量化选股系列报告之十六：绝对收益视角下的组合轮动",
-  "authors_institution": "光大证券 祁嫣然",
-  "source_url": "https://www.hibor.com.cn/data/aab000ae1be7315ed9c1ef4dc705e9dc.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "核心观点 成长与价值的选股逻辑互补 成长组合通过盈利超预期、分析师预期变化与PE变化约束，捕捉企业盈利加速度和市场预期差。 价值组合以股息、账面价值、现金流和盈利提供安全边际。 成长与价值在不同市场环境下交替占优 成长组合捕捉市场尚未充分定价的盈...",
-  "definition": "核心观点 成长与价值的选股逻辑互补 成长组合通过盈利超预期、分析师预期变化与PE变化约束，捕捉企业盈利加速度和市场预期差。 价值组合以股息、账面价值、现金流和盈利提供安全边际。 成长与价值在不同市场环境下交替占优 成长组合捕捉市场尚未充分定价的盈...",
-  "calc_expr": "待公式：光大证券-量化选股系列报告之十六：绝对收益视角下的组合轮动（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：光大证券-量化选股系列报告之十六：绝对收益视角下的组合轮动，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_d6d7fee4（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-12-14，27页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "f648fd63d6ba6e81",
-  "evidence_tier": "model_level_only",
-  "abstract": "核心观点 成长与价值的选股逻辑互补 成长组合通过盈利超预期、分析师预期变化与PE变化约束，捕捉企业盈利加速度和市场预期差。 价值组合以股息、账面价值、现金流和盈利提供安全边际。 成长与价值在不同市场环境下交替占优 成长组合捕捉市场尚未充分定价的盈...",
-  "validator_report": {
-   "factor_name": "hibor_d6d7fee4",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
-  "factor_name": "hibor_6cebfdfe",
-  "category": "动量与反转因子",
-  "hypothesis_tag": "券商研报-动量与反转",
-  "source_type": "券商研报",
-  "source_title": "华福证券-由指数四维状态驱动宽基择时",
-  "authors_institution": "华福证券 李杨，赵馨",
-  "source_url": "https://www.hibor.com.cn/data/37ff645786840dba7f6cd06a80f33a82.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "市场复盘：行情节奏与指标状态各异，宽基择时需以趋势确认为主线、结合多维信息。以沪深300为例，2014年6月以来的九个阶段既有短期急涨急跌，也有长周期上行和调整。2015年6月12日至8月26日下跌43.3%，历时52个交易日；2021年2月10日至2024年2月5日下跌44.9%，持续724个...",
-  "definition": "市场复盘：行情节奏与指标状态各异，宽基择时需以趋势确认为主线、结合多维信息。以沪深300为例，2014年6月以来的九个阶段既有短期急涨急跌，也有长周期上行和调整。2015年6月12日至8月26日下跌43.3%，历时52个交易日；2021年2月10日至2024年2月5日下跌44.9%，持续724个...",
-  "calc_expr": "待公式：华福证券-由指数四维状态驱动宽基择时（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：华福证券-由指数四维状态驱动宽基择时，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_6cebfdfe（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-12-11，48页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "95235bef90f434fd",
-  "evidence_tier": "model_level_only",
-  "abstract": "市场复盘：行情节奏与指标状态各异，宽基择时需以趋势确认为主线、结合多维信息。以沪深300为例，2014年6月以来的九个阶段既有短期急涨急跌，也有长周期上行和调整。2015年6月12日至8月26日下跌43.3%，历时52个交易日；2021年2月10日至2024年2月5日下跌44.9%，持续724个...",
-  "validator_report": {
-   "factor_name": "hibor_6cebfdfe",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
-  "factor_name": "hibor_ad6e2bdf",
-  "category": "特色因子",
-  "hypothesis_tag": "券商研报-特色",
-  "source_type": "券商研报",
-  "source_title": "西南证券-ESG投资现状分析及多因子选股策略跟踪",
-  "authors_institution": "西南证券 郑琳琳，祝晨宇",
-  "source_url": "https://www.hibor.com.cn/data/d0dde2d65bd4d5b72bad2b7a10f87167.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "我国ESG发展呈现出一种自上而下的特点，主要由监管机构推动企业实施ESG相关实践。在推动ESG发展的众多因素中，政策起到了至关重要的作用。目前国内的ESG评级框架基本一致，主要从风险暴露和风险管理能力两方面进行评价。 不同ESG评级标准覆盖度跟踪：根据万得数据库，富时罗素、商道融绿、盟...",
-  "definition": "我国ESG发展呈现出一种自上而下的特点，主要由监管机构推动企业实施ESG相关实践。在推动ESG发展的众多因素中，政策起到了至关重要的作用。目前国内的ESG评级框架基本一致，主要从风险暴露和风险管理能力两方面进行评价。 不同ESG评级标准覆盖度跟踪：根据万得数据库，富时罗素、商道融绿、盟...",
-  "calc_expr": "待公式：西南证券-ESG投资现状分析及多因子选股策略跟踪（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：西南证券-ESG投资现状分析及多因子选股策略跟踪，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_ad6e2bdf（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-12-10，18页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "be2341e21b82a73f",
-  "evidence_tier": "model_level_only",
-  "abstract": "我国ESG发展呈现出一种自上而下的特点，主要由监管机构推动企业实施ESG相关实践。在推动ESG发展的众多因素中，政策起到了至关重要的作用。目前国内的ESG评级框架基本一致，主要从风险暴露和风险管理能力两方面进行评价。 不同ESG评级标准覆盖度跟踪：根据万得数据库，富时罗素、商道融绿、盟...",
-  "validator_report": {
-   "factor_name": "hibor_ad6e2bdf",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
   "factor_name": "hibor_97bfeca7",
   "category": "动量与反转因子",
   "hypothesis_tag": "券商研报-动量与反转",
@@ -636,7 +636,7 @@
   "definition": "国证2000指数增强策略 经过因子测试与筛选，包括技术、反转、特异波动率等在内的因子在国证2000指数成分股上均有较好表现，我们所合成的各个大类因子也基本起到了较好的提升效果。11月增强因子IC转负。国证2000指数增强策略的11月收益率为-1.89%，超额收益率为-3.59%。从长期...",
   "calc_expr": "待公式：国金证券-主动量化组合跟踪：11月机器学习沪深300指增策略表现出色（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -725,7 +725,7 @@
   "definition": "摘要 过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为-0.42%、-1.39%、1.64%和1.46%。中信行业指数跌多涨少。计算机、食品饮料、综合金融、国防军工、电子等10个行业指数上涨，其中计算机行业指数涨幅最大，周涨幅达5.47%。通信、传媒...",
   "calc_expr": "待公式：国金证券-量化观市：MiniMax M4发布，重回国产大模型第一梯队（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -801,95 +801,6 @@
   }
  },
  {
-  "factor_name": "hibor_7fca5139",
-  "category": "特色因子",
-  "hypothesis_tag": "券商研报-特色",
-  "source_type": "券商研报",
-  "source_title": "江海证券-市场主要宽基指数、极端走势及股指期货表现——市场情绪及择时系列报告",
-  "authors_institution": "江海证券 刘晓杰",
-  "source_url": "https://www.hibor.com.cn/data/58678a8071e63392de21bd889fb54254.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "◆主要宽基指数近期平均成交量增减幅度：统计近3个交易日日均成交量相较各自近一年日均成交量，中小100降幅最小，降低幅度为-4.66%。统计近1个月日均成交量相较各自近一年日均成交量，上证50降幅最小，降低幅度为-11.87%。 ◆近10个交易日极端走势数据明细：从市场近10个交易日涨停...",
-  "definition": "◆主要宽基指数近期平均成交量增减幅度：统计近3个交易日日均成交量相较各自近一年日均成交量，中小100降幅最小，降低幅度为-4.66%。统计近1个月日均成交量相较各自近一年日均成交量，上证50降幅最小，降低幅度为-11.87%。 ◆近10个交易日极端走势数据明细：从市场近10个交易日涨停...",
-  "calc_expr": "待公式：江海证券-市场主要宽基指数、极端走势及股指期货表现——市场情绪及择时系列报告（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：江海证券-市场主要宽基指数、极端走势及股指期货表现——市场情绪及择时系列报告，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_7fca5139（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-12-08，11页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "e46d4642d2ccab4f",
-  "evidence_tier": "model_level_only",
-  "abstract": "◆主要宽基指数近期平均成交量增减幅度：统计近3个交易日日均成交量相较各自近一年日均成交量，中小100降幅最小，降低幅度为-4.66%。统计近1个月日均成交量相较各自近一年日均成交量，上证50降幅最小，降低幅度为-11.87%。 ◆近10个交易日极端走势数据明细：从市场近10个交易日涨停...",
-  "validator_report": {
-   "factor_name": "hibor_7fca5139",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
   "factor_name": "hibor_dff4debb",
   "category": "特色因子",
   "hypothesis_tag": "券商研报-特色",
@@ -903,7 +814,7 @@
   "definition": "公募基金仓位及行业配置高频探测 截至2026年12月4日，全市场主动权益基金平均仓位78.42%，较于上一周仓位小幅上升0.24%，较一个月前仓位小幅下降0.27%。 分行业来看，最近一周主动权益基金主要加仓传媒、电力设备及新能源、家电等行业，仓位分别上升0.18%、0.17...",
   "calc_expr": "待公式：西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -992,7 +903,7 @@
   "definition": "公募基金仓位及行业配置高频探测 截至2026年12月4日，全市场主动权益基金平均仓位78.42%，较于上一周仓位小幅上升0.24%，较一个月前仓位小幅下降0.27%。 分行业来看，最近一周主动权益基金主要加仓传媒、电力设备及新能源、家电等行业，仓位分别上升0.18%、0.17...",
   "calc_expr": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -1081,7 +992,7 @@
   "definition": "市场概况 11月国内权益指数走势分化。中证500上涨4.89%，上证50上涨3.97%，沪深300上涨3.23%，万得全A上涨2.89%，中证1000上涨1.68%，中证2000上涨1.08%，万得微盘股下跌4.34%。债券中，国债(7-10年)上涨0.48%，国债(3-5年)上涨0....",
   "calc_expr": "待公式：国金证券-量化配置视野：AI模型12月提升恒生指数和德国DAX配置比例（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -1157,184 +1068,6 @@
   }
  },
  {
-  "factor_name": "hibor_3e41f407",
-  "category": "盈利质量因子",
-  "hypothesis_tag": "券商研报-盈利质量",
-  "source_type": "券商研报",
-  "source_title": "国金证券-量化行业配置：行业基本面与预期类因子表现回暖",
-  "authors_institution": "国金证券 高智威，胡正阳",
-  "source_url": "https://www.hibor.com.cn/data/1ecc868126fdbea196a10a7e48877215.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "主要市场及行业指数表现 过去一个月，国内主要市场指数普涨，中证500、上证50、沪深300、国证2000、中证1000分别上涨4.89%、3.97%、3.23%、1.71%、1.68%。行业指数上涨偏多，在中信一级行业中有17个行业上涨，电子、计算机、家电、传媒、通信等行业指数涨幅靠前...",
-  "definition": "主要市场及行业指数表现 过去一个月，国内主要市场指数普涨，中证500、上证50、沪深300、国证2000、中证1000分别上涨4.89%、3.97%、3.23%、1.71%、1.68%。行业指数上涨偏多，在中信一级行业中有17个行业上涨，电子、计算机、家电、传媒、通信等行业指数涨幅靠前...",
-  "calc_expr": "待公式：国金证券-量化行业配置：行业基本面与预期类因子表现回暖（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：国金证券-量化行业配置：行业基本面与预期类因子表现回暖，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_3e41f407（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-12-05，11页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "8ff57c87a5d36e19",
-  "evidence_tier": "model_level_only",
-  "abstract": "主要市场及行业指数表现 过去一个月，国内主要市场指数普涨，中证500、上证50、沪深300、国证2000、中证1000分别上涨4.89%、3.97%、3.23%、1.71%、1.68%。行业指数上涨偏多，在中信一级行业中有17个行业上涨，电子、计算机、家电、传媒、通信等行业指数涨幅靠前...",
-  "validator_report": {
-   "factor_name": "hibor_3e41f407",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
-  "factor_name": "hibor_9006f52d",
-  "category": "低波动因子",
-  "hypothesis_tag": "券商研报-低波动",
-  "source_type": "券商研报",
-  "source_title": "开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略",
-  "authors_institution": "开源证券 魏建榕，蒋韬",
-  "source_url": "https://www.hibor.com.cn/data/1c8746d92d74f01cdca0da46825c5ba2.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "近年来美股美债择时必要性提升 近年来高通胀中枢抬升、主要央行货币政策频繁切换，美股与美债市场收益波动较大，股债相关性亦波动较大。鉴于此，本文从宏观角度出发，探究宏观事件对资产价格的影响，构建美股、美债择时框架，对两类资产分别设置交易信号，并构建综合的股债择时组合。 经济增长、...",
-  "definition": "近年来美股美债择时必要性提升 近年来高通胀中枢抬升、主要央行货币政策频繁切换，美股与美债市场收益波动较大，股债相关性亦波动较大。鉴于此，本文从宏观角度出发，探究宏观事件对资产价格的影响，构建美股、美债择时框架，对两类资产分别设置交易信号，并构建综合的股债择时组合。 经济增长、...",
-  "calc_expr": "待公式：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_9006f52d（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-12-05，26页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "80ef3c59a529432c",
-  "evidence_tier": "model_level_only",
-  "abstract": "近年来美股美债择时必要性提升 近年来高通胀中枢抬升、主要央行货币政策频繁切换，美股与美债市场收益波动较大，股债相关性亦波动较大。鉴于此，本文从宏观角度出发，探究宏观事件对资产价格的影响，构建美股、美债择时框架，对两类资产分别设置交易信号，并构建综合的股债择时组合。 经济增长、...",
-  "validator_report": {
-   "factor_name": "hibor_9006f52d",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
   "factor_name": "hibor_d9b189f6",
   "category": "低波动因子",
   "hypothesis_tag": "券商研报-低波动",
@@ -1348,7 +1081,7 @@
   "definition": "宏观驱动策略 自2016年3月初至2026年11月30日，综合模型超额年化收益率3.88%，超额波动率7.57%，信息比率0.51，最大回撤16.29%，IC均值4.02%，ICIR15.25%，年化换手3.29倍。模型在2026年12月份推荐的行业包括建材、基础化工、通信、电子、国防...",
   "calc_expr": "待公式：华福证券-12月行业配置重点推荐周期板块——行业配置策略月度报告（2026/12）（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -1424,95 +1157,6 @@
   }
  },
  {
-  "factor_name": "hibor_55a9c538",
-  "category": "特色因子",
-  "hypothesis_tag": "券商研报-特色",
-  "source_type": "券商研报",
-  "source_title": "国金证券-大模型赋能投研系列之三十五：量化研究员Skills与策略自主迭代Agent",
-  "authors_institution": "国金证券 高智威",
-  "source_url": "https://www.hibor.com.cn/data/f6d521bc3280a7b9641a137625cf7156.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "目标导向的量化研究员Skills设计 量化研究的核心难点，在于将零散的策略灵感转化为可独立检验、可反复复现的研究任务。网页聊天适合梳理思路与生成代码，具备文件与执行权限的AIAgent能够进一步读取数据、运行回测并排查报错，但二者均难以保证多轮试验中的口径一致。在此基础上，量化研究员S...",
-  "definition": "目标导向的量化研究员Skills设计 量化研究的核心难点，在于将零散的策略灵感转化为可独立检验、可反复复现的研究任务。网页聊天适合梳理思路与生成代码，具备文件与执行权限的AIAgent能够进一步读取数据、运行回测并排查报错，但二者均难以保证多轮试验中的口径一致。在此基础上，量化研究员S...",
-  "calc_expr": "待公式：国金证券-大模型赋能投研系列之三十五：量化研究员Skills与策略自主迭代Agent（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：国金证券-大模型赋能投研系列之三十五：量化研究员Skills与策略自主迭代Agent，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_55a9c538（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-12-04，19页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "786ac869838193c9",
-  "evidence_tier": "model_level_only",
-  "abstract": "目标导向的量化研究员Skills设计 量化研究的核心难点，在于将零散的策略灵感转化为可独立检验、可反复复现的研究任务。网页聊天适合梳理思路与生成代码，具备文件与执行权限的AIAgent能够进一步读取数据、运行回测并排查报错，但二者均难以保证多轮试验中的口径一致。在此基础上，量化研究员S...",
-  "validator_report": {
-   "factor_name": "hibor_55a9c538",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
   "factor_name": "hibor_2649a08c",
   "category": "特色因子",
   "hypothesis_tag": "券商研报-特色",
@@ -1526,7 +1170,7 @@
   "definition": "港股市场11月概览：成交放量回升，板块极致分化 2026年以来（截至11月30日），恒生指数累计下跌10.6%，上证指数下跌7.4%。横向对比全球市场，2026年以来美股表现依旧亮眼，标普500与纳斯达克分别累计上涨7.5%和5.3%；而恒生科技指数受美债收益率高企以及互联网和车企盈利...",
   "calc_expr": "待公式：开源证券-金融工程定期：港股量化，11月组合超额0.15%，12月组合维持大盘价值（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -1615,7 +1259,7 @@
   "definition": "过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为1.75%、2.76%、5.15%和5.93%。中信行业指数涨多跌少。通信、电子、计算机、机械、国防军工等23个行业指数上涨，其中通信行业指数涨幅最大,周涨幅达16.92%。电力及公用事业、煤炭、交通运输、银行、...",
   "calc_expr": "待公式：国金证券-量化观市：超跌反弹行情下关注选股因子有效性变化（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -1704,7 +1348,7 @@
   "definition": "主要宽基指数 沪深300、上证指数中长线看多信号于2026/11/30日发出，分别结束了8月31日、9月24日以来的下跌信号状态。 当前两个指数价格均站上基准均线，技术形态健康得分也越过恢复线，价格与形态条件同时满足，触发看多。 银行行业指数 银行指数看多...",
   "calc_expr": "待公式：华西证券-主要宽基触发看多信号——量化技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要含「看多」措辞（择时/信号类）；direction=positive 按原文措辞记录，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -1793,7 +1437,7 @@
   "definition": "摘要 公募基金仓位及行业配置高频探测 截至2026年11月27日，全市场主动权益基金平均仓位77.95%，较于上一周仓位小幅下降0.25%，较一个月前仓位下降2.11%。 分行业来看，最近一周主动权益基金主要加仓银行、传媒、石油石化等行业，仓位分别上升0.16%、0...",
   "calc_expr": "待公式：西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -1882,7 +1526,7 @@
   "definition": "中证综合债净价指数 指数看空信号于2026/11/13发出，信号发出当天短中期上行结构转弱、均线支撑失守，形态层面的支撑逐一失效。 未来转入看多需要满足收盘收复基准均线、技术形态健康得分越过恢复线等条件。当前技术形态健康得分高于恢复线，但价格条件未满足，仍保持看空信号。...",
   "calc_expr": "待公式：华西证券-债券指数技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "摘要同时出现「看多/看空」（择时信号随市况切换）；direction=positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -1971,7 +1615,7 @@
   "definition": "存量博弈下，历史修复阶段的小微盘表现 11月16日至20日，中证全指下跌6.19%，A股整体处于调整阶段。在存量资金为主、领涨行业尚不明朗的环境下，可先观察主要宽基能否企稳，再看上涨是否扩展到更多行业和个股。若市场企稳回升、上涨范围扩大，小微盘相较大盘有望展现更强的修复弹性。...",
   "calc_expr": "待公式：国金证券-量化掘基系列之四十九：小微盘修复孕育配置机遇，抽样复制不输增强（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -2060,7 +1704,7 @@
   "definition": "公募基金仓位及行业配置高频探测 截至2026年11月20日，全市场主动权益基金平均仓位78.16%，较于上一周仓位小幅下降0.38%，较一个月前仓位下降4.23%。 分行业来看，最近一周主动权益基金主要加仓家电、医药、机械等行业，仓位分别上升0.18%、0.12%、0.11%...",
   "calc_expr": "待公式：西南证券-周度量化信号跟踪（11.16~11.20）：因子表现、基金仓位及A股择时（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -2149,7 +1793,7 @@
   "definition": "摘要 过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为0.4%、-1.53%、-7.09%和-11.14%。中信行业指数跌多涨少。银行、家电、食品饮料、交通运输、非银行金融等6个行业指数上涨，其中银行行业指数涨幅最大,周涨幅达3.21%。计算机、通信...",
   "calc_expr": "待公式：国金证券-量化观市：轮动信号已切换至茅指数（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -2225,95 +1869,6 @@
   }
  },
  {
-  "factor_name": "hibor_2ac8fb20",
-  "category": "特色因子",
-  "hypothesis_tag": "券商研报-特色",
-  "source_type": "券商研报",
-  "source_title": "财通证券-市场成交低迷，公募指增超额分化严重",
-  "authors_institution": "财通证券 缪铃凯，韩乾，姚远超",
-  "source_url": "https://www.hibor.com.cn/data/c980f6295846f3b22d44a77531bc7054.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "核心观点 本周市场指数表现：截至2026-11-20，本周上证指数下跌2.77%，深证成指下跌6.49%，沪深300下跌1.54%，市场参与度低成交低迷，小市值股票跌幅较大。 从估值分位点来看，宽基指数中，上证指数PB近十年分位点为8.3%，深证成指近十年分位点为12.4%，...",
-  "definition": "核心观点 本周市场指数表现：截至2026-11-20，本周上证指数下跌2.77%，深证成指下跌6.49%，沪深300下跌1.54%，市场参与度低成交低迷，小市值股票跌幅较大。 从估值分位点来看，宽基指数中，上证指数PB近十年分位点为8.3%，深证成指近十年分位点为12.4%，...",
-  "calc_expr": "待公式：财通证券-市场成交低迷，公募指增超额分化严重（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：财通证券-市场成交低迷，公募指增超额分化严重，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_2ac8fb20（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-11-20，13页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "1f4230d4d26b3567",
-  "evidence_tier": "model_level_only",
-  "abstract": "核心观点 本周市场指数表现：截至2026-11-20，本周上证指数下跌2.77%，深证成指下跌6.49%，沪深300下跌1.54%，市场参与度低成交低迷，小市值股票跌幅较大。 从估值分位点来看，宽基指数中，上证指数PB近十年分位点为8.3%，深证成指近十年分位点为12.4%，...",
-  "validator_report": {
-   "factor_name": "hibor_2ac8fb20",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
   "factor_name": "hibor_e1ec05e7",
   "category": "盈利质量因子",
   "hypothesis_tag": "券商研报-盈利质量",
@@ -2327,7 +1882,7 @@
   "definition": "截至2026/11/13，本期模型以科技（通信、电子、计算机）为主，辅以医药（医药生物）与周期（房地产、有色金属)。通信的得分主要来自业绩超预期，现价仍明显低于成本，换手回升是唯一拖累;电子同由业绩超预期驱动，短期动量回暖，无明显短板。计算机换手率降幅全场最大，但一致预期与业绩超预期仅微幅为正，...",
   "calc_expr": "待公式：国金证券-行业轮动双周度跟踪：以科技为主，辅以医药周期（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -2416,7 +1971,7 @@
   "definition": "截至2026年11月16日，近1月可转债等权指数（889033.WI）下跌2.88%，可转债高价指数（889041.WI）下跌5.06%，中价指数（889042.WI）下跌1.55%，低价指数（889043.WI）下跌2.39%，可转债正股等权指数（889035.WI）下跌5.20%。...",
   "calc_expr": "待公式：开源证券-金融工程定期：11月转债配置，市场回撤释放估值压力，关注偏债低估风格（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -2505,7 +2060,7 @@
   "definition": "中证综合债净价指数 指数看空信号于2026/11/13发出，信号发出当天短中期上行结构转弱、均线支撑失守，形态层面的支撑逐一失效。 未来转入看多需要冷静期已满、收盘收复基准均线、技术形态健康得分越过恢复线三者同时成立。当前技术形态健康得分高于恢复线，但价格条件未满足，且冷静期...",
   "calc_expr": "待公式：华西证券-债券指数技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "摘要同时出现「看多/看空」（择时信号随市况切换）；direction=positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -2594,7 +2149,7 @@
   "definition": "公募基金仓位及行业配置高频探测：截至2026年11月13日，全市场主动权益基金平均仓位78.60%，较于上一周仓位基本没有变化。 分行业来看，最近一周主动权益基金主要加仓医药、商贸零售、纺织服装等行业，仓位分别上升0.15%、0.15%、0.13%；最近一周主动权益基金主要减仓电子、通...",
   "calc_expr": "待公式：西南证券-因子表现跟踪与基金仓位探测周跟踪：因子表现跟踪与基金仓位高频探测（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -2683,7 +2238,7 @@
   "definition": "银行行业指数 银行指数看多信号于2026/7/15发出。当日银行指数价格站上5日、10日均线确认短期强势，成交量温和放大，短中期趋势全面转多。 当前银行指数价格在均线上方3.8%、技术形态健康得分分位数99%，远高于弱势区域门槛，两个条件看空均未满足，继续保持看多。...",
   "calc_expr": "待公式：华西证券-AI技术分析择时观点（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "摘要同时出现「看多/看空」（择时信号随市况切换）；direction=positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",
@@ -2759,95 +2314,6 @@
   }
  },
  {
-  "factor_name": "hibor_8865bfb1",
-  "category": "特色因子",
-  "hypothesis_tag": "券商研报-特色",
-  "source_type": "券商研报",
-  "source_title": "东吴证券-资产配置系列之三：如何构建统一的风格轮动和行业配置框架？",
-  "authors_institution": "东吴证券 于明明",
-  "source_url": "https://www.hibor.com.cn/data/1bffccda706446c1f2c687d9fad04057.html",
-  "access_status": "public_prose_archive",
-  "evidence_level": "prose_archive",
-  "financial_logic": "复盘2012年以来A股行业表现，不同市场阶段行业收益分化显著，领先行业呈现明显的阶段性特征。2013年，移动互联网产业快速发展，传媒行业全年上涨107.02%，而煤炭行业受需求偏弱等因素影响下跌42.66%，两者收益相差149.68个百分点；2018年市场整体调整期间，社会服务行业下跌10.61...",
-  "definition": "复盘2012年以来A股行业表现，不同市场阶段行业收益分化显著，领先行业呈现明显的阶段性特征。2013年，移动互联网产业快速发展，传媒行业全年上涨107.02%，而煤炭行业受需求偏弱等因素影响下跌42.66%，两者收益相差149.68个百分点；2018年市场整体调整期间，社会服务行业下跌10.61...",
-  "calc_expr": "待公式：东吴证券-资产配置系列之三：如何构建统一的风格轮动和行业配置框架？（慧博公开摘要未给完整算式，需 PDF 原文）",
-  "direction": "positive",
-  "direction_basis": "",
-  "formula_versions": [
-   {
-    "version_label": "broker_public_abstract",
-    "raw_formula": "摘要未给出算式（原文：东吴证券-资产配置系列之三：如何构建统一的风格轮动和行业配置框架？，需取 PDF 正文）",
-    "normalized_formula": "待公式：hibor_8865bfb1（摘要仅给方向性结论）",
-    "source_page_table": "慧博摘要（2026-11-14，30页）"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "N/A",
-    "meaning": "摘要未给变量表，需查原文"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   },
-   {
-    "field": "季度财报（按公告日 PIT 合并）",
-    "data_category": "财务基本面",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "摘要未披露（需查原文）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "model_level",
-   "source_evidence": "abstract"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
-   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
-   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分"
-  },
-  "screening_status": "rejected",
-  "needs_human_review_reasons": [
-   "公开摘要无完整公式",
-   "证据为 prose 级（慧博公开摘要/详情页）"
-  ],
-  "open_issues": [
-   "公式/变量表需原文确认（慧博 PDF 需登录）"
-  ],
-  "_fingerprint": "31bfde4e9e43e996",
-  "evidence_tier": "model_level_only",
-  "abstract": "复盘2012年以来A股行业表现，不同市场阶段行业收益分化显著，领先行业呈现明显的阶段性特征。2013年，移动互联网产业快速发展，传媒行业全年上涨107.02%，而煤炭行业受需求偏弱等因素影响下跌42.66%，两者收益相差149.68个百分点；2018年市场整体调整期间，社会服务行业下跌10.61...",
-  "validator_report": {
-   "factor_name": "hibor_8865bfb1",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [
-    "公式为占位符或未明确定义 (broker_public_abstract)",
-    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
-   ],
-   "needs_human_review_reasons": [
-    "公开摘要无完整公式",
-    "证据为 prose 级（慧博公开摘要/详情页）"
-   ],
-   "recommended_status": "rejected",
-   "review_priority": null
-  }
- },
- {
   "factor_name": "hibor_c8aa39d1",
   "category": "特色因子",
   "hypothesis_tag": "券商研报-特色",
@@ -2861,7 +2327,7 @@
   "definition": "投资要点： 供给端：前沿管线储备与三重效率优势，构筑中国创新药全球竞争力。国内创新药研发已从单一小分子、PD-1单抗拓展至ADC、双抗、多肽、小核酸、CAR-T等多元平台，在研管线合计占全球同类近三分之一，其中ADC管线数量居全球首位。效率壁垒同样难以复制：IND审评时限缩短至30日，...",
   "calc_expr": "待公式：国金证券-量化掘基系列之四十八：创新药全球价值重估，商业化兑现开启新周期（慧博公开摘要未给完整算式，需 PDF 原文）",
   "direction": "positive",
-  "direction_basis": "",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
   "formula_versions": [
    {
     "version_label": "broker_public_abstract",

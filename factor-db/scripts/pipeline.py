@@ -7,10 +7,12 @@
   2. auto_triage.py             必跑：摘要打分为"含因子清单"的概率，省掉人读 27 条摘要
   3. auto_harvest.py            选跑（--harvest）：下 PDF + 抽关键页 + 量因子密度
   4. extract_candidate_blocks.py 选跑（--blocks）：关键页压成"定义块"（-83% token）
-  5. ingest_round1.py           必跑：validator → SQLite 去重 → round1_validated.json
-  6. normalize_calc_expr.py      必跑：中文变量 → ASCII 字段名（--apply）
-  7. score_dict.py              必跑：打分并回写字典 + --sync-db 同步看板库
-  8. export_all.py              必跑：CSV / FactorLab / dashboard
+  5. broker_pool_to_records.py   必跑（--apply）：候选池非跟踪类 → 标准记录 → 字典
+  6. ingest_round1.py           必跑：validator → SQLite 去重 → round1_validated.json
+  7. ingest_round2.py           必跑：券商研报种子记录（round2_broker_records）校验入库
+  8. normalize_calc_expr.py     必跑：中文变量 → ASCII 字段名（--apply）
+  9. score_dict.py              必跑：打分并回写字典 + --sync-db 同步看板库
+ 10. export_all.py              必跑：CSV / FactorLab / dashboard
 
 只用已有脚本编排，不加新判断逻辑。每步失败即停并标出是哪步。
 
@@ -39,6 +41,8 @@ STEPS = {
     "broker": ("broker_search.py", ["10"]),
     "broker_enrich": ("broker_enrich.py", []),
     "broker_tracking": ("broker_tracking.py", []),
+    # 2026-12-22：候选池里 is_diary=False 的研报 → 标准记录 → 因子字典（--apply）
+    "broker_pool": ("broker_pool_to_records.py", ["--apply"]),
     "ingest": ("ingest_round1.py", []),
     "ingest2": ("ingest_round2.py", []),
     # 2026-12-22：把「标准化」「打分回写」接进主流水线（原来只能手动跑）
@@ -85,7 +89,7 @@ def main() -> int:
         plan += ["blocks"]
     if args.broker:
         plan += ["broker", "broker_enrich"]
-    plan += ["broker_tracking", "ingest", "ingest2", "normalize", "score", "export"]
+    plan += ["broker_tracking", "broker_pool", "ingest", "ingest2", "normalize", "score", "export"]
 
     print("plan:", " -> ".join(plan))
     if args.dry_run:
