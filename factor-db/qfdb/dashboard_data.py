@@ -58,6 +58,11 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
             "score_completeness": r.get("score_evidence_completeness"),
             # 打分降级为「复核优先级」后的排序键（P1..P4），不做准入闸
             "review_priority": r.get("review_priority"),
+            # 2026-12-22 标准化产物（scripts/normalize_calc_expr.py + config/field_map.yaml）
+            "std_status": r.get("std_status"),
+            "std_in_panel": r.get("std_in_panel"),
+            "std_fields": r.get("std_fields") or [],
+            "std_formula": r.get("std_formula"),
         })
 
     payload = {

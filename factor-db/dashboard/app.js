@@ -98,6 +98,7 @@ function renderTable() {
 
 function detail(x) {
   const m = x.metrics || {};
+  const pri = x.review_priority || "-";
   const metricRows = [
     ["IC", m.ic_mean], ["RankIC", m.rank_ic_mean], ["ICIR", m.icir], ["t", m.t_stat], ["L/S 收益", m.ls_return],
   ].filter(([, v]) => v !== null && v !== undefined && v !== "");
@@ -107,6 +108,7 @@ function detail(x) {
       <div class="k">方向</div><div><code>${esc(x.direction)}</code>　<span class="mono">${esc(x.direction_basis || "（无依据说明）")}</span></div>
       <div class="k">原文公式</div><div class="mono">${esc(x.raw_formula)}</div>
       <div class="k">标准化公式</div><div class="mono">${esc(x.normalized_formula)}</div>
+      <div class="k">ASCII 字段公式</div><div class="mono">${esc(x.std_formula || "-")}${x.std_status ? ` <span class="tag">${esc(x.std_status)}</span>` : ""}${x.std_in_panel === true ? ` <span class="tag">面板可得</span>` : ""}${(x.std_fields && x.std_fields.length) ? `<br><span class="mono">字段：${esc(x.std_fields.join(", "))}</span>` : ""}</div>
       <div class="k">变量</div><div>${vars}</div>
       <div class="k">金融逻辑</div><div>${esc(x.financial_logic)}</div>
       <div class="k">样本期</div><div>${esc(x.sample_period)}</div>
