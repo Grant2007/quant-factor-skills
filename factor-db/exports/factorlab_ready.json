@@ -10,8 +10,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "df8a985b6a8b32b8",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "8ad2be314b484e30",
   "frozen_file": "factors/book_to_price.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -24,6 +24,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -37,8 +39,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "f677611a10eea7b4",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "c6367fdb8b8b4c18",
   "frozen_file": "factors/sales_to_price.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -51,6 +53,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -64,8 +68,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "4e649850b0fda307",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "a47839856672b844",
   "frozen_file": "factors/earnings_yield.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -78,6 +82,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -91,8 +97,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "ef06c74739523cb3",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "df6893bb90f178b4",
   "frozen_file": "factors/dividend_yield.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -105,6 +111,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -119,8 +127,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "93ca9b48d1937639",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "64a38f60b61572c0",
   "frozen_file": "factors/roa.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -133,6 +141,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -147,8 +157,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "7b8232bc65f1de63",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "78aa6fd5680d69f6",
   "frozen_file": "factors/roe.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -161,6 +171,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -174,8 +186,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "b63f2b5697f0be31",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "156846950a39ef53",
   "frozen_file": "factors/gross_margin.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -188,6 +200,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -201,8 +215,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "8bc912dbbb1673e9",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "d929a4513eb21220",
   "frozen_file": "factors/net_margin.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -215,6 +229,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -228,8 +244,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "ac7f62f8d1d32ee8",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "9945aca5bac1ccc4",
   "frozen_file": "factors/asset_turnover.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -242,6 +258,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -255,8 +273,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "777e8c0584ac7e02",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "1091191b4e5e8c5c",
   "frozen_file": "factors/cfo_to_net_income.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -269,6 +287,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -279,8 +299,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "8983eff1a2db8dac",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "1be2c9724ecde9cc",
   "frozen_file": "factors/percent_accruals.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -293,6 +313,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -306,8 +328,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "6b567c38825d0c71",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "3e8a97f7596f02c3",
   "frozen_file": "factors/receivables_to_profit.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -320,6 +342,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -334,8 +358,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "26f86d844811e154",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "722fe8bc2c65bd16",
   "frozen_file": "factors/working_capital_to_sales.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -348,6 +372,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -360,8 +386,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "27f85d4cf15fb942",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "67edc9600be50d49",
   "frozen_file": "factors/sales_growth.json",
   "category": "成长因子",
   "frequency": "日频",
@@ -374,6 +400,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -386,8 +414,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "779d69b03681eb18",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "1a494e16cc05be96",
   "frozen_file": "factors/earnings_growth.json",
   "category": "成长因子",
   "frequency": "日频",
@@ -400,6 +428,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -412,8 +442,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "f1e826b83845852a",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "c565a82e3238d5b9",
   "frozen_file": "factors/asset_growth.json",
   "category": "成长因子",
   "frequency": "日频",
@@ -426,6 +456,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -438,8 +470,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "a26159752b5462a7",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "5b807af9a36d576a",
   "frozen_file": "factors/delta_gross_margin.json",
   "category": "成长因子",
   "frequency": "日频",
@@ -452,6 +484,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -462,8 +496,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "977b128f095b5a9d",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "2655820c86d9cfab",
   "frozen_file": "factors/standardized_earnings_surprise.json",
   "category": "成长因子",
   "frequency": "日频",
@@ -476,6 +510,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -486,8 +522,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "99d92287b9cb27f4",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "3b3c29df2dc8767d",
   "frozen_file": "factors/earnings_variability.json",
   "category": "成长因子",
   "frequency": "日频",
@@ -500,6 +536,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -513,8 +551,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "6c13a545713431b4",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "8f8ebdf593821719",
   "frozen_file": "factors/market_beta.json",
   "category": "低波动因子",
   "frequency": "日频",
@@ -527,6 +565,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -540,8 +580,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "ac0b4d3ca6e0751a",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "14cf84db391afe21",
   "frozen_file": "factors/debt_to_asset.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -554,6 +594,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -567,8 +609,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "1761dc650ff0d830",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "7fedeadea09819f5",
   "frozen_file": "factors/current_ratio.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -581,6 +623,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -593,8 +637,8 @@
   "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "e40a6f0e341734b7",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "8455795f536f4a01",
   "frozen_file": "factors/momentum_12_1.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -607,6 +651,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -619,8 +665,8 @@
   "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "367b6bd872684da1",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "460c14fb6b04be5e",
   "frozen_file": "factors/reversal_1m.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -633,6 +679,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -643,8 +691,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "a202ddc15305bfa0",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "21107e23c294f40e",
   "frozen_file": "factors/bollinger_zscore.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -657,6 +705,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -667,8 +717,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "6bfc48984ca0f2c0",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "833bb729992f8437",
   "frozen_file": "factors/ppo.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -681,6 +731,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -693,8 +745,8 @@
   "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "b3596001a30d92ee",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "b1e0bcaea59c158a",
   "frozen_file": "factors/lottery_max.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -707,6 +759,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -717,8 +771,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "5dd52da79292279b",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "61de67d9caf5a4af",
   "frozen_file": "factors/inter_bp_mom.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -731,6 +785,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -741,8 +797,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "e11f0a59887d2093",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "1f646d2bc19a611a",
   "frozen_file": "factors/inter_bp_roa.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -755,6 +811,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -765,8 +823,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "a2045dc56bb0d062",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "6443d07310677dc2",
   "frozen_file": "factors/inter_bp_gm.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -779,6 +837,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -791,8 +851,8 @@
   "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "5609ef117374cdc1",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "320fe284033afe6d",
   "frozen_file": "factors/inter_gm_turnover.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -805,6 +865,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -815,8 +877,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "080d19090bec74e5",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "143c5a00027aace0",
   "frozen_file": "factors/inter_beta_max.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -829,6 +891,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -839,8 +903,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "971dc1d37d41d14a",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "84797f2db5e1eefa",
   "frozen_file": "factors/inter_mom_rev.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -853,6 +917,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -863,8 +929,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "920eee23cf000304",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "a9e6e7e6b318b3be",
   "frozen_file": "factors/inter_mom_sue.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -877,6 +943,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "qualified_candidate"
  },
  {
@@ -887,8 +955,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "c5dbbbb29e50982a",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "243a6e2fe24a164c",
   "frozen_file": "factors/inter_max_strev.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -901,6 +969,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "qualified_candidate"
  },
  {
@@ -911,8 +981,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "7ddb59668920053d",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "26459993edea0b72",
   "frozen_file": "factors/inter_mom_epsvol.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -925,6 +995,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -935,8 +1007,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "c337b9de302804d1",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "7394a45ade4fd3e3",
   "frozen_file": "factors/inter_bp_sg.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -949,6 +1021,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -959,8 +1033,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "d3b68af960bf3684",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "a34b3abd71949a15",
   "frozen_file": "factors/inter_sue_epsvol.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -973,6 +1047,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -983,8 +1059,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "5ccb06b6ff2ad5bb",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "ae7762534869e49b",
   "frozen_file": "factors/inter_bp_cfo.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -997,6 +1073,8 @@
   "label_horizon": 20,
   "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
   "source_url": "https://arxiv.org/abs/2607.20168",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1007,8 +1085,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "81382ffd4506ec66",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "5791e545b46e76fe",
   "frozen_file": "factors/lex_momentum.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -1021,6 +1099,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1031,8 +1111,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "2e44e7f516d42a9e",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "f09f7b24f8d6518c",
   "frozen_file": "factors/lex_realized_vol.json",
   "category": "低波动因子",
   "frequency": "日频",
@@ -1045,6 +1125,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1055,8 +1137,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "ff660e0325b1c766",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "77fb0d91e7f037f5",
   "frozen_file": "factors/lex_trend_slope.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -1069,6 +1151,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1079,8 +1163,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "275adc6899bf31e4",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "8a84a2a1ad0a3688",
   "frozen_file": "factors/lex_trend_strength.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -1093,6 +1177,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1103,8 +1189,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "48e42531253cb59e",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "983c2f740a2b4129",
   "frozen_file": "factors/lex_range_position.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -1117,6 +1203,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1127,8 +1215,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "411bbac567aecfbf",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "ad9659cb7b259e66",
   "frozen_file": "factors/lex_updown_balance.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -1141,6 +1229,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1151,8 +1241,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "4e00e0b649e78142",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "6068d264e79bbaee",
   "frozen_file": "factors/lex_return_balance.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -1165,6 +1255,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1175,8 +1267,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "98062e4791f5040e",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "aa96167316e3368b",
   "frozen_file": "factors/lex_relative_volume.json",
   "category": "流动性因子",
   "frequency": "日频",
@@ -1189,6 +1281,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1199,8 +1293,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "eb766bec4d92fef5",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "079558fd74c984f8",
   "frozen_file": "factors/lex_volume_variability.json",
   "category": "流动性因子",
   "frequency": "日频",
@@ -1213,6 +1307,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1223,8 +1319,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "e436db7494c01b02",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "10ae0efa2eb91f65",
   "frozen_file": "factors/lex_volume_trend.json",
   "category": "流动性因子",
   "frequency": "日频",
@@ -1237,6 +1333,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1247,8 +1345,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "4583fdda5a01b470",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "bcf6f64d59001617",
   "frozen_file": "factors/lex_price_volume_confirmation.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -1261,6 +1359,8 @@
   "label_horizon": 20,
   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
   "source_url": "https://arxiv.org/abs/2612.23417",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1273,8 +1373,8 @@
   "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:07:51Z",
-  "record_sha256": "22d778c26396f6ac",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "d59be8c328f2f493",
   "frozen_file": "factors/audit_book_to_price.json",
   "category": "估值因子",
   "frequency": "月频",
@@ -1287,6 +1387,8 @@
   "label_horizon": 20,
   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
   "source_url": "https://arxiv.org/abs/2610.01213",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1300,8 +1402,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:10:17Z",
-  "record_sha256": "135aa71dc6c81d3f",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "eb05b43111e242a8",
   "frozen_file": "factors/audit_earnings_yield.json",
   "category": "估值因子",
   "frequency": "月频",
@@ -1314,6 +1416,8 @@
   "label_horizon": 20,
   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
   "source_url": "https://arxiv.org/abs/2610.01213",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1327,8 +1431,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "2eafe90d0fa99e64",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "e5697afc250b9c1a",
   "frozen_file": "factors/audit_dividend_yield.json",
   "category": "估值因子",
   "frequency": "月频",
@@ -1341,6 +1445,8 @@
   "label_horizon": 20,
   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
   "source_url": "https://arxiv.org/abs/2610.01213",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1351,8 +1457,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "64c8c9d55ef935da",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "7e82f361922df21f",
   "frozen_file": "factors/audit_mom_12_1.json",
   "category": "动量与反转因子",
   "frequency": "月频",
@@ -1365,6 +1471,8 @@
   "label_horizon": 20,
   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
   "source_url": "https://arxiv.org/abs/2610.01213",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1375,8 +1483,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "193aa38407efcd88",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "943c3034c86fed21",
   "frozen_file": "factors/audit_mom_6_1.json",
   "category": "动量与反转因子",
   "frequency": "月频",
@@ -1389,6 +1497,8 @@
   "label_horizon": 20,
   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
   "source_url": "https://arxiv.org/abs/2610.01213",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1399,8 +1509,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "a7c1d7fb671d13b0",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "7c46951857cbec78",
   "frozen_file": "factors/audit_reversal_1m.json",
   "category": "动量与反转因子",
   "frequency": "月频",
@@ -1413,6 +1523,8 @@
   "label_horizon": 20,
   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
   "source_url": "https://arxiv.org/abs/2610.01213",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1423,8 +1535,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "59124b838f80790b",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "b82d1304f764c6b2",
   "frozen_file": "factors/audit_low_volatility.json",
   "category": "低波动因子",
   "frequency": "月频",
@@ -1437,6 +1549,8 @@
   "label_horizon": 20,
   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
   "source_url": "https://arxiv.org/abs/2610.01213",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1447,8 +1561,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "e1273cdd2e7a7318",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "847bdebe25ce0d67",
   "frozen_file": "factors/audit_small_size.json",
   "category": "特色因子",
   "frequency": "月频",
@@ -1461,6 +1575,8 @@
   "label_horizon": 20,
   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
   "source_url": "https://arxiv.org/abs/2610.01213",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1473,8 +1589,8 @@
   "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "27ada9f670b9e090",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "d9beb4f5183a93ef",
   "frozen_file": "factors/audit_low_turnover.json",
   "category": "流动性因子",
   "frequency": "月频",
@@ -1487,6 +1603,8 @@
   "label_horizon": 20,
   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
   "source_url": "https://arxiv.org/abs/2610.01213",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1499,8 +1617,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:23:12Z",
-  "record_sha256": "0759349d9485a907",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "6845cbfc07633175",
   "frozen_file": "factors/mo_pe.json",
   "category": "估值因子",
   "frequency": "月频",
@@ -1513,6 +1631,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1525,8 +1645,8 @@
   "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:23:12Z",
-  "record_sha256": "36a1a61064749d32",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "d6bfd6cd8f3442e3",
   "frozen_file": "factors/mo_pb.json",
   "category": "估值因子",
   "frequency": "月频",
@@ -1539,6 +1659,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1551,8 +1673,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:23:12Z",
-  "record_sha256": "7095b6e8d22ae2f5",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "5aae57749d678425",
   "frozen_file": "factors/mo_ps.json",
   "category": "估值因子",
   "frequency": "月频",
@@ -1565,6 +1687,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1577,8 +1701,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:23:12Z",
-  "record_sha256": "78bee28cc67baf2f",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "a4e3512931b20e4f",
   "frozen_file": "factors/mo_pcf.json",
   "category": "估值因子",
   "frequency": "月频",
@@ -1591,6 +1715,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1601,8 +1727,8 @@
   "std_status": "unmapped",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "2c1bcbb25000207d",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "74acdbbfdb768903",
   "frozen_file": "factors/mo_return.json",
   "category": "动量与反转因子",
   "frequency": "月频",
@@ -1615,6 +1741,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1627,8 +1755,8 @@
   "std_status": "partial",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:17:28Z",
-  "record_sha256": "22cfc3511f8641b1",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "f2b589ca9f9be41e",
   "frozen_file": "factors/mo_turnover.json",
   "category": "流动性因子",
   "frequency": "月频",
@@ -1641,6 +1769,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1651,8 +1781,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "08ed69c9945de5f1",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "662c8681257a88d2",
   "frozen_file": "factors/mo_volatility.json",
   "category": "低波动因子",
   "frequency": "月频",
@@ -1665,6 +1795,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1675,8 +1807,8 @@
   "std_status": "unmapped",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "9bdcd62178d49c63",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "5fd9dfce70099ab5",
   "frozen_file": "factors/mo_mom_3m.json",
   "category": "动量与反转因子",
   "frequency": "月频",
@@ -1689,6 +1821,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1699,8 +1833,8 @@
   "std_status": "unmapped",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "2a79aa06f80a45d0",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "93aceb4b44ba3ed2",
   "frozen_file": "factors/mo_mom_6m.json",
   "category": "动量与反转因子",
   "frequency": "月频",
@@ -1713,6 +1847,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1723,8 +1859,8 @@
   "std_status": "unmapped",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "a24e54de013c6959",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "2df2d3df8c525ce2",
   "frozen_file": "factors/mo_mom_12m.json",
   "category": "动量与反转因子",
   "frequency": "月频",
@@ -1737,6 +1873,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1749,8 +1887,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "f37ae98d1a691a9f",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "18c78c03e8bdd1bd",
   "frozen_file": "factors/mo_roe.json",
   "category": "盈利质量因子",
   "frequency": "月频",
@@ -1763,6 +1901,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1773,8 +1913,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "3d0558c36cdfa8a4",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "9157d159a62d9e04",
   "frozen_file": "factors/mo_np_margin.json",
   "category": "盈利质量因子",
   "frequency": "月频",
@@ -1787,6 +1927,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1799,8 +1941,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "cecde43fd4e2dfd4",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "ec45bf4595502c33",
   "frozen_file": "factors/mo_log_mcap.json",
   "category": "特色因子",
   "frequency": "月频",
@@ -1813,6 +1955,8 @@
   "label_horizon": 20,
   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2606.12843",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1823,8 +1967,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "fc42f8185eee2cf5",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "71b9416adabac840",
   "frozen_file": "factors/macd.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -1837,6 +1981,8 @@
   "label_horizon": 20,
   "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2510.21147",
+  "hit_type": "method",
+  "is_factor_research": false,
   "screening_status": "needs_human_review"
  },
  {
@@ -1847,8 +1993,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "05218149dc1c61ba",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "8c6bed26c6af022d",
   "frozen_file": "factors/rsi.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -1861,6 +2007,8 @@
   "label_horizon": 20,
   "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2510.21147",
+  "hit_type": "method",
+  "is_factor_research": false,
   "screening_status": "needs_human_review"
  },
  {
@@ -1871,8 +2019,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "495aedf7c885b9f0",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "786bf6330ed372f8",
   "frozen_file": "factors/kdj.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -1885,6 +2033,8 @@
   "label_horizon": 20,
   "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
   "source_url": "https://arxiv.org/abs/2510.21147",
+  "hit_type": "method",
+  "is_factor_research": false,
   "screening_status": "needs_human_review"
  },
  {
@@ -1898,8 +2048,8 @@
   "std_status": "partial",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "4814ef4e90e39e04",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "1ef20b4fae8d9c5f",
   "frozen_file": "factors/dividend_yield_rankic.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -1912,6 +2062,8 @@
   "label_horizon": 20,
   "source_title": "源达信息-股息率因子的收益特征与两阶段策略：高股息选股中的动量筛选与组合表现",
   "source_url": "https://www.hibor.com.cn/data/787fa4fbf4ce16d424228a9fcc408a9b.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1925,8 +2077,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "e1242c776b7c8efd",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "984c305177a28478",
   "frozen_file": "factors/price_to_sales_ttm.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -1939,6 +2091,8 @@
   "label_horizon": 20,
   "source_title": "源达信息-金融工程研究：基于小费雪市销率理论的因子检测与组合策略研究",
   "source_url": "https://www.hibor.com.cn/data/613091f969a9462991981d5e53bc1a40.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -1951,8 +2105,8 @@
   "std_status": "partial",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:17:28Z",
-  "record_sha256": "70d949c258887388",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "fb42855bd4c64917",
   "frozen_file": "factors/dw_rpv.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -1965,6 +2119,8 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
   "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -1977,8 +2133,8 @@
   "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "d3163dc7248ab588",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "3b422d1b17dcacf5",
   "frozen_file": "factors/dw_gtr.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -1991,6 +2147,8 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
   "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -2005,8 +2163,8 @@
   "std_status": "partial",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:17:28Z",
-  "record_sha256": "74d59a99e8a3c35c",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "a0e540c6097a01c0",
   "frozen_file": "factors/dw_utd.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -2019,6 +2177,8 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
   "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -2031,8 +2191,8 @@
   "std_status": "partial",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:17:28Z",
-  "record_sha256": "ec06adb4d3b9902e",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "bfe8ff6d49c50bb7",
   "frozen_file": "factors/dw_momentum_volume_adjusted.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -2045,6 +2205,8 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“求索动量因子”系列研究（五）：成交量对动量因子的修正——殊途同归的聪明版（样本外更新）",
   "source_url": "https://www.hibor.com.cn/data/1491c03a1bf6eda964dd86619cdeadb4.html",
+  "hit_type": "factor_repro",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -2055,8 +2217,8 @@
   "std_status": "unmapped",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "9b647e100bfb5f2b",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "980de7db72883760",
   "frozen_file": "factors/dw_candle_five_price_proxy.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -2069,6 +2231,8 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线",
   "source_url": "https://www.hibor.com.cn/data/5dd912d980863ef1d47028c8152240d5.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -2079,8 +2243,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "f06aafa73530e444",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "7f35f390ec5c7e14",
   "frozen_file": "factors/dw_e2e_fundamental_nn.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -2093,6 +2257,8 @@
   "label_horizon": 20,
   "source_title": "东吴证券-金工专题报告：深度学习系列之六，端到端基本面因子——跳出人工公式，从原始财务科目中学习增量信号",
   "source_url": "https://www.hibor.com.cn/data/5ed15ec518d31600f3a880f185ee3975.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2103,8 +2269,8 @@
   "std_status": "unmapped",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "c1008dc71b5dbbf1",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "97eda3fa6854acc2",
   "frozen_file": "factors/ct_state_regression_relative_advantage.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -2117,6 +2283,8 @@
   "label_horizon": 20,
   "source_title": "财通证券-金融工程专题报告：从价格状态识别量价因子的相对优势",
   "source_url": "https://www.hibor.com.cn/data/a251520e36f3e1c08146f1224dd86d37.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2127,8 +2295,8 @@
   "std_status": "unmapped",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "11e660bf3b97c7c6",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "19f4cd3e534545b1",
   "frozen_file": "factors/hf_dividend_multi_factor_score.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -2141,6 +2309,8 @@
   "label_horizon": 20,
   "source_title": "华福证券-高股息成分股的多因子优选——红利股增强研究",
   "source_url": "https://www.hibor.com.cn/data/818046d704d78401a7ecf425a779ca40.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2151,8 +2321,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "b4b4d6ce105a53ce",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "78aa95b553293d31",
   "frozen_file": "factors/ky_smart_money_factor.json",
   "category": "流动性因子",
   "frequency": "高频/逐笔(不适用中低频)",
@@ -2165,6 +2335,8 @@
   "label_horizon": 20,
   "source_title": "开源证券-市场微观结构研究系列（35）：高频alpha挖掘，AI赋能深度学习框架搭建",
   "source_url": "https://www.hibor.com.cn/data/82c981ad385a8c625688d4b5d4f89ada.html",
+  "hit_type": "method",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2180,8 +2352,8 @@
   "std_status": "partial",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "4d2609cd43460e81",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "2949819697f56260",
   "frozen_file": "factors/hibor_924f158e.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -2194,6 +2366,8 @@
   "label_horizon": 20,
   "source_title": "华西证券-风格轮动选股策略",
   "source_url": "https://www.hibor.com.cn/data/5340e19b61c04879e0802d2e3b5c3f50.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "needs_human_review"
  },
  {
@@ -2204,8 +2378,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "70a6207227e242a6",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "222bd86231136771",
   "frozen_file": "factors/hibor_f751d0a4.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -2218,6 +2392,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-大模型赋能投研系列之三十八：指数、板块与ETF分析Agent2.0，从基本面分析到择时轮动策略",
   "source_url": "https://www.hibor.com.cn/data/f0170191b9cad2d700fd72320edb177f.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2232,8 +2408,8 @@
   "std_status": "partial",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "51b671d525c83690",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "0fd3dbbd6204b503",
   "frozen_file": "factors/hibor_d6d7fee4.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -2246,6 +2422,8 @@
   "label_horizon": 20,
   "source_title": "光大证券-量化选股系列报告之十六：绝对收益视角下的组合轮动",
   "source_url": "https://www.hibor.com.cn/data/aab000ae1be7315ed9c1ef4dc705e9dc.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "needs_human_review"
  },
  {
@@ -2258,8 +2436,8 @@
   "std_status": "partial",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:17:28Z",
-  "record_sha256": "9fbf0c07dde47497",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "ce56c89d7c68a520",
   "frozen_file": "factors/hibor_6cebfdfe.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -2272,6 +2450,8 @@
   "label_horizon": 20,
   "source_title": "华福证券-由指数四维状态驱动宽基择时",
   "source_url": "https://www.hibor.com.cn/data/37ff645786840dba7f6cd06a80f33a82.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "needs_human_review"
  },
  {
@@ -2284,8 +2464,8 @@
   "std_status": "partial",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "111a1834c9b4dae7",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "b2b53f9a44cc9c06",
   "frozen_file": "factors/hibor_ad6e2bdf.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2298,6 +2478,8 @@
   "label_horizon": 20,
   "source_title": "西南证券-ESG投资现状分析及多因子选股策略跟踪",
   "source_url": "https://www.hibor.com.cn/data/d0dde2d65bd4d5b72bad2b7a10f87167.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "needs_human_review"
  },
  {
@@ -2308,8 +2490,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "6ff24853191b829a",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "c0e6e0a479dd1383",
   "frozen_file": "factors/hibor_7fca5139.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2322,6 +2504,8 @@
   "label_horizon": 20,
   "source_title": "江海证券-市场主要宽基指数、极端走势及股指期货表现——市场情绪及择时系列报告",
   "source_url": "https://www.hibor.com.cn/data/58678a8071e63392de21bd889fb54254.html",
+  "hit_type": "market_view",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2332,8 +2516,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "b17f9210a77d6eef",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "7d848dbd0af77832",
   "frozen_file": "factors/hibor_3e41f407.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -2346,6 +2530,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-量化行业配置：行业基本面与预期类因子表现回暖",
   "source_url": "https://www.hibor.com.cn/data/1ecc868126fdbea196a10a7e48877215.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2356,8 +2542,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "c5b3e870fc06e966",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "7b82189cd30bce0a",
   "frozen_file": "factors/hibor_9006f52d.json",
   "category": "低波动因子",
   "frequency": "日频",
@@ -2370,6 +2556,8 @@
   "label_horizon": 20,
   "source_title": "开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略",
   "source_url": "https://www.hibor.com.cn/data/1c8746d92d74f01cdca0da46825c5ba2.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2380,8 +2568,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "fa0abe0d94247957",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "408ed921d7e13cf3",
   "frozen_file": "factors/hibor_55a9c538.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2394,6 +2582,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-大模型赋能投研系列之三十五：量化研究员Skills与策略自主迭代Agent",
   "source_url": "https://www.hibor.com.cn/data/f6d521bc3280a7b9641a137625cf7156.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2404,8 +2594,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "317fa4aca55d163d",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "740882903889aa03",
   "frozen_file": "factors/hibor_2ac8fb20.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2418,6 +2608,8 @@
   "label_horizon": 20,
   "source_title": "财通证券-市场成交低迷，公募指增超额分化严重",
   "source_url": "https://www.hibor.com.cn/data/c980f6295846f3b22d44a77531bc7054.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2428,8 +2620,8 @@
   "std_status": "unmapped",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "ae86cf60673bbd62",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "f36685175c2b3ce1",
   "frozen_file": "factors/hibor_8865bfb1.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2442,6 +2634,8 @@
   "label_horizon": 20,
   "source_title": "东吴证券-资产配置系列之三：如何构建统一的风格轮动和行业配置框架？",
   "source_url": "https://www.hibor.com.cn/data/1bffccda706446c1f2c687d9fad04057.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "needs_human_review"
  },
  {
@@ -2452,8 +2646,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "28c8002ef5c68d41",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "49b0f22a9a6aa0c4",
   "frozen_file": "factors/hibor_45ca8e9d.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2466,6 +2660,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-量化观市：Gemini Helium发布，提升多智能体并行效率",
   "source_url": "https://www.hibor.com.cn/data/e09ec86fecf6bb08d025c37dfbe83162.html",
+  "hit_type": "market_view",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2476,8 +2672,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "d1a1f7ca93aa8952",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "0bbd044bfcc5d7cc",
   "frozen_file": "factors/hibor_8bebef30.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2490,6 +2686,8 @@
   "label_horizon": 20,
   "source_title": "西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时",
   "source_url": "https://www.hibor.com.cn/data/6e3cd8990a955391a42df40666471095.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2500,8 +2698,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "0f680c18aeb6b1ef",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "1ae5d8a61f0d39ca",
   "frozen_file": "factors/hibor_d0c3382f.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -2514,6 +2712,8 @@
   "label_horizon": 20,
   "source_title": "东吴证券-“技术分析拥抱选股因子”2026年11月更新：强弱有季，方向不变——量价因子的月度效应",
   "source_url": "https://www.hibor.com.cn/data/dd96d6a9d4e7dfecc96b5d224929cd9f.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2524,8 +2724,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "128d36a30633c0a0",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "0c3382267d3c434b",
   "frozen_file": "factors/hibor_2df0d385.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2538,6 +2738,8 @@
   "label_horizon": 20,
   "source_title": "西南证券-因子选股系列：收益共振与网络中心性因子研究",
   "source_url": "https://www.hibor.com.cn/data/58855bf35247b03ecb802fbd8a506155.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2548,8 +2750,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "b618f73fa5aae033",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "317780dcc2c98d70",
   "frozen_file": "factors/hibor_b354f3dc.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -2562,6 +2764,8 @@
   "label_horizon": 20,
   "source_title": "开源证券-金融工程定期：12月转债配置，市场估值持续下行，关注偏股低估风格",
   "source_url": "https://www.hibor.com.cn/data/b7a305d0c54b58994035d6188a93111a.html",
+  "hit_type": "other",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2572,8 +2776,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "ee204752ac46b302",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "fc4450ecd0b9755e",
   "frozen_file": "factors/hibor_604126a9.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2586,6 +2790,8 @@
   "label_horizon": 20,
   "source_title": "华福证券-另类投资策略定期跟踪：A股情绪回暖，黄金看多因素增加",
   "source_url": "https://www.hibor.com.cn/data/7d3857d87bd02600eb6a0f48e469c24d.html",
+  "hit_type": "market_view",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2596,8 +2802,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "99071aabc1836777",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "49bbdd911f674627",
   "frozen_file": "factors/hibor_7655819b.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2610,6 +2816,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-量化观市：GPT~6.3 Astra发布，音视频理解与长任务能力增强",
   "source_url": "https://www.hibor.com.cn/data/47c94d2f908aa97d6a4afad7d3131906.html",
+  "hit_type": "market_view",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2620,8 +2828,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "853a3349b3f3a7cb",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "fc68b86483175c18",
   "frozen_file": "factors/hibor_97bfeca7.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -2634,6 +2842,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-主动量化组合跟踪：11月机器学习沪深300指增策略表现出色",
   "source_url": "https://www.hibor.com.cn/data/e560be38b4df0fcda468f1a1061621ce.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2644,8 +2854,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "40f730db24bd4d35",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "ec98b3901053fdd8",
   "frozen_file": "factors/hibor_137936ad.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2658,6 +2868,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-量化观市：MiniMax M4发布，重回国产大模型第一梯队",
   "source_url": "https://www.hibor.com.cn/data/d270199996123c3346699227a1d26e69.html",
+  "hit_type": "market_view",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2668,8 +2880,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "f87e12dd6ee5815b",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "633f5e48d396efbc",
   "frozen_file": "factors/hibor_dff4debb.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2682,6 +2894,8 @@
   "label_horizon": 20,
   "source_title": "西南证券-周度量化信号跟踪（11.30~12.4）：因子表现、基金仓位及A股择时",
   "source_url": "https://www.hibor.com.cn/data/ae5236f8b3b74942075e27bc75350b99.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2692,8 +2906,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "6d17e8ea553404aa",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "17eeb8160a6beea0",
   "frozen_file": "factors/hibor_c2e9bfc0.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2706,6 +2920,8 @@
   "label_horizon": 20,
   "source_title": "西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时",
   "source_url": "https://www.hibor.com.cn/data/bc15b3d5833777032fa2db6147182937.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2716,8 +2932,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "e7f0550e57555c3a",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "7ab6dc0420b1fbe8",
   "frozen_file": "factors/hibor_34fa0816.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2730,6 +2946,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-量化配置视野：AI模型12月提升恒生指数和德国DAX配置比例",
   "source_url": "https://www.hibor.com.cn/data/d7d41ed6dffb151cb6405648caddecfe.html",
+  "hit_type": "other",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2740,8 +2958,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "8b4f15a39c769ecb",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "765db55aa508df26",
   "frozen_file": "factors/hibor_d9b189f6.json",
   "category": "低波动因子",
   "frequency": "日频",
@@ -2754,6 +2972,8 @@
   "label_horizon": 20,
   "source_title": "华福证券-12月行业配置重点推荐周期板块——行业配置策略月度报告（2026/12）",
   "source_url": "https://www.hibor.com.cn/data/702f5a96e0d5699595891dcf2dac29af.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2764,8 +2984,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "11f595b5cff71ca4",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "07bc0e5c79481542",
   "frozen_file": "factors/hibor_2649a08c.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2778,6 +2998,8 @@
   "label_horizon": 20,
   "source_title": "开源证券-金融工程定期：港股量化，11月组合超额0.15%，12月组合维持大盘价值",
   "source_url": "https://www.hibor.com.cn/data/1655388beb7d96c8931c3acbcffb49ec.html",
+  "hit_type": "other",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2788,8 +3010,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "78b6681c0aa1cbdd",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "54b744e5387c03dd",
   "frozen_file": "factors/hibor_91b6d593.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2802,6 +3024,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-量化观市：超跌反弹行情下关注选股因子有效性变化",
   "source_url": "https://www.hibor.com.cn/data/412b5ef809e5e6b29a251ae554e50939.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2812,8 +3036,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "f98e87b288aacc97",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "0b3e85a1511b7b41",
   "frozen_file": "factors/hibor_d1a4b074.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2826,6 +3050,8 @@
   "label_horizon": 20,
   "source_title": "华西证券-主要宽基触发看多信号——量化技术分析择时观点",
   "source_url": "https://www.hibor.com.cn/data/84f38003c00f8a17bcb96ff1920767f0.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2836,8 +3062,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "ca2db453d372bbb7",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "b997e056fc6b08fe",
   "frozen_file": "factors/hibor_54649b0a.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2850,6 +3076,8 @@
   "label_horizon": 20,
   "source_title": "西南证券-周度量化信号跟踪：因子表现、基金仓位及A股择时",
   "source_url": "https://www.hibor.com.cn/data/391b936a4118ed3d224524a9830e938b.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2860,8 +3088,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "85f6b7f9e949d24b",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "e3c61fa75a2397fa",
   "frozen_file": "factors/hibor_996c1e27.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2874,6 +3102,8 @@
   "label_horizon": 20,
   "source_title": "华西证券-债券指数技术分析择时观点",
   "source_url": "https://www.hibor.com.cn/data/a5a3c9939b115c56ec15367b458ff8f0.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2884,8 +3114,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "daf99f6373fb2a15",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "8edec11e736df285",
   "frozen_file": "factors/hibor_ae1177c9.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2898,6 +3128,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-量化掘基系列之四十九：小微盘修复孕育配置机遇，抽样复制不输增强",
   "source_url": "https://www.hibor.com.cn/data/60a70eda286f93756b6f425162ea6eb1.html",
+  "hit_type": "other",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2908,8 +3140,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "14ae2d3887b2e708",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "d8f833d3557c0899",
   "frozen_file": "factors/hibor_e809c129.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2922,6 +3154,8 @@
   "label_horizon": 20,
   "source_title": "西南证券-周度量化信号跟踪（11.16~11.20）：因子表现、基金仓位及A股择时",
   "source_url": "https://www.hibor.com.cn/data/4b9e27a84c35c1290dae1ddb2e008f30.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -2932,8 +3166,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "e7efd8326b0fca80",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "85fccac5ffd6e966",
   "frozen_file": "factors/hibor_9e3cd76e.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -2946,6 +3180,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-量化观市：轮动信号已切换至茅指数",
   "source_url": "https://www.hibor.com.cn/data/1283b6247f95308f4ddc41970ffa57e2.html",
+  "hit_type": "market_view",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2956,8 +3192,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "d18cef4b18a566ea",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "c238764f0328a5c3",
   "frozen_file": "factors/hibor_e1ec05e7.json",
   "category": "盈利质量因子",
   "frequency": "日频",
@@ -2970,6 +3206,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-行业轮动双周度跟踪：以科技为主，辅以医药周期",
   "source_url": "https://www.hibor.com.cn/data/d13ce9ba1cbee98040bd62b1927eb045.html",
+  "hit_type": "market_view",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -2980,8 +3218,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "0b2ee7c1ab4717fd",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "e9d2cdd14579ce97",
   "frozen_file": "factors/hibor_6710cd74.json",
   "category": "估值因子",
   "frequency": "日频",
@@ -2994,6 +3232,8 @@
   "label_horizon": 20,
   "source_title": "开源证券-金融工程定期：11月转债配置，市场回撤释放估值压力，关注偏债低估风格",
   "source_url": "https://www.hibor.com.cn/data/6ba81844ce99dece60664bdacbae56b4.html",
+  "hit_type": "other",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -3004,8 +3244,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "63c80c9267efaa14",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "59346e7289f782ff",
   "frozen_file": "factors/hibor_35be6f44.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -3018,6 +3258,8 @@
   "label_horizon": 20,
   "source_title": "华西证券-债券指数技术分析择时观点",
   "source_url": "https://www.hibor.com.cn/data/51ff86bb1bd1e834bc3a7844d1a9137d.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -3028,8 +3270,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "79ec83b22b715fa9",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "58064acbcc7635f6",
   "frozen_file": "factors/hibor_461460d7.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -3042,6 +3284,8 @@
   "label_horizon": 20,
   "source_title": "西南证券-因子表现跟踪与基金仓位探测周跟踪：因子表现跟踪与基金仓位高频探测",
   "source_url": "https://www.hibor.com.cn/data/c3ff47f8b90384bc02562cb7d3a39021.html",
+  "hit_type": "factor_mining",
+  "is_factor_research": true,
   "screening_status": "rejected"
  },
  {
@@ -3052,8 +3296,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "53e9ebc6a0cbb0fb",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "e18f22891d3aa424",
   "frozen_file": "factors/hibor_e75aeec6.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -3066,6 +3310,8 @@
   "label_horizon": 20,
   "source_title": "华西证券-AI技术分析择时观点",
   "source_url": "https://www.hibor.com.cn/data/80cee73ef6fa37d2797222c25beeea7d.html",
+  "hit_type": "strategy",
+  "is_factor_research": false,
   "screening_status": "rejected"
  },
  {
@@ -3076,8 +3322,8 @@
   "std_status": "placeholder",
   "std_in_panel": false,
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
-  "record_sha256": "5386ed2e3ae771d7",
+  "frozen_at": "2026-12-22T06:48:42Z",
+  "record_sha256": "09eae444d3bd0b85",
   "frozen_file": "factors/hibor_c8aa39d1.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -3090,6 +3336,8 @@
   "label_horizon": 20,
   "source_title": "国金证券-量化掘基系列之四十八：创新药全球价值重估，商业化兑现开启新周期",
   "source_url": "https://www.hibor.com.cn/data/7316cd978ef2c28dc5384d08045f5921.html",
+  "hit_type": "other",
+  "is_factor_research": false,
   "screening_status": "rejected"
  }
 ]

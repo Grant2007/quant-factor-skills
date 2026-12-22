@@ -49,6 +49,9 @@ STEPS = {
     # 注意：normalize/score 住在 qfs/scripts/（上一级），不在 factor-db/scripts/
     "normalize": ("../../scripts/normalize_calc_expr.py", ["--apply"]),
     "score": ("../../scripts/score_dict.py", ["--sync-db"]),
+    # 2026-12-22：文献命中类型（因子挖掘 / 复现 / 观市 / 方法论…）。张老师反馈候选里混了
+    # 宏观/行研/观点类，纯浪费 token；这一步把类别写进字典，下游只看 is_factor_research=true。
+    "hit_type": ("classify_hit_type.py", ["--apply", "--dict", "../factor_dict.json", "--report"]),
     # 2026-12-22：⑥ 正式入库三件交付物（冻结版本 / 血缘 / 因子卡）。幂等：记录未变则沿用旧 frozen_at
     "freeze": ("freeze_factors.py", []),
     "export": ("export_all.py", []),
@@ -91,7 +94,7 @@ def main() -> int:
         plan += ["blocks"]
     if args.broker:
         plan += ["broker", "broker_enrich"]
-    plan += ["broker_tracking", "broker_pool", "ingest", "ingest2", "normalize", "score", "freeze", "export"]
+    plan += ["broker_tracking", "broker_pool", "ingest", "ingest2", "normalize", "score", "hit_type", "freeze", "export"]
 
     print("plan:", " -> ".join(plan))
     if args.dry_run:

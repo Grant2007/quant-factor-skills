@@ -1,4 +1,4 @@
-const S = { data: null, filter: { q: "", cat: "", status: "", freq: "", tier: "" }, open: new Set() };
+const S = { data: null, filter: { q: "", cat: "", status: "", freq: "", tier: "", hit: "" }, open: new Set() };
 
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const STATUS_CLASS = { qualified_candidate: "ok", needs_human_review: "warn", rejected: "bad", reference_only: "warn" };
@@ -12,10 +12,12 @@ async function boot() {
   renderBars("chart-tier", S.data.dictionary.evidence_tiers);
   renderBars("chart-status", S.data.dictionary.statuses);
   if (S.data.dictionary.source_types) renderBars("chart-src", S.data.dictionary.source_types);
+  if (S.data.dictionary.hit_types) renderBars("chart-hit", S.data.dictionary.hit_types);
   fillSelect("f-cat", Object.keys(S.data.dictionary.categories));
   fillSelect("f-status", Object.keys(S.data.dictionary.statuses));
   fillSelect("f-freq", Object.keys(S.data.dictionary.frequencies));
   if (S.data.dictionary.dict_tiers) fillSelect("f-tier", Object.keys(S.data.dictionary.dict_tiers));
+  if (S.data.dictionary.hit_types) fillSelect("f-hit", Object.keys(S.data.dictionary.hit_types));
   renderTable();
   renderReview();
   renderPapers();
@@ -60,6 +62,7 @@ function renderTable() {
     if (f.status && x.screening_status !== f.status) return false;
     if (f.freq && x.frequency !== f.freq) return false;
     if (f.tier && x.dict_tier !== f.tier) return false;
+    if (f.hit && x.hit_type !== f.hit) return false;
     if (f.q) {
       const blob = [x.name, x.calc_expr, x.raw_formula, x.financial_logic, x.source_title].join(" ").toLowerCase();
       if (!blob.includes(f.q.toLowerCase())) return false;
@@ -110,6 +113,7 @@ function detail(x) {
       <div class="k">标准化公式</div><div class="mono">${esc(x.normalized_formula)}</div>
       <div class="k">ASCII 字段公式</div><div class="mono">${esc(x.std_formula || "-")}${x.std_status ? ` <span class="tag">${esc(x.std_status)}</span>` : ""}${x.std_in_panel === true ? ` <span class="tag">面板可得</span>` : ""}${(x.std_fields && x.std_fields.length) ? `<br><span class="mono">字段：${esc(x.std_fields.join(", "))}</span>` : ""}</div>
       <div class="k">变量</div><div>${vars}</div>
+      <div class="k">命中类型</div><div><code>${esc(x.hit_type || "-")}</code>${x.is_factor_research ? ` <span class="tag ok">因子类</span>` : ` <span class="tag warn">非因子类</span>`}${x.hit_type_reason ? ` <span class="mono">${esc(x.hit_type_reason)}</span>` : ""}<br><span class="mono">因子挖掘/复现才算因子类；观市·行业·方法类不进提取队列</span></div>
       <div class="k">冻结版本</div><div><span class="mono">${esc(x.frozen_version || "-")}</span>${x.frozen_at ? ` <span class="tag">${esc(x.frozen_at)}</span>` : ""}${x.record_sha256 ? `<br><span class="mono">记录 sha：${esc(x.record_sha256)}</span>` : ""}${x.frozen_file ? `<br><span class="mono">${esc(x.frozen_file)}</span>` : ""}</div>
       <div class="k">金融逻辑</div><div>${esc(x.financial_logic)}</div>
       <div class="k">样本期</div><div>${esc(x.sample_period)}</div>
@@ -186,7 +190,7 @@ document.querySelectorAll(".tab[data-view]").forEach(t => t.onclick = () => {
   document.getElementById("view-" + t.dataset.view).classList.add("active");
 });
 document.getElementById("q").oninput = e => { S.filter.q = e.target.value; renderTable(); };
-["f-cat", "f-status", "f-freq", "f-tier"].forEach(id => document.getElementById(id).onchange = e => {
-  S.filter[id === "f-cat" ? "cat" : id === "f-status" ? "status" : id === "f-freq" ? "freq" : "tier"] = e.target.value; renderTable();
+["f-cat", "f-status", "f-freq", "f-tier", "f-hit"].forEach(id => document.getElementById(id).onchange = e => {
+  S.filter[id === "f-cat" ? "cat" : id === "f-status" ? "status" : id === "f-freq" ? "freq" : id === "f-tier" ? "tier" : "hit"] = e.target.value; renderTable();
 });
 boot();

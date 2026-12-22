@@ -20,6 +20,10 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
             "category": r["category"],
             "hypothesis_tag": r.get("hypothesis_tag"),
             "source_type": r.get("source_type"),
+            # 2026-12-22 张老师反馈：文献命中类型（因子挖掘/复现/观市/方法论…）
+            "hit_type": r.get("hit_type"),
+            "hit_type_reason": r.get("hit_type_reason"),
+            "is_factor_research": r.get("is_factor_research"),
             "direction": r.get("direction"),
             "direction_basis": r.get("direction_basis"),
             "calc_expr": r.get("calc_expr"),
@@ -83,6 +87,9 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
             "markets": dict(Counter(i["market"] for i in items)),
             "evidence_levels": dict(Counter(i["evidence_level"] for i in items)),
             "source_types": dict(Counter(i["source_type"] for i in items)),
+            # 2026-12-22 张老师反馈：命中类型分布（因子挖掘/复现 vs 观市/行业/方法论）
+            "hit_types": dict(Counter(i.get("hit_type") or "-" for i in items)),
+            "factor_research": sum(1 for i in items if i.get("is_factor_research")),
         },
         "factors": items,
         "papers": papers or [],

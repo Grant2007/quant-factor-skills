@@ -3,9 +3,9 @@
   "factor_name": "mo_volatility",
   "slug": "mo_volatility",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "eec58f81e5c39b50",
-  "record_sha256": "08ed69c9945de5f1",
+  "record_sha256": "662c8681257a88d2",
   "frozen_file": "factors/mo_volatility.json",
   "lineage": {
    "source_type": "高校论文",
@@ -114,6 +114,9 @@
   "std_formula": "monthly_daily_ret_std",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

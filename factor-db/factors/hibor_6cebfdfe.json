@@ -3,9 +3,9 @@
   "factor_name": "hibor_6cebfdfe",
   "slug": "hibor_6cebfdfe",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:17:28Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "b379a70bd7f4f110",
-  "record_sha256": "9fbf0c07dde47497",
+  "record_sha256": "ce56c89d7c68a520",
   "frozen_file": "factors/hibor_6cebfdfe.json",
   "lineage": {
    "source_type": "券商研报",
@@ -137,6 +137,9 @@
    "total_turnover"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:择时",
+  "is_factor_research": false
  }
 }

@@ -3,9 +3,9 @@
   "factor_name": "lex_volume_variability",
   "slug": "lex_volume_variability",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "a7156ef9250c2a7f",
-  "record_sha256": "eb766bec4d92fef5",
+  "record_sha256": "079558fd74c984f8",
   "frozen_file": "factors/lex_volume_variability.json",
   "lineage": {
    "source_type": "高校论文",
@@ -115,6 +115,9 @@
   "std_formula": "VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

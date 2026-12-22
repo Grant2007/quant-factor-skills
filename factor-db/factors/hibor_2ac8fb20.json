@@ -3,9 +3,9 @@
   "factor_name": "hibor_2ac8fb20",
   "slug": "hibor_2ac8fb20",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "1f4230d4d26b3567",
-  "record_sha256": "317fa4aca55d163d",
+  "record_sha256": "740882903889aa03",
   "frozen_file": "factors/hibor_2ac8fb20.json",
   "lineage": {
    "source_type": "券商研报",
@@ -116,6 +116,9 @@
   "std_formula": "待公式：财通证券-市场成交低迷，公募指增超额分化严重（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:指增",
+  "is_factor_research": false
  }
 }

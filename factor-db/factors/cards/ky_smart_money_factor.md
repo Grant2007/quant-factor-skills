@@ -1,7 +1,7 @@
 ## ky_smart_money_factor
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：高频/逐笔(不适用中低频) ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`0dda31bb04e8cf63` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：broker_public_abstract ｜ **指纹**：`0dda31bb04e8cf63` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：61.12
 
 **投资逻辑**：开源金工「聪明钱因子」系列：以聪明钱因子为例，把 AI 工具贯穿因子改进全过程；本篇将深度学习框架应用于分钟至逐笔的高频数据挖掘。
@@ -31,7 +31,7 @@
 
 **血缘**：券商研报《开源证券-市场微观结构研究系列（35）：高频alpha挖掘，AI赋能深度学习框架搭建》（开源证券 魏建榕，盛少成，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/82c981ad385a8c625688d4b5d4f89ada.html
 
-**冻结文件**：`factors/ky_smart_money_factor.json` ｜ **记录 sha**：`b4b4d6ce105a53ce`
+**冻结文件**：`factors/ky_smart_money_factor.json` ｜ **记录 sha**：`78aa95b553293d31`
 
 **待解决**：
 - 高频/逐笔因子，按 SKILL 02 需标注对中低频库的适用性（可能不合规）

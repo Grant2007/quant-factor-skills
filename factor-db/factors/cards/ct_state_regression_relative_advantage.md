@@ -1,7 +1,7 @@
 ## ct_state_regression_relative_advantage
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`d83b1b73cb78180f` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：broker_public_abstract ｜ **指纹**：`d83b1b73cb78180f` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P3 ｜ **得分**：84.2
 
 **投资逻辑**：相同收益、区间位置与波动可能来自不同价格过程。本文用当期截面回归估计指标在给定价格状态下的通常水平，再从实际值与拟合值偏离中提取相对优势，把短期反转、中期动量与低波动纳入同一框架。
@@ -30,7 +30,7 @@
 
 **血缘**：券商研报《财通证券-金融工程专题报告：从价格状态识别量价因子的相对优势》（财通证券 缪铃凯，姚远超，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/a251520e36f3e1c08146f1224dd86d37.html
 
-**冻结文件**：`factors/ct_state_regression_relative_advantage.json` ｜ **记录 sha**：`c1008dc71b5dbbf1`
+**冻结文件**：`factors/ct_state_regression_relative_advantage.json` ｜ **记录 sha**：`97eda3fa6854acc2`
 
 **待解决**：
 - 回归窗口/标准化细节未公开（慧博摘要），需取原文

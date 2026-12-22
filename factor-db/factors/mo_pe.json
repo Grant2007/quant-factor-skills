@@ -3,9 +3,9 @@
   "factor_name": "mo_pe",
   "slug": "mo_pe",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:23:12Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "8e6ae37557bfa5cb",
-  "record_sha256": "0759349d9485a907",
+  "record_sha256": "6845cbfc07633175",
   "frozen_file": "factors/mo_pe.json",
   "lineage": {
    "source_type": "高校论文",
@@ -116,6 +116,9 @@
    "pe"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

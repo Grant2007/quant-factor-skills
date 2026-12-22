@@ -3,9 +3,9 @@
   "factor_name": "inter_max_strev",
   "slug": "inter_max_strev",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "c5ef1332c50025e0",
-  "record_sha256": "c5dbbbb29e50982a",
+  "record_sha256": "243a6e2fe24a164c",
   "frozen_file": "factors/inter_max_strev.json",
   "lineage": {
    "source_type": "高校论文",
@@ -111,6 +111,9 @@
   "std_formula": "z(lottery_max × reversal_1m)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  }
 }

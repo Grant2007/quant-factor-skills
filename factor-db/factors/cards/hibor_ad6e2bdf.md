@@ -1,7 +1,7 @@
 ## hibor_ad6e2bdf
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`b8227db1c82afbed` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：paper_definition ｜ **指纹**：`b8227db1c82afbed` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：84.9
 
 **投资逻辑**：我国ESG发展呈现出一种自上而下的特点，主要由监管机构推动企业实施ESG相关实践。在推动ESG发展的众多因素中，政策起到了至关重要的作用。目前国内的ESG评级框架基本一致，主要从风险暴露和风险管理能力两方面进行评价。 不同ESG评级标准覆盖度跟踪：根据万得数据库，富时罗素、商道融绿、盟...
@@ -37,7 +37,7 @@ ESG复合因子 = 等权合成(成长, 估值, 分红, 质量, 波动率, ESG) �
 
 **血缘**：券商研报《西南证券-ESG投资现状分析及多因子选股策略跟踪》（西南证券 郑琳琳，祝晨宇，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/d0dde2d65bd4d5b72bad2b7a10f87167.html
 
-**冻结文件**：`factors/hibor_ad6e2bdf.json` ｜ **记录 sha**：`111a1834c9b4dae7`
+**冻结文件**：`factors/hibor_ad6e2bdf.json` ｜ **记录 sha**：`b2b53f9a44cc9c06`
 
 **待解决**：
 - 公式已从 PDF 正文补齐（p11 表3 与 p15 §2.2）；六个子因子在 p13-14 表4 有各自 IC，可拆为子因子另行入账

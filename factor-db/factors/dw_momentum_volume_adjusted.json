@@ -3,9 +3,9 @@
   "factor_name": "dw_momentum_volume_adjusted",
   "slug": "dw_momentum_volume_adjusted",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:17:28Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "441467c891e88984",
-  "record_sha256": "ec06adb4d3b9902e",
+  "record_sha256": "bfe8ff6d49c50bb7",
   "frozen_file": "factors/dw_momentum_volume_adjusted.json",
   "lineage": {
    "source_type": "券商研报",
@@ -132,6 +132,9 @@
    "volume"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "title:样本外",
+  "is_factor_research": true
  }
 }

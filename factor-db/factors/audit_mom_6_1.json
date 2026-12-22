@@ -3,9 +3,9 @@
   "factor_name": "audit_mom_6_1",
   "slug": "audit_mom_6_1",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "bc5b53fd45f80758",
-  "record_sha256": "193aa38407efcd88",
+  "record_sha256": "943c3034c86fed21",
   "frozen_file": "factors/audit_mom_6_1.json",
   "lineage": {
    "source_type": "高校论文",
@@ -114,6 +114,9 @@
   "std_formula": "MOM6_1 = close_{t-21}/close_{t-126} - 1",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  }
 }

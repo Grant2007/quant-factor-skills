@@ -3,9 +3,9 @@
   "factor_name": "dividend_yield_rankic",
   "slug": "dividend_yield_rankic",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "df0a744047a119b7",
-  "record_sha256": "4814ef4e90e39e04",
+  "record_sha256": "1ef20b4fae8d9c5f",
   "frozen_file": "factors/dividend_yield_rankic.json",
   "lineage": {
    "source_type": "券商研报",
@@ -129,6 +129,9 @@
    "mkt_cap"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  }
 }

@@ -1,7 +1,7 @@
 ## dw_utd
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`b9f90f562dcf2094` ｜ **冻结**：2026-12-22T06:17:28Z
+- **版本**：paper_definition ｜ **指纹**：`b9f90f562dcf2094` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。
@@ -34,7 +34,7 @@ UTD = neutralize_mv( std_20d(TurnVol_daily) / mean_20d(TurnVol_daily) ); TurnVol
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html
 
-**冻结文件**：`factors/dw_utd.json` ｜ **记录 sha**：`74d59a99e8a3c35c`
+**冻结文件**：`factors/dw_utd.json` ｜ **记录 sha**：`a0e540c6097a01c0`
 
 **待解决**：
 - 公式已从 PDF 正文补齐；依赖分钟级成交量，本地真值面板目前仅日频，需另取分钟数据

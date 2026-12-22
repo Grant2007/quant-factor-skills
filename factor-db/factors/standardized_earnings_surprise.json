@@ -3,9 +3,9 @@
   "factor_name": "standardized_earnings_surprise",
   "slug": "standardized_earnings_surprise",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "87c8bfd316381885",
-  "record_sha256": "977b128f095b5a9d",
+  "record_sha256": "2655820c86d9cfab",
   "frozen_file": "factors/standardized_earnings_surprise.json",
   "lineage": {
    "source_type": "高校论文",
@@ -115,6 +115,9 @@
   "std_formula": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  }
 }

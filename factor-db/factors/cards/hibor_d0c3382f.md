@@ -1,7 +1,7 @@
 ## hibor_d0c3382f
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`d59892fed3209cab` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：broker_public_abstract ｜ **指纹**：`d59892fed3209cab` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：84.2
 
 **投资逻辑**：研究结论 本月小贴士：我们统计14个量价类选股因子的分月ICIR与RankICIR。4月和9月是因子表现最强的两个月份，2月和5月相对偏弱；但RankICIR中位数全年保持...
@@ -29,7 +29,7 @@
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”2026年11月更新：强弱有季，方向不变——量价因子的月度效应》（东吴证券 高子剑，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/dd96d6a9d4e7dfecc96b5d224929cd9f.html
 
-**冻结文件**：`factors/hibor_d0c3382f.json` ｜ **记录 sha**：`0f680c18aeb6b1ef`
+**冻结文件**：`factors/hibor_d0c3382f.json` ｜ **记录 sha**：`1ae5d8a61f0d39ca`
 
 **待解决**：
 - 公式/变量表需原文确认（慧博 PDF 需登录）

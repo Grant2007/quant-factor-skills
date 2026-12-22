@@ -1,7 +1,7 @@
 ## hibor_e75aeec6
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`a7d5edd5df26c571` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：broker_public_abstract ｜ **指纹**：`a7d5edd5df26c571` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：84.2
 
 **投资逻辑**：银行行业指数 银行指数看多信号于2026/7/15发出。当日银行指数价格站上5日、10日均线确认短期强势，成交量温和放大，短中期趋势全面转多。 当前银行指数价格在均线上方3.8%、技术形态健康得分分位数99%，远高于弱势区域门槛，两个条件看空均未满足，继续保持看多。...
@@ -29,7 +29,7 @@
 
 **血缘**：券商研报《华西证券-AI技术分析择时观点》（华西证券 张立宁，杨国平，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/80cee73ef6fa37d2797222c25beeea7d.html
 
-**冻结文件**：`factors/hibor_e75aeec6.json` ｜ **记录 sha**：`53e9ebc6a0cbb0fb`
+**冻结文件**：`factors/hibor_e75aeec6.json` ｜ **记录 sha**：`e18f22891d3aa424`
 
 **待解决**：
 - 公式/变量表需原文确认（慧博 PDF 需登录）

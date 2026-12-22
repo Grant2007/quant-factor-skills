@@ -3,9 +3,9 @@
   "factor_name": "hibor_ad6e2bdf",
   "slug": "hibor_ad6e2bdf",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "b8227db1c82afbed",
-  "record_sha256": "111a1834c9b4dae7",
+  "record_sha256": "b2b53f9a44cc9c06",
   "frozen_file": "factors/hibor_ad6e2bdf.json",
   "lineage": {
    "source_type": "券商研报",
@@ -141,6 +141,9 @@
    "roe"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  }
 }

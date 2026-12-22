@@ -3,9 +3,9 @@
   "factor_name": "mo_return",
   "slug": "mo_return",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "0aa80ca3cd24981e",
-  "record_sha256": "2c1bcbb25000207d",
+  "record_sha256": "74acdbbfdb768903",
   "frozen_file": "factors/mo_return.json",
   "lineage": {
    "source_type": "高校论文",
@@ -114,6 +114,9 @@
   "std_formula": "monthly_cum_return（剔除<10交易日的股票月）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

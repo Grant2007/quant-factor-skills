@@ -3,9 +3,9 @@
   "factor_name": "hf_dividend_multi_factor_score",
   "slug": "hf_dividend_multi_factor_score",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "262ebf609d375bec",
-  "record_sha256": "11e660bf3b97c7c6",
+  "record_sha256": "19f4cd3e534545b1",
   "frozen_file": "factors/hf_dividend_multi_factor_score.json",
   "lineage": {
    "source_type": "券商研报",
@@ -120,6 +120,9 @@
   "std_formula": "综合得分 = w1·分红可持续性 + w2·估值(不过热) + w3·低波动（三因子打分，权重摘要未给）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  }
 }

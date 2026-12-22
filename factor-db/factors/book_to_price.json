@@ -3,9 +3,9 @@
   "factor_name": "book_to_price",
   "slug": "book_to_price",
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "bfc38654ab1c62c4",
-  "record_sha256": "df8a985b6a8b32b8",
+  "record_sha256": "8ad2be314b484e30",
   "frozen_file": "factors/book_to_price.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,6 +121,9 @@
    "close"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  }
 }

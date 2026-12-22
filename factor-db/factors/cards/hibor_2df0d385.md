@@ -1,7 +1,7 @@
 ## hibor_2df0d385
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`63d4c0a95d41ff0a` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：broker_public_abstract ｜ **指纹**：`63d4c0a95d41ff0a` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：84.2
 
 **投资逻辑**：本文从市场共同信息与股票间联动关系出发，将全市场股票视为相互关联的网络系统，构建“个股收益共振因子”（PC1）与“股票关联中心性因子”（Katz）。 PC1基于收益加权二阶...
@@ -29,7 +29,7 @@
 
 **血缘**：券商研报《西南证券-因子选股系列：收益共振与网络中心性因子研究》（西南证券 郑琳琳，盛宝丹，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/58855bf35247b03ecb802fbd8a506155.html
 
-**冻结文件**：`factors/hibor_2df0d385.json` ｜ **记录 sha**：`128d36a30633c0a0`
+**冻结文件**：`factors/hibor_2df0d385.json` ｜ **记录 sha**：`0c3382267d3c434b`
 
 **待解决**：
 - 公式/变量表需原文确认（慧博 PDF 需登录）

@@ -3,9 +3,9 @@
   "factor_name": "lex_range_position",
   "slug": "lex_range_position",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "2ee42b61d116caab",
-  "record_sha256": "48e42531253cb59e",
+  "record_sha256": "983c2f740a2b4129",
   "frozen_file": "factors/lex_range_position.json",
   "lineage": {
    "source_type": "高校论文",
@@ -119,6 +119,9 @@
   "std_formula": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

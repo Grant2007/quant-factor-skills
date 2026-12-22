@@ -3,9 +3,9 @@
   "factor_name": "inter_mom_epsvol",
   "slug": "inter_mom_epsvol",
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "91fc0ce5f754a3b8",
-  "record_sha256": "7ddb59668920053d",
+  "record_sha256": "26459993edea0b72",
   "frozen_file": "factors/inter_mom_epsvol.json",
   "lineage": {
    "source_type": "高校论文",
@@ -117,6 +117,9 @@
   "std_formula": "z(momentum_12_1 × earnings_variability)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  }
 }

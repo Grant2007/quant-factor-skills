@@ -3,9 +3,9 @@
   "factor_name": "lex_updown_balance",
   "slug": "lex_updown_balance",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "8d40a1e2ec508a35",
-  "record_sha256": "411bbac567aecfbf",
+  "record_sha256": "ad9659cb7b259e66",
   "frozen_file": "factors/lex_updown_balance.json",
   "lineage": {
    "source_type": "高校论文",
@@ -111,6 +111,9 @@
   "std_formula": "CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

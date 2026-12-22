@@ -3,9 +3,9 @@
   "factor_name": "mo_pcf",
   "slug": "mo_pcf",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:23:12Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "5493f0a9f045cd9e",
-  "record_sha256": "78bee28cc67baf2f",
+  "record_sha256": "a4e3512931b20e4f",
   "frozen_file": "factors/mo_pcf.json",
   "lineage": {
    "source_type": "高校论文",
@@ -116,6 +116,9 @@
    "pcf"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

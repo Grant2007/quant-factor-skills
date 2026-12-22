@@ -3,9 +3,9 @@
   "factor_name": "audit_reversal_1m",
   "slug": "audit_reversal_1m",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "72328ca864b25c0d",
-  "record_sha256": "a7c1d7fb671d13b0",
+  "record_sha256": "7c46951857cbec78",
   "frozen_file": "factors/audit_reversal_1m.json",
   "lineage": {
    "source_type": "高校论文",
@@ -114,6 +114,9 @@
   "std_formula": "REV1M = -(close_t/close_{t-21} - 1)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  }
 }

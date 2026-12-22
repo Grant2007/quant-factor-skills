@@ -11,6 +11,8 @@ DICT_COLUMNS = [
     "factor_name", "category", "factor_direction", "direction_basis", "hypothesis_tag", "formula_raw",
     "formula_normalized", "variables", "required_data", "frequency", "market",
     "sample_period", "source_type", "source_title", "source_url", "evidence_level",
+    # 2026-12-22 张老师反馈：命中类型（因子挖掘/复现/观市/行业/方法…），下游只看因子类
+    "hit_type", "is_factor_research",
     "screening_status", "needs_human_review", "review_reasons", "open_issues",
     # 2026-12-22 标准化：中文变量 -> ASCII 字段名（config/field_map.yaml 的产物）
     "std_status", "std_in_panel", "std_fields", "std_formula",
@@ -63,7 +65,9 @@ def export_dict_csv(records: List[Dict[str, Any]], path: Path) -> int:
                 _flat_i18n([d.get("field") for d in r.get("required_data", [])]),
                 r.get("frequency"), r.get("market"), r.get("sample_period"),
                 r.get("source_type"), r.get("source_title"), r.get("source_url"),
-                r.get("evidence_level"), r.get("screening_status"),
+                r.get("evidence_level"),
+                r.get("hit_type"), ("Y" if r.get("is_factor_research") else "N"),
+                r.get("screening_status"),
                 "Y" if r.get("needs_human_review_reasons") else "N",
                 _flat_i18n(r.get("needs_human_review_reasons")),
                 _flat_i18n(r.get("open_issues")),
@@ -105,6 +109,8 @@ def export_factorlab(records: List[Dict[str, Any]], path: Path) -> int:
             "label_horizon": 20,
             "source_title": r.get("source_title"),
             "source_url": r.get("source_url"),
+            "hit_type": r.get("hit_type"),
+            "is_factor_research": r.get("is_factor_research"),
             "screening_status": r.get("screening_status"),
         })
     path.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")

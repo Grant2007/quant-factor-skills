@@ -3,9 +3,9 @@
   "factor_name": "mo_np_margin",
   "slug": "mo_np_margin",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "11e96037036f5c0c",
-  "record_sha256": "3d0558c36cdfa8a4",
+  "record_sha256": "9157d159a62d9e04",
   "frozen_file": "factors/mo_np_margin.json",
   "lineage": {
    "source_type": "高校论文",
@@ -114,6 +114,9 @@
   "std_formula": "net_margin，lag_1q_ffill",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

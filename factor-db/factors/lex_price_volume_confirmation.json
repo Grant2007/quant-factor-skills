@@ -3,9 +3,9 @@
   "factor_name": "lex_price_volume_confirmation",
   "slug": "lex_price_volume_confirmation",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "53bad80929f378a9",
-  "record_sha256": "4583fdda5a01b470",
+  "record_sha256": "bcf6f64d59001617",
   "frozen_file": "factors/lex_price_volume_confirmation.json",
   "lineage": {
    "source_type": "高校论文",
@@ -119,6 +119,9 @@
   "std_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

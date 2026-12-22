@@ -3,9 +3,9 @@
   "factor_name": "lex_trend_slope",
   "slug": "lex_trend_slope",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "230c6eed8edfa95d",
-  "record_sha256": "ff660e0325b1c766",
+  "record_sha256": "77fb0d91e7f037f5",
   "frozen_file": "factors/lex_trend_slope.json",
   "lineage": {
    "source_type": "高校论文",
@@ -115,6 +115,9 @@
   "std_formula": "BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

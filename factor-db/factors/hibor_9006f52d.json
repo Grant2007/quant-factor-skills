@@ -3,9 +3,9 @@
   "factor_name": "hibor_9006f52d",
   "slug": "hibor_9006f52d",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "80ef3c59a529432c",
-  "record_sha256": "c5b3e870fc06e966",
+  "record_sha256": "7b82189cd30bce0a",
   "frozen_file": "factors/hibor_9006f52d.json",
   "lineage": {
    "source_type": "券商研报",
@@ -116,6 +116,9 @@
   "std_formula": "待公式：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:择时",
+  "is_factor_research": false
  }
 }

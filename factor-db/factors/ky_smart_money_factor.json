@@ -3,9 +3,9 @@
   "factor_name": "ky_smart_money_factor",
   "slug": "ky_smart_money_factor",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "0dda31bb04e8cf63",
-  "record_sha256": "b4b4d6ce105a53ce",
+  "record_sha256": "78aa95b553293d31",
   "frozen_file": "factors/ky_smart_money_factor.json",
   "lineage": {
    "source_type": "券商研报",
@@ -124,6 +124,9 @@
   "std_formula": "待公式：聪明钱因子（分钟/逐笔大单资金流方向加权），本系列 35 篇为深度学习增强版",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "method",
+  "hit_type_reason": "title:深度学习",
+  "is_factor_research": false
  }
 }

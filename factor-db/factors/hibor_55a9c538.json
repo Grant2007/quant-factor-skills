@@ -3,9 +3,9 @@
   "factor_name": "hibor_55a9c538",
   "slug": "hibor_55a9c538",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "786ac869838193c9",
-  "record_sha256": "fa0abe0d94247957",
+  "record_sha256": "408ed921d7e13cf3",
   "frozen_file": "factors/hibor_55a9c538.json",
   "lineage": {
    "source_type": "券商研报",
@@ -116,6 +116,9 @@
   "std_formula": "待公式：国金证券-大模型赋能投研系列之三十五：量化研究员Skills与策略自主迭代Agent（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:策略",
+  "is_factor_research": false
  }
 }

@@ -3,9 +3,9 @@
   "factor_name": "audit_dividend_yield",
   "slug": "audit_dividend_yield",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "ab6b809d0ae2d0cd",
-  "record_sha256": "2eafe90d0fa99e64",
+  "record_sha256": "e5697afc250b9c1a",
   "frozen_file": "factors/audit_dividend_yield.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,6 +121,9 @@
    "mkt_cap"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  }
 }

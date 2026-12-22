@@ -3,9 +3,9 @@
   "factor_name": "price_to_sales_ttm",
   "slug": "price_to_sales_ttm",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "f449bd4ac2e7285a",
-  "record_sha256": "e1242c776b7c8efd",
+  "record_sha256": "984c305177a28478",
   "frozen_file": "factors/price_to_sales_ttm.json",
   "lineage": {
    "source_type": "券商研报",
@@ -135,6 +135,9 @@
    "mkt_cap"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  }
 }

@@ -3,9 +3,9 @@
   "factor_name": "hibor_7fca5139",
   "slug": "hibor_7fca5139",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "e46d4642d2ccab4f",
-  "record_sha256": "6ff24853191b829a",
+  "record_sha256": "c0e6e0a479dd1383",
   "frozen_file": "factors/hibor_7fca5139.json",
   "lineage": {
    "source_type": "券商研报",
@@ -116,6 +116,9 @@
   "std_formula": "待公式：江海证券-市场主要宽基指数、极端走势及股指期货表现——市场情绪及择时系列报告（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "market_view",
+  "hit_type_reason": "title:情绪",
+  "is_factor_research": false
  }
 }

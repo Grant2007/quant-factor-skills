@@ -1,7 +1,7 @@
 ## dw_momentum_volume_adjusted
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`441467c891e88984` ｜ **冻结**：2026-12-22T06:17:28Z
+- **版本**：paper_definition ｜ **指纹**：`441467c891e88984` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：东吴量化「动量因子切割」研究基础上加入量信息：日内高换手率对应的日内收益提供反转信号，前一交易日高换手率对应的隔夜收益提供动量信号。本文寻找更有效特征加强动量信号。
@@ -35,7 +35,7 @@ mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret)
 
 **血缘**：券商研报《东吴证券-“求索动量因子”系列研究（五）：成交量对动量因子的修正——殊途同归的聪明版（样本外更新）》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/1491c03a1bf6eda964dd86619cdeadb4.html
 
-**冻结文件**：`factors/dw_momentum_volume_adjusted.json` ｜ **记录 sha**：`ec06adb4d3b9902e`
+**冻结文件**：`factors/dw_momentum_volume_adjusted.json` ｜ **记录 sha**：`bfe8ff6d49c50bb7`
 
 **待解决**：
 - 公式已从 PDF 正文补齐；依赖分钟级行情（分钟成交量/涨跌幅、14:31-15:00 换手率），本地面板仅日频

@@ -1,7 +1,7 @@
 ## inter_beta_max
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：standard_definition_from_name ｜ **指纹**：`818b8190306c69e2` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：standard_definition_from_name ｜ **指纹**：`818b8190306c69e2` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：86.2
 
 **投资逻辑**：Beta × lottery demand 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Bali et al. (2017)）。
@@ -32,7 +32,7 @@ z(market_beta × lottery_max)
 
 **血缘**：高校论文《Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage》（Junchi Shen，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2607.20168
 
-**冻结文件**：`factors/inter_beta_max.json` ｜ **记录 sha**：`080d19090bec74e5`
+**冻结文件**：`factors/inter_beta_max.json` ｜ **记录 sha**：`143c5a00027aace0`
 
 **待解决**：
 - 两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表

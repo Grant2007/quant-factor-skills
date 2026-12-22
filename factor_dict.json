@@ -95,7 +95,10 @@
   "std_formula": "SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "momentum_12_1",
@@ -191,7 +194,10 @@
    "close"
   ],
   "std_in_panel": true,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "reversal_1m",
@@ -287,7 +293,10 @@
    "close"
   ],
   "std_in_panel": true,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "lottery_max",
@@ -383,7 +392,10 @@
    "daily_return"
   ],
   "std_in_panel": true,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_mom_sue",
@@ -477,7 +489,10 @@
   "std_formula": "z(momentum_12_1 × standardized_earnings_surprise)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_max_strev",
@@ -571,7 +586,10 @@
   "std_formula": "z(lottery_max × reversal_1m)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_momentum",
@@ -669,7 +687,10 @@
   "std_formula": "ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_realized_vol",
@@ -767,7 +788,10 @@
   "std_formula": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_trend_slope",
@@ -865,7 +889,10 @@
   "std_formula": "BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_trend_strength",
@@ -963,7 +990,10 @@
   "std_formula": "RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_range_position",
@@ -1065,7 +1095,10 @@
   "std_formula": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_updown_balance",
@@ -1159,7 +1192,10 @@
   "std_formula": "CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_return_balance",
@@ -1257,7 +1293,10 @@
   "std_formula": "SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_relative_volume",
@@ -1355,7 +1394,10 @@
   "std_formula": "VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_volume_variability",
@@ -1453,7 +1495,10 @@
   "std_formula": "VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_volume_trend",
@@ -1551,7 +1596,10 @@
   "std_formula": "VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "lex_price_volume_confirmation",
@@ -1653,7 +1701,10 @@
   "std_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_pe",
@@ -1752,7 +1803,10 @@
    "pe"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_pb",
@@ -1851,7 +1905,10 @@
    "pb"
   ],
   "std_in_panel": true,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_ps",
@@ -1950,7 +2007,10 @@
    "ps"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_pcf",
@@ -2049,7 +2109,10 @@
    "pcf"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_return",
@@ -2146,7 +2209,10 @@
   "std_formula": "monthly_cum_return（剔除<10交易日的股票月）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_turnover",
@@ -2245,7 +2311,10 @@
    "turnover_rate"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_volatility",
@@ -2342,7 +2411,10 @@
   "std_formula": "monthly_daily_ret_std",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_mom_3m",
@@ -2439,7 +2511,10 @@
   "std_formula": "past_3m累计收益",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_mom_6m",
@@ -2536,7 +2611,10 @@
   "std_formula": "past_6m累计收益",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_mom_12m",
@@ -2633,7 +2711,10 @@
   "std_formula": "past_12m累计收益",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_roe",
@@ -2732,7 +2813,10 @@
    "roe"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_np_margin",
@@ -2829,7 +2913,10 @@
   "std_formula": "net_margin，lag_1q_ffill",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "mo_log_mcap",
@@ -2928,7 +3015,10 @@
    "mkt_cap"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "macd",
@@ -3022,7 +3112,10 @@
   "std_formula": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "method",
+  "hit_type_reason": "title:agent",
+  "is_factor_research": false
  },
  {
   "factor_name": "rsi",
@@ -3116,7 +3209,10 @@
   "std_formula": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "method",
+  "hit_type_reason": "title:agent",
+  "is_factor_research": false
  },
  {
   "factor_name": "kdj",
@@ -3218,7 +3314,10 @@
   "std_formula": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "method",
+  "hit_type_reason": "title:agent",
+  "is_factor_research": false
  },
  {
   "factor_name": "book_to_price",
@@ -3322,7 +3421,10 @@
    "close"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "sales_to_price",
@@ -3426,7 +3528,10 @@
    "float_mkt_cap"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "earnings_yield",
@@ -3530,7 +3635,10 @@
    "mkt_cap"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "dividend_yield",
@@ -3634,7 +3742,10 @@
    "mkt_cap"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "roa",
@@ -3739,7 +3850,10 @@
    "roa"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "roe",
@@ -3844,7 +3958,10 @@
    "roe"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "gross_margin",
@@ -3948,7 +4065,10 @@
    "operating_cost"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "net_margin",
@@ -4052,7 +4172,10 @@
    "net_income_ttm"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "asset_turnover",
@@ -4156,7 +4279,10 @@
    "total_assets_avg"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "cfo_to_net_income",
@@ -4260,7 +4386,10 @@
    "net_income_ttm"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "percent_accruals",
@@ -4361,7 +4490,10 @@
   "std_formula": "PACC = (NI_t - CFO_t) / |NI_t|",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "receivables_to_profit",
@@ -4465,7 +4597,10 @@
    "net_income"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "working_capital_to_sales",
@@ -4574,7 +4709,10 @@
    "current_liabilities"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "sales_growth",
@@ -4673,7 +4811,10 @@
    "revenue_ttm"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "earnings_growth",
@@ -4772,7 +4913,10 @@
    "net_income_attr_ttm"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "asset_growth",
@@ -4871,7 +5015,10 @@
    "total_assets"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "delta_gross_margin",
@@ -4970,7 +5117,10 @@
    "gross_margin"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "earnings_variability",
@@ -5067,7 +5217,10 @@
   "std_formula": "EVOL = σ(ROE_t, past_8q)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "market_beta",
@@ -5171,7 +5324,10 @@
    "market_return"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "debt_to_asset",
@@ -5275,7 +5431,10 @@
    "total_liabilities"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "current_ratio",
@@ -5379,7 +5538,10 @@
    "current_liabilities"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "bollinger_zscore",
@@ -5480,7 +5642,10 @@
   "std_formula": "BBZ = (P - MA_20) / STD_20(P)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "ppo",
@@ -5577,7 +5742,10 @@
   "std_formula": "PPO = (EMA_12 - EMA_26) / EMA_26",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_bp_mom",
@@ -5677,7 +5845,10 @@
   "std_formula": "z(bp × momentum_12_1)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_bp_roa",
@@ -5777,7 +5948,10 @@
   "std_formula": "z(bp × roa)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_bp_gm",
@@ -5877,7 +6051,10 @@
   "std_formula": "z(bp × gross_margin)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_gm_turnover",
@@ -5979,7 +6156,10 @@
    "turnover_rate"
   ],
   "std_in_panel": true,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_beta_max",
@@ -6079,7 +6259,10 @@
   "std_formula": "z(market_beta × lottery_max)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_mom_rev",
@@ -6179,7 +6362,10 @@
   "std_formula": "z(momentum_12_1 × analyst_revision)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_mom_epsvol",
@@ -6279,7 +6465,10 @@
   "std_formula": "z(momentum_12_1 × earnings_variability)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_bp_sg",
@@ -6379,7 +6568,10 @@
   "std_formula": "z(book_to_price × sales_growth)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_sue_epsvol",
@@ -6479,7 +6671,10 @@
   "std_formula": "z(standardized_earnings_surprise × earnings_variability)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "inter_bp_cfo",
@@ -6579,7 +6774,10 @@
   "std_formula": "z(book_to_price × cfo_to_net_income)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  },
  {
   "factor_name": "audit_book_to_price",
@@ -6678,7 +6876,10 @@
    "pb"
   ],
   "std_in_panel": true,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "audit_earnings_yield",
@@ -6778,7 +6979,10 @@
    "pe"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "audit_dividend_yield",
@@ -6882,7 +7086,10 @@
    "mkt_cap"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "audit_mom_12_1",
@@ -6979,7 +7186,10 @@
   "std_formula": "MOM12_1 = close_{t-21}/close_{t-252} - 1",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "audit_mom_6_1",
@@ -7076,7 +7286,10 @@
   "std_formula": "MOM6_1 = close_{t-21}/close_{t-126} - 1",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "audit_reversal_1m",
@@ -7173,7 +7386,10 @@
   "std_formula": "REV1M = -(close_t/close_{t-21} - 1)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "audit_low_volatility",
@@ -7270,7 +7486,10 @@
   "std_formula": "LOWVOL = -std(ret_63) * sqrt(252)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "audit_small_size",
@@ -7367,7 +7586,10 @@
   "std_formula": "SIZE = -log(float_market_cap)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "audit_low_turnover",
@@ -7466,7 +7688,10 @@
    "turnover_rate"
   ],
   "std_in_panel": true,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  },
  {
   "factor_name": "dividend_yield_rankic",
@@ -7578,7 +7803,10 @@
    "mkt_cap"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "price_to_sales_ttm",
@@ -7696,7 +7924,10 @@
    "mkt_cap"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "dw_rpv",
@@ -7805,7 +8036,10 @@
    "turnover_rate"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "dw_gtr",
@@ -7910,7 +8144,10 @@
    "turnover_rate"
   ],
   "std_in_panel": true,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "dw_utd",
@@ -8023,7 +8260,10 @@
    "turnover_rate"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "dw_momentum_volume_adjusted",
@@ -8138,7 +8378,10 @@
    "volume"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "title:样本外",
+  "is_factor_research": true
  },
  {
   "factor_name": "dw_candle_five_price_proxy",
@@ -8245,7 +8488,10 @@
   "std_formula": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "dw_e2e_fundamental_nn",
@@ -8349,7 +8595,10 @@
   "std_formula": "待公式：端到端神经网络（输入=Wind三表 600+ 原始科目，输出=因子得分），无显式解析式",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "ct_state_regression_relative_advantage",
@@ -8455,7 +8704,10 @@
   "std_formula": "残差 = 指标实际值 - 截面回归拟合值，回归自变量为价格状态（收益/区间位置/波动）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hf_dividend_multi_factor_score",
@@ -8558,7 +8810,10 @@
   "std_formula": "综合得分 = w1·分红可持续性 + w2·估值(不过热) + w3·低波动（三因子打分，权重摘要未给）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "ky_smart_money_factor",
@@ -8665,7 +8920,10 @@
   "std_formula": "待公式：聪明钱因子（分钟/逐笔大单资金流方向加权），本系列 35 篇为深度学习增强版",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "method",
+  "hit_type_reason": "title:深度学习",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_924f158e",
@@ -8775,7 +9033,10 @@
    "roe"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:轮动",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_f751d0a4",
@@ -8874,7 +9135,10 @@
   "std_formula": "待公式：国金证券-大模型赋能投研系列之三十八：指数、板块与ETF分析Agent2.0，从基本面分析到择时轮动策略（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:择时",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_d6d7fee4",
@@ -8985,7 +9249,10 @@
    "eps"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:轮动",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_6cebfdfe",
@@ -9105,7 +9372,10 @@
    "total_turnover"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:择时",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_ad6e2bdf",
@@ -9229,7 +9499,10 @@
    "roe"
   ],
   "std_in_panel": false,
-  "std_status": "partial"
+  "std_status": "partial",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_7fca5139",
@@ -9328,7 +9601,10 @@
   "std_formula": "待公式：江海证券-市场主要宽基指数、极端走势及股指期货表现——市场情绪及择时系列报告（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "market_view",
+  "hit_type_reason": "title:情绪",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_3e41f407",
@@ -9427,7 +9703,10 @@
   "std_formula": "待公式：国金证券-量化行业配置：行业基本面与预期类因子表现回暖（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_9006f52d",
@@ -9526,7 +9805,10 @@
   "std_formula": "待公式：开源证券-大类资产配置研究系列（19）：宏观冲击下的美股美债稳健型择时策略（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:择时",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_55a9c538",
@@ -9625,7 +9907,10 @@
   "std_formula": "待公式：国金证券-大模型赋能投研系列之三十五：量化研究员Skills与策略自主迭代Agent（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:策略",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_2ac8fb20",
@@ -9724,7 +10009,10 @@
   "std_formula": "待公式：财通证券-市场成交低迷，公募指增超额分化严重（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:指增",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_8865bfb1",
@@ -9835,7 +10123,10 @@
   "std_formula": "综合评分 = rank_normalize( 0.25*成长景气 + 0.25*估值吸引力 + 0.25*趋势动量 + 0.25*成交微观结构 )，各模块先做横截面排名归一化；成长景气 = 盈利增长及预期变化类指标；估值吸引力 = EP（单季及TTM，含原始与历史标准化）+ FCF/EV + NCFP历史标准化；趋势动量 = 价格趋势强度与持续性类指标；成交微观结构 = 量价协同（放量上涨频次及涨跌阶段收益）+ 价格偏离（负向）+ 成交集聚（负向）；行业池 申万一级/二级，取前5名（一级）/前10名（二级）等权，月频或周频调仓",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:轮动",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_45ca8e9d",
@@ -9934,7 +10225,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "market_view",
+  "hit_type_reason": "title:观市",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_8bebef30",
@@ -10033,7 +10327,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_d0c3382f",
@@ -10132,7 +10429,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_2df0d385",
@@ -10231,7 +10531,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_b354f3dc",
@@ -10330,7 +10633,10 @@
   "score_grade": "A",
   "score_final": 86.52,
   "score_evidence_completeness": 0.65,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_604126a9",
@@ -10429,7 +10735,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "market_view",
+  "hit_type_reason": "title:情绪",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_7655819b",
@@ -10528,7 +10837,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "market_view",
+  "hit_type_reason": "title:观市",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_97bfeca7",
@@ -10627,7 +10939,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:指增",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_137936ad",
@@ -10726,7 +11041,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "market_view",
+  "hit_type_reason": "title:观市",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_dff4debb",
@@ -10825,7 +11143,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_c2e9bfc0",
@@ -10924,7 +11245,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_34fa0816",
@@ -11023,7 +11347,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_d9b189f6",
@@ -11122,7 +11449,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:行业配置",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_2649a08c",
@@ -11221,7 +11551,10 @@
   "score_grade": "A",
   "score_final": 86.52,
   "score_evidence_completeness": 0.65,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_91b6d593",
@@ -11320,7 +11653,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_d1a4b074",
@@ -11419,7 +11755,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:择时",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_54649b0a",
@@ -11518,7 +11857,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_996c1e27",
@@ -11617,7 +11959,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:择时",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_ae1177c9",
@@ -11716,7 +12061,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_e809c129",
@@ -11815,7 +12163,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_9e3cd76e",
@@ -11914,7 +12265,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "market_view",
+  "hit_type_reason": "title:观市",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_e1ec05e7",
@@ -12013,7 +12367,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "market_view",
+  "hit_type_reason": "title:周度跟踪",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_6710cd74",
@@ -12112,7 +12469,10 @@
   "score_grade": "A",
   "score_final": 86.52,
   "score_evidence_completeness": 0.65,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_35be6f44",
@@ -12211,7 +12571,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:择时",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_461460d7",
@@ -12310,7 +12673,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  },
  {
   "factor_name": "hibor_e75aeec6",
@@ -12409,7 +12775,10 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:择时",
+  "is_factor_research": false
  },
  {
   "factor_name": "hibor_c8aa39d1",
@@ -12508,6 +12877,9 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
  }
 ]

@@ -1,7 +1,7 @@
 ## dw_e2e_fundamental_nn
 
 - **分类**：盈利质量因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`abd5d62cfd2c2657` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：broker_public_abstract ｜ **指纹**：`abd5d62cfd2c2657` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：84.2
 
 **投资逻辑**：人工基本面因子的信息在公式写定时即已确定。本文把科目选择与组合方式交给神经网络，从 Wind 三表中按覆盖率筛出 600+ 科目，学习原始财务科目中的增量信号。
@@ -31,7 +31,7 @@
 
 **血缘**：券商研报《东吴证券-金工专题报告：深度学习系列之六，端到端基本面因子——跳出人工公式，从原始财务科目中学习增量信号》（东吴证券 于明明，周金铭，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/5ed15ec518d31600f3a880f185ee3975.html
 
-**冻结文件**：`factors/dw_e2e_fundamental_nn.json` ｜ **记录 sha**：`f06aafa73530e444`
+**冻结文件**：`factors/dw_e2e_fundamental_nn.json` ｜ **记录 sha**：`7f35f390ec5c7e14`
 
 **待解决**：
 - 网络结构与训练细节未公开（慧博摘要）

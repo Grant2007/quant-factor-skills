@@ -1,7 +1,7 @@
 ## hf_dividend_multi_factor_score
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`262ebf609d375bec` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：broker_public_abstract ｜ **指纹**：`262ebf609d375bec` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：84.2
 
 **投资逻辑**：中证红利按股息率加权选样，只看「分红多少」，分红可持续性、估值是否过热、波动是否可控都未纳入。本文从这三处缺口自建打分框架，在当月成分股内选综合得分最高者。
@@ -31,7 +31,7 @@
 
 **血缘**：券商研报《华福证券-高股息成分股的多因子优选——红利股增强研究》（华福证券 王程畅，李杨，赵馨，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/818046d704d78401a7ecf425a779ca40.html
 
-**冻结文件**：`factors/hf_dividend_multi_factor_score.json` ｜ **记录 sha**：`11e660bf3b97c7c6`
+**冻结文件**：`factors/hf_dividend_multi_factor_score.json` ｜ **记录 sha**：`19f4cd3e534545b1`
 
 **待解决**：
 - 三因子具体代理变量与权重未公开（慧博摘要）

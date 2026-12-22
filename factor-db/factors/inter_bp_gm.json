@@ -3,9 +3,9 @@
   "factor_name": "inter_bp_gm",
   "slug": "inter_bp_gm",
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "6925a7d8353ba3d7",
-  "record_sha256": "a2045dc56bb0d062",
+  "record_sha256": "6443d07310677dc2",
   "frozen_file": "factors/inter_bp_gm.json",
   "lineage": {
    "source_type": "高校论文",
@@ -117,6 +117,9 @@
   "std_formula": "z(bp × gross_margin)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  }
 }

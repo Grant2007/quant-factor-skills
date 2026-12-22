@@ -3,9 +3,9 @@
   "factor_name": "mo_mom_12m",
   "slug": "mo_mom_12m",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "d8407ab23976e4fd",
-  "record_sha256": "a24e54de013c6959",
+  "record_sha256": "2df2d3df8c525ce2",
   "frozen_file": "factors/mo_mom_12m.json",
   "lineage": {
    "source_type": "高校论文",
@@ -114,6 +114,9 @@
   "std_formula": "past_12m累计收益",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

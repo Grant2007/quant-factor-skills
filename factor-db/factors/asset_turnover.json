@@ -3,9 +3,9 @@
   "factor_name": "asset_turnover",
   "slug": "asset_turnover",
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "0193315068bc2388",
-  "record_sha256": "ac7f62f8d1d32ee8",
+  "record_sha256": "9945aca5bac1ccc4",
   "frozen_file": "factors/asset_turnover.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,6 +121,9 @@
    "total_assets_avg"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
  }
 }

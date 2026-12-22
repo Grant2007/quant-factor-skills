@@ -3,9 +3,9 @@
   "factor_name": "lex_momentum",
   "slug": "lex_momentum",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "9b33149b2a5bf15a",
-  "record_sha256": "81382ffd4506ec66",
+  "record_sha256": "5791e545b46e76fe",
   "frozen_file": "factors/lex_momentum.json",
   "lineage": {
    "source_type": "高校论文",
@@ -115,6 +115,9 @@
   "std_formula": "ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

@@ -3,9 +3,9 @@
   "factor_name": "macd",
   "slug": "macd",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "09b02706c0591bc1",
-  "record_sha256": "fc42f8185eee2cf5",
+  "record_sha256": "71b9416adabac840",
   "frozen_file": "factors/macd.json",
   "lineage": {
    "source_type": "高校论文",
@@ -111,6 +111,9 @@
   "std_formula": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "method",
+  "hit_type_reason": "title:agent",
+  "is_factor_research": false
  }
 }

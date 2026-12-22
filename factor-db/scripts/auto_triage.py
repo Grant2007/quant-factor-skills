@@ -84,11 +84,16 @@ def main() -> int:
     ap.add_argument("--input", default=str(CAND))
     ap.add_argument("--top", type=int, default=0, help="只输出前 N 名")
     ap.add_argument("--json-only", action="store_true")
+    ap.add_argument("--all", action="store_true",
+                    help="不过滤非因子类（默认只留 factor_mining/factor_repro，"
+                         "张老师 2026-12-22 反馈：宏观/行研/观点类白读）")
     args = ap.parse_args()
 
     items = json.loads(Path(args.input).read_text(encoding="utf-8"))
+    kept = items if args.all else [it for it in items
+                                   if it.get("hit_type") in (None, "factor_mining", "factor_repro")]
     scored = []
-    for it in items:
+    for it in kept:
         s, hits = score(it)
         scored.append({**it, "triage_score": s, "triage_hits": hits})
     scored.sort(key=lambda x: (-x["triage_score"], x.get("published", "")))
@@ -102,15 +107,18 @@ def main() -> int:
     lines = [
         "# 候选论文自动排序（auto_triage.py）",
         "",
-        f"- 输入：{len(items)} 篇；输出：前 {len(scored)} 篇（分数降序）",
+        f"- 输入：{len(items)} 篇；输出：{len(scored)} 篇（分数降序）；"
+        f"过滤：{'不过滤' if args.all else '仅 factor_mining / factor_repro'}",
         "- 说明：分数只表示**含可提取因子清单的概率**，不代表论文质量。",
+        "- hit_type 由 classify_hit_type.py 判定（因子挖掘 / 复现 / 观市 / 方法 / 宏观行业）。",
         "",
-        "| # | 分 | arXiv | 标题 | 命中 |",
-        "|---|---|---|---|---|",
+        "| # | 分 | arXiv | hit_type | 标题 | 命中 |",
+        "|---|---|---|---|---|---|",
     ]
     for i, it in enumerate(scored, 1):
         t = it["title"].replace("|", "/")[:70]
-        lines.append(f"| {i} | {it['triage_score']} | `{it['arxiv_id']}` | {t} | {', '.join(it['triage_hits'][:4])} |")
+        lines.append(f"| {i} | {it['triage_score']} | `{it['arxiv_id']}` | "
+                     f"{it.get('hit_type') or '-'} | {t} | {', '.join(it['triage_hits'][:4])} |")
     md.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     if not args.json_only:

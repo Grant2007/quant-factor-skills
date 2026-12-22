@@ -1,774 +1,879 @@
 [
-  {
-    "arxiv_id": "2612.33618v1",
-    "title": "Beyond Correctness: Measuring Reasoning Diversity in Large Language Models",
-    "abstract": "Reasoning benchmarks are evaluated primarily with correctness-based metrics such as pass@k, which measure whether a model can solve a problem but not whether its solutions use different strategies, e.g., solving a quadratic equation by factoring or by the quadratic formula. We study this overlooked dimension as reasoning diversity: the ability to solve the same problem in multiple valid ways. Automatic metrics mostly capture surface variation, while human and LLM judgments require a new inference per solution and yield no shared strategy representation. We instead learn a strategy-organized embedding space. We introduce the Mathematical Reasoning Strategies corpus (MaRS), 7,626 solutions labeled under a shared taxonomy of 71 strategies, and use it to train an encoder that represents solutions by strategy rather than problem content or surface form. Our encoder outperforms all embedding baselines within problems and substantially improves cross-problem retrieval and clustering, generalizing to unseen problems with one encoding pass per solution. Using it to study diversity across ten LLMs, we find that post-training narrows strategy diversity, scale does not restore it, and the largest observed decline occurs during direct preference optimization (DPO). Together, these results establish strategy-level diversity as a transferable complement to correctness.",
-    "published": "2026-12-20T20:17:11Z",
-    "updated": "2026-12-20T20:17:11Z",
-    "authors": [
-      "Itai Mondshine",
-      "Ido Amos",
-      "Liat Ein-Dor",
-      "Guy Uziel",
-      "Ateret Anaby Tavor",
-      "Roy Schwartz"
-    ],
-    "categories": [
-      "cs.CL",
-      "cs.AI",
-      "cs.LG"
-    ],
-    "url": "http://arxiv.org/abs/2612.33618v1",
-    "pdf": "https://arxiv.org/pdf/2612.33618v1",
-    "found_by": [
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.33029v1",
-    "title": "ShiftBench: Why the Type of Shift Matters in Continual Reinforcement Learning",
-    "abstract": "Continual reinforcement learning agents face distinct forms of non-stationarity, from changing reward objectives to shifting environment dynamics and cross-game transitions. Existing benchmarks often conflate what changes across tasks with the task information provided to the agent, leaving it unclear which factor accounts for observed performance differences. We introduce ShiftBench, a diagnostic benchmark that isolates these two dimensions on a shared recurrent Q-learning backbone. ShiftBench pairs four fixed task streams (the cumulative-reward, disjoint-reward, and environment-shift Craftax streams and a recurring MinAtar stream) with three task-information protocols (task-aware, task-unaware, and task-agnostic). Across this grid, we evaluate replay-based, parameter-based, and option- and skill-guided methods under a unified training and evaluation pipeline. Diagnostic comparisons indicate that method rankings do not transfer reliably across shift types, and that providing task identifiers can improve final performance under one shift while degrading it under another. Rankings also depend on evaluation design, reversing between immediate phase-end performance and final return as well as under different weightings of repeated tasks. ShiftBench provides a controlled foundation for diagnosing how continual reinforcement learning methods respond to distinct shifts, information regimes, and evaluation choices.",
-    "published": "2026-12-20T08:49:11Z",
-    "updated": "2026-12-20T08:49:11Z",
-    "authors": [
-      "Haosen Shi",
-      "Changnan Xiao",
-      "Sinno Jialin Pan"
-    ],
-    "categories": [
-      "cs.LG"
-    ],
-    "url": "http://arxiv.org/abs/2612.33029v1",
-    "pdf": "https://arxiv.org/pdf/2612.33029v1",
-    "found_by": [
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.31185v1",
-    "title": "Hidden Transform Reuse as a Risk Factor for Multi-Exposure Face Template Linkage",
-    "abstract": "Cancelable face templates are typically evaluated one record at a time, but in practice, an attacker may gain access to multiple protected records belonging to the same person. This study investigates whether the reuse of hidden transforms across multiple records increases linkage risk when attackers are trained on paired examples drawn from the same transform pool, using identity-disjoint training and testing. We evaluate IoM-GRP and PolyProtect on the MOBIO and SCface datasets under a fixed evaluation setup, considering one to ten exposures across three key scenarios: fresh keys, a shared key, and recurring transform pools. Across 672 trained endpoints, all eight prespecified pool-of-four comparisons show significant increases in linkage performance as the number of exposures grows, whereas all 56 fresh-key endpoints remain consistent with chance-level performance. Additional experiments using independently generated transform pools on MOBIO and FEI, together with exploratory BioHash experiments on MOBIO, FEI, LFW, and SCface, further demonstrate that the effect varies across datasets and protection mechanisms. Notably, increasing the transform pool size does not consistently reduce linkage risk. Finally, we introduce a key-scope reuse bound as a data-free indicator that can help identify potential implementation weaknesses during security audits. The utility of fresh-key configurations and the extent of linkage risk in real-world deployments remain open questions.",
-    "published": "2026-12-18T17:21:23Z",
-    "updated": "2026-12-18T17:21:23Z",
-    "authors": [
-      "Luigi Colluto",
-      "Manish Raj Moriche",
-      "Sani M. Abdullahi"
-    ],
-    "categories": [
-      "cs.CV"
-    ],
-    "url": "http://arxiv.org/abs/2612.31185v1",
-    "pdf": "https://arxiv.org/pdf/2612.31185v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor"
-    ]
-  },
-  {
-    "arxiv_id": "2612.31443v1",
-    "title": "Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs",
-    "abstract": "Edge databases must coordinate replica freshness, consistency requirements, and governance restrictions despite intermittent connectivity. This study specifies an Edge-Aware Database Management System (EA-DBMS) architecture centered on the Policy-Aware Distributed Edge Catalog (PADEC). Its architectural novelty within the reviewed literature is a shared metadata interface connecting these constraints to operator placement, local transaction admission, and reintegration. This design provides a basis for keeping permitted operations local during outages and combining authorized results across sites under explicit contracts. A worked example demonstrates how joint filtering rejects prohibited and stale candidates. The analysis formalizes policy-constrained operator placement and distinguishes NP-hard general cases from three subclasses admitting polynomial-time exact solutions. A reproducible analytical evaluation derives conditional latency trade-offs from published measurements, documented proxies, and explicit assumptions. At a 10 ms proxy catalog cost, local reads benefit in one of four paired network scenarios at the low end of the published execution-time range. Under baseline assumptions, reductive aggregation becomes beneficial above approximately 401 kB per window at a reduction factor of 0.189. In the modeled mixture, global coordination reduces the mean-latency advantage. The design targets industrial telemetry, disconnected local processing, and data-residency-constrained analytics, with catalog lookup cost and matched edge-cloud execution times as priorities for empirical evaluation.",
-    "published": "2026-12-18T14:26:06Z",
-    "updated": "2026-12-18T14:26:06Z",
-    "authors": [
-      "Denys Tsomenko",
-      "Taras Panchenko"
-    ],
-    "categories": [
-      "cs.DB"
-    ],
-    "url": "http://arxiv.org/abs/2612.31443v1",
-    "pdf": "https://arxiv.org/pdf/2612.31443v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor",
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.30481v1",
-    "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
-    "abstract": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement. The first stage constructs a parent-factor library through hypothesis generation, factor evaluation, trajectory evolution, and knowledge accumulation. The second stage employs Pairwise Factor Feedback Refinement (PFFR), which shifts the focus from factor-level selection toward modification-level feedback. By generating localized modifications of existing factors and evaluating the resulting child factors relative to their parents under a unified protocol, PFFR associates specific modifications with changes in predictive performance. Successful modification patterns and failure experiences are progressively distilled into reusable natural language refinement skills that guide subsequent factor optimization. A validation-based selection mechanism identifies the skill used for final refinement without updating the underlying language model parameters. We evaluate AlphaResearch against 16 baselines on the CSI300, CSI500, and CSI800 stock universes within the Chinese A-share market, considering both predictive quality and downstream strategy performance, where AlphaResearch achieves the best overall performance with annualized returns of 4.87%, 10.96%, and 10.21%, respectively. Ablation studies further confirm that PFFR-driven by pairwise evaluation and experience accumulation -- consistently delivers substantial improvements across all three stock universes.",
-    "published": "2026-12-18T10:40:28Z",
-    "updated": "2026-12-18T10:40:28Z",
-    "authors": [
-      "Zhehao Yin",
-      "Yifei Li",
-      "Wencheng Wu",
-      "Yishuo Zhang",
-      "Jie Yan"
-    ],
-    "categories": [
-      "cs.AI",
-      "cs.CE"
-    ],
-    "url": "http://arxiv.org/abs/2612.30481v1",
-    "pdf": "https://arxiv.org/pdf/2612.30481v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor",
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.30212v1",
-    "title": "UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation",
-    "abstract": "Transferring human dexterous manipulation to diverse robot hands is challenging because each morphology needs distinct joint trajectories for the same interaction. Departing from pose-centric transfer, we observe that object motion and temporal contact evolution are more consistent across morphologies than joint trajectories. We propose UniHand2Rob, which factorizes manipulation into a shared object-centric interaction representation and morphology-specific motion realization. The shared representation is a latent space anchored by object motion and contact evolution. HandVAE establishes a reference by projecting human hand parameters, object trajectories, and geometry-derived contact sequences into this space. Morphology-specific RobotVAEs map paired qpos trajectories into the same space and align them with the reference, associating distinct joint motions with a common interaction structure. Within this shared space, CP-Flow generates complete object-centric latent trajectories conditioned on task text, object geometry, prescribed object motion, and contact proposals. RobotVAE decoders then realize them as morphology-specific qpos trajectories. Experiments on three HOI datasets with six trained hand morphologies, seventh-hand adaptation, and execution in simulation and on a real robot validate this factorization through improved motion fidelity and contact preservation.",
-    "published": "2026-12-18T07:26:56Z",
-    "updated": "2026-12-18T07:26:56Z",
-    "authors": [
-      "Zixun Jiao",
-      "Tianqi Shen",
-      "Fuqing Duan",
-      "Ning An"
-    ],
-    "categories": [
-      "cs.RO",
-      "cs.AI"
-    ],
-    "url": "http://arxiv.org/abs/2612.30212v1",
-    "pdf": "https://arxiv.org/pdf/2612.30212v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor",
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.29695v1",
-    "title": "When Does a Charge Move Cargo? A Control-Based Framework for Demurrage and Detention Above Compensatory Cost",
-    "abstract": "Demurrage and detention charges are justified as incentives for freight fluidity, yet regulators lack a test of how far they may exceed compensatory cost. This paper develops a control-based framework for that test. Each charged day is classified as actionable, when the billed party can move the container, or blocked, when it cannot, operationalizing the Commission's controllable and uncontrollable factors. A model of pickup, precaution and carrier capacity yields four results. Charges on blocked days are transfers unless they change earlier precaution. The efficient blocked-day charge never exceeds compensatory cost; it falls with the merchant's own cost of delay and is zero when only the carrier can prevent the delay. When the blocked-day payment is a share of the tariff and the carrier has more preventive leverage than the merchant, raising the tariff can lengthen dwell, so feasible fees can have an upper limit. Operational limits and free time set a floor on dwell that no fee can breach. Compensatory cost is measured as the change in a carrier's optimal repositioning cost when a return is delayed. Partial pass-through to the party dispatching the move raises the required fee in proportion when blocked-day payments are independent of the tariff, but under a linked payment it can eliminate every feasible fee. A synthetic numerical study, including an empty-container detention case, computes the minimum fee meeting a stated target, the robust fee across scenarios and cases with no feasible fee. Results depend on assumed behavioral parameters; a validation design is specified.",
-    "published": "2026-12-17T21:35:04Z",
-    "updated": "2026-12-17T21:35:04Z",
-    "authors": [
-      "Sivalingam Thangavel"
-    ],
-    "categories": [
-      "econ.TH"
-    ],
-    "url": "http://arxiv.org/abs/2612.29695v1",
-    "pdf": "https://arxiv.org/pdf/2612.29695v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor",
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.29153v1",
-    "title": "Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion",
-    "abstract": "Expanding a trained network without changing its current predictions is useful when additional capacity is needed but restarting training is undesirable. In this setting, however, adding new parameters is not enough: the added directions should complement the inherited model, and they should be parameterized in coordinates that the optimizer can use effectively. Existing growth and conditioning methods typically address these two issues separately. We introduce Sketch-Schur-OST, a function-preserving network expansion method that treats representation and optimization geometry jointly. The key idea is to use a single conditional Schur metric to determine which candidate directions add information beyond the inherited tangent space, how they should be transported relative to the existing parameters, and how the resulting coordinates should be conditioned through a full SPD architectural gate. We show that the construction preserves the inherited function at insertion, separates support creation from conditioning, and yields an exact factorization of the corresponding damped calibration metric. We further develop a shared-sketch formulation and a row-space dual that make the method practical without materializing the full joint Jacobian-candidate design, while making explicit the conditions under which the sketch guarantees apply. Across controlled growth experiments, the unified construction consistently improves finite-budget optimization relative to matched ungated and sequential alternatives, with gains that persist across coordinate budgets, longer training horizons, adaptive optimization, heterogeneous candidate banks, and larger inherited models. The results also clarify the limits of the approach: aggressive undersketching can fall outside the certified regime, and stronger architectures may remain preferable when retraining from scratch is allowed.",
-    "published": "2026-12-17T17:05:51Z",
-    "updated": "2026-12-17T17:05:51Z",
-    "authors": [
-      "Nazanin Ahmadi Daryakenari",
-      "George Em Karniadakis"
-    ],
-    "categories": [
-      "cs.LG",
-      "cs.NE"
-    ],
-    "url": "http://arxiv.org/abs/2612.29153v1",
-    "pdf": "https://arxiv.org/pdf/2612.29153v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor",
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.25869v1",
-    "title": "FinDO: A Point-in-Time Financial Decision Ontology for Quantitative Research Agents",
-    "abstract": "Quantitative research agents can automate factor generation and backtesting, yet market data, hypotheses, failed experiments, and decisions are spread across different tools. This fragmentation makes quantitative research difficult to accumulate and evaluate consistently. We introduce FinDO, a point-in-time financial decision ontology that unifies market, research, decision, and action objects in a shared financial world model. FinDO treats hypotheses, experiments, and prior knowledge as first-class objects and places financial decisions within explicit information and action boundaries. This gives research agents a common basis for testing economic ideas, comparing strategies, and making decisions. We evaluate its practical effectiveness under standardized execution rules. Experiments in factor generation and stock selection show that FinDO-guided search discovers simpler formulas with stronger performance and that FinDO can improve portfolio returns after trading costs. These results demonstrate how a structured financial world model can turn historical research evidence into better decisions across the quantitative research workflow.",
-    "published": "2026-12-16T04:26:02Z",
-    "updated": "2026-12-16T04:26:02Z",
-    "authors": [
-      "Qiyang Chen",
-      "Ye Tao",
-      "Yan Liu",
-      "Guojun Xiong"
-    ],
-    "categories": [
-      "cs.CE"
-    ],
-    "url": "http://arxiv.org/abs/2612.25869v1",
-    "pdf": "https://arxiv.org/pdf/2612.25869v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor",
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.23917v1",
-    "title": "IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation",
-    "abstract": "High-fidelity multivariate time-series generation requires preserving not only per-channel marginals and temporal dynamics, but also cross-channel dependencies and latent factor structure. We propose IG-FM (Imputation-Guided Flow Matching), a generative flow-matching framework that uses imputation as an auxiliary task. Under the flow matching framework, at each step, a shared flow velocity predictor (analogous to the noise predictor in Denoising Diffusion Probabilistic Models-DDPM) is trained with both an unconditional generation loss and a masked conditional velocity loss. The auxiliary branch randomly masks observed cells across variables and time, conditions on the remaining cells, and predicts the clean-data velocity on the hidden targets, while a detached clean-sample estimate from the unconditional branch is reused as a soft prior. We further introduce bottleneck decorrelation and cross-correlation-map regularization to encourage non-redundant, correlation-aware latent factors. On four public multivariate time-series benchmarks, IG-FM achieves the best result in 14 of 16 headline comparisons, outperforming the strongest baseline with an average reduction of 45.4% in Context-FID, while obtaining the best predictive score on all four datasets and the best correlation score on three of four datasets. Long-horizon, ablation, and feature- and population-level analyses further indicate that the gains are mainly driven by the imputation-guided co-task and extend to temporal, marginal, and cross-channel dependency statistics.",
-    "published": "2026-12-15T07:27:09Z",
-    "updated": "2026-12-15T07:27:09Z",
-    "authors": [
-      "Ling Cheng",
-      "Kexin Wei",
-      "Viktor Schlegel",
-      "Qian Shao",
-      "Anna Bird",
-      "Wei Wei",
-      "Nick Oliver",
-      "Anil Anthony Bharath"
-    ],
-    "categories": [
-      "cs.LG"
-    ],
-    "url": "http://arxiv.org/abs/2612.23917v1",
-    "pdf": "https://arxiv.org/pdf/2612.23917v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor",
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.23822v1",
-    "title": "Warrant: The Wearable as Judge for Depth-Based Stress and Craving Sensing",
-    "abstract": "Depth cameras could monitor stress and craving in people recovering from opioid use disorder (OUD), in inpatient care and at home, without identifiable color video or a worn sensor. The task is hard: internal-state effects are subtle and person-dependent, while body shape and position dominate each frame. On a new synchronized depth-wrist corpus of 71 participants (22 with OUD, 49 controls), frozen depth models from different pretraining families detect both states but disagree: the best model varies across people, and depth alone cannot select it. A wrist sensor can be worn during enrollment but not at deployment, making it privileged information, yet distilling its predictions into depth does not help: all six distillation methods we test score below the best depth model they distill into. We introduce Warrant, which uses the wearable as a judge instead. During one unlabeled enrollment block, it weights each frozen depth model by how closely its ranking of the person's windows matches the wearable's. Enrollment is closed-form and training-free; deployment uses depth alone. We show that, under independent sensor errors, each model's agreement with the wearable is its agreement with the true state times a shared factor, so a weaker wearable shrinks the weights without reordering them in expectation. Warrant reaches 0.749 AUC for stress and 0.847 for craving, outperforming all six distillation methods on both tasks and all nine ensemble baselines for stress.",
-    "published": "2026-12-15T06:13:04Z",
-    "updated": "2026-12-15T06:13:04Z",
-    "authors": [
-      "Harshit Sharma",
-      "Asif Salekin"
-    ],
-    "categories": [
-      "cs.CV"
-    ],
-    "url": "http://arxiv.org/abs/2612.23822v1",
-    "pdf": "https://arxiv.org/pdf/2612.23822v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor",
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.23417v1",
-    "title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
-    "abstract": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
-    "published": "2026-12-14T22:54:28Z",
-    "updated": "2026-12-14T22:54:28Z",
-    "authors": [
-      "Namhyoung Kim",
-      "Jiwon Park",
-      "Yosep Na",
-      "Jae Wook Song"
-    ],
-    "categories": [
-      "cs.LG",
-      "q-fin.CP",
-      "q-fin.PM",
-      "q-fin.ST"
-    ],
-    "url": "http://arxiv.org/abs/2612.23417v1",
-    "pdf": "https://arxiv.org/pdf/2612.23417v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor",
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2612.22609v1",
-    "title": "Learning Deep Sufficient Representation with Privacy Guarantee",
-    "abstract": "Learning low-dimensional representations that preserve response-relevant information is a central goal of sufficient dimension reduction. Such representations are often shared and reused in downstream tasks. However, a shared representation may disclose information about the individual records used to learn it. To protect these records, we propose PREL-UDE, a framework for Private deep sufficient REpresentation Learning with U statistics and Doubly clipping Estimation. To bound the influence of each record in the U-statistic type objective, we clip both the tuple-level gradients and their record-wise averages. We then aggregate the clipped gradients through momentum and release the momentum with Gaussian noise. We establish a finite-step, record-level Gaussian differential privacy guarantee for the entire training trajectory. Under Bernstein, approximation, and algorithmic conditions, a PAC-Bayesian analysis yields an excess risk bound for the randomized estimator at the Hölder nonparametric rate up to logarithmic factors. The Kullback--Leibler complexity term of the bound depends explicitly on the Gaussian noise of the privacy mechanism and thus characterizes the trade-off between the privacy budget and statistical accuracy. Extensive simulations and two real data analyses confirm the finite-sample performance of PREL-UDE.",
-    "published": "2026-12-14T16:21:07Z",
-    "updated": "2026-12-14T16:21:07Z",
-    "authors": [
-      "Yeheng Ge",
-      "Shuyuan Wu",
-      "Jian Huang"
-    ],
-    "categories": [
-      "stat.ML",
-      "cs.LG",
-      "stat.ME"
-    ],
-    "url": "http://arxiv.org/abs/2612.22609v1",
-    "pdf": "https://arxiv.org/pdf/2612.22609v1",
-    "found_by": [
-      "all:\"A-share\" AND all:factor",
-      "abs:\"A-share\" AND abs:\"factor\""
-    ]
-  },
-  {
-    "arxiv_id": "2610.01213v2",
-    "title": "From language-model stock rankings to testable economic rules: A computational audit",
-    "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
-    "published": "2026-10-01T07:19:27Z",
-    "updated": "2026-11-07T17:35:19Z",
-    "authors": [
-      "Shuai Wu",
-      "Xue Li",
-      "Zhijun Wang",
-      "Bolun Liu",
-      "Weilin Cai"
-    ],
-    "categories": [
-      "cs.CE"
-    ],
-    "url": "http://arxiv.org/abs/2610.01213v2",
-    "pdf": "https://arxiv.org/pdf/2610.01213v2",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2607.23682v1",
-    "title": "Extreme Volatility Warning under Label Scarcity via Multi-Source Anomaly Fusion",
-    "abstract": "Early warning of extreme market volatility is central to financial risk management, but actionable events are rare, nonstationary, and often triggered by exogenous information shocks. In our CSI~300 setting, only $\\sim$80 positive samples are observed across 791 training days, making heavily supervised multi-source models unstable. We first analyze a 100K-parameter hierarchical text-signal fusion model (HTSF) and find that added parameterization hurts in this low-label regime. Motivated by this failure, we propose \\textbf{AAMSF} (Anomaly-Augmented Multi-Signal Fusion), a semisupervised framework that combines Isolation Forest anomaly scores over market indicators, GDELT events, Chinese financial news, and English media with lightweight Ridge score fusion. We further introduce \\textbf{T-AAMSF}, a temporal extension for multi-day anomaly accumulation. On CSI~300 (2018--2023), AAMSF achieves test AUC-ROC \\textbf{0.680}, outperforming the strongest unsupervised baseline (0.630) and neural baseline (0.588), while T-AAMSF improves PR-AUC to 0.291. Ablations reveal strong source asymmetry: GDELT and domestic financial news provide complementary risk signals, whereas English media consistently reduces performance, and learned weighting is unreliable under validation noise. These results suggest an empirical design principle for label-scarce financial risk warning: robust anomaly geometry and source reliability can matter more than supervised representation capacity.",
-    "published": "2026-07-26T14:30:58Z",
-    "updated": "2026-07-26T14:30:58Z",
-    "authors": [
-      "Jin Qian",
-      "Zhangzhi Xiong",
-      "Mingrui Li",
-      "Zhen Liu"
-    ],
-    "categories": [
-      "cs.LG"
-    ],
-    "url": "http://arxiv.org/abs/2607.23682v1",
-    "pdf": "https://arxiv.org/pdf/2607.23682v1",
-    "found_by": [
-      "abs:\"anomaly\" AND abs:\"Chinese\""
-    ]
-  },
-  {
-    "arxiv_id": "2607.20168v1",
-    "title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
-    "abstract": "Do quantum kernels improve cross-sectional stock return prediction? We run a controlled horse race on the Chinese A-share market in which a quantum fidelity kernel, a projected quantum kernel, and a classical RBF control share identical training subsamples, solver, and tuning budgets, so that only the kernel is exchanged. On the main evaluation -- a point-in-time universe and 170 walk-forward windows (2012-2025) -- no quantum advantage exists: the fidelity kernel is indistinguishable from its RBF control ($Δ$IC $=+0.005$, $p=0.42$), and a $2\\times2$ design crossing kernel type with training budget (a Nystrom extension to the full ~38,000-observation windows) shows quantum kernels matching, but never beating, equal-budget linear models; after family-wise correction no pairwise difference among eleven models is significant, with point estimates favoring penalized linear regressions throughout. We then document how the opposite conclusion arises: a 60-window evaluation on a universe screened with full-sample information makes the same quantum kernel appear dominant on stability criteria and significantly better than neural baselines. Interaction characteristics from the anomalies literature help nothing, quantum or classical; a widened bandwidth grid reveals an interior optimum rather than the near-classical endpoint a coarse grid suggests; and the geometric difference, while large throughout ($g \\gg 1$), does not predict out-of-sample gains ($ρ=-0.20$). We propose protocol standards -- kernel-swap controls, budget-equalized comparisons, point-in-time universes, and multiplicity-robust inference -- for empirical claims of quantum advantage in finance.",
-    "published": "2026-07-22T14:04:12Z",
-    "updated": "2026-07-22T14:04:12Z",
-    "authors": [
-      "Junchi Shen"
-    ],
-    "categories": [
-      "q-fin.PR",
-      "quant-ph",
-      "stat.ML"
-    ],
-    "url": "http://arxiv.org/abs/2607.20168v1",
-    "pdf": "https://arxiv.org/pdf/2607.20168v1",
-    "found_by": [
-      "abs:\"anomaly\" AND abs:\"Chinese\""
-    ]
-  },
-  {
-    "arxiv_id": "2606.12843v2",
-    "title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
-    "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
-    "published": "2026-06-11T03:11:32Z",
-    "updated": "2026-07-20T00:49:33Z",
-    "authors": [
-      "Xiao Han",
-      "Yao Xiao",
-      "Zhen Zhang",
-      "Moxuan Zheng"
-    ],
-    "categories": [
-      "cs.LG",
-      "cs.CE"
-    ],
-    "url": "http://arxiv.org/abs/2606.12843v2",
-    "pdf": "https://arxiv.org/pdf/2606.12843v2",
-    "found_by": [
-      "all:\"China\" AND all:\"cross-section\" AND all:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2606.10297v2",
-    "title": "Decomposing Firm-Level Crisis Responses from Incomplete Market Signals: Evidence from China's IT Sector During COVID-19",
-    "abstract": "Exogenous shocks generate heterogeneous behavioral responses across firms, yet event studies typically report only sector-level averages. This paper develops a multi-method approach combining causal identification (difference-in-differences with cluster-robust inference), unsupervised behavioral discovery (K-means trajectory clustering, Gaussian hidden Markov models), and cross-sectional resilience prediction (logistic regression with nested cross-validation) to decompose firm-level response heterogeneity from noisy market signals. We demonstrate the approach on 246 Chinese A-share IT firms (216 with complete data for all analyses) during the COVID-19 shock (January 2020), using 252 non-IT CSI 300 firms as controls. The return decline was market-wide, not IT-specific (DID p = 0.59); the IT-specific effect was elevated volatility (DID beta = 0.043, cluster-robust p < 0.001), with the effect surviving Benjamini-Hochberg correction in 13 of 30 alternative specifications. Unsupervised clustering produced three trajectory groups: fast recovery (36 companies, +29.7%), resilient/moderate (67 companies), and persistent drag (113 companies, -6.9%). Pre-crisis financial fundamentals showed only modest predictive power for resilience (nested CV AUC = 0.635, 95% CI: 0.558-0.711; permutation p = 0.016), consistent with the limited informativeness of publicly available signals for anticipating crisis outcomes. The combination of causal analysis, unsupervised learning, and prediction represents a reproducible framework which can be applied to crises in other market periods.",
-    "published": "2026-06-09T01:33:17Z",
-    "updated": "2026-09-21T05:33:20Z",
-    "authors": [
-      "Xiao Han",
-      "Yao Xiao"
-    ],
-    "categories": [
-      "cs.CE"
-    ],
-    "url": "http://arxiv.org/abs/2606.10297v2",
-    "pdf": "https://arxiv.org/pdf/2606.10297v2",
-    "found_by": [
-      "all:\"China\" AND all:\"cross-section\" AND all:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2604.19107v1",
-    "title": "Structural Dynamics of G5 Stock Markets During Exogenous Shocks: A Random Matrix Theory-Based Complexity Gap Approach",
-    "abstract": "We identify a robust structural signature of stock markets during exogenous shock events by analyzing collective return dynamics across G5 countries. Using Random Matrix Theory, we introduce the complexity gap, defined as the difference between the normalized largest eigenvalue and the average pairwise correlation, to quantify changes in market structure. This measure reveals a consistent three-phase pattern across multiple shocks, including the 2025 U.S. tariff event, the COVID-19 crisis, and country-specific shocks in Japan and China during 2024. Before a shock, markets show a positive complexity gap, reflecting a rich structure with multiple interacting factors. During shocks, the gap collapses to near zero, signaling strong synchronization under a single dominant mode. Post-shock recovery follows a nonmonotonic path: an initial widening (a false recovery), a temporary recollapse, and final sustained restoration. This pattern holds at both market and sector levels and across global and local shocks. Ordinal entropy analysis confirms the same sequence of collapse and false recovery in directional diversity. We further demonstrate that lower complexity gap values predict higher future portfolio volatility, especially after shocks, establishing its value as a state-dependent risk indicator. For investors, initial gap widening may mislead, while sustained widening signals genuine structural stabilization. These findings reveal a robust structural signature governing financial market dynamics during crisis and recovery periods.",
-    "published": "2026-04-21T05:34:03Z",
-    "updated": "2026-04-21T05:34:03Z",
-    "authors": [
-      "Kundan Mukhia",
-      "Imran Ansari",
-      "Md. Nurujjaman"
-    ],
-    "categories": [
-      "q-fin.ST"
-    ],
-    "url": "http://arxiv.org/abs/2604.19107v1",
-    "pdf": "https://arxiv.org/pdf/2604.19107v1",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2602.11918v1",
-    "title": "MEME: Modeling the Evolutionary Modes of Financial Markets",
-    "abstract": "LLMs have demonstrated significant potential in quantitative finance by processing vast unstructured data to emulate human-like analytical workflows. However, current LLM-based methods primarily follow either an Asset-Centric paradigm focused on individual stock prediction or a Market-Centric approach for portfolio allocation, often remaining agnostic to the underlying reasoning that drives market movements. In this paper, we propose a Logic-Oriented perspective, modeling the financial market as a dynamic, evolutionary ecosystem of competing investment narratives, termed Modes of Thought. To operationalize this view, we introduce MEME (Modeling the Evolutionary Modes of Financial Markets), designed to reconstruct market dynamics through the lens of evolving logics. MEME employs a multi-agent extraction module to transform noisy data into high-fidelity Investment Arguments and utilizes Gaussian Mixture Modeling to uncover latent consensus within a semantic space. To model semantic drift among different market conditions, we also implement a temporal evaluation and alignment mechanism to track the lifecycle and historical profitability of these modes. By prioritizing enduring market wisdom over transient anomalies, MEME ensures that portfolio construction is guided by robust reasoning. Extensive experiments on three heterogeneous Chinese stock pools from 2023 to 2025 demonstrate that MEME consistently outperforms seven SOTA baselines. Further ablation studies, sensitivity analysis, lifecycle case study and cost analysis validate MEME's capacity to identify and adapt to the evolving consensus of financial markets. Our implementation can be found at https://github.com/gta0804/MEME.",
-    "published": "2026-02-12T13:16:05Z",
-    "updated": "2026-02-12T13:16:05Z",
-    "authors": [
-      "Taian Guo",
-      "Haiyang Shen",
-      "Junyu Luo",
-      "Zhongshi Xing",
-      "Hanchun Lian",
-      "Jinsheng Huang",
-      "Binqi Chen",
-      "Luchen Liu",
-      "Yun Ma",
-      "Ming Zhang"
-    ],
-    "categories": [
-      "cs.AI"
-    ],
-    "url": "http://arxiv.org/abs/2602.11918v1",
-    "pdf": "https://arxiv.org/pdf/2602.11918v1",
-    "found_by": [
-      "abs:\"anomaly\" AND abs:\"Chinese\""
-    ]
-  },
-  {
-    "arxiv_id": "2510.21147v1",
-    "title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
-    "abstract": "We present a multi-agent, AI-driven framework for fundamental investing that integrates macro indicators, industry-level and firm-specific information to construct optimized equity portfolios. The architecture comprises: (i) a Macro agent that dynamically screens and weights sectors based on evolving economic indicators and industry performance; (ii) four firm-level agents -- Fundamental, Technical, Report, and News -- that conduct in-depth analyses of individual firms to ensure both breadth and depth of coverage; (iii) a Portfolio agent that uses reinforcement learning to combine the agent outputs into a unified policy to generate the trading strategy; and (iv) a Risk Control agent that adjusts portfolio positions in response to market volatility. We evaluate the system on the constituents by the CSI 300 Index of China's A-share market and find that it consistently outperforms standard benchmarks and a state-of-the-art multi-agent trading system on risk-adjusted returns and drawdown control. Our core contribution is a hierarchical multi-agent design that links top-down macro screening with bottom-up fundamental analysis, offering a robust and extensible approach to factor-based portfolio construction.",
-    "published": "2025-10-24T04:38:37Z",
-    "updated": "2025-10-24T04:38:37Z",
-    "authors": [
-      "Chujun He",
-      "Zhonghao Huang",
-      "Xiangguo Li",
-      "Ye Luo",
-      "Kewei Ma",
-      "Yuxuan Xiong",
-      "Xiaowei Zhang",
-      "Mingyang Zhao"
-    ],
-    "categories": [
-      "q-fin.PM",
-      "cs.AI"
-    ],
-    "url": "http://arxiv.org/abs/2510.21147v1",
-    "pdf": "https://arxiv.org/pdf/2510.21147v1",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2510.12183v1",
-    "title": "L2-relaxation for Economic Prediction",
-    "abstract": "We leverage an ensemble of many regressors, the number of which can exceed the sample size, for economic prediction. An underlying latent factor structure implies a dense regression model with highly correlated covariates. We propose the L2-relaxation method for estimating the regression coefficients and extrapolating the out-of-sample (OOS) outcomes. This framework can be applied to policy evaluation using the panel data approach (PDA), where we further establish inference for the average treatment effect. In addition, we extend the traditional single unit setting in PDA to allow for many treated units with a short post-treatment period. Monte Carlo simulations demonstrate that our approach exhibits excellent finite sample performance for both OOS prediction and policy evaluation. We illustrate our method with two empirical examples: (i) predicting China's producer price index growth rate and evaluating the effect of real estate regulations, and (ii) estimating the impact of Brexit on the stock returns of British and European companies.",
-    "published": "2025-10-14T06:27:11Z",
-    "updated": "2025-10-14T06:27:11Z",
-    "authors": [
-      "Zhentao Shi",
-      "Yishu Wang"
-    ],
-    "categories": [
-      "econ.EM"
-    ],
-    "url": "http://arxiv.org/abs/2510.12183v1",
-    "pdf": "https://arxiv.org/pdf/2510.12183v1",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2501.08668v1",
-    "title": "Empirical Study on the Factors Influencing Stock Market Volatility in China",
-    "abstract": "This paper mainly utilizes the ARDL model and principal component analysis to investigate the relationship between the volatility of China's Shanghai Composite Index returns and the variables of exchange rate and domestic and foreign bond yields in an internationally integrated stock market. This paper uses a daily data set for the period from July 1, 2010 to April 30, 2024, in which the dependent variable is the Shanghai Composite Index return, and the main independent variables are the spot exchange rate of the RMB against the US dollar, the 10-year treasury bond yields in China and the United States and their lagged variables, with the effect of the time factor added. Firstly, the development of the stock, foreign exchange and bond markets and the basic theories are reviewed, and then each variable is analyzed by descriptive statistics, the correlation between the independent variables and the dependent variable is expanded theoretically, and the corresponding empirical analyses are briefly introduced, and then the empirical analyses and modeling of the relationship between the independent variables and the dependent variable are carried out on the basis of the theoretical foundations mentioned above with the support of the daily data, and the model conclusions are analyzed economically through a large number of tests, then the model conclusions are analyzed economically. economic analysis of the model conclusions, and finally, the author proposes three suggestions to enhance the stability and return of the Chinese stock market, respectively. Key Words: Chinese Stock Market, Volatility, GARCH, ARDL Model",
-    "published": "2025-01-15T09:02:54Z",
-    "updated": "2025-01-15T09:02:54Z",
-    "authors": [
-      "Jingchu Zhang"
-    ],
-    "categories": [
-      "econ.GN",
-      "q-fin.ST"
-    ],
-    "url": "http://arxiv.org/abs/2501.08668v1",
-    "pdf": "https://arxiv.org/pdf/2501.08668v1",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2501.07274v4",
-    "title": "Mining Intraday Risk Factor Collections via Hierarchical Reinforcement Learning based on Transferred Options",
-    "abstract": "Traditional risk factors like beta, size/value, and momentum often lag behind market dynamics in measuring and predicting stock return volatility. Statistical models like PCA and factor analysis fail to capture hidden nonlinear relationships. Genetic programming (GP) can identify nonlinear factors but often lacks mechanisms for evaluating factor quality, and the resulting formulas are complex. To address these challenges, we propose a Hierarchical Proximal Policy Optimization (HPPO) framework for automated factor generation and evaluation. HPPO uses two PPO models: a high-level policy assigns weights to stock features, and a low-level policy identifies latent nonlinear relationships. The Pearson correlation between generated factors and return volatility serves as the reward signal. Transfer learning pre-trains the high-level policy on large-scale historical data, fine-tuning it with the latest data to adapt to new features and shifts. Experiments show the HPPO-TO algorithm achieves a 25\\% excess return in HFT markets across China (CSI 300/800), India (Nifty 100), and the US (S\\&P 500). Code and data are available at https://github.com/wencyxu/HRL-HF_risk_factor_set.",
-    "published": "2025-01-13T12:38:05Z",
-    "updated": "2025-09-20T02:08:31Z",
-    "authors": [
-      "Wenyan Xu",
-      "Jiayu Chen",
-      "Dawei Xiang",
-      "Chen Li",
-      "Yonghong Hu",
-      "Zhonghua Lu"
-    ],
-    "categories": [
-      "cs.CE"
-    ],
-    "url": "http://arxiv.org/abs/2501.07274v4",
-    "pdf": "https://arxiv.org/pdf/2501.07274v4",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2407.01896v1",
-    "title": "LogEval: A Comprehensive Benchmark Suite for Large Language Models In Log Analysis",
-    "abstract": "Log analysis is crucial for ensuring the orderly and stable operation of information systems, particularly in the field of Artificial Intelligence for IT Operations (AIOps). Large Language Models (LLMs) have demonstrated significant potential in natural language processing tasks. In the AIOps domain, they excel in tasks such as anomaly detection, root cause analysis of faults, operations and maintenance script generation, and alert information summarization. However, the performance of current LLMs in log analysis tasks remains inadequately validated. To address this gap, we introduce LogEval, a comprehensive benchmark suite designed to evaluate the capabilities of LLMs in various log analysis tasks for the first time. This benchmark covers tasks such as log parsing, log anomaly detection, log fault diagnosis, and log summarization. LogEval evaluates each task using 4,000 publicly available log data entries and employs 15 different prompts for each task to ensure a thorough and fair assessment. By rigorously evaluating leading LLMs, we demonstrate the impact of various LLM technologies on log analysis performance, focusing on aspects such as self-consistency and few-shot contextual learning. We also discuss findings related to model quantification, Chinese-English question-answering evaluation, and prompt engineering. These findings provide insights into the strengths and weaknesses of LLMs in multilingual environments and the effectiveness of different prompt strategies. Various evaluation methods are employed for different tasks to accurately measure the performance of LLMs in log analysis, ensuring a comprehensive assessment. The insights gained from LogEvals evaluation reveal the strengths and limitations of LLMs in log analysis tasks, providing valuable guidance for researchers and practitioners.",
-    "published": "2024-07-02T02:39:33Z",
-    "updated": "2024-07-02T02:39:33Z",
-    "authors": [
-      "Tianyu Cui",
-      "Shiyu Ma",
-      "Ziang Chen",
-      "Tong Xiao",
-      "Shimin Tao",
-      "Yilun Liu",
-      "Shenglin Zhang",
-      "Duoming Lin",
-      "Changchang Liu",
-      "Yuzhe Cai",
-      "Weibin Meng",
-      "Yongqian Sun",
-      "Dan Pei"
-    ],
-    "categories": [
-      "cs.CL",
-      "cs.IR"
-    ],
-    "url": "http://arxiv.org/abs/2407.01896v1",
-    "pdf": "https://arxiv.org/pdf/2407.01896v1",
-    "found_by": [
-      "abs:\"anomaly\" AND abs:\"Chinese\""
-    ]
-  },
-  {
-    "arxiv_id": "2308.00702v1",
-    "title": "An Empirical Study on the Holiday Effect of China's Time-Honored Companies",
-    "abstract": "The stock segment of China's time-honored brand enterprises has an important position in our securities stock market. The holiday effect is one of the market anomalies that occur in the securities market, which refers to the phenomenon that the stock market has significantly different returns than other trading days around festivals. The study of the holiday effect of China's time-honored brand enterprises can provide fresh ideas for the revitalization of our time-honored brands and the revitalization of time-honored enterprises. This paper takes listed companies of China's time-honored brand enterprises as the research object and focuses on the impact of the holiday effect on listed companies of China's time-honored brands with the help of the event study, and empirically analyses the changes in the return of listed companies of China time-honored brands during the Spring Festival period from 2012 to 2021. The empirical results reveal that: the time-honored brand concept stocks have a significant post-holiday effect during the Chinese New Year period, the time-honored alcoholic beverage enterprises are more sensitive to the Chinese New Year reflection, while the holiday effect of the time-honored pharmaceutical manufacturing enterprises is not significant.",
-    "published": "2023-06-29T09:33:15Z",
-    "updated": "2023-06-29T09:33:15Z",
-    "authors": [
-      "Xianyang Li",
-      "Jiayi Xu",
-      "Haoxuan Xu",
-      "Yunxuan Ma",
-      "Yu Zhong",
-      "Lei Wang"
-    ],
-    "categories": [
-      "q-fin.GN"
-    ],
-    "url": "http://arxiv.org/abs/2308.00702v1",
-    "pdf": "https://arxiv.org/pdf/2308.00702v1",
-    "found_by": [
-      "abs:\"anomaly\" AND abs:\"Chinese\""
-    ]
-  },
-  {
-    "arxiv_id": "2307.08649v1",
-    "title": "Joint Latent Topic Discovery and Expectation Modeling for Financial Markets",
-    "abstract": "In the pursuit of accurate and scalable quantitative methods for financial market analysis, the focus has shifted from individual stock models to those capturing interrelations between companies and their stocks. However, current relational stock methods are limited by their reliance on predefined stock relationships and the exclusive consideration of immediate effects. To address these limitations, we present a groundbreaking framework for financial market analysis. This approach, to our knowledge, is the first to jointly model investor expectations and automatically mine latent stock relationships. Comprehensive experiments conducted on China's CSI 300, one of the world's largest markets, demonstrate that our model consistently achieves an annual return exceeding 10%. This performance surpasses existing benchmarks, setting a new state-of-the-art standard in stock return prediction and multiyear trading simulations (i.e., backtesting).",
-    "published": "2023-06-01T01:36:51Z",
-    "updated": "2023-06-01T01:36:51Z",
-    "authors": [
-      "Lili Wang",
-      "Chenghan Huang",
-      "Chongyang Gao",
-      "Weicheng Ma",
-      "Soroush Vosoughi"
-    ],
-    "categories": [
-      "q-fin.ST",
-      "cs.LG"
-    ],
-    "url": "http://arxiv.org/abs/2307.08649v1",
-    "pdf": "https://arxiv.org/pdf/2307.08649v1",
-    "found_by": [
-      "abs:\"stock return predictability\" AND abs:\"China\""
-    ]
-  },
-  {
-    "arxiv_id": "2305.10693v1",
-    "title": "Gated Deeper Models are Effective Factor Learners",
-    "abstract": "Precisely forecasting the excess returns of an asset (e.g., Tesla stock) is beneficial to all investors. However, the unpredictability of market dynamics, influenced by human behaviors, makes this a challenging task. In prior research, researcher have manually crafted among of factors as signals to guide their investing process. In contrast, this paper view this problem in a different perspective that we align deep learning model to combine those human designed factors to predict the trend of excess returns. To this end, we present a 5-layer deep neural network that generates more meaningful factors in a 2048-dimensional space. Modern network design techniques are utilized to enhance robustness training and reduce overfitting. Additionally, we propose a gated network that dynamically filters out noise-learned features, resulting in improved performance. We evaluate our model over 2,000 stocks from the China market with their recent three years records. The experimental results show that the proposed gated activation layer and the deep neural network could effectively overcome the problem. Specifically, the proposed gated activation layer and deep neural network contribute to the superior performance of our model. In summary, the proposed model exhibits promising results and could potentially benefit investors seeking to optimize their investment strategies.",
-    "published": "2023-05-18T04:07:47Z",
-    "updated": "2023-05-18T04:07:47Z",
-    "authors": [
-      "Jingjing Guo"
-    ],
-    "categories": [
-      "q-fin.PR",
-      "cs.LG"
-    ],
-    "url": "http://arxiv.org/abs/2305.10693v1",
-    "pdf": "https://arxiv.org/pdf/2305.10693v1",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2304.04676v2",
-    "title": "Adjust factor with volatility model using MAXFLAT low-pass filter and construct portfolio in China A share market",
-    "abstract": "In the field of quantitative finance, volatility models, such as ARCH, GARCH, FIGARCH, SV, EWMA, play the key role in risk and portfolio management. Meanwhile, factor investing is more and more famous since mid of 20 century. CAPM, Fama French three factor model, Fama French five-factor model, MSCI Barra factor model are mentioned and developed during this period. In this paper, we will show why we need adjust group of factors by our MAXFLAT low-pass volatility model. All of our experiments are under China's CSI 300 and CSI 500 universe which represent China's large cap stocks and mid-small cap stocks. Our result shows adjust factors by MAXFLAT volatility model have better performance in both large cap and small cap universe than original factors or other risk adjust factors in China A share. Also the portfolio constructed by MAXFLAT risk adjust factors have continuous excess return and lower beta compare with benchmark index.",
-    "published": "2023-03-29T09:46:12Z",
-    "updated": "2023-04-24T09:47:42Z",
-    "authors": [
-      "Ke Zhang"
-    ],
-    "categories": [
-      "q-fin.RM",
-      "q-fin.ST"
-    ],
-    "url": "http://arxiv.org/abs/2304.04676v2",
-    "pdf": "https://arxiv.org/pdf/2304.04676v2",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns",
-      "all:\"factor investing\" AND all:China"
-    ]
-  },
-  {
-    "arxiv_id": "2112.03170v1",
-    "title": "A revised comparison between FF five-factor model and three-factor model,based on China's A-share market",
-    "abstract": "In allusion to some contradicting results in existing research, this paper selects China's latest stock data from 2005 to 2020 for empirical analysis. By choosing this periods' data, we avoid the periods of China's significant stock market reforms to reduce the impact of the government's policy on the factor effect. In this paper, the redundant factors (HML, CMA) are orthogonalized, and the regression analysis of 5*5 portfolio of Size-B/M and Size-Inv is carried out with these two orthogonalized factors. It found that the HML and the CMA are still significant in many portfolios, indicating that they have a strong explanatory ability, which is also consistent with the results of GRS test. All these show that the five-factor model has a better ability to explain the excess return rate. In the concrete analysis, this paper uses the methods of the five-factor 25-group portfolio returns calculation, the five-factor regression analysis, the orthogonal treatment, the five-factor 25-group regression and the GRS test to more comprehensively explain the excellent explanatory ability of the five-factor model to the excess return. Then, we analyze the possible reasons for the strong explanatory ability of the HML, CMA and RMW from the aspects of price to book ratio, turnover rate and correlation coefficient. We also give a detailed explanation of the results, and analyze the changes of China's stock market policy and investors' investment style recent years. Finally, this paper attempts to put forward some useful suggestions on the development of asset pricing model and China's stock market.",
-    "published": "2021-10-16T04:46:46Z",
-    "updated": "2021-10-16T04:46:46Z",
-    "authors": [
-      "Zhijing Zhang",
-      "Yue Yu",
-      "Qinghua Ma",
-      "Haixiang Yao"
-    ],
-    "categories": [
-      "q-fin.GN",
-      "econ.GN"
-    ],
-    "url": "http://arxiv.org/abs/2112.03170v1",
-    "pdf": "https://arxiv.org/pdf/2112.03170v1",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2104.12484v1",
-    "title": "Constructing long-short stock portfolio with a new listwise learn-to-rank algorithm",
-    "abstract": "Factor strategies have gained growing popularity in industry with the fast development of machine learning. Usually, multi-factors are fed to an algorithm for some cross-sectional return predictions, which are further used to construct a long-short portfolio. Instead of predicting the value of the stock return, emerging studies predict a ranked stock list using the mature learn-to-rank technology. In this study, we propose a new listwise learn-to-rank loss function which aims to emphasize both the top and the bottom of a rank list. Our loss function, motivated by the long-short strategy, is endogenously shift-invariant and can be viewed as a direct generalization of ListMLE. Under different transformation functions, our loss can lead to consistency with binary classification loss or permutation level 0-1 loss. A probabilistic explanation for our model is also given as a generalized Plackett-Luce model. Based on a dataset of 68 factors in China A-share market from 2006 to 2019, our empirical study has demonstrated the strength of our method which achieves an out-of-sample annual return of 38% with the Sharpe ratio being 2.",
-    "published": "2021-04-26T11:33:52Z",
-    "updated": "2021-04-26T11:33:52Z",
-    "authors": [
-      "Xin Zhang",
-      "Lan Wu",
-      "Zhixue Chen"
-    ],
-    "categories": [
-      "q-fin.PM"
-    ],
-    "url": "http://arxiv.org/abs/2104.12484v1",
-    "pdf": "https://arxiv.org/pdf/2104.12484v1",
-    "found_by": [
-      "all:\"China\" AND all:\"cross-section\" AND all:returns",
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "2007.09043v2",
-    "title": "Estimation of time-varying kernel densities and chronology of the impact of COVID-19 on financial markets",
-    "abstract": "The time-varying kernel density estimation relies on two free parameters: the bandwidth and the discount factor. We propose to select these parameters so as to minimize a criterion consistent with the traditional requirements of the validation of a probability density forecast. These requirements are both the uniformity and the independence of the so-called probability integral transforms, which are the forecast time-varying cumulated distributions applied to the observations. We thus build a new numerical criterion incorporating both the uniformity and independence properties by the mean of an adapted Kolmogorov-Smirnov statistic. We apply this method to financial markets during the COVID-19 crisis. We determine the time-varying density of daily price returns of several stock indices and, using various divergence statistics, we are able to describe the chronology of the crisis as well as regional disparities. For instance, we observe a more limited impact of COVID-19 on financial markets in China, a strong impact in the US, and a slow recovery in Europe.",
-    "published": "2020-07-17T15:13:52Z",
-    "updated": "2022-03-18T11:45:22Z",
-    "authors": [
-      "Matthieu Garcin",
-      "Jules Klein",
-      "Sana Laaribi"
-    ],
-    "categories": [
-      "q-fin.ST",
-      "stat.ME"
-    ],
-    "url": "http://arxiv.org/abs/2007.09043v2",
-    "pdf": "https://arxiv.org/pdf/2007.09043v2",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "1802.01143v1",
-    "title": "The Power of Trading Polarity: Evidence from China Stock Market Crash",
-    "abstract": "The imbalance of buying and selling functions profoundly in the formation of market trends, however, a fine-granularity investigation of the imbalance is still missing. This paper investigates a unique transaction dataset that enables us to inspect the imbalance of buying and selling on the man-times level at high frequency, what we call 'trading polarity', for a large cross-section of stocks from Shenzhen Stock Exchange. The trading polarity measures the market sentiment toward stocks from a view of very essence of trading desire. When using the polarity to examine market crash, we find that trading polarity successfully reflects the changing of market-level behavior in terms of its flipping times, depth, and length. We further investigate the relationship between polarity and return. At market-level, trading polarity is negatively correlated with returns, while at stock-level, this correlation changes according to market conditions, which becomes a good signal of market psychology transition. Also, the significant correlation disclosed by the market polarity and market emotion implies that our presented polarity, which essentially calculated in the context of high-frequency trading data, can real-timely reflect the sentiment of the market. The trading polarity indeed provides a new way to understand and foresee the market behavior.",
-    "published": "2018-02-04T15:22:50Z",
-    "updated": "2018-02-04T15:22:50Z",
-    "authors": [
-      "Shan Lu",
-      "Jichang Zhao",
-      "Huiwen Wang"
-    ],
-    "categories": [
-      "q-fin.CP",
-      "q-fin.TR"
-    ],
-    "url": "http://arxiv.org/abs/1802.01143v1",
-    "pdf": "https://arxiv.org/pdf/1802.01143v1",
-    "found_by": [
-      "all:\"China\" AND all:\"cross-section\" AND all:returns"
-    ]
-  },
-  {
-    "arxiv_id": "1703.01369v1",
-    "title": "Collective Learning in China's Regional Economic Development",
-    "abstract": "Industrial development is the process by which economies learn how to produce new products and services. But how do economies learn? And who do they learn from? The literature on economic geography and economic development has emphasized two learning channels: inter-industry learning, which involves learning from related industries; and inter-regional learning, which involves learning from neighboring regions. Here we use 25 years of data describing the evolution of China's economy between 1990 and 2015--a period when China multiplied its GDP per capita by a factor of ten--to explore how Chinese provinces diversified their economies. First, we show that the probability that a province will develop a new industry increases with the number of related industries that are already present in that province, a fact that is suggestive of inter-industry learning. Also, we show that the probability that a province will develop an industry increases with the number of neighboring provinces that are developed in that industry, a fact suggestive of inter-regional learning. Moreover, we find that the combination of these two channels exhibit diminishing returns, meaning that the contribution of either of these learning channels is redundant when the other one is present. Finally, we address endogeneity concerns by using the introduction of high-speed rail as an instrument to isolate the effects of inter-regional learning. Our differences-in-differences (DID) analysis reveals that the introduction of high speed-rail increased the industrial similarity of pairs of provinces connected by high-speed rail. Also, industries in provinces that were connected by rail increased their productivity when they were connected by rail to other provinces where that industry was already present. These findings suggest that inter-regional and inter-industry learning played a role in China's great economic expansion.",
-    "published": "2017-03-04T00:57:27Z",
-    "updated": "2017-03-04T00:57:27Z",
-    "authors": [
-      "Jian Gao",
-      "Bogang Jun",
-      "Alex \"Sandy\" Pentland",
-      "Tao Zhou",
-      "Cesar A. Hidalgo"
-    ],
-    "categories": [
-      "econ.GN",
-      "physics.soc-ph"
-    ],
-    "url": "http://arxiv.org/abs/1703.01369v1",
-    "pdf": "https://arxiv.org/pdf/1703.01369v1",
-    "found_by": [
-      "abs:\"China\" AND abs:factor AND abs:returns"
-    ]
-  },
-  {
-    "arxiv_id": "1511.01824v1",
-    "title": "Positive skewness, anti-leverage, reverse volatility asymmetry, and short sale constraints: Evidence from the Chinese markets",
-    "abstract": "There are some statistical anomalies in the Chinese stock market, i.e., positive return skewness, anti-leverage effect (positive returns induce higher volatility than negative returns); and reverse volatility asymmetry (contemporaneous return-volatility correlation is positive). In this paper, we first confirm the existence of these anomalies using daily firm-level stock return data on the raw returns, excess returns and normalized excess returns. We empirically show that the asymmetry response of investors to news is one cause of the statistical anomalies if short sales are constrained. Then in the context of slow adoption of security lending policy, we conduct panel analysis and empirically verify that the lifting of short sale constraints leads to significantly less skewness, less anti-leverage effect and less reverse volatility asymmetry. Positive skewness is a feature of lottery. Investors are encouraged to bet on the upside lottery like potentials in the Chinese markets where the stocks skew more to the upside when short sales are constrained.",
-    "published": "2015-11-05T17:35:20Z",
-    "updated": "2015-11-05T17:35:20Z",
-    "authors": [
-      "Liang Wu",
-      "Jingyi Luo",
-      "Yingkai Tang",
-      "Gregory Bardes"
-    ],
-    "categories": [
-      "q-fin.GN"
-    ],
-    "url": "http://arxiv.org/abs/1511.01824v1",
-    "pdf": "https://arxiv.org/pdf/1511.01824v1",
-    "found_by": [
-      "all:\"Chinese stock market\" AND all:anomaly",
-      "abs:\"anomaly\" AND abs:\"Chinese\""
-    ]
-  }
+ {
+  "arxiv_id": "2612.33618v1",
+  "title": "Beyond Correctness: Measuring Reasoning Diversity in Large Language Models",
+  "abstract": "Reasoning benchmarks are evaluated primarily with correctness-based metrics such as pass@k, which measure whether a model can solve a problem but not whether its solutions use different strategies, e.g., solving a quadratic equation by factoring or by the quadratic formula. We study this overlooked dimension as reasoning diversity: the ability to solve the same problem in multiple valid ways. Automatic metrics mostly capture surface variation, while human and LLM judgments require a new inference per solution and yield no shared strategy representation. We instead learn a strategy-organized embedding space. We introduce the Mathematical Reasoning Strategies corpus (MaRS), 7,626 solutions labeled under a shared taxonomy of 71 strategies, and use it to train an encoder that represents solutions by strategy rather than problem content or surface form. Our encoder outperforms all embedding baselines within problems and substantially improves cross-problem retrieval and clustering, generalizing to unseen problems with one encoding pass per solution. Using it to study diversity across ten LLMs, we find that post-training narrows strategy diversity, scale does not restore it, and the largest observed decline occurs during direct preference optimization (DPO). Together, these results establish strategy-level diversity as a transferable complement to correctness.",
+  "published": "2026-12-20T20:17:11Z",
+  "updated": "2026-12-20T20:17:11Z",
+  "authors": [
+   "Itai Mondshine",
+   "Ido Amos",
+   "Liat Ein-Dor",
+   "Guy Uziel",
+   "Ateret Anaby Tavor",
+   "Roy Schwartz"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "url": "http://arxiv.org/abs/2612.33618v1",
+  "pdf": "https://arxiv.org/pdf/2612.33618v1",
+  "found_by": [
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2612.33029v1",
+  "title": "ShiftBench: Why the Type of Shift Matters in Continual Reinforcement Learning",
+  "abstract": "Continual reinforcement learning agents face distinct forms of non-stationarity, from changing reward objectives to shifting environment dynamics and cross-game transitions. Existing benchmarks often conflate what changes across tasks with the task information provided to the agent, leaving it unclear which factor accounts for observed performance differences. We introduce ShiftBench, a diagnostic benchmark that isolates these two dimensions on a shared recurrent Q-learning backbone. ShiftBench pairs four fixed task streams (the cumulative-reward, disjoint-reward, and environment-shift Craftax streams and a recurring MinAtar stream) with three task-information protocols (task-aware, task-unaware, and task-agnostic). Across this grid, we evaluate replay-based, parameter-based, and option- and skill-guided methods under a unified training and evaluation pipeline. Diagnostic comparisons indicate that method rankings do not transfer reliably across shift types, and that providing task identifiers can improve final performance under one shift while degrading it under another. Rankings also depend on evaluation design, reversing between immediate phase-end performance and final return as well as under different weightings of repeated tasks. ShiftBench provides a controlled foundation for diagnosing how continual reinforcement learning methods respond to distinct shifts, information regimes, and evaluation choices.",
+  "published": "2026-12-20T08:49:11Z",
+  "updated": "2026-12-20T08:49:11Z",
+  "authors": [
+   "Haosen Shi",
+   "Changnan Xiao",
+   "Sinno Jialin Pan"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "url": "http://arxiv.org/abs/2612.33029v1",
+  "pdf": "https://arxiv.org/pdf/2612.33029v1",
+  "found_by": [
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2612.31185v1",
+  "title": "Hidden Transform Reuse as a Risk Factor for Multi-Exposure Face Template Linkage",
+  "abstract": "Cancelable face templates are typically evaluated one record at a time, but in practice, an attacker may gain access to multiple protected records belonging to the same person. This study investigates whether the reuse of hidden transforms across multiple records increases linkage risk when attackers are trained on paired examples drawn from the same transform pool, using identity-disjoint training and testing. We evaluate IoM-GRP and PolyProtect on the MOBIO and SCface datasets under a fixed evaluation setup, considering one to ten exposures across three key scenarios: fresh keys, a shared key, and recurring transform pools. Across 672 trained endpoints, all eight prespecified pool-of-four comparisons show significant increases in linkage performance as the number of exposures grows, whereas all 56 fresh-key endpoints remain consistent with chance-level performance. Additional experiments using independently generated transform pools on MOBIO and FEI, together with exploratory BioHash experiments on MOBIO, FEI, LFW, and SCface, further demonstrate that the effect varies across datasets and protection mechanisms. Notably, increasing the transform pool size does not consistently reduce linkage risk. Finally, we introduce a key-scope reuse bound as a data-free indicator that can help identify potential implementation weaknesses during security audits. The utility of fresh-key configurations and the extent of linkage risk in real-world deployments remain open questions.",
+  "published": "2026-12-18T17:21:23Z",
+  "updated": "2026-12-18T17:21:23Z",
+  "authors": [
+   "Luigi Colluto",
+   "Manish Raj Moriche",
+   "Sani M. Abdullahi"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "url": "http://arxiv.org/abs/2612.31185v1",
+  "pdf": "https://arxiv.org/pdf/2612.31185v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2612.31443v1",
+  "title": "Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs",
+  "abstract": "Edge databases must coordinate replica freshness, consistency requirements, and governance restrictions despite intermittent connectivity. This study specifies an Edge-Aware Database Management System (EA-DBMS) architecture centered on the Policy-Aware Distributed Edge Catalog (PADEC). Its architectural novelty within the reviewed literature is a shared metadata interface connecting these constraints to operator placement, local transaction admission, and reintegration. This design provides a basis for keeping permitted operations local during outages and combining authorized results across sites under explicit contracts. A worked example demonstrates how joint filtering rejects prohibited and stale candidates. The analysis formalizes policy-constrained operator placement and distinguishes NP-hard general cases from three subclasses admitting polynomial-time exact solutions. A reproducible analytical evaluation derives conditional latency trade-offs from published measurements, documented proxies, and explicit assumptions. At a 10 ms proxy catalog cost, local reads benefit in one of four paired network scenarios at the low end of the published execution-time range. Under baseline assumptions, reductive aggregation becomes beneficial above approximately 401 kB per window at a reduction factor of 0.189. In the modeled mixture, global coordination reduces the mean-latency advantage. The design targets industrial telemetry, disconnected local processing, and data-residency-constrained analytics, with catalog lookup cost and matched edge-cloud execution times as priorities for empirical evaluation.",
+  "published": "2026-12-18T14:26:06Z",
+  "updated": "2026-12-18T14:26:06Z",
+  "authors": [
+   "Denys Tsomenko",
+   "Taras Panchenko"
+  ],
+  "categories": [
+   "cs.DB"
+  ],
+  "url": "http://arxiv.org/abs/2612.31443v1",
+  "pdf": "https://arxiv.org/pdf/2612.31443v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2612.30481v1",
+  "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+  "abstract": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement. The first stage constructs a parent-factor library through hypothesis generation, factor evaluation, trajectory evolution, and knowledge accumulation. The second stage employs Pairwise Factor Feedback Refinement (PFFR), which shifts the focus from factor-level selection toward modification-level feedback. By generating localized modifications of existing factors and evaluating the resulting child factors relative to their parents under a unified protocol, PFFR associates specific modifications with changes in predictive performance. Successful modification patterns and failure experiences are progressively distilled into reusable natural language refinement skills that guide subsequent factor optimization. A validation-based selection mechanism identifies the skill used for final refinement without updating the underlying language model parameters. We evaluate AlphaResearch against 16 baselines on the CSI300, CSI500, and CSI800 stock universes within the Chinese A-share market, considering both predictive quality and downstream strategy performance, where AlphaResearch achieves the best overall performance with annualized returns of 4.87%, 10.96%, and 10.21%, respectively. Ablation studies further confirm that PFFR-driven by pairwise evaluation and experience accumulation -- consistently delivers substantial improvements across all three stock universes.",
+  "published": "2026-12-18T10:40:28Z",
+  "updated": "2026-12-18T10:40:28Z",
+  "authors": [
+   "Zhehao Yin",
+   "Yifei Li",
+   "Wencheng Wu",
+   "Yishuo Zhang",
+   "Jie Yan"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.CE"
+  ],
+  "url": "http://arxiv.org/abs/2612.30481v1",
+  "pdf": "https://arxiv.org/pdf/2612.30481v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "method",
+  "hit_type_reason": "title:agent",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "2612.30212v1",
+  "title": "UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation",
+  "abstract": "Transferring human dexterous manipulation to diverse robot hands is challenging because each morphology needs distinct joint trajectories for the same interaction. Departing from pose-centric transfer, we observe that object motion and temporal contact evolution are more consistent across morphologies than joint trajectories. We propose UniHand2Rob, which factorizes manipulation into a shared object-centric interaction representation and morphology-specific motion realization. The shared representation is a latent space anchored by object motion and contact evolution. HandVAE establishes a reference by projecting human hand parameters, object trajectories, and geometry-derived contact sequences into this space. Morphology-specific RobotVAEs map paired qpos trajectories into the same space and align them with the reference, associating distinct joint motions with a common interaction structure. Within this shared space, CP-Flow generates complete object-centric latent trajectories conditioned on task text, object geometry, prescribed object motion, and contact proposals. RobotVAE decoders then realize them as morphology-specific qpos trajectories. Experiments on three HOI datasets with six trained hand morphologies, seventh-hand adaptation, and execution in simulation and on a real robot validate this factorization through improved motion fidelity and contact preservation.",
+  "published": "2026-12-18T07:26:56Z",
+  "updated": "2026-12-18T07:26:56Z",
+  "authors": [
+   "Zixun Jiao",
+   "Tianqi Shen",
+   "Fuqing Duan",
+   "Ning An"
+  ],
+  "categories": [
+   "cs.RO",
+   "cs.AI"
+  ],
+  "url": "http://arxiv.org/abs/2612.30212v1",
+  "pdf": "https://arxiv.org/pdf/2612.30212v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2612.29695v1",
+  "title": "When Does a Charge Move Cargo? A Control-Based Framework for Demurrage and Detention Above Compensatory Cost",
+  "abstract": "Demurrage and detention charges are justified as incentives for freight fluidity, yet regulators lack a test of how far they may exceed compensatory cost. This paper develops a control-based framework for that test. Each charged day is classified as actionable, when the billed party can move the container, or blocked, when it cannot, operationalizing the Commission's controllable and uncontrollable factors. A model of pickup, precaution and carrier capacity yields four results. Charges on blocked days are transfers unless they change earlier precaution. The efficient blocked-day charge never exceeds compensatory cost; it falls with the merchant's own cost of delay and is zero when only the carrier can prevent the delay. When the blocked-day payment is a share of the tariff and the carrier has more preventive leverage than the merchant, raising the tariff can lengthen dwell, so feasible fees can have an upper limit. Operational limits and free time set a floor on dwell that no fee can breach. Compensatory cost is measured as the change in a carrier's optimal repositioning cost when a return is delayed. Partial pass-through to the party dispatching the move raises the required fee in proportion when blocked-day payments are independent of the tariff, but under a linked payment it can eliminate every feasible fee. A synthetic numerical study, including an empty-container detention case, computes the minimum fee meeting a stated target, the robust fee across scenarios and cases with no feasible fee. Results depend on assumed behavioral parameters; a validation design is specified.",
+  "published": "2026-12-17T21:35:04Z",
+  "updated": "2026-12-17T21:35:04Z",
+  "authors": [
+   "Sivalingam Thangavel"
+  ],
+  "categories": [
+   "econ.TH"
+  ],
+  "url": "http://arxiv.org/abs/2612.29695v1",
+  "pdf": "https://arxiv.org/pdf/2612.29695v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2612.29153v1",
+  "title": "Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion",
+  "abstract": "Expanding a trained network without changing its current predictions is useful when additional capacity is needed but restarting training is undesirable. In this setting, however, adding new parameters is not enough: the added directions should complement the inherited model, and they should be parameterized in coordinates that the optimizer can use effectively. Existing growth and conditioning methods typically address these two issues separately. We introduce Sketch-Schur-OST, a function-preserving network expansion method that treats representation and optimization geometry jointly. The key idea is to use a single conditional Schur metric to determine which candidate directions add information beyond the inherited tangent space, how they should be transported relative to the existing parameters, and how the resulting coordinates should be conditioned through a full SPD architectural gate. We show that the construction preserves the inherited function at insertion, separates support creation from conditioning, and yields an exact factorization of the corresponding damped calibration metric. We further develop a shared-sketch formulation and a row-space dual that make the method practical without materializing the full joint Jacobian-candidate design, while making explicit the conditions under which the sketch guarantees apply. Across controlled growth experiments, the unified construction consistently improves finite-budget optimization relative to matched ungated and sequential alternatives, with gains that persist across coordinate budgets, longer training horizons, adaptive optimization, heterogeneous candidate banks, and larger inherited models. The results also clarify the limits of the approach: aggressive undersketching can fall outside the certified regime, and stronger architectures may remain preferable when retraining from scratch is allowed.",
+  "published": "2026-12-17T17:05:51Z",
+  "updated": "2026-12-17T17:05:51Z",
+  "authors": [
+   "Nazanin Ahmadi Daryakenari",
+   "George Em Karniadakis"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.NE"
+  ],
+  "url": "http://arxiv.org/abs/2612.29153v1",
+  "pdf": "https://arxiv.org/pdf/2612.29153v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2612.25869v1",
+  "title": "FinDO: A Point-in-Time Financial Decision Ontology for Quantitative Research Agents",
+  "abstract": "Quantitative research agents can automate factor generation and backtesting, yet market data, hypotheses, failed experiments, and decisions are spread across different tools. This fragmentation makes quantitative research difficult to accumulate and evaluate consistently. We introduce FinDO, a point-in-time financial decision ontology that unifies market, research, decision, and action objects in a shared financial world model. FinDO treats hypotheses, experiments, and prior knowledge as first-class objects and places financial decisions within explicit information and action boundaries. This gives research agents a common basis for testing economic ideas, comparing strategies, and making decisions. We evaluate its practical effectiveness under standardized execution rules. Experiments in factor generation and stock selection show that FinDO-guided search discovers simpler formulas with stronger performance and that FinDO can improve portfolio returns after trading costs. These results demonstrate how a structured financial world model can turn historical research evidence into better decisions across the quantitative research workflow.",
+  "published": "2026-12-16T04:26:02Z",
+  "updated": "2026-12-16T04:26:02Z",
+  "authors": [
+   "Qiyang Chen",
+   "Ye Tao",
+   "Yan Liu",
+   "Guojun Xiong"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "url": "http://arxiv.org/abs/2612.25869v1",
+  "pdf": "https://arxiv.org/pdf/2612.25869v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "method",
+  "hit_type_reason": "title:agent",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "2612.23917v1",
+  "title": "IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation",
+  "abstract": "High-fidelity multivariate time-series generation requires preserving not only per-channel marginals and temporal dynamics, but also cross-channel dependencies and latent factor structure. We propose IG-FM (Imputation-Guided Flow Matching), a generative flow-matching framework that uses imputation as an auxiliary task. Under the flow matching framework, at each step, a shared flow velocity predictor (analogous to the noise predictor in Denoising Diffusion Probabilistic Models-DDPM) is trained with both an unconditional generation loss and a masked conditional velocity loss. The auxiliary branch randomly masks observed cells across variables and time, conditions on the remaining cells, and predicts the clean-data velocity on the hidden targets, while a detached clean-sample estimate from the unconditional branch is reused as a soft prior. We further introduce bottleneck decorrelation and cross-correlation-map regularization to encourage non-redundant, correlation-aware latent factors. On four public multivariate time-series benchmarks, IG-FM achieves the best result in 14 of 16 headline comparisons, outperforming the strongest baseline with an average reduction of 45.4% in Context-FID, while obtaining the best predictive score on all four datasets and the best correlation score on three of four datasets. Long-horizon, ablation, and feature- and population-level analyses further indicate that the gains are mainly driven by the imputation-guided co-task and extend to temporal, marginal, and cross-channel dependency statistics.",
+  "published": "2026-12-15T07:27:09Z",
+  "updated": "2026-12-15T07:27:09Z",
+  "authors": [
+   "Ling Cheng",
+   "Kexin Wei",
+   "Viktor Schlegel",
+   "Qian Shao",
+   "Anna Bird",
+   "Wei Wei",
+   "Nick Oliver",
+   "Anil Anthony Bharath"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "url": "http://arxiv.org/abs/2612.23917v1",
+  "pdf": "https://arxiv.org/pdf/2612.23917v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2612.23822v1",
+  "title": "Warrant: The Wearable as Judge for Depth-Based Stress and Craving Sensing",
+  "abstract": "Depth cameras could monitor stress and craving in people recovering from opioid use disorder (OUD), in inpatient care and at home, without identifiable color video or a worn sensor. The task is hard: internal-state effects are subtle and person-dependent, while body shape and position dominate each frame. On a new synchronized depth-wrist corpus of 71 participants (22 with OUD, 49 controls), frozen depth models from different pretraining families detect both states but disagree: the best model varies across people, and depth alone cannot select it. A wrist sensor can be worn during enrollment but not at deployment, making it privileged information, yet distilling its predictions into depth does not help: all six distillation methods we test score below the best depth model they distill into. We introduce Warrant, which uses the wearable as a judge instead. During one unlabeled enrollment block, it weights each frozen depth model by how closely its ranking of the person's windows matches the wearable's. Enrollment is closed-form and training-free; deployment uses depth alone. We show that, under independent sensor errors, each model's agreement with the wearable is its agreement with the true state times a shared factor, so a weaker wearable shrinks the weights without reordering them in expectation. Warrant reaches 0.749 AUC for stress and 0.847 for craving, outperforming all six distillation methods on both tasks and all nine ensemble baselines for stress.",
+  "published": "2026-12-15T06:13:04Z",
+  "updated": "2026-12-15T06:13:04Z",
+  "authors": [
+   "Harshit Sharma",
+   "Asif Salekin"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "url": "http://arxiv.org/abs/2612.23822v1",
+  "pdf": "https://arxiv.org/pdf/2612.23822v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2612.23417v1",
+  "title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+  "abstract": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
+  "published": "2026-12-14T22:54:28Z",
+  "updated": "2026-12-14T22:54:28Z",
+  "authors": [
+   "Namhyoung Kim",
+   "Jiwon Park",
+   "Yosep Na",
+   "Jae Wook Song"
+  ],
+  "categories": [
+   "cs.LG",
+   "q-fin.CP",
+   "q-fin.PM",
+   "q-fin.ST"
+  ],
+  "url": "http://arxiv.org/abs/2612.23417v1",
+  "pdf": "https://arxiv.org/pdf/2612.23417v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2612.22609v1",
+  "title": "Learning Deep Sufficient Representation with Privacy Guarantee",
+  "abstract": "Learning low-dimensional representations that preserve response-relevant information is a central goal of sufficient dimension reduction. Such representations are often shared and reused in downstream tasks. However, a shared representation may disclose information about the individual records used to learn it. To protect these records, we propose PREL-UDE, a framework for Private deep sufficient REpresentation Learning with U statistics and Doubly clipping Estimation. To bound the influence of each record in the U-statistic type objective, we clip both the tuple-level gradients and their record-wise averages. We then aggregate the clipped gradients through momentum and release the momentum with Gaussian noise. We establish a finite-step, record-level Gaussian differential privacy guarantee for the entire training trajectory. Under Bernstein, approximation, and algorithmic conditions, a PAC-Bayesian analysis yields an excess risk bound for the randomized estimator at the Hölder nonparametric rate up to logarithmic factors. The Kullback--Leibler complexity term of the bound depends explicitly on the Gaussian noise of the privacy mechanism and thus characterizes the trade-off between the privacy budget and statistical accuracy. Extensive simulations and two real data analyses confirm the finite-sample performance of PREL-UDE.",
+  "published": "2026-12-14T16:21:07Z",
+  "updated": "2026-12-14T16:21:07Z",
+  "authors": [
+   "Yeheng Ge",
+   "Shuyuan Wu",
+   "Jian Huang"
+  ],
+  "categories": [
+   "stat.ML",
+   "cs.LG",
+   "stat.ME"
+  ],
+  "url": "http://arxiv.org/abs/2612.22609v1",
+  "pdf": "https://arxiv.org/pdf/2612.22609v1",
+  "found_by": [
+   "all:\"A-share\" AND all:factor",
+   "abs:\"A-share\" AND abs:\"factor\""
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2610.01213v2",
+  "title": "From language-model stock rankings to testable economic rules: A computational audit",
+  "abstract": "We test the stability, reproducibility and investment outcomes of language-model stock rankings. Four models and five numerical comparators share a portfolio engine over 72 monthly holding periods in the Shanghai Stock Exchange (SSE) 50, China Securities Index (CSI) 300 and CSI 500. Rankings use nine characteristics, and five repeated SSE 50 runs measure variation under identical inputs. Linear rules fitted to development-period model preferences are frozen before unseen-month, larger-pool and controlled-intervention tests. Their mean Spearman agreement with model rankings is 0.923-0.984 in the SSE 50 and 0.795-0.985 after transfer. Aggregate rank-change error falls relative to a zero-change prediction in twelve archived feature-group comparisons and eight matched single-feature comparisons, with Holm adjustments applied in separate nine-plus-three and six-plus-two families. Prediction of individual entries and exits remains weak (event Jaccard 0.000-0.125). Historical mean model compound annual growth rates range from 6.26% to 11.17%. At 10 basis points per side and six-month blocks, the twelve-comparison model-minus-rule return family and factor-controlled associations yield no adjusted finding. Three higher-cost, twelve-month-block comparisons favor a Terra rule within their twelve-test slices, with no adjusted finding across the full 144-test sensitivity grid. Two input-intervention batches totaling 5,184 responses supply paired intervention-return tests. The three-model batch has no bootstrap-adjusted finding at the primary block length; a Luna row-order effect appears under heteroskedasticity- and autocorrelation-consistent (HAC) adjustment within its three-test family but not in a pooled 24-test adjustment. Compact rules approximate aggregate rankings; return conclusions depend on comparison families, uncertainty methods and tie priorities.",
+  "published": "2026-10-01T07:19:27Z",
+  "updated": "2026-11-07T17:35:19Z",
+  "authors": [
+   "Shuai Wu",
+   "Xue Li",
+   "Zhijun Wang",
+   "Bolun Liu",
+   "Weilin Cai"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "url": "http://arxiv.org/abs/2610.01213v2",
+  "pdf": "https://arxiv.org/pdf/2610.01213v2",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2607.23682v1",
+  "title": "Extreme Volatility Warning under Label Scarcity via Multi-Source Anomaly Fusion",
+  "abstract": "Early warning of extreme market volatility is central to financial risk management, but actionable events are rare, nonstationary, and often triggered by exogenous information shocks. In our CSI~300 setting, only $\\sim$80 positive samples are observed across 791 training days, making heavily supervised multi-source models unstable. We first analyze a 100K-parameter hierarchical text-signal fusion model (HTSF) and find that added parameterization hurts in this low-label regime. Motivated by this failure, we propose \\textbf{AAMSF} (Anomaly-Augmented Multi-Signal Fusion), a semisupervised framework that combines Isolation Forest anomaly scores over market indicators, GDELT events, Chinese financial news, and English media with lightweight Ridge score fusion. We further introduce \\textbf{T-AAMSF}, a temporal extension for multi-day anomaly accumulation. On CSI~300 (2018--2023), AAMSF achieves test AUC-ROC \\textbf{0.680}, outperforming the strongest unsupervised baseline (0.630) and neural baseline (0.588), while T-AAMSF improves PR-AUC to 0.291. Ablations reveal strong source asymmetry: GDELT and domestic financial news provide complementary risk signals, whereas English media consistently reduces performance, and learned weighting is unreliable under validation noise. These results suggest an empirical design principle for label-scarce financial risk warning: robust anomaly geometry and source reliability can matter more than supervised representation capacity.",
+  "published": "2026-07-26T14:30:58Z",
+  "updated": "2026-07-26T14:30:58Z",
+  "authors": [
+   "Jin Qian",
+   "Zhangzhi Xiong",
+   "Mingrui Li",
+   "Zhen Liu"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "url": "http://arxiv.org/abs/2607.23682v1",
+  "pdf": "https://arxiv.org/pdf/2607.23682v1",
+  "found_by": [
+   "abs:\"anomaly\" AND abs:\"Chinese\""
+  ],
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "2607.20168v1",
+  "title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
+  "abstract": "Do quantum kernels improve cross-sectional stock return prediction? We run a controlled horse race on the Chinese A-share market in which a quantum fidelity kernel, a projected quantum kernel, and a classical RBF control share identical training subsamples, solver, and tuning budgets, so that only the kernel is exchanged. On the main evaluation -- a point-in-time universe and 170 walk-forward windows (2012-2025) -- no quantum advantage exists: the fidelity kernel is indistinguishable from its RBF control ($Δ$IC $=+0.005$, $p=0.42$), and a $2\\times2$ design crossing kernel type with training budget (a Nystrom extension to the full ~38,000-observation windows) shows quantum kernels matching, but never beating, equal-budget linear models; after family-wise correction no pairwise difference among eleven models is significant, with point estimates favoring penalized linear regressions throughout. We then document how the opposite conclusion arises: a 60-window evaluation on a universe screened with full-sample information makes the same quantum kernel appear dominant on stability criteria and significantly better than neural baselines. Interaction characteristics from the anomalies literature help nothing, quantum or classical; a widened bandwidth grid reveals an interior optimum rather than the near-classical endpoint a coarse grid suggests; and the geometric difference, while large throughout ($g \\gg 1$), does not predict out-of-sample gains ($ρ=-0.20$). We propose protocol standards -- kernel-swap controls, budget-equalized comparisons, point-in-time universes, and multiplicity-robust inference -- for empirical claims of quantum advantage in finance.",
+  "published": "2026-07-22T14:04:12Z",
+  "updated": "2026-07-22T14:04:12Z",
+  "authors": [
+   "Junchi Shen"
+  ],
+  "categories": [
+   "q-fin.PR",
+   "quant-ph",
+   "stat.ML"
+  ],
+  "url": "http://arxiv.org/abs/2607.20168v1",
+  "pdf": "https://arxiv.org/pdf/2607.20168v1",
+  "found_by": [
+   "abs:\"anomaly\" AND abs:\"Chinese\""
+  ],
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2606.12843v2",
+  "title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+  "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
+  "published": "2026-06-11T03:11:32Z",
+  "updated": "2026-07-20T00:49:33Z",
+  "authors": [
+   "Xiao Han",
+   "Yao Xiao",
+   "Zhen Zhang",
+   "Moxuan Zheng"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.CE"
+  ],
+  "url": "http://arxiv.org/abs/2606.12843v2",
+  "pdf": "https://arxiv.org/pdf/2606.12843v2",
+  "found_by": [
+   "all:\"China\" AND all:\"cross-section\" AND all:returns"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2606.10297v2",
+  "title": "Decomposing Firm-Level Crisis Responses from Incomplete Market Signals: Evidence from China's IT Sector During COVID-19",
+  "abstract": "Exogenous shocks generate heterogeneous behavioral responses across firms, yet event studies typically report only sector-level averages. This paper develops a multi-method approach combining causal identification (difference-in-differences with cluster-robust inference), unsupervised behavioral discovery (K-means trajectory clustering, Gaussian hidden Markov models), and cross-sectional resilience prediction (logistic regression with nested cross-validation) to decompose firm-level response heterogeneity from noisy market signals. We demonstrate the approach on 246 Chinese A-share IT firms (216 with complete data for all analyses) during the COVID-19 shock (January 2020), using 252 non-IT CSI 300 firms as controls. The return decline was market-wide, not IT-specific (DID p = 0.59); the IT-specific effect was elevated volatility (DID beta = 0.043, cluster-robust p < 0.001), with the effect surviving Benjamini-Hochberg correction in 13 of 30 alternative specifications. Unsupervised clustering produced three trajectory groups: fast recovery (36 companies, +29.7%), resilient/moderate (67 companies), and persistent drag (113 companies, -6.9%). Pre-crisis financial fundamentals showed only modest predictive power for resilience (nested CV AUC = 0.635, 95% CI: 0.558-0.711; permutation p = 0.016), consistent with the limited informativeness of publicly available signals for anticipating crisis outcomes. The combination of causal analysis, unsupervised learning, and prediction represents a reproducible framework which can be applied to crises in other market periods.",
+  "published": "2026-06-09T01:33:17Z",
+  "updated": "2026-09-21T05:33:20Z",
+  "authors": [
+   "Xiao Han",
+   "Yao Xiao"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "url": "http://arxiv.org/abs/2606.10297v2",
+  "pdf": "https://arxiv.org/pdf/2606.10297v2",
+  "found_by": [
+   "all:\"China\" AND all:\"cross-section\" AND all:returns"
+  ],
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "2604.19107v1",
+  "title": "Structural Dynamics of G5 Stock Markets During Exogenous Shocks: A Random Matrix Theory-Based Complexity Gap Approach",
+  "abstract": "We identify a robust structural signature of stock markets during exogenous shock events by analyzing collective return dynamics across G5 countries. Using Random Matrix Theory, we introduce the complexity gap, defined as the difference between the normalized largest eigenvalue and the average pairwise correlation, to quantify changes in market structure. This measure reveals a consistent three-phase pattern across multiple shocks, including the 2025 U.S. tariff event, the COVID-19 crisis, and country-specific shocks in Japan and China during 2024. Before a shock, markets show a positive complexity gap, reflecting a rich structure with multiple interacting factors. During shocks, the gap collapses to near zero, signaling strong synchronization under a single dominant mode. Post-shock recovery follows a nonmonotonic path: an initial widening (a false recovery), a temporary recollapse, and final sustained restoration. This pattern holds at both market and sector levels and across global and local shocks. Ordinal entropy analysis confirms the same sequence of collapse and false recovery in directional diversity. We further demonstrate that lower complexity gap values predict higher future portfolio volatility, especially after shocks, establishing its value as a state-dependent risk indicator. For investors, initial gap widening may mislead, while sustained widening signals genuine structural stabilization. These findings reveal a robust structural signature governing financial market dynamics during crisis and recovery periods.",
+  "published": "2026-04-21T05:34:03Z",
+  "updated": "2026-04-21T05:34:03Z",
+  "authors": [
+   "Kundan Mukhia",
+   "Imran Ansari",
+   "Md. Nurujjaman"
+  ],
+  "categories": [
+   "q-fin.ST"
+  ],
+  "url": "http://arxiv.org/abs/2604.19107v1",
+  "pdf": "https://arxiv.org/pdf/2604.19107v1",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2602.11918v1",
+  "title": "MEME: Modeling the Evolutionary Modes of Financial Markets",
+  "abstract": "LLMs have demonstrated significant potential in quantitative finance by processing vast unstructured data to emulate human-like analytical workflows. However, current LLM-based methods primarily follow either an Asset-Centric paradigm focused on individual stock prediction or a Market-Centric approach for portfolio allocation, often remaining agnostic to the underlying reasoning that drives market movements. In this paper, we propose a Logic-Oriented perspective, modeling the financial market as a dynamic, evolutionary ecosystem of competing investment narratives, termed Modes of Thought. To operationalize this view, we introduce MEME (Modeling the Evolutionary Modes of Financial Markets), designed to reconstruct market dynamics through the lens of evolving logics. MEME employs a multi-agent extraction module to transform noisy data into high-fidelity Investment Arguments and utilizes Gaussian Mixture Modeling to uncover latent consensus within a semantic space. To model semantic drift among different market conditions, we also implement a temporal evaluation and alignment mechanism to track the lifecycle and historical profitability of these modes. By prioritizing enduring market wisdom over transient anomalies, MEME ensures that portfolio construction is guided by robust reasoning. Extensive experiments on three heterogeneous Chinese stock pools from 2023 to 2025 demonstrate that MEME consistently outperforms seven SOTA baselines. Further ablation studies, sensitivity analysis, lifecycle case study and cost analysis validate MEME's capacity to identify and adapt to the evolving consensus of financial markets. Our implementation can be found at https://github.com/gta0804/MEME.",
+  "published": "2026-02-12T13:16:05Z",
+  "updated": "2026-02-12T13:16:05Z",
+  "authors": [
+   "Taian Guo",
+   "Haiyang Shen",
+   "Junyu Luo",
+   "Zhongshi Xing",
+   "Hanchun Lian",
+   "Jinsheng Huang",
+   "Binqi Chen",
+   "Luchen Liu",
+   "Yun Ma",
+   "Ming Zhang"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "url": "http://arxiv.org/abs/2602.11918v1",
+  "pdf": "https://arxiv.org/pdf/2602.11918v1",
+  "found_by": [
+   "abs:\"anomaly\" AND abs:\"Chinese\""
+  ],
+  "hit_type": "strategy",
+  "hit_type_reason": "abstract:portfolio",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "2510.21147v1",
+  "title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
+  "abstract": "We present a multi-agent, AI-driven framework for fundamental investing that integrates macro indicators, industry-level and firm-specific information to construct optimized equity portfolios. The architecture comprises: (i) a Macro agent that dynamically screens and weights sectors based on evolving economic indicators and industry performance; (ii) four firm-level agents -- Fundamental, Technical, Report, and News -- that conduct in-depth analyses of individual firms to ensure both breadth and depth of coverage; (iii) a Portfolio agent that uses reinforcement learning to combine the agent outputs into a unified policy to generate the trading strategy; and (iv) a Risk Control agent that adjusts portfolio positions in response to market volatility. We evaluate the system on the constituents by the CSI 300 Index of China's A-share market and find that it consistently outperforms standard benchmarks and a state-of-the-art multi-agent trading system on risk-adjusted returns and drawdown control. Our core contribution is a hierarchical multi-agent design that links top-down macro screening with bottom-up fundamental analysis, offering a robust and extensible approach to factor-based portfolio construction.",
+  "published": "2025-10-24T04:38:37Z",
+  "updated": "2025-10-24T04:38:37Z",
+  "authors": [
+   "Chujun He",
+   "Zhonghao Huang",
+   "Xiangguo Li",
+   "Ye Luo",
+   "Kewei Ma",
+   "Yuxuan Xiong",
+   "Xiaowei Zhang",
+   "Mingyang Zhao"
+  ],
+  "categories": [
+   "q-fin.PM",
+   "cs.AI"
+  ],
+  "url": "http://arxiv.org/abs/2510.21147v1",
+  "pdf": "https://arxiv.org/pdf/2510.21147v1",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "method",
+  "hit_type_reason": "title:agent",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "2510.12183v1",
+  "title": "L2-relaxation for Economic Prediction",
+  "abstract": "We leverage an ensemble of many regressors, the number of which can exceed the sample size, for economic prediction. An underlying latent factor structure implies a dense regression model with highly correlated covariates. We propose the L2-relaxation method for estimating the regression coefficients and extrapolating the out-of-sample (OOS) outcomes. This framework can be applied to policy evaluation using the panel data approach (PDA), where we further establish inference for the average treatment effect. In addition, we extend the traditional single unit setting in PDA to allow for many treated units with a short post-treatment period. Monte Carlo simulations demonstrate that our approach exhibits excellent finite sample performance for both OOS prediction and policy evaluation. We illustrate our method with two empirical examples: (i) predicting China's producer price index growth rate and evaluating the effect of real estate regulations, and (ii) estimating the impact of Brexit on the stock returns of British and European companies.",
+  "published": "2025-10-14T06:27:11Z",
+  "updated": "2025-10-14T06:27:11Z",
+  "authors": [
+   "Zhentao Shi",
+   "Yishu Wang"
+  ],
+  "categories": [
+   "econ.EM"
+  ],
+  "url": "http://arxiv.org/abs/2510.12183v1",
+  "pdf": "https://arxiv.org/pdf/2510.12183v1",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "factor_repro",
+  "hit_type_reason": "abstract:out-of-sample",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2501.08668v1",
+  "title": "Empirical Study on the Factors Influencing Stock Market Volatility in China",
+  "abstract": "This paper mainly utilizes the ARDL model and principal component analysis to investigate the relationship between the volatility of China's Shanghai Composite Index returns and the variables of exchange rate and domestic and foreign bond yields in an internationally integrated stock market. This paper uses a daily data set for the period from July 1, 2010 to April 30, 2024, in which the dependent variable is the Shanghai Composite Index return, and the main independent variables are the spot exchange rate of the RMB against the US dollar, the 10-year treasury bond yields in China and the United States and their lagged variables, with the effect of the time factor added. Firstly, the development of the stock, foreign exchange and bond markets and the basic theories are reviewed, and then each variable is analyzed by descriptive statistics, the correlation between the independent variables and the dependent variable is expanded theoretically, and the corresponding empirical analyses are briefly introduced, and then the empirical analyses and modeling of the relationship between the independent variables and the dependent variable are carried out on the basis of the theoretical foundations mentioned above with the support of the daily data, and the model conclusions are analyzed economically through a large number of tests, then the model conclusions are analyzed economically. economic analysis of the model conclusions, and finally, the author proposes three suggestions to enhance the stability and return of the Chinese stock market, respectively. Key Words: Chinese Stock Market, Volatility, GARCH, ARDL Model",
+  "published": "2025-01-15T09:02:54Z",
+  "updated": "2025-01-15T09:02:54Z",
+  "authors": [
+   "Jingchu Zhang"
+  ],
+  "categories": [
+   "econ.GN",
+   "q-fin.ST"
+  ],
+  "url": "http://arxiv.org/abs/2501.08668v1",
+  "pdf": "https://arxiv.org/pdf/2501.08668v1",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2501.07274v4",
+  "title": "Mining Intraday Risk Factor Collections via Hierarchical Reinforcement Learning based on Transferred Options",
+  "abstract": "Traditional risk factors like beta, size/value, and momentum often lag behind market dynamics in measuring and predicting stock return volatility. Statistical models like PCA and factor analysis fail to capture hidden nonlinear relationships. Genetic programming (GP) can identify nonlinear factors but often lacks mechanisms for evaluating factor quality, and the resulting formulas are complex. To address these challenges, we propose a Hierarchical Proximal Policy Optimization (HPPO) framework for automated factor generation and evaluation. HPPO uses two PPO models: a high-level policy assigns weights to stock features, and a low-level policy identifies latent nonlinear relationships. The Pearson correlation between generated factors and return volatility serves as the reward signal. Transfer learning pre-trains the high-level policy on large-scale historical data, fine-tuning it with the latest data to adapt to new features and shifts. Experiments show the HPPO-TO algorithm achieves a 25\\% excess return in HFT markets across China (CSI 300/800), India (Nifty 100), and the US (S\\&P 500). Code and data are available at https://github.com/wencyxu/HRL-HF_risk_factor_set.",
+  "published": "2025-01-13T12:38:05Z",
+  "updated": "2025-09-20T02:08:31Z",
+  "authors": [
+   "Wenyan Xu",
+   "Jiayu Chen",
+   "Dawei Xiang",
+   "Chen Li",
+   "Yonghong Hu",
+   "Zhonghua Lu"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "url": "http://arxiv.org/abs/2501.07274v4",
+  "pdf": "https://arxiv.org/pdf/2501.07274v4",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2407.01896v1",
+  "title": "LogEval: A Comprehensive Benchmark Suite for Large Language Models In Log Analysis",
+  "abstract": "Log analysis is crucial for ensuring the orderly and stable operation of information systems, particularly in the field of Artificial Intelligence for IT Operations (AIOps). Large Language Models (LLMs) have demonstrated significant potential in natural language processing tasks. In the AIOps domain, they excel in tasks such as anomaly detection, root cause analysis of faults, operations and maintenance script generation, and alert information summarization. However, the performance of current LLMs in log analysis tasks remains inadequately validated. To address this gap, we introduce LogEval, a comprehensive benchmark suite designed to evaluate the capabilities of LLMs in various log analysis tasks for the first time. This benchmark covers tasks such as log parsing, log anomaly detection, log fault diagnosis, and log summarization. LogEval evaluates each task using 4,000 publicly available log data entries and employs 15 different prompts for each task to ensure a thorough and fair assessment. By rigorously evaluating leading LLMs, we demonstrate the impact of various LLM technologies on log analysis performance, focusing on aspects such as self-consistency and few-shot contextual learning. We also discuss findings related to model quantification, Chinese-English question-answering evaluation, and prompt engineering. These findings provide insights into the strengths and weaknesses of LLMs in multilingual environments and the effectiveness of different prompt strategies. Various evaluation methods are employed for different tasks to accurately measure the performance of LLMs in log analysis, ensuring a comprehensive assessment. The insights gained from LogEvals evaluation reveal the strengths and limitations of LLMs in log analysis tasks, providing valuable guidance for researchers and practitioners.",
+  "published": "2024-07-02T02:39:33Z",
+  "updated": "2024-07-02T02:39:33Z",
+  "authors": [
+   "Tianyu Cui",
+   "Shiyu Ma",
+   "Ziang Chen",
+   "Tong Xiao",
+   "Shimin Tao",
+   "Yilun Liu",
+   "Shenglin Zhang",
+   "Duoming Lin",
+   "Changchang Liu",
+   "Yuzhe Cai",
+   "Weibin Meng",
+   "Yongqian Sun",
+   "Dan Pei"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.IR"
+  ],
+  "url": "http://arxiv.org/abs/2407.01896v1",
+  "pdf": "https://arxiv.org/pdf/2407.01896v1",
+  "found_by": [
+   "abs:\"anomaly\" AND abs:\"Chinese\""
+  ],
+  "hit_type": "method",
+  "hit_type_reason": "abstract:llm",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "2308.00702v1",
+  "title": "An Empirical Study on the Holiday Effect of China's Time-Honored Companies",
+  "abstract": "The stock segment of China's time-honored brand enterprises has an important position in our securities stock market. The holiday effect is one of the market anomalies that occur in the securities market, which refers to the phenomenon that the stock market has significantly different returns than other trading days around festivals. The study of the holiday effect of China's time-honored brand enterprises can provide fresh ideas for the revitalization of our time-honored brands and the revitalization of time-honored enterprises. This paper takes listed companies of China's time-honored brand enterprises as the research object and focuses on the impact of the holiday effect on listed companies of China's time-honored brands with the help of the event study, and empirically analyses the changes in the return of listed companies of China time-honored brands during the Spring Festival period from 2012 to 2021. The empirical results reveal that: the time-honored brand concept stocks have a significant post-holiday effect during the Chinese New Year period, the time-honored alcoholic beverage enterprises are more sensitive to the Chinese New Year reflection, while the holiday effect of the time-honored pharmaceutical manufacturing enterprises is not significant.",
+  "published": "2023-06-29T09:33:15Z",
+  "updated": "2023-06-29T09:33:15Z",
+  "authors": [
+   "Xianyang Li",
+   "Jiayi Xu",
+   "Haoxuan Xu",
+   "Yunxuan Ma",
+   "Yu Zhong",
+   "Lei Wang"
+  ],
+  "categories": [
+   "q-fin.GN"
+  ],
+  "url": "http://arxiv.org/abs/2308.00702v1",
+  "pdf": "https://arxiv.org/pdf/2308.00702v1",
+  "found_by": [
+   "abs:\"anomaly\" AND abs:\"Chinese\""
+  ],
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "2307.08649v1",
+  "title": "Joint Latent Topic Discovery and Expectation Modeling for Financial Markets",
+  "abstract": "In the pursuit of accurate and scalable quantitative methods for financial market analysis, the focus has shifted from individual stock models to those capturing interrelations between companies and their stocks. However, current relational stock methods are limited by their reliance on predefined stock relationships and the exclusive consideration of immediate effects. To address these limitations, we present a groundbreaking framework for financial market analysis. This approach, to our knowledge, is the first to jointly model investor expectations and automatically mine latent stock relationships. Comprehensive experiments conducted on China's CSI 300, one of the world's largest markets, demonstrate that our model consistently achieves an annual return exceeding 10%. This performance surpasses existing benchmarks, setting a new state-of-the-art standard in stock return prediction and multiyear trading simulations (i.e., backtesting).",
+  "published": "2023-06-01T01:36:51Z",
+  "updated": "2023-06-01T01:36:51Z",
+  "authors": [
+   "Lili Wang",
+   "Chenghan Huang",
+   "Chongyang Gao",
+   "Weicheng Ma",
+   "Soroush Vosoughi"
+  ],
+  "categories": [
+   "q-fin.ST",
+   "cs.LG"
+  ],
+  "url": "http://arxiv.org/abs/2307.08649v1",
+  "pdf": "https://arxiv.org/pdf/2307.08649v1",
+  "found_by": [
+   "abs:\"stock return predictability\" AND abs:\"China\""
+  ],
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "2305.10693v1",
+  "title": "Gated Deeper Models are Effective Factor Learners",
+  "abstract": "Precisely forecasting the excess returns of an asset (e.g., Tesla stock) is beneficial to all investors. However, the unpredictability of market dynamics, influenced by human behaviors, makes this a challenging task. In prior research, researcher have manually crafted among of factors as signals to guide their investing process. In contrast, this paper view this problem in a different perspective that we align deep learning model to combine those human designed factors to predict the trend of excess returns. To this end, we present a 5-layer deep neural network that generates more meaningful factors in a 2048-dimensional space. Modern network design techniques are utilized to enhance robustness training and reduce overfitting. Additionally, we propose a gated network that dynamically filters out noise-learned features, resulting in improved performance. We evaluate our model over 2,000 stocks from the China market with their recent three years records. The experimental results show that the proposed gated activation layer and the deep neural network could effectively overcome the problem. Specifically, the proposed gated activation layer and deep neural network contribute to the superior performance of our model. In summary, the proposed model exhibits promising results and could potentially benefit investors seeking to optimize their investment strategies.",
+  "published": "2023-05-18T04:07:47Z",
+  "updated": "2023-05-18T04:07:47Z",
+  "authors": [
+   "Jingjing Guo"
+  ],
+  "categories": [
+   "q-fin.PR",
+   "cs.LG"
+  ],
+  "url": "http://arxiv.org/abs/2305.10693v1",
+  "pdf": "https://arxiv.org/pdf/2305.10693v1",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2304.04676v2",
+  "title": "Adjust factor with volatility model using MAXFLAT low-pass filter and construct portfolio in China A share market",
+  "abstract": "In the field of quantitative finance, volatility models, such as ARCH, GARCH, FIGARCH, SV, EWMA, play the key role in risk and portfolio management. Meanwhile, factor investing is more and more famous since mid of 20 century. CAPM, Fama French three factor model, Fama French five-factor model, MSCI Barra factor model are mentioned and developed during this period. In this paper, we will show why we need adjust group of factors by our MAXFLAT low-pass volatility model. All of our experiments are under China's CSI 300 and CSI 500 universe which represent China's large cap stocks and mid-small cap stocks. Our result shows adjust factors by MAXFLAT volatility model have better performance in both large cap and small cap universe than original factors or other risk adjust factors in China A share. Also the portfolio constructed by MAXFLAT risk adjust factors have continuous excess return and lower beta compare with benchmark index.",
+  "published": "2023-03-29T09:46:12Z",
+  "updated": "2023-04-24T09:47:42Z",
+  "authors": [
+   "Ke Zhang"
+  ],
+  "categories": [
+   "q-fin.RM",
+   "q-fin.ST"
+  ],
+  "url": "http://arxiv.org/abs/2304.04676v2",
+  "pdf": "https://arxiv.org/pdf/2304.04676v2",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns",
+   "all:\"factor investing\" AND all:China"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2112.03170v1",
+  "title": "A revised comparison between FF five-factor model and three-factor model,based on China's A-share market",
+  "abstract": "In allusion to some contradicting results in existing research, this paper selects China's latest stock data from 2005 to 2020 for empirical analysis. By choosing this periods' data, we avoid the periods of China's significant stock market reforms to reduce the impact of the government's policy on the factor effect. In this paper, the redundant factors (HML, CMA) are orthogonalized, and the regression analysis of 5*5 portfolio of Size-B/M and Size-Inv is carried out with these two orthogonalized factors. It found that the HML and the CMA are still significant in many portfolios, indicating that they have a strong explanatory ability, which is also consistent with the results of GRS test. All these show that the five-factor model has a better ability to explain the excess return rate. In the concrete analysis, this paper uses the methods of the five-factor 25-group portfolio returns calculation, the five-factor regression analysis, the orthogonal treatment, the five-factor 25-group regression and the GRS test to more comprehensively explain the excellent explanatory ability of the five-factor model to the excess return. Then, we analyze the possible reasons for the strong explanatory ability of the HML, CMA and RMW from the aspects of price to book ratio, turnover rate and correlation coefficient. We also give a detailed explanation of the results, and analyze the changes of China's stock market policy and investors' investment style recent years. Finally, this paper attempts to put forward some useful suggestions on the development of asset pricing model and China's stock market.",
+  "published": "2021-10-16T04:46:46Z",
+  "updated": "2021-10-16T04:46:46Z",
+  "authors": [
+   "Zhijing Zhang",
+   "Yue Yu",
+   "Qinghua Ma",
+   "Haixiang Yao"
+  ],
+  "categories": [
+   "q-fin.GN",
+   "econ.GN"
+  ],
+  "url": "http://arxiv.org/abs/2112.03170v1",
+  "pdf": "https://arxiv.org/pdf/2112.03170v1",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "2104.12484v1",
+  "title": "Constructing long-short stock portfolio with a new listwise learn-to-rank algorithm",
+  "abstract": "Factor strategies have gained growing popularity in industry with the fast development of machine learning. Usually, multi-factors are fed to an algorithm for some cross-sectional return predictions, which are further used to construct a long-short portfolio. Instead of predicting the value of the stock return, emerging studies predict a ranked stock list using the mature learn-to-rank technology. In this study, we propose a new listwise learn-to-rank loss function which aims to emphasize both the top and the bottom of a rank list. Our loss function, motivated by the long-short strategy, is endogenously shift-invariant and can be viewed as a direct generalization of ListMLE. Under different transformation functions, our loss can lead to consistency with binary classification loss or permutation level 0-1 loss. A probabilistic explanation for our model is also given as a generalized Plackett-Luce model. Based on a dataset of 68 factors in China A-share market from 2006 to 2019, our empirical study has demonstrated the strength of our method which achieves an out-of-sample annual return of 38% with the Sharpe ratio being 2.",
+  "published": "2021-04-26T11:33:52Z",
+  "updated": "2021-04-26T11:33:52Z",
+  "authors": [
+   "Xin Zhang",
+   "Lan Wu",
+   "Zhixue Chen"
+  ],
+  "categories": [
+   "q-fin.PM"
+  ],
+  "url": "http://arxiv.org/abs/2104.12484v1",
+  "pdf": "https://arxiv.org/pdf/2104.12484v1",
+  "found_by": [
+   "all:\"China\" AND all:\"cross-section\" AND all:returns",
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "strategy",
+  "hit_type_reason": "title:portfolio",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "2007.09043v2",
+  "title": "Estimation of time-varying kernel densities and chronology of the impact of COVID-19 on financial markets",
+  "abstract": "The time-varying kernel density estimation relies on two free parameters: the bandwidth and the discount factor. We propose to select these parameters so as to minimize a criterion consistent with the traditional requirements of the validation of a probability density forecast. These requirements are both the uniformity and the independence of the so-called probability integral transforms, which are the forecast time-varying cumulated distributions applied to the observations. We thus build a new numerical criterion incorporating both the uniformity and independence properties by the mean of an adapted Kolmogorov-Smirnov statistic. We apply this method to financial markets during the COVID-19 crisis. We determine the time-varying density of daily price returns of several stock indices and, using various divergence statistics, we are able to describe the chronology of the crisis as well as regional disparities. For instance, we observe a more limited impact of COVID-19 on financial markets in China, a strong impact in the US, and a slow recovery in Europe.",
+  "published": "2020-07-17T15:13:52Z",
+  "updated": "2022-03-18T11:45:22Z",
+  "authors": [
+   "Matthieu Garcin",
+   "Jules Klein",
+   "Sana Laaribi"
+  ],
+  "categories": [
+   "q-fin.ST",
+   "stat.ME"
+  ],
+  "url": "http://arxiv.org/abs/2007.09043v2",
+  "pdf": "https://arxiv.org/pdf/2007.09043v2",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "1802.01143v1",
+  "title": "The Power of Trading Polarity: Evidence from China Stock Market Crash",
+  "abstract": "The imbalance of buying and selling functions profoundly in the formation of market trends, however, a fine-granularity investigation of the imbalance is still missing. This paper investigates a unique transaction dataset that enables us to inspect the imbalance of buying and selling on the man-times level at high frequency, what we call 'trading polarity', for a large cross-section of stocks from Shenzhen Stock Exchange. The trading polarity measures the market sentiment toward stocks from a view of very essence of trading desire. When using the polarity to examine market crash, we find that trading polarity successfully reflects the changing of market-level behavior in terms of its flipping times, depth, and length. We further investigate the relationship between polarity and return. At market-level, trading polarity is negatively correlated with returns, while at stock-level, this correlation changes according to market conditions, which becomes a good signal of market psychology transition. Also, the significant correlation disclosed by the market polarity and market emotion implies that our presented polarity, which essentially calculated in the context of high-frequency trading data, can real-timely reflect the sentiment of the market. The trading polarity indeed provides a new way to understand and foresee the market behavior.",
+  "published": "2018-02-04T15:22:50Z",
+  "updated": "2018-02-04T15:22:50Z",
+  "authors": [
+   "Shan Lu",
+   "Jichang Zhao",
+   "Huiwen Wang"
+  ],
+  "categories": [
+   "q-fin.CP",
+   "q-fin.TR"
+  ],
+  "url": "http://arxiv.org/abs/1802.01143v1",
+  "pdf": "https://arxiv.org/pdf/1802.01143v1",
+  "found_by": [
+   "all:\"China\" AND all:\"cross-section\" AND all:returns"
+  ],
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
+ },
+ {
+  "arxiv_id": "1703.01369v1",
+  "title": "Collective Learning in China's Regional Economic Development",
+  "abstract": "Industrial development is the process by which economies learn how to produce new products and services. But how do economies learn? And who do they learn from? The literature on economic geography and economic development has emphasized two learning channels: inter-industry learning, which involves learning from related industries; and inter-regional learning, which involves learning from neighboring regions. Here we use 25 years of data describing the evolution of China's economy between 1990 and 2015--a period when China multiplied its GDP per capita by a factor of ten--to explore how Chinese provinces diversified their economies. First, we show that the probability that a province will develop a new industry increases with the number of related industries that are already present in that province, a fact that is suggestive of inter-industry learning. Also, we show that the probability that a province will develop an industry increases with the number of neighboring provinces that are developed in that industry, a fact suggestive of inter-regional learning. Moreover, we find that the combination of these two channels exhibit diminishing returns, meaning that the contribution of either of these learning channels is redundant when the other one is present. Finally, we address endogeneity concerns by using the introduction of high-speed rail as an instrument to isolate the effects of inter-regional learning. Our differences-in-differences (DID) analysis reveals that the introduction of high speed-rail increased the industrial similarity of pairs of provinces connected by high-speed rail. Also, industries in provinces that were connected by rail increased their productivity when they were connected by rail to other provinces where that industry was already present. These findings suggest that inter-regional and inter-industry learning played a role in China's great economic expansion.",
+  "published": "2017-03-04T00:57:27Z",
+  "updated": "2017-03-04T00:57:27Z",
+  "authors": [
+   "Jian Gao",
+   "Bogang Jun",
+   "Alex \"Sandy\" Pentland",
+   "Tao Zhou",
+   "Cesar A. Hidalgo"
+  ],
+  "categories": [
+   "econ.GN",
+   "physics.soc-ph"
+  ],
+  "url": "http://arxiv.org/abs/1703.01369v1",
+  "pdf": "https://arxiv.org/pdf/1703.01369v1",
+  "found_by": [
+   "abs:\"China\" AND abs:factor AND abs:returns"
+  ],
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
+ },
+ {
+  "arxiv_id": "1511.01824v1",
+  "title": "Positive skewness, anti-leverage, reverse volatility asymmetry, and short sale constraints: Evidence from the Chinese markets",
+  "abstract": "There are some statistical anomalies in the Chinese stock market, i.e., positive return skewness, anti-leverage effect (positive returns induce higher volatility than negative returns); and reverse volatility asymmetry (contemporaneous return-volatility correlation is positive). In this paper, we first confirm the existence of these anomalies using daily firm-level stock return data on the raw returns, excess returns and normalized excess returns. We empirically show that the asymmetry response of investors to news is one cause of the statistical anomalies if short sales are constrained. Then in the context of slow adoption of security lending policy, we conduct panel analysis and empirically verify that the lifting of short sale constraints leads to significantly less skewness, less anti-leverage effect and less reverse volatility asymmetry. Positive skewness is a feature of lottery. Investors are encouraged to bet on the upside lottery like potentials in the Chinese markets where the stocks skew more to the upside when short sales are constrained.",
+  "published": "2015-11-05T17:35:20Z",
+  "updated": "2015-11-05T17:35:20Z",
+  "authors": [
+   "Liang Wu",
+   "Jingyi Luo",
+   "Yingkai Tang",
+   "Gregory Bardes"
+  ],
+  "categories": [
+   "q-fin.GN"
+  ],
+  "url": "http://arxiv.org/abs/1511.01824v1",
+  "pdf": "https://arxiv.org/pdf/1511.01824v1",
+  "found_by": [
+   "all:\"Chinese stock market\" AND all:anomaly",
+   "abs:\"anomaly\" AND abs:\"Chinese\""
+  ],
+  "hit_type": "other",
+  "hit_type_reason": "no-rule-hit",
+  "is_factor_research": false
+ }
 ]

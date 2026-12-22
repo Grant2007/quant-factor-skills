@@ -3,9 +3,9 @@
   "factor_name": "audit_low_volatility",
   "slug": "audit_low_volatility",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "4f75f592502eed2f",
-  "record_sha256": "59124b838f80790b",
+  "record_sha256": "b82d1304f764c6b2",
   "frozen_file": "factors/audit_low_volatility.json",
   "lineage": {
    "source_type": "高校论文",
@@ -114,6 +114,9 @@
   "std_formula": "LOWVOL = -std(ret_63) * sqrt(252)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  }
 }

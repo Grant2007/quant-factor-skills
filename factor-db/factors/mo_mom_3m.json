@@ -3,9 +3,9 @@
   "factor_name": "mo_mom_3m",
   "slug": "mo_mom_3m",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "121f464dbb2ff8f1",
-  "record_sha256": "9bdcd62178d49c63",
+  "record_sha256": "5fd9dfce70099ab5",
   "frozen_file": "factors/mo_mom_3m.json",
   "lineage": {
    "source_type": "高校论文",
@@ -114,6 +114,9 @@
   "std_formula": "past_3m累计收益",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

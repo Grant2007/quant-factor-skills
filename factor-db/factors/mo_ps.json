@@ -3,9 +3,9 @@
   "factor_name": "mo_ps",
   "slug": "mo_ps",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:23:12Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "4b41570e188b3758",
-  "record_sha256": "7095b6e8d22ae2f5",
+  "record_sha256": "5aae57749d678425",
   "frozen_file": "factors/mo_ps.json",
   "lineage": {
    "source_type": "高校论文",
@@ -116,6 +116,9 @@
    "ps"
   ],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

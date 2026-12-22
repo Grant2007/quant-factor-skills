@@ -3,9 +3,9 @@
   "factor_name": "ct_state_regression_relative_advantage",
   "slug": "ct_state_regression_relative_advantage",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "d83b1b73cb78180f",
-  "record_sha256": "c1008dc71b5dbbf1",
+  "record_sha256": "97eda3fa6854acc2",
   "frozen_file": "factors/ct_state_regression_relative_advantage.json",
   "lineage": {
    "source_type": "券商研报",
@@ -123,6 +123,9 @@
   "std_formula": "残差 = 指标实际值 - 截面回归拟合值，回归自变量为价格状态（收益/区间位置/波动）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  }
 }

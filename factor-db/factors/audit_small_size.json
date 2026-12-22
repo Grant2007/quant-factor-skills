@@ -3,9 +3,9 @@
   "factor_name": "audit_small_size",
   "slug": "audit_small_size",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "26b50455660d9158",
-  "record_sha256": "e1273cdd2e7a7318",
+  "record_sha256": "847bdebe25ce0d67",
   "frozen_file": "factors/audit_small_size.json",
   "lineage": {
    "source_type": "高校论文",
@@ -114,6 +114,9 @@
   "std_formula": "SIZE = -log(float_market_cap)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "abstract:factor",
+  "is_factor_research": true
  }
 }

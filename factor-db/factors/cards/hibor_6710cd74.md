@@ -1,7 +1,7 @@
 ## hibor_6710cd74
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`0c578ee831eacd5c` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：broker_public_abstract ｜ **指纹**：`0c578ee831eacd5c` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：86.52
 
 **投资逻辑**：截至2026年11月16日，近1月可转债等权指数（889033.WI）下跌2.88%，可转债高价指数（889041.WI）下跌5.06%，中价指数（889042.WI）下跌1.55%，低价指数（889043.WI）下跌2.39%，可转债正股等权指数（889035.WI）下跌5.20%。...
@@ -29,7 +29,7 @@
 
 **血缘**：券商研报《开源证券-金融工程定期：11月转债配置，市场回撤释放估值压力，关注偏债低估风格》（开源证券 魏建榕，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/6ba81844ce99dece60664bdacbae56b4.html
 
-**冻结文件**：`factors/hibor_6710cd74.json` ｜ **记录 sha**：`0b2ee7c1ab4717fd`
+**冻结文件**：`factors/hibor_6710cd74.json` ｜ **记录 sha**：`e9d2cdd14579ce97`
 
 **待解决**：
 - 公式/变量表需原文确认（慧博 PDF 需登录）

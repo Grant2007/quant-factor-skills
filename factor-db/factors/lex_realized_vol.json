@@ -3,9 +3,9 @@
   "factor_name": "lex_realized_vol",
   "slug": "lex_realized_vol",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "ecb4ce414e22daa3",
-  "record_sha256": "2e44e7f516d42a9e",
+  "record_sha256": "f09f7b24f8d6518c",
   "frozen_file": "factors/lex_realized_vol.json",
   "lineage": {
    "source_type": "高校论文",
@@ -115,6 +115,9 @@
   "std_formula": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

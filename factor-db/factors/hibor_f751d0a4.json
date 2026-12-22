@@ -3,9 +3,9 @@
   "factor_name": "hibor_f751d0a4",
   "slug": "hibor_f751d0a4",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "e2f9230e51e8c195",
-  "record_sha256": "70a6207227e242a6",
+  "record_sha256": "222bd86231136771",
   "frozen_file": "factors/hibor_f751d0a4.json",
   "lineage": {
    "source_type": "券商研报",
@@ -116,6 +116,9 @@
   "std_formula": "待公式：国金证券-大模型赋能投研系列之三十八：指数、板块与ETF分析Agent2.0，从基本面分析到择时轮动策略（慧博公开摘要未给完整算式，需 PDF 原文）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "placeholder"
+  "std_status": "placeholder",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:择时",
+  "is_factor_research": false
  }
 }

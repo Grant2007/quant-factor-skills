@@ -3,9 +3,9 @@
   "factor_name": "lex_relative_volume",
   "slug": "lex_relative_volume",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "3bbf7b1a4d1b19fe",
-  "record_sha256": "98062e4791f5040e",
+  "record_sha256": "aa96167316e3368b",
   "frozen_file": "factors/lex_relative_volume.json",
   "lineage": {
    "source_type": "高校论文",
@@ -115,6 +115,9 @@
   "std_formula": "VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:factor",
+  "is_factor_research": true
  }
 }

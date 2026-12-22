@@ -3,9 +3,9 @@
   "factor_name": "dw_candle_five_price_proxy",
   "slug": "dw_candle_five_price_proxy",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "2bb7ab00f03cdb0b",
-  "record_sha256": "9b647e100bfb5f2b",
+  "record_sha256": "980de7db72883760",
   "frozen_file": "factors/dw_candle_five_price_proxy.json",
   "lineage": {
    "source_type": "券商研报",
@@ -124,6 +124,9 @@
   "std_formula": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "unmapped"
+  "std_status": "unmapped",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true
  }
 }

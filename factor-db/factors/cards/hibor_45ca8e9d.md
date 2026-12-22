@@ -1,7 +1,7 @@
 ## hibor_45ca8e9d
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`64e359defdb5f271` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：broker_public_abstract ｜ **指纹**：`64e359defdb5f271` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：84.2
 
 **投资逻辑**：摘要 过去一周，国内主要市场指数上证50、沪深300、中证500和中证1000涨跌幅分别为-0.40%、0.11%、-0.13%、-0.08%。中信行业指数中，通信、汽车、...
@@ -29,7 +29,7 @@
 
 **血缘**：券商研报《国金证券-量化观市：Gemini Helium发布，提升多智能体并行效率》（国金证券 高智威，胡正阳，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/e09ec86fecf6bb08d025c37dfbe83162.html
 
-**冻结文件**：`factors/hibor_45ca8e9d.json` ｜ **记录 sha**：`28c8002ef5c68d41`
+**冻结文件**：`factors/hibor_45ca8e9d.json` ｜ **记录 sha**：`49b0f22a9a6aa0c4`
 
 **待解决**：
 - 公式/变量表需原文确认（慧博 PDF 需登录）

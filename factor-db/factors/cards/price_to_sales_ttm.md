@@ -1,7 +1,7 @@
 ## price_to_sales_ttm
 
 - **分类**：估值因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`f449bd4ac2e7285a` ｜ **冻结**：2026-12-22T05:31:19Z
+- **版本**：broker_public_abstract ｜ **指纹**：`f449bd4ac2e7285a` ｜ **冻结**：2026-12-22T06:48:42Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P3 ｜ **得分**：84.2
 
 **投资逻辑**：市销率因子定义：市销率＝总市值÷营业收入（TTM）＝股价÷每股营业收入（TTM）。小费雪《超级强势股》认为营业收入比利润更难被会计政策扭曲，是更可靠的估值之锚。
@@ -36,7 +36,7 @@ PS = 总市值 / 营业收入(TTM)
 
 **血缘**：券商研报《源达信息-金融工程研究：基于小费雪市销率理论的因子检测与组合策略研究》（源达信息 吴起涤，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/613091f969a9462991981d5e53bc1a40.html
 
-**冻结文件**：`factors/price_to_sales_ttm.json` ｜ **记录 sha**：`e1242c776b7c8efd`
+**冻结文件**：`factors/price_to_sales_ttm.json` ｜ **记录 sha**：`984c305177a28478`
 
 **待解决**：
 - 公式/变量表需原文确认（慧博 PDF 需登录）

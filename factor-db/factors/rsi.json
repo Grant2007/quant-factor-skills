@@ -3,9 +3,9 @@
   "factor_name": "rsi",
   "slug": "rsi",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T05:31:19Z",
+  "frozen_at": "2026-12-22T06:48:42Z",
   "fingerprint": "abce833e8087401f",
-  "record_sha256": "05218149dc1c61ba",
+  "record_sha256": "8c6bed26c6af022d",
   "frozen_file": "factors/rsi.json",
   "lineage": {
    "source_type": "高校论文",
@@ -111,6 +111,9 @@
   "std_formula": "RSI_14 = 100 - 100 / (1 + avg_gain_14 / avg_loss_14)",
   "std_fields": [],
   "std_in_panel": false,
-  "std_status": "ok"
+  "std_status": "ok",
+  "hit_type": "method",
+  "hit_type_reason": "title:agent",
+  "is_factor_research": false
  }
 }
