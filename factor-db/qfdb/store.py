@@ -100,13 +100,23 @@ class Store:
             # 同指纹视为同一因子：记录内容变了才刷新（让上游 bugfix / 重新校验结果能传播）；
             # 内容一致就真 no-op —— 不写 last_seen / 不记 history，保证重跑后 DB 字节不变。
             new_json = json.dumps(rec, ensure_ascii=False)
+            if row["record_json"] != new_json:
+                # 重跑 ingest 写的是「未打分种子」（无 score_final）——它只是库内已打分记录的
+                # 旧版本。此时沿用库内记录（仍有列漂移修复），否则每轮 pipeline 都会掉字段 +
+                # 多写一条 history（实测 +172 行/轮），candidates.db 越长越大。
+                stored = json.loads(row["record_json"])
+                if isinstance(stored, dict) and "score_final" in stored and "score_final" not in rec:
+                    new_json = row["record_json"]
             if row["record_json"] == new_json:
-                # 列漂移修复：record_json 与冗余列（calc_expr/fingerprint）不一致时补齐，
-                # 否则去重键会停在旧值（例：price_to_sales_ttm 曾出现 fp 对不上）。
-                if row["calc_expr"] != calc or row["fingerprint"] != fp:
+                # 列漂移修复：以 record_json 为真源对齐冗余列（不能用种子里的 calc_expr——
+                # 种子是旧版，拿它比对会每轮都改回旧值并记一条 column_repair）
+                eff = json.loads(new_json)
+                eff_calc = eff.get("calc_expr", calc)
+                eff_fp = eff.get("_fingerprint") or fingerprint(name, eff_calc)
+                if row["calc_expr"] != eff_calc or row["fingerprint"] != eff_fp:
                     self.conn.execute(
                         "UPDATE factors SET calc_expr=?, fingerprint=? WHERE id=?",
-                        (calc, fp, row["id"]),
+                        (eff_calc, eff_fp, row["id"]),
                     )
                     self.log("column_repair", f"{name} calc_expr/fingerprint 列已对齐 record_json", row["id"])
                     self.conn.commit()
