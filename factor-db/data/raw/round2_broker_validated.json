@@ -92,7 +92,8 @@
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -193,7 +194,8 @@
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -275,13 +277,15 @@
    "passed_schema": true,
    "schema_errors": [],
    "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -363,13 +367,15 @@
    "passed_schema": true,
    "schema_errors": [],
    "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -451,13 +457,15 @@
    "passed_schema": true,
    "schema_errors": [],
    "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -539,13 +547,15 @@
    "passed_schema": true,
    "schema_errors": [],
    "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -627,13 +637,15 @@
    "passed_schema": true,
    "schema_errors": [],
    "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -717,13 +729,15 @@
    "passed_schema": true,
    "schema_errors": [],
    "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -815,7 +829,8 @@
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -898,13 +913,15 @@
    "passed_schema": true,
    "schema_errors": [],
    "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [
     "公开摘要无完整公式",
     "证据为 prose 级（慧博公开摘要/详情页）"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -989,6 +1006,7 @@
    "passed_schema": true,
    "schema_errors": [],
    "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）",
     "因子依赖高频/逐笔数据，不符合 A 股中低频因子库定位"
    ],
@@ -997,7 +1015,8 @@
     "证据为 prose 级",
     "需 Level-2/逐笔数据，中低频适配性待评估"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  }
 ]

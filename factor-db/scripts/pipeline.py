@@ -8,7 +8,9 @@
   3. auto_harvest.py            选跑（--harvest）：下 PDF + 抽关键页 + 量因子密度
   4. extract_candidate_blocks.py 选跑（--blocks）：关键页压成"定义块"（-83% token）
   5. ingest_round1.py           必跑：validator → SQLite 去重 → round1_validated.json
-  6. export_all.py              必跑：CSV / FactorLab / dashboard
+  6. normalize_calc_expr.py      必跑：中文变量 → ASCII 字段名（--apply）
+  7. score_dict.py              必跑：打分并回写字典 + --sync-db 同步看板库
+  8. export_all.py              必跑：CSV / FactorLab / dashboard
 
 只用已有脚本编排，不加新判断逻辑。每步失败即停并标出是哪步。
 
@@ -39,6 +41,10 @@ STEPS = {
     "broker_tracking": ("broker_tracking.py", []),
     "ingest": ("ingest_round1.py", []),
     "ingest2": ("ingest_round2.py", []),
+    # 2026-12-22：把「标准化」「打分回写」接进主流水线（原来只能手动跑）
+    # 注意：normalize/score 住在 qfs/scripts/（上一级），不在 factor-db/scripts/
+    "normalize": ("../../scripts/normalize_calc_expr.py", ["--apply"]),
+    "score": ("../../scripts/score_dict.py", ["--sync-db"]),
     "export": ("export_all.py", []),
 }
 
@@ -79,7 +85,7 @@ def main() -> int:
         plan += ["blocks"]
     if args.broker:
         plan += ["broker", "broker_enrich"]
-    plan += ["broker_tracking", "ingest", "ingest2", "export"]
+    plan += ["broker_tracking", "ingest", "ingest2", "normalize", "score", "export"]
 
     print("plan:", " -> ".join(plan))
     if args.dry_run:

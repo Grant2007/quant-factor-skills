@@ -84,7 +84,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -172,7 +173,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -260,7 +262,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -348,7 +351,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -436,7 +440,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -524,7 +529,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -612,7 +618,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -700,7 +707,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -788,7 +796,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -876,7 +885,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -964,7 +974,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1052,7 +1063,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1144,7 +1156,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1228,7 +1241,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1312,7 +1326,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1396,7 +1411,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1480,7 +1496,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1567,7 +1584,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -1651,7 +1669,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1739,7 +1758,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1827,7 +1847,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1915,7 +1936,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -1998,7 +2020,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -2081,7 +2104,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -2169,7 +2193,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -2253,7 +2278,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -2336,7 +2362,8 @@
    "needs_human_review_reasons": [
     "原文未给出该特征的显式公式，字段定义需人工补齐"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -2422,7 +2449,8 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -2508,7 +2536,8 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -2594,7 +2623,8 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -2680,7 +2710,8 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -2766,7 +2797,8 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -2852,7 +2884,8 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -2934,7 +2967,8 @@
    "schema_errors": [],
    "hard_reject_reasons": [],
    "needs_human_review_reasons": [],
-   "recommended_status": "qualified_candidate"
+   "recommended_status": "qualified_candidate",
+   "review_priority": null
   }
  },
  {
@@ -3016,7 +3050,8 @@
    "schema_errors": [],
    "hard_reject_reasons": [],
    "needs_human_review_reasons": [],
-   "recommended_status": "qualified_candidate"
+   "recommended_status": "qualified_candidate",
+   "review_priority": null
   }
  },
  {
@@ -3102,7 +3137,8 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -3188,7 +3224,8 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -3274,7 +3311,8 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -3360,7 +3398,8 @@
     "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
    ],
    "needs_human_review_reasons": [],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -3448,7 +3487,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -3536,7 +3576,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -3624,7 +3665,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -3712,7 +3754,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -3804,7 +3847,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -3888,7 +3932,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -3976,7 +4021,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -4064,7 +4110,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -4152,7 +4199,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -4240,7 +4288,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -4332,7 +4381,8 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -4416,7 +4466,8 @@
    "needs_human_review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -4500,7 +4551,8 @@
    "needs_human_review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -4588,7 +4640,8 @@
    "needs_human_review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -4672,7 +4725,8 @@
    "needs_human_review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -4756,7 +4810,8 @@
    "needs_human_review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -4840,7 +4895,8 @@
    "needs_human_review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -4924,7 +4980,8 @@
    "needs_human_review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -5008,7 +5065,8 @@
    "needs_human_review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -5092,7 +5150,8 @@
    "needs_human_review_reasons": [
     "单因子实证缺失：仅组合层结果可用，需人工补单因子检验"
    ],
-   "recommended_status": "rejected"
+   "recommended_status": "rejected",
+   "review_priority": null
   }
  },
  {
@@ -5179,7 +5238,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -5266,7 +5326,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -5353,7 +5414,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -5440,7 +5502,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -5527,7 +5590,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -5613,7 +5677,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -5700,7 +5765,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -5787,7 +5853,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -5874,7 +5941,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -5961,7 +6029,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -6048,7 +6117,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -6135,7 +6205,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -6222,7 +6293,8 @@
    "needs_human_review_reasons": [
     "实证指标为模型层而非单因子，需人工以单因子回测校准"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -6305,7 +6377,8 @@
    "needs_human_review_reasons": [
     "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -6388,7 +6461,8 @@
    "needs_human_review_reasons": [
     "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  },
  {
@@ -6479,7 +6553,8 @@
    "needs_human_review_reasons": [
     "技术指标参数未在原文明确，采用通用默认参数，需人工确认"
    ],
-   "recommended_status": "needs_human_review"
+   "recommended_status": "needs_human_review",
+   "review_priority": null
   }
  }
 ]
