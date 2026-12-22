@@ -96,6 +96,20 @@ def main() -> None:
             "exit_hint": exit_hint,
         })
 
+    # 2026-12-22 六期：队列行已结案但因子仍是 needs_human_review 的（4 条），
+    # 原来会从清单里漏掉 → 用字典里的 needs_human_review_reasons 兜底补进来。
+    for rec in nhr:
+        nm = rec["factor_name"]
+        if per.get(nm):
+            continue
+        for reason in (rec.get("needs_human_review_reasons") or ["待人工判断"]):
+            code, label, action, machine, exit_hint = classify(reason)
+            per[nm].append({
+                "review_row_id": "", "code": code, "label": label,
+                "reason": reason, "action": action, "machine": machine,
+                "exit_hint": exit_hint,
+            })
+
     # 主动作优先级：A(补公式) > B(取原文) > E(参数) > F(重复) > G(数据) > C/D(机器回测)
     MAIN_ORDER = ["A", "B", "E", "F", "G", "C", "D", "Z"]
     work = []
