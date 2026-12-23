@@ -127,7 +127,9 @@ function detail(x) {
 }
 
 function renderReview() {
-  const rows = S.data.factors.filter(x => (x.review_reasons || []).length || x.screening_status === "rejected");
+  // reference_only 是留档副本（已在详情里注明重复了谁），不再进待复核队列 —— 与 review_worklist.csv 同口径
+  const rows = S.data.factors.filter(x => x.screening_status !== "reference_only"
+    && ((x.review_reasons || []).length || x.screening_status === "rejected"));
   const box = document.getElementById("review-list");
   if (!rows.length) { box.innerHTML = "<p class='note'>队列为空。</p>"; return; }
   box.innerHTML = `<table><tr><th style="width:200px">因子</th><th style="width:130px">状态</th><th>待复核事项</th></tr>` +
