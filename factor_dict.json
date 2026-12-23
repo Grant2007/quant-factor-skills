@@ -601,8 +601,10 @@
    "score_100": 75.0,
    "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
-  "screening_status": "qualified_candidate",
-  "needs_human_review_reasons": [],
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "本地八门实测未通过（失败门：rank_ic、residual_ic、cost_adjusted_return），需按验证结果降级复核"
+  ],
   "open_issues": [
    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
   ],
@@ -614,8 +616,9 @@
    "schema_errors": [],
    "hard_reject_reasons": [],
    "needs_human_review_reasons": [],
-   "recommended_status": "qualified_candidate",
-   "review_priority": "P2"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2",
+   "gate_evidence": "am-upstream batch_run_14/batch_summary.csv (8 gates)"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",

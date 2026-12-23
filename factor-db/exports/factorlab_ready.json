@@ -955,8 +955,8 @@
   "std_status": "ok",
   "std_in_panel": false,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T01:19:49Z",
-  "record_sha256": "1651af68986302fc",
+  "frozen_at": "2026-12-23T01:31:50Z",
+  "record_sha256": "66a8b912829e62cb",
   "frozen_file": "factors/inter_max_strev.json",
   "category": "特色因子",
   "frequency": "日频",
@@ -971,7 +971,7 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "qualified_candidate"
+  "screening_status": "needs_human_review"
  },
  {
   "factor_name": "inter_mom_epsvol",

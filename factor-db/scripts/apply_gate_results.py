@@ -69,7 +69,7 @@ def main() -> int:
     recs = json.loads(DICT.read_text(encoding="utf-8"))
     before = json.dumps(recs, ensure_ascii=False, sort_keys=True)
 
-    hit = upgraded = 0
+    hit = upgraded = downgraded = 0
     for rec in recs:
         row = rows.get(rec["factor_name"])
         if not row:
@@ -98,7 +98,22 @@ def main() -> int:
                 rep["gate_evidence"] = gate["source"]
             upgraded += 1
 
-    print(f"matched={hit} upgraded={upgraded}")
+        # 2026-12-22 六期 A: the mirror case — a factor already marked
+        # qualified_candidate ("no human review needed") whose 8 gates now say
+        # rejected must be downgraded, otherwise the dict contradicts the
+        # validator (the single source of truth).  Only gate-rejected + QC.
+        if row["status"] == "rejected" and rec.get("screening_status") == "qualified_candidate":
+            rec["screening_status"] = "needs_human_review"
+            rec["needs_human_review_reasons"] = [
+                "本地八门实测未通过（失败门：" + "、".join(failed) + "），需按验证结果降级复核"
+            ]
+            rep = rec.get("validator_report")
+            if isinstance(rep, dict):
+                rep["recommended_status"] = "needs_human_review"
+                rep["gate_evidence"] = gate["source"]
+            downgraded += 1
+
+    print(f"matched={hit} upgraded={upgraded} downgraded={downgraded}")
     after = json.dumps(recs, ensure_ascii=False, sort_keys=True)
     if after == before:
         print("no change (idempotent)")

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 01:19 UTC",
+ "generated_at": "2026-12-23 01:31 UTC",
  "dictionary": {
   "total": 130,
   "categories": {
@@ -13,8 +13,8 @@
   },
   "statuses": {
    "rejected": 80,
-   "needs_human_review": 47,
-   "qualified_candidate": 3
+   "needs_human_review": 48,
+   "qualified_candidate": 2
   },
   "dict_tiers": {
    "dictionary_only": 80,
@@ -2388,9 +2388,11 @@
    "evidence_tier": "single_factor_metric",
    "evidence_level": "full_text",
    "access_status": "open_fulltext",
-   "screening_status": "qualified_candidate",
+   "screening_status": "needs_human_review",
    "dict_tier": "candidate",
-   "review_reasons": [],
+   "review_reasons": [
+    "本地八门实测未通过（失败门：rank_ic、residual_ic、cost_adjusted_return），需按验证结果降级复核"
+   ],
    "open_issues": [
     "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
    ],
@@ -2413,8 +2415,8 @@
    "std_fields": [],
    "std_formula": "z(lottery_max × reversal_1m)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T01:19:49Z",
-   "record_sha256": "1651af68986302fc",
+   "frozen_at": "2026-12-23T01:31:50Z",
+   "record_sha256": "66a8b912829e62cb",
    "frozen_file": "factors/inter_max_strev.json"
   },
   {

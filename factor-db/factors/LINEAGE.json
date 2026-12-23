@@ -1703,10 +1703,10 @@
    "family": "inter_max_strev",
    "frozen_version": "paper_definition",
    "fingerprint": "c5ef1332c50025e0",
-   "record_sha256": "1651af68986302fc",
+   "record_sha256": "66a8b912829e62cb",
    "frozen_file": "factors/inter_max_strev.json",
    "card_file": "factors/cards/inter_max_strev.md",
-   "frozen_at": "2026-12-23T01:19:49Z",
+   "frozen_at": "2026-12-23T01:31:50Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
