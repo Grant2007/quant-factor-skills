@@ -1,22 +1,22 @@
 # 人工复核分诊（只读，确定性规则）
 
-待复核因子：**51** 条（screening_status=needs_human_review，占字典 135 条的 38%）
-review_queue 未结案行：45 行 / 21 条因子
-其中真·待复核：45 行；历史遗留（已 rejected 仍挂 open）：0 行 / 0 条因子
+待复核因子：**48** 条（screening_status=needs_human_review，占字典 135 条的 36%）
+review_queue 未结案行：40 行 / 19 条因子
+其中真·待复核：40 行；历史遗留（已 rejected 仍挂 open）：0 行 / 0 条因子
 
 ## 主动作分布
 
 | 主动作 | 条数 | 机器可代做 |
 |---|---|---|
-| 公式缺失 | 15 | 否 |
-| 实证仅模型层 | 13 | 是 |
+| 公式缺失 | 14 | 否 |
+| 实证仅模型层 | 11 | 是 |
 | 单因子IC缺失 | 11 | 是 |
 | 其他 | 9 | 否 |
 | 参数不明 | 3 | 否 |
 
-机器可代做：24 条；必须人工：27 条
+机器可代做：22 条；必须人工：26 条
 
-**理由可能已过时**（公式已补齐 / 全文已拿到 / 面板已可算）：21 条 —— 这些可以直接复核结案
+**理由可能已过时**（公式已补齐 / 全文已拿到 / 面板已可算）：18 条 —— 这些可以直接复核结案
 
 ## 复核标准（五条判定）
 
@@ -32,18 +32,17 @@ review_queue 未结案行：45 行 / 21 条因子
 
 **结案动作**：改 `screening_status` 后跑 `score_dict.py --sync-db` → `freeze_factors.py` → `export_all.py`，并把 `review_queue.resolved` 置 1。
 
-优先级：{'P1': 23, 'P2': 20, 'P3': 8}
+优先级：{'P1': 22, 'P2': 20, 'P3': 6}
 
 ## 建议执行顺序
 
-### P1（23 条）
+### P1（22 条）
 
 | 因子 | 主动作 | 机器 | 阻塞 | 门槛 |
 |---|---|---|---|---|
 | amihud_20 | 其他 | 否 | Z | 人工给结论 |
 | amplitude_20 | 其他 | 否 | Z | 人工给结论 |
 | dividend_yield_rankic | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
-| dw_candle_five_price_proxy | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | dw_gtr | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | dw_momentum_volume_adjusted | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | dw_rpv | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
@@ -89,7 +88,7 @@ review_queue 未结案行：45 行 / 21 条因子
 | lex_volume_trend | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
 | lex_volume_variability | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
 
-### P3（8 条）
+### P3（6 条）
 
 | 因子 | 主动作 | 机器 | 阻塞 | 门槛 |
 |---|---|---|---|---|
@@ -97,9 +96,7 @@ review_queue 未结案行：45 行 / 21 条因子
 | mo_mom_3m | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_mom_6m | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_np_margin | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
-| mo_return | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_roe | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
-| mo_turnover | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_volatility | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 
 ## 历史遗留结案建议

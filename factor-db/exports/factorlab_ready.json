@@ -1760,8 +1760,8 @@
   "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T07:52:42Z",
-  "record_sha256": "f8e41cf09f542b5a",
+  "frozen_at": "2026-12-23T08:12:39Z",
+  "record_sha256": "21a7dbf77cdad830",
   "frozen_file": "factors/mo_return.json",
   "category": "动量与反转因子",
   "frequency": "月频",
@@ -1776,7 +1776,7 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "reference_only"
  },
  {
   "factor_name": "mo_turnover",
@@ -1788,8 +1788,8 @@
   "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T07:52:42Z",
-  "record_sha256": "8eb76ce49ad9cb81",
+  "frozen_at": "2026-12-23T08:12:39Z",
+  "record_sha256": "94d1ca0ee404ac36",
   "frozen_file": "factors/mo_turnover.json",
   "category": "流动性因子",
   "frequency": "月频",
@@ -1804,7 +1804,7 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "reference_only"
  },
  {
   "factor_name": "mo_volatility",
@@ -2273,8 +2273,8 @@
   "std_status": "partial",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T07:52:42Z",
-  "record_sha256": "11b4ca9ab2c19303",
+  "frozen_at": "2026-12-23T08:12:39Z",
+  "record_sha256": "076dd25136bbce42",
   "frozen_file": "factors/dw_candle_five_price_proxy.json",
   "category": "动量与反转因子",
   "frequency": "日频",
@@ -2289,7 +2289,7 @@
   "source_url": "https://www.hibor.com.cn/data/5dd912d980863ef1d47028c8152240d5.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "reference_only"
  },
  {
   "factor_name": "dw_e2e_fundamental_nn",

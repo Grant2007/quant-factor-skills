@@ -1,6 +1,6 @@
 # 八门实测重复扫描（验证器确认的等价因子）
 
-数据源：`C:\QuantResearch\am-upstream\runtime\l2\batch_run_25\batch_summary.csv`（41 条）只读，不改任何库/字典。
+数据源：`C:\QuantResearch\am-upstream\runtime\l2\batch_run_26\batch_summary.csv`（42 条）只读，不改任何库/字典。
 判据：指标向量逐位同值（同一面板 / 同一参数 / 同一构造）⇒ 在这份数据上是同一个信号。
 **只证明「我们数据上等价」，不证明原文公式等价** —— 请照 calc_expr 人工确认。
 
@@ -16,7 +16,7 @@
 
 ### dw_candle_five_price_proxy vs kplus_20
 
-- `dw_candle_five_price_proxy`（`needs_human_review`）
+- `dw_candle_five_price_proxy`（`reference_only`）
   - calc_expr: `KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )`
   - std_formula: `KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )`
   - std_fields: `['close', 'high', 'low', 'open', 'prev_close']`
@@ -27,7 +27,7 @@
 
 ### mo_return vs reversal_1m
 
-- `mo_return`（`needs_human_review`）
+- `mo_return`（`reference_only`）
   - calc_expr: `月内累计收益率（剔除<10交易日的股票月）`
   - std_formula: `monthly_cum_return(drop months with <10 trading days)`
   - std_fields: `['close']`
@@ -38,7 +38,7 @@
 
 ### mo_turnover vs turnover_20
 
-- `mo_turnover`（`needs_human_review`）
+- `mo_turnover`（`reference_only`）
   - calc_expr: `月度平均换手率`
   - std_formula: `monthly_meanturnover_rate`
   - std_fields: `['turnover_rate']`
@@ -51,9 +51,9 @@
 
 五条判定里第 5 条（不与既有重复）是人工卡点（`review_triage.py` 的 F 类）。下面这些组已经被验证器判成同值，可人工确认后按结案动作处理：
 
-- `mo_return`、`reversal_1m` → ['needs_human_review', 'needs_human_review']
-- `mo_turnover`、`turnover_20` → ['needs_human_review', 'needs_human_review']
-- `dw_candle_five_price_proxy`、`kplus_20` → ['needs_human_review', 'rejected']
+- `mo_return`、`reversal_1m` → ['reference_only', 'needs_human_review']
+- `mo_turnover`、`turnover_20` → ['reference_only', 'needs_human_review']
+- `dw_candle_five_price_proxy`、`kplus_20` → ['reference_only', 'rejected']
 
 ## 四、口径提醒
 

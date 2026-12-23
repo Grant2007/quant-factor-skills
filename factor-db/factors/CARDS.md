@@ -889,8 +889,8 @@ DY = 近12个月现金分红总额 / 总市值（TTM 口径）
 ## dw_candle_five_price_proxy
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`2bb7ab00f03cdb0b` ｜ **冻结**：2026-12-23T07:52:42Z
-- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
+- **版本**：paper_definition ｜ **指纹**：`2bb7ab00f03cdb0b` ｜ **冻结**：2026-12-23T08:12:39Z
+- **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：传统日收益只用昨收与今收，难以刻画开盘后真实价格路径。本文在第二篇《上下影线，蜡烛好还是威廉好？》基础上，重新审视一根K线的五个关键价格（最高价、最低价…），构造全天涨跌的更好代理变量。
 
@@ -923,7 +923,7 @@ KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutra
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/5dd912d980863ef1d47028c8152240d5.html
 
-**冻结文件**：`factors/dw_candle_five_price_proxy.json` ｜ **记录 sha**：`11b4ca9ab2c19303`
+**冻结文件**：`factors/dw_candle_five_price_proxy.json` ｜ **记录 sha**：`076dd25136bbce42`
 
 **待解决**：
 - 公式已从 PDF 正文补齐；原文样本截至 2024-12-31，需本地重跑到最新交易日
@@ -4363,8 +4363,8 @@ P/S 月度均值
 ## mo_return
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`0aa80ca3cd24981e` ｜ **冻结**：2026-12-23T07:52:42Z
-- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
+- **版本**：paper_definition ｜ **指纹**：`0aa80ca3cd24981e` ｜ **冻结**：2026-12-23T08:12:39Z
+- **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Behavioral 组：短期反转/动量混合。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
@@ -4395,7 +4395,7 @@ P/S 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_return.json` ｜ **记录 sha**：`f8e41cf09f542b5a`
+**冻结文件**：`factors/mo_return.json` ｜ **记录 sha**：`21a7dbf77cdad830`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4443,8 +4443,8 @@ P/S 月度均值
 ## mo_turnover
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`bb63e6a8d83d2ecc` ｜ **冻结**：2026-12-23T07:52:42Z
-- **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
+- **版本**：paper_definition ｜ **指纹**：`bb63e6a8d83d2ecc` ｜ **冻结**：2026-12-23T08:12:39Z
+- **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Behavioral 组：SHAP 排名第1（16.5%），高换手伴随后续低收益。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
@@ -4475,7 +4475,7 @@ P/S 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_turnover.json` ｜ **记录 sha**：`8eb76ce49ad9cb81`
+**冻结文件**：`factors/mo_turnover.json` ｜ **记录 sha**：`94d1ca0ee404ac36`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对

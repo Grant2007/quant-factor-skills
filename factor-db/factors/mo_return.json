@@ -3,9 +3,9 @@
   "factor_name": "mo_return",
   "slug": "mo_return",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T07:52:42Z",
+  "frozen_at": "2026-12-23T08:12:39Z",
   "fingerprint": "0aa80ca3cd24981e",
-  "record_sha256": "f8e41cf09f542b5a",
+  "record_sha256": "21a7dbf77cdad830",
   "frozen_file": "factors/mo_return.json",
   "lineage": {
    "source_type": "高校论文",
@@ -82,9 +82,10 @@
    "score_100": 70.0,
    "summary": "factor_scorer v2.3 打分：70.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
-  "screening_status": "needs_human_review",
+  "screening_status": "reference_only",
   "needs_human_review_reasons": [
-   "实证指标为模型层而非单因子，需人工以单因子回测校准"
+   "实证指标为模型层而非单因子，需人工以单因子回测校准",
+   "验证器实测与 `reversal_1m` 指标向量逐位同值（gate_duplicate_scan） → 重复因子，标 reference_only（留档不入策略池）"
   ],
   "open_issues": [
    "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
@@ -136,6 +137,16 @@
    "style_r2": 0.268537,
    "retention": 0.762061,
    "coverage": 0.994382
+  },
+  "duplicate_of": "reversal_1m",
+  "duplicate_of_evidence": {
+   "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
+   "script": "factor-db/scripts/gate_duplicate_scan.py",
+   "batch": "batch_run_26",
+   "rank_ic": 0.009345,
+   "rank_ic_t": 1.290003,
+   "net_annualized": -0.070888,
+   "primary_score_final": 84.4
   }
  }
 }

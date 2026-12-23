@@ -16,10 +16,13 @@ vs `MEAN((2 * CLOSE - HIGH - LOW) / PREV_CLOSE - (OPEN / PREV_CLOSE - 1), 20)`�
 所以报告里同时打印两条的 calc_expr，供人工确认是写法差异还是实现巧合。
 
 输出：data/raw/gate_duplicate_scan.md（只读批次结果，不改任何库/字典）。
-用法: python scripts/gate_duplicate_scan.py
+     加 `--apply` 才落库：副本写 duplicate_of + screening_status=reference_only（留档不入策略池）。
+
+用法: python scripts/gate_duplicate_scan.py [--apply]
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import sys
@@ -40,7 +43,72 @@ KEY_COLS = ("rank_ic_mean_primary", "rank_ic_t_stat_primary", "coverage_mean",
             "net_annualized", "retention", "style_r2_mean", "failed_gates", "status")
 
 
+def _pick_primary(names, by):
+    """确定性选正本：方向自洽优先 → 分数高 → 名字字典序。
+
+    「方向自洽」= 字典声明的 direction 与验证器实测 direction_used 一致。
+    不一致的那条本身就是待复核项（八门按绝对值取了方向），不适合当正本。
+    """
+    def key(n):
+        r = by.get(n, {})
+        g = r.get("gate_validation") or {}
+        declared = (r.get("direction") or "").strip().lower()
+        used = (g.get("direction_used") or "").strip().lower()
+        consistent = 0 if (declared and used and declared != used) else 1
+        return (-consistent, -(r.get("score_final") or 0), n)
+
+    return sorted(names, key=key)[0]
+
+
+def apply_duplicates(clusters, by, batch) -> int:
+    """副本写 duplicate_of + screening_status=reference_only（留档不入策略池）。
+
+    幂等：已是同一正本的 reference_only 直接跳过。
+    只动副本，正本一个字段都不碰 —— 正本的八门结论/分数/证据全保留。
+    """
+    changed = 0
+    for names in clusters.values():
+        prim = _pick_primary(names, by)
+        for n in names:
+            if n == prim:
+                continue
+            r = by.get(n)
+            if r is None:
+                continue
+            if (r.get("duplicate_of") == prim and r.get("screening_status") == "reference_only"
+                    and isinstance(r.get("duplicate_of_evidence"), dict)
+                    and r["duplicate_of_evidence"].get("batch") == Path(batch).parent.name
+                    and r["duplicate_of_evidence"].get("rank_ic") is not None):
+                continue
+            g = r.get("gate_validation") or {}
+            r["duplicate_of"] = prim
+            r["duplicate_of_evidence"] = {
+                "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
+                "script": "factor-db/scripts/gate_duplicate_scan.py",
+                "batch": Path(batch).parent.name,
+                "rank_ic": g.get("rank_ic_mean"),
+                "rank_ic_t": g.get("rank_ic_t"),
+                "net_annualized": g.get("net_annualized"),
+                "primary_score_final": (by.get(prim) or {}).get("score_final"),
+            }
+            r["screening_status"] = "reference_only"
+            r["dict_tier"] = "candidate"      # 不变量：只有 rejected 才是 dictionary_only
+            reasons = list(r.get("needs_human_review_reasons") or [])
+            tag = (f"验证器实测与 `{prim}` 指标向量逐位同值（gate_duplicate_scan）"
+                   f" → 重复因子，标 reference_only（留档不入策略池）")
+            if tag not in reasons:
+                reasons.append(tag)
+            r["needs_human_review_reasons"] = reasons
+            changed += 1
+    return changed
+
+
 def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--apply", action="store_true",
+                    help="把副本写进字典：duplicate_of + screening_status=reference_only")
+    args = ap.parse_args()
+
     batch = _latest_batch()
     rows = list(csv.DictReader(batch.open(encoding="utf-8-sig")))
     recs = json.loads(DICT.read_text(encoding="utf-8"))
@@ -112,9 +180,18 @@ def main() -> int:
     ]
 
     OUT.write_text("\n".join(L) + "\n", encoding="utf-8")
+
+    changed = 0
+    if args.apply and clusters:
+        changed = apply_duplicates(clusters, by, batch)
+        if changed:
+            with DICT.open("w", encoding="utf-8", newline="\n") as fh:
+                fh.write(json.dumps(recs, ensure_ascii=False, indent=1) + "\n")
+
     print(json.dumps({
         "batch": str(batch), "n": len(rows), "clusters": len(clusters),
         "dup_factors": len(dup_names), "md": str(OUT),
+        "applied": changed,
     }, ensure_ascii=False))
     return 0
 

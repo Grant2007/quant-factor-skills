@@ -69,9 +69,10 @@ STEPS = {
     # 实测：市值加权全线更差，只做多头能救 3/12 条 -> 空头腿是主要亏损来源。
     "construction_probe": ("gate_construction_probe.py", []),
     # 2026-12-24 十期：八门实测重复扫描（只读 batch_summary → data/raw/gate_duplicate_scan.md）。
-    # 用指标向量逐位同值找「同一信号的不同写法」，实测 41 条里 3 组 6 条重复。
-    # 只写报告、不改库，放在 gate_results 之后。改完手跑 review_triage.py。
-    "dup_scan": ("gate_duplicate_scan.py", []),
+    # 用指标向量逐位同值找「同一信号的不同写法」，实测 42 条里 3 组 6 条重复。
+    # --apply：副本写 duplicate_of + screening_status=reference_only（留档不入策略池），幂等。
+    # 必须排在 score --sync-db 之前：状态要先进字典再进库。
+    "dup_scan": ("gate_duplicate_scan.py", ["--apply"]),
     "score": ("../../scripts/score_dict.py", ["--sync-db"]),
     # 2026-12-22 五期：review_queue 卫生（已 rejected 因子仍挂 open 的遗留行 + 理由已过时的行）
     # 只动 review_queue.resolved，不改字典；幂等（只对 resolved=0 操作）。放在 freeze/export
