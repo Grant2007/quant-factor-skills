@@ -3,9 +3,9 @@
   "factor_name": "momentum_12_1",
   "slug": "momentum_12_1",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:01:45Z",
+  "frozen_at": "2026-12-23T05:21:13Z",
   "fingerprint": "1f770f8b80355e7a",
-  "record_sha256": "82319deb76342ccc",
+  "record_sha256": "41b1af9f0579e30c",
   "frozen_file": "factors/momentum_12_1.json",
   "lineage": {
    "source_type": "高校论文",
@@ -118,7 +118,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_20/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
