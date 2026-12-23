@@ -199,7 +199,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -316,7 +316,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -431,7 +431,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -548,7 +548,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -668,7 +668,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -789,7 +789,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -908,7 +908,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -1028,7 +1028,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -1148,7 +1148,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -1273,7 +1273,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -1381,12 +1381,31 @@
   "review_priority": "P2",
   "abstract": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
   "std_formula": "CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）",
-  "std_fields": [],
-  "std_in_panel": false,
+  "std_fields": [
+   "close"
+  ],
+  "std_in_panel": true,
   "std_status": "ok",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:factor",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return",
+    "dd_vol_ratio"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.012357,
+   "direction_declared": "positive",
+   "rank_ic_mean": -0.012676,
+   "rank_ic_t": -2.117381,
+   "net_annualized": -0.149374,
+   "style_r2": 0.126829,
+   "retention": 0.62032,
+   "coverage": 0.994643
+  }
  },
  {
   "factor_name": "lex_return_balance",
@@ -1491,7 +1510,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -1611,7 +1630,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -1731,7 +1750,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -1842,12 +1861,30 @@
   "review_priority": "P2",
   "abstract": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
   "std_formula": "VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,20,30,60}）",
-  "std_fields": [],
-  "std_in_panel": false,
+  "std_fields": [
+   "volume"
+  ],
+  "std_in_panel": true,
   "std_status": "ok",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:factor",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "rank_ic",
+    "cost_adjusted_return"
+   ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.004048,
+   "rank_ic_mean": -0.007616,
+   "rank_ic_t": -1.630295,
+   "net_annualized": -0.066873,
+   "style_r2": 0.056892,
+   "retention": 1.930383,
+   "coverage": 0.994643
+  }
  },
  {
   "factor_name": "lex_price_volume_confirmation",
@@ -1947,12 +1984,31 @@
   "review_priority": "P2",
   "abstract": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
   "std_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
-  "std_fields": [],
-  "std_in_panel": false,
+  "std_fields": [
+   "close",
+   "volume"
+  ],
+  "std_in_panel": true,
   "std_status": "ok",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:factor",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.029936,
+   "direction_declared": "positive",
+   "rank_ic_mean": 0.028624,
+   "rank_ic_t": 5.553633,
+   "net_annualized": -0.034081,
+   "style_r2": 0.087653,
+   "retention": 0.76329,
+   "coverage": 0.994643
+  }
  },
  {
   "factor_name": "mo_pe",
@@ -2158,7 +2214,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
@@ -2580,7 +2636,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -3400,7 +3456,7 @@
   "hit_type_reason": "title:agent",
   "is_factor_research": false,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -3622,7 +3678,7 @@
   "hit_type_reason": "title:agent",
   "is_factor_research": false,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -6481,7 +6537,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -7219,7 +7275,7 @@
   "hit_type_reason": "abstract:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
@@ -8046,7 +8102,7 @@
   "hit_type_reason": "abstract:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -8521,7 +8577,7 @@
   "hit_type_reason": "title:因子",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -13378,7 +13434,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"
@@ -13498,7 +13554,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -13618,7 +13674,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -13739,7 +13795,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
@@ -13863,7 +13919,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "validated",
    "failed_gates": [],
    "direction_used": "positive",
@@ -13986,7 +14042,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"
@@ -14114,7 +14170,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -14246,7 +14302,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -14383,7 +14439,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -14526,7 +14582,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -14643,7 +14699,7 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "style_r2",

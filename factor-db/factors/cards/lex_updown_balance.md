@@ -1,7 +1,7 @@
 ## lex_updown_balance
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`8d40a1e2ec508a35` ｜ **冻结**：2026-12-22T06:48:42Z
+- **版本**：paper_definition ｜ **指纹**：`8d40a1e2ec508a35` ｜ **冻结**：2026-12-23T05:48:24Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：涨跌日平衡：高=上涨日多于下跌日；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -14,7 +14,9 @@
 CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）
 ```
 
-- 标准化（ASCII）：`CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）`（ok，面板可得：False）
+- 标准化（ASCII）：`CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）`（ok，面板可得：True）
+
+- 字段：close
 
 - 原始式：`CNTD_h = 上涨日占比 - 下跌日占比`
 - 出处：arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子
@@ -31,7 +33,7 @@ CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_updown_balance.json` ｜ **记录 sha**：`ad9659cb7b259e66`
+**冻结文件**：`factors/lex_updown_balance.json` ｜ **记录 sha**：`93648d2bda381941`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分

@@ -3,9 +3,9 @@
   "factor_name": "lex_trend_strength",
   "slug": "lex_trend_strength",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:30:33Z",
+  "frozen_at": "2026-12-23T05:48:24Z",
   "fingerprint": "a9cb2414126073b0",
-  "record_sha256": "ca88b429b78bbb64",
+  "record_sha256": "add747664a479384",
   "frozen_file": "factors/lex_trend_strength.json",
   "lineage": {
    "source_type": "高校论文",
@@ -122,7 +122,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
