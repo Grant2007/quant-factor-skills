@@ -68,6 +68,10 @@ STEPS = {
     # 2026-12-23 七期 A 收尾：构造实验（等权/市值加权/只做多头/去规模中性化）。
     # 实测：市值加权全线更差，只做多头能救 3/12 条 -> 空头腿是主要亏损来源。
     "construction_probe": ("gate_construction_probe.py", []),
+    # 2026-12-24 十期：八门实测重复扫描（只读 batch_summary → data/raw/gate_duplicate_scan.md）。
+    # 用指标向量逐位同值找「同一信号的不同写法」，实测 41 条里 3 组 6 条重复。
+    # 只写报告、不改库，放在 gate_results 之后。改完手跑 review_triage.py。
+    "dup_scan": ("gate_duplicate_scan.py", []),
     "score": ("../../scripts/score_dict.py", ["--sync-db"]),
     # 2026-12-22 五期：review_queue 卫生（已 rejected 因子仍挂 open 的遗留行 + 理由已过时的行）
     # 只动 review_queue.resolved，不改字典；幂等（只对 resolved=0 操作）。放在 freeze/export
@@ -117,7 +121,7 @@ def main() -> int:
         plan += ["broker", "broker_enrich"]
     plan += ["broker_tracking", "broker_pool", "ingest", "ingest2", "normalize",
              "catalog_gaps", "hit_type", "gate_results", "cost_diag", "quantile_profile",
-             "construction_probe",
+             "construction_probe", "dup_scan",
              "score", "review_clean", "freeze", "export"]
 
     print("plan:", " -> ".join(plan))
