@@ -58,6 +58,10 @@ STEPS = {
     # 2026-12-22 六期：八门实测结果回写（am batch_summary.csv -> gate_validation + 升级
     # needs_human_review -> qualified_candidate）。真源是验证器，必须排在 score --sync-db 之前。
     "gate_results": ("apply_gate_results.py", ["--apply"]),
+    # 2026-12-23 七期 A：成本门诊断（只读八门结果 → data/raw/gate_cost_diagnosis.md）。
+    # 结论：net = gross − 换手·成本，gross≤0 的降换手数学上救不了，14 条成本失败里 12 条 gross≤0。
+    # 只写报告、不改库，放在 gate_results 之后（依赖八门结果）即可。
+    "cost_diag": ("gate_cost_diagnosis.py", []),
     "score": ("../../scripts/score_dict.py", ["--sync-db"]),
     # 2026-12-22 五期：review_queue 卫生（已 rejected 因子仍挂 open 的遗留行 + 理由已过时的行）
     # 只动 review_queue.resolved，不改字典；幂等（只对 resolved=0 操作）。放在 freeze/export
@@ -106,7 +110,7 @@ def main() -> int:
     if args.broker:
         plan += ["broker", "broker_enrich"]
     plan += ["broker_tracking", "broker_pool", "ingest", "ingest2", "normalize",
-             "catalog_gaps", "hit_type", "gate_results", "score", "review_clean",
+             "catalog_gaps", "hit_type", "gate_results", "cost_diag", "score", "review_clean",
              "freeze", "export"]
 
     print("plan:", " -> ".join(plan))
