@@ -7,6 +7,10 @@
   2. 理由已过时：复核理由写「原文未给出该特征的显式公式…」，但该因子现在
      std_status == 'ok'（公式已补齐，2026-12-22 normalize 之后）→ 标 resolved=1。
 
+  3. 疑似重复已被验证器否证：复核理由写「疑似与既有 <X> 变体（同族名不同表达式）」，
+     但八门实测算出的指标向量与 <X> **不同值**（同一面板/参数/构造，同值才算重复）
+     → 判为「不重复」，结案（2026-12-24 十一期，配合 gate_duplicate_scan.py）。
+
 幂等：只对 resolved=0 的行动；重跑第二遍 changed=0。
 不改 screening_status、不改 factor_dict.json（这一步只管队列卫生）。
 
@@ -17,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sqlite3
 from pathlib import Path
 
@@ -27,6 +32,23 @@ DICT = QFS / "factor_dict.json"
 OUT = ROOT / "data" / "raw" / "review_queue_cleanup.md"
 
 STALE_FORMULA_REASON = "未给出该特征的显式公式"
+DUP_SUSPECT_REASON = "疑似与既有"
+# 八门指标向量里用来判「是不是同一个信号」的字段（与 gate_duplicate_scan.py 同源）
+GATE_VEC = ("rank_ic_mean", "rank_ic_t", "net_annualized", "style_r2", "retention", "coverage")
+
+
+def _gate_vec(rec: dict) -> tuple | None:
+    """取一条字典记录的八门指标向量；没有八门结果就返回 None（判不了 → 不动）。"""
+    gv = rec.get("gate_validation") or {}
+    if not gv.get("status"):
+        return None
+    return tuple(gv.get(k) for k in GATE_VEC)
+
+
+def _dup_twin_name(reason: str) -> str | None:
+    """从「疑似与既有 <X> 变体…」里抠出 <X>。"""
+    m = re.search(r"疑似与既有\s*([A-Za-z0-9_]+)", reason or "")
+    return m.group(1) if m else None
 
 
 def main() -> int:
@@ -64,15 +86,48 @@ def main() -> int:
             stale.append(row)
     stale_ids = [r["id"] for r in stale]
 
+    # 3) 疑似重复但验证器已否证：八门指标向量与「疑似同族」那条不同值 → 不是同一个信号
+    dup_refuted, dup_confirmed = [], []
+    for row in con.execute(
+        """SELECT q.id, q.reason, f.factor_name FROM review_queue q
+           JOIN factors f ON f.id = q.factor_id
+           WHERE q.resolved = 0 AND q.reason LIKE ?""",
+        (f"%{DUP_SUSPECT_REASON}%",),
+    ).fetchall():
+        twin = _dup_twin_name(row["reason"])
+        v1 = _gate_vec(by_name.get(row["factor_name"]) or {})
+        v2 = _gate_vec(by_name.get(twin) or {}) if twin else None
+        if v1 is None or v2 is None:
+            continue                      # 判不了（缺八门结果）→ 不动
+        (dup_confirmed if v1 == v2 else dup_refuted).append(row)
+    dup_refuted_ids = [r["id"] for r in dup_refuted]
+
+    # 累计口径：从库里现状数（重跑第二遍 closed=0 时报告也不会变空）
+    dup_done, dup_reason = [], {}
+    for row in con.execute(
+            """SELECT DISTINCT f.factor_name, q.reason FROM review_queue q
+               JOIN factors f ON f.id=q.factor_id
+               WHERE q.resolved=1 AND q.reason LIKE ?""",
+            (f"%{DUP_SUSPECT_REASON}%",)).fetchall():
+        v1 = _gate_vec(by_name.get(row["factor_name"]) or {})
+        v2 = _gate_vec(by_name.get(_dup_twin_name(row["reason"]) or "") or {})
+        if v1 is None or v2 is None or v1 == v2:
+            continue
+        dup_done.append(row["factor_name"])
+        dup_reason[row["factor_name"]] = {"twin": _dup_twin_name(row["reason"])}
+
     print(f"open before = {open_before}")
     print(f"[1] 已定案因子（screening≠needs_human_review）的遗留 open 行: {len(legacy)} 行 / {len({r['factor_name'] for r in legacy})} 个因子")
     print(f"[2] 理由过时（说缺公式但 std_status=ok）: {len(stale)} 行 -> {[r['factor_name'] for r in stale]}")
+    print(f"[3] 疑似重复被八门否证（指标向量不同值）: {len(dup_refuted)} 行 -> {[r['factor_name'] for r in dup_refuted]}")
+    if dup_confirmed:
+        print(f"    仍是真重复（向量同值，留给 reference_only 决策）: {[r['factor_name'] for r in dup_confirmed]}")
 
     if not args.apply:
         return 0
 
-    # 两类会有重叠（已 rejected 的因子也可能挂在第 2 类）→ 按 id 去重，避免重复计数
-    ids = list(dict.fromkeys(legacy_ids + stale_ids))
+    # 三类会有重叠（已 rejected 的因子也可能挂在第 2 类）→ 按 id 去重，避免重复计数
+    ids = list(dict.fromkeys(legacy_ids + stale_ids + dup_refuted_ids))
     legacy_set = set(legacy_ids)
     stale_only = [r for r in stale if r["id"] not in legacy_set]
     print(f"  第 2 类中不属第 1 类的：{len(stale_only)} 行")
@@ -130,6 +185,25 @@ def main() -> int:
             f"| {name} | {rec.get('std_status')} | {rec.get('std_in_panel')} | "
             f"{rec.get('evidence_tier')} | 八门验证未通过 / 数据字段待补（见 validation_runs） |"
         )
+    lines += [
+        "",
+        "## 3. 疑似重复被八门否证（指标向量不同值 → 不是同一个信号）",
+        "",
+        f"累计结案 **{len(dup_done)}** 行。判据：同族两条在同一面板/参数/构造下的八门指标向量",
+        f"（`{'`, `'.join(GATE_VEC)}`）逐位比较，不同值即不重复。",
+        "",
+    ]
+    for name in dup_done:
+        rec = by_name.get(name) or {}
+        tw = dup_reason.get(name, {}).get("twin")
+        lines.append(
+            f"- `{name}` vs `{tw}`：rank_ic "
+            f"{(rec.get('gate_validation') or {}).get('rank_ic_mean')} ≠ "
+            f"{((by_name.get(tw or '') or {}).get('gate_validation') or {}).get('rank_ic_mean')}"
+        )
+    if dup_confirmed:
+        lines.append("")
+        lines.append(f"仍是真重复、留给 `reference_only` 决策：{[r['factor_name'] for r in dup_confirmed]}")
     lines += [
         "",
         "## 口径",

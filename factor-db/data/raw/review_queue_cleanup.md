@@ -2,7 +2,7 @@
 
 生成时间：2026-12-22（`scripts/close_legacy_reviews.py --apply`）
 
-- 当前 open：**87** 行；累计已结案 **187** 行（重跑幂等，closed=0）
+- 当前 open：**85** 行；累计已结案 **187** 行（重跑幂等，closed=0）
 
 ## 1. 历史遗留：因子已定案（rejected / qualified_candidate）仍挂 open
 
@@ -34,7 +34,7 @@
 | sales_growth | ok | False | model_level_only | 八门验证未通过 / 数据字段待补（见 validation_runs） |
 | earnings_growth | ok | False | model_level_only | 八门验证未通过 / 数据字段待补（见 validation_runs） |
 | asset_growth | ok | False | model_level_only | 八门验证未通过 / 数据字段待补（见 validation_runs） |
-| delta_gross_margin | ok | False | model_level_only | 八门验证未通过 / 数据字段待补（见 validation_runs） |
+| delta_gross_margin | ok | True | model_level_only | 八门验证未通过 / 数据字段待补（见 validation_runs） |
 | standardized_earnings_surprise | ok | False | single_factor_metric | 八门验证未通过 / 数据字段待补（见 validation_runs） |
 | earnings_variability | ok | False | model_level_only | 八门验证未通过 / 数据字段待补（见 validation_runs） |
 | market_beta | ok | False | model_level_only | 八门验证未通过 / 数据字段待补（见 validation_runs） |
@@ -45,6 +45,14 @@
 | bollinger_zscore | ok | False | model_level_only | 八门验证未通过 / 数据字段待补（见 validation_runs） |
 | ppo | ok | False | model_level_only | 八门验证未通过 / 数据字段待补（见 validation_runs） |
 | lottery_max | ok | True | single_factor_metric | 八门验证未通过 / 数据字段待补（见 validation_runs） |
+
+## 3. 疑似重复被八门否证（指标向量不同值 → 不是同一个信号）
+
+累计结案 **2** 行。判据：同族两条在同一面板/参数/构造下的八门指标向量
+（`rank_ic_mean`, `rank_ic_t`, `net_annualized`, `style_r2`, `retention`, `coverage`）逐位比较，不同值即不重复。
+
+- `mo_mom_6m` vs `mo_mom_3m`：rank_ic -0.007293 ≠ 0.014531
+- `mo_mom_12m` vs `mo_mom_3m`：rank_ic -0.030136 ≠ 0.014531
 
 ## 口径
 
