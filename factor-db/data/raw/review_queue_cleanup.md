@@ -2,7 +2,8 @@
 
 生成时间：2026-12-22（`scripts/close_legacy_reviews.py --apply`）
 
-- 当前 open：**45** 行；累计已结案 **187** 行（重跑幂等，closed=0）
+- 当前 open：**45** 行 / 总 **251** 行；累计已结案 **206** 行（重跑幂等，closed=0）
+- 结案分类（按规则，可重叠）：1 已定案 160、2 理由过时 27、3 疑似重复被否证 2、4 待补实证已兑现 48
 
 ## 1. 历史遗留：因子已定案（rejected / qualified_candidate）仍挂 open
 

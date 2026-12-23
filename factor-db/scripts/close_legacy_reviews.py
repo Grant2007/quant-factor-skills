@@ -185,12 +185,19 @@ def main() -> int:
     staledone_names = [n for n in staledone_names if (by_name.get(n) or {}).get("std_status") == "ok"]
     stale_done = len(staledone_names)
 
+    # 总口径直接数库，别再拿「分类和」当总数（第 3/4 类是后加的，加一次就要改一次）
+    resolved_total = con.execute("SELECT COUNT(*) FROM review_queue WHERE resolved=1").fetchone()[0]
+    rows_total = con.execute("SELECT COUNT(*) FROM review_queue").fetchone()[0]
+
     lines = [
         "# review_queue 清理（只读判定 + 一次性结案）",
         "",
         "生成时间：2026-12-22（`scripts/close_legacy_reviews.py --apply`）",
         "",
-        f"- 当前 open：**{open_after}** 行；累计已结案 **{legacy_done + stale_done}** 行（重跑幂等，closed=0）",
+        f"- 当前 open：**{open_after}** 行 / 总 **{rows_total}** 行；累计已结案 **{resolved_total}** 行"
+        f"（重跑幂等，closed=0）",
+        f"- 结案分类（按规则，可重叠）：1 已定案 {legacy_done}、2 理由过时 {stale_done}、"
+        f"3 疑似重复被否证 {len(dup_done)}、4 待补实证已兑现 {len(gate_done)}",
         "",
         f"## 1. 历史遗留：因子已定案（rejected / qualified_candidate）仍挂 open",
         "",
