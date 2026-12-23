@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """gate_cost_diagnosis.py — 成本门诊断：靠「降换手」能不能救活 cost_adjusted_return？
 
-背景（2026-12-23 七期 A）：19 条过完八门，只有 nret_20 validated，
-cost_adjusted_return 与 residual_ic 各挡 14 条 —— 是当前最集中的两个瓶颈。
+背景（2026-12-23 七期 A）：已跑过八门的因子只有 nret_20 validated，
+cost_adjusted_return 与 residual_ic 是当前最集中的两个瓶颈。
 在动配置（rebalance_stride / 缓冲带）之前，先用**已有结果**把账算清楚。
+（条数一律从 batch_summary 现算，不写死——批次会变大。）
 
 恒等式（deterministic_validation._portfolio_metrics，线性 anualise）：
     net_annualized ≈ gross_annualized − (252 / rebalance_stride) · mean_turnover · round_trip_cost
@@ -85,7 +86,7 @@ def main() -> int:
         "",
         "换手与成本都非负 → **gross ≤ 0 的因子，净收益必然 ≤ 0**，降换手数学上救不了。",
         "",
-        "## 二、失败门分布（本轮 19 条）",
+        f"## 二、失败门分布（本轮 {len(rows)} 条）",
         "",
         "| 门 | 失败条数 |",
         "|---|---|",
