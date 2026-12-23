@@ -1,7 +1,7 @@
 ## lex_range_position
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`2ee42b61d116caab` ｜ **冻结**：2026-12-23T07:52:42Z
+- **版本**：paper_definition ｜ **指纹**：`2ee42b61d116caab` ｜ **冻结**：2026-12-23T09:13:55Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：区间位置：接近近期区间底部=低，接近顶部=高；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -35,7 +35,7 @@ RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_range_position.json` ｜ **记录 sha**：`3859e00392031733`
+**冻结文件**：`factors/lex_range_position.json` ｜ **记录 sha**：`91fd974b9cba8ddc`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分

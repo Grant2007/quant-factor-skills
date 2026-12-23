@@ -122,6 +122,7 @@ phrases:
   月内日收益率标准差: monthly_daily_ret_std
   季度: quarterly
   滞后一季度前向填充: lag_1q_ffill
-  季度销售净利率: net_margin
+  # 2026-12-24 十六期: 短语 token 对齐面板真列名 np_margin（面板已补 roe / np_margin 两列）
+  季度销售净利率: np_margin
   季度 ROE 均值: roe
   仅: only_if

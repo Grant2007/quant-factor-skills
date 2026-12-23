@@ -1,7 +1,7 @@
 ## mo_np_margin
 
 - **分类**：盈利质量因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`11e96037036f5c0c` ｜ **冻结**：2026-12-22T06:48:42Z
+- **版本**：paper_definition ｜ **指纹**：`11e96037036f5c0c` ｜ **冻结**：2026-12-23T09:13:55Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Fundamental 组：净利率。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -14,7 +14,9 @@
 季度销售净利率，滞后一季度前向填充
 ```
 
-- 标准化（ASCII）：`net_margin，lag_1q_ffill`（ok，面板可得：False）
+- 标准化（ASCII）：`np_margin，lag_1q_ffill`（ok，面板可得：True）
+
+- 字段：np_margin
 
 - 原始式：`Net profit margin (quarterly, ffill w/ 1q lag)`
 - 出处：arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)
@@ -31,7 +33,7 @@
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_np_margin.json` ｜ **记录 sha**：`9157d159a62d9e04`
+**冻结文件**：`factors/mo_np_margin.json` ｜ **记录 sha**：`021edb2ec1b29d8b`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
