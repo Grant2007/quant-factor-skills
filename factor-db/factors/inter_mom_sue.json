@@ -3,9 +3,9 @@
   "factor_name": "inter_mom_sue",
   "slug": "inter_mom_sue",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T01:57:28Z",
+  "frozen_at": "2026-12-23T02:18:18Z",
   "fingerprint": "feaecccec6ae34ed",
-  "record_sha256": "0988125284bce45d",
+  "record_sha256": "fbca6137b489a3a1",
   "frozen_file": "factors/inter_mom_sue.json",
   "lineage": {
    "source_type": "高校论文",
@@ -119,7 +119,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_15/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_16/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",

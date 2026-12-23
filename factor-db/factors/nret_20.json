@@ -3,9 +3,9 @@
   "factor_name": "nret_20",
   "slug": "nret_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T01:57:28Z",
+  "frozen_at": "2026-12-23T02:18:18Z",
   "fingerprint": "f08af5b84a05ad35",
-  "record_sha256": "c395c6e883535d48",
+  "record_sha256": "b02d081fe98db4ea",
   "frozen_file": "factors/nret_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -127,7 +127,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_15/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_16/batch_summary.csv (8 gates)",
    "status": "validated",
    "failed_gates": [],
    "rank_ic_mean": 0.013892,

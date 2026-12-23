@@ -81,7 +81,7 @@ def test_score_only_moves_review_priority(fv, schema, thresholds, records):
 
 def test_dict_records_all_have_review_priority(records):
     """130 条字典记录都带 review_priority，值域 P1..P4 或 None。"""
-    assert len(records) == 130   # 124 + 6 条跨源缺口补录（2026-12-22 五期）
+    assert len(records) == 134   # 130 + 4 条 high/low 补面板后可算的 K 线微结构因子（2026-12-23 七期）
     vals = {r.get("review_priority") for r in records}
     assert vals <= {"P1", "P2", "P3", "P4", None}, vals
     assert all(r.get("review_priority") for r in records), "有记录没有 priority"

@@ -53,6 +53,11 @@ NAME = {
     "TURNOVER_VOL_60": "turnover_vol_60",
     "NRET_20": "nret_20",
     "INTRADAY_REV_20": "intraday_rev_20",
+    # 2026-12-23 七期：high/low 补进面板后可算的 4 条 K 线微结构因子
+    "AMPLITUDE_20": "amplitude_20",
+    "SHADOW_RATIO_20": "shadow_ratio_20",
+    "PLUS_20": "plus_20",
+    "KPLUS_20": "kplus_20",
 }
 
 # calc_expr 用面板 ASCII 字段名（只换名，不改语义；窗口写法与外部原文一致）
@@ -63,6 +68,11 @@ CALC = {
     "TURNOVER_VOL_60": "STD(turnover_rate, 60) / MEAN(turnover_rate, 60)",
     "NRET_20": "MEAN(open / prev_close - 1, 20)",
     "INTRADAY_REV_20": "-MEAN(close / open - 1, 20)",
+    # 2026-12-23 七期：K 线微结构 4 条（high/low 已补进面板）
+    "AMPLITUDE_20": "MEAN((high - low) / prev_close, 20)",
+    "SHADOW_RATIO_20": "MEAN((close - low) / (high - low), 20)",
+    "PLUS_20": "MEAN((2 * close - high - low) / prev_close, 20)",
+    "KPLUS_20": "MEAN((2 * close - high - low) / prev_close - (open / prev_close - 1), 20)",
 }
 
 CATEGORY = {
@@ -72,6 +82,10 @@ CATEGORY = {
     "TURNOVER_VOL_60": "流动性因子",
     "NRET_20": "动量与反转因子",
     "INTRADAY_REV_20": "动量与反转因子",
+    "AMPLITUDE_20": "低波动因子",
+    "SHADOW_RATIO_20": "技术/收盘位置",
+    "PLUS_20": "技术/K线微结构",
+    "KPLUS_20": "技术/K线微结构",
 }
 
 LOGIC = {
@@ -81,6 +95,10 @@ LOGIC = {
     "TURNOVER_VOL_60": "换手率的波动性（活跃度稳定性）。catalog 口径：60日换手率标准差 / 均值。",
     "NRET_20": "隔夜收益（开盘/昨收−1）的信息含量，catalog 称 NRet20 呈动量特征且与 PLUS20 近零相关。",
     "INTRADAY_REV_20": "日内收益（收盘/开盘−1）的后续反转，catalog 口径取 20 日均值并加负号。",
+    "AMPLITUDE_20": "高低价振幅：日内最高最低区间相对昨收的宽度，振幅越大代表当日价格发现越剧烈。catalog 口径：过去20日 mean((high−low)/prev_close)。",
+    "SHADOW_RATIO_20": "收盘价在当日区间中的位置，越靠近最高说明买盘越强。catalog 口径：过去20日 mean((close−low)/(high−low))。",
+    "PLUS_20": "影线差 PLUS：下影线减上影线（以今收为参照），衡量下影线代表的承接强度。catalog 口径：过去20日 mean((2·close−high−low)/prev_close)。",
+    "KPLUS_20": "K 线复合因子 KPLUS = PLUS − NRet，同时刻画影线承接与隔夜跳空的相对强弱。catalog 口径：过去20日 mean((2·close−high−low)/prev_close − (open/prev_close−1))。",
 }
 
 # 与我方既有条目的关系（避免看起来像重复收录）
@@ -97,6 +115,15 @@ VAR = {
     "TURNOVER_VOL_60": [("turnover_rate", "日换手率")],
     "NRET_20": [("open", "开盘价（复权基准）"), ("prev_close", "前一交易日收盘价")],
     "INTRADAY_REV_20": [("open", "开盘价（复权基准）"), ("close", "收盘价（复权基准）")],
+    "AMPLITUDE_20": [("high", "最高价（复权基准）"), ("low", "最低价（复权基准）"),
+                     ("prev_close", "前一交易日收盘价")],
+    "SHADOW_RATIO_20": [("high", "最高价（复权基准）"), ("low", "最低价（复权基准）"),
+                        ("close", "收盘价（复权基准）")],
+    "PLUS_20": [("high", "最高价（复权基准）"), ("low", "最低价（复权基准）"),
+                ("close", "收盘价（复权基准）"), ("prev_close", "前一交易日收盘价")],
+    "KPLUS_20": [("high", "最高价（复权基准）"), ("low", "最低价（复权基准）"),
+                 ("close", "收盘价（复权基准）"), ("prev_close", "前一交易日收盘价"),
+                 ("open", "开盘价（复权基准）")],
 }
 
 

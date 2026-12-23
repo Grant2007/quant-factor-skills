@@ -54,7 +54,9 @@ def tmp_dict(tmp_path: Path) -> Path:
 def test_dictionary_invariants():
     """字典本体的一致性：无重复、分级与状态对得上、指纹可复算。"""
     d = json.loads(DICT.read_text(encoding="utf-8"))
-    assert len(d) == 130, f"字典条数变了: {len(d)}"
+    assert len(d) == 134, f"字典条数变了: {len(d)}"
+    # 134 = 130 + 4 条「high/low 补进面板后可算」的 K 线微结构因子（2026-12-23 七期
+    # catalog_gaps_to_records.py --apply：AMPLITUDE_20/SHADOW_RATIO_20/PLUS_20/KPLUS_20）
     # 130 = 124 + 6 条「跨源对照可算缺口」（2026-12-22 五期 catalog_gaps_to_records.py --apply：
     #        Hanming-C/factor-catalog 有、我方没有、字段全在 22 列真值面板内的因子）
     # 124 = 97（119 − 22 条跟踪/观市占位改判到 tracking_leads 表）+ 27 条候选池非跟踪类研报

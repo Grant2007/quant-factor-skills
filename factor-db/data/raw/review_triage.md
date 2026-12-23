@@ -1,8 +1,8 @@
 # 人工复核分诊（只读，确定性规则）
 
-待复核因子：**49** 条（screening_status=needs_human_review，占字典 130 条的 38%）
-review_queue 未结案行：85 行 / 43 条因子
-其中真·待复核：85 行；历史遗留（已 rejected 仍挂 open）：0 行 / 0 条因子
+待复核因子：**50** 条（screening_status=needs_human_review，占字典 134 条的 37%）
+review_queue 未结案行：86 行 / 44 条因子
+其中真·待复核：86 行；历史遗留（已 rejected 仍挂 open）：0 行 / 0 条因子
 
 ## 主动作分布
 
@@ -10,11 +10,11 @@ review_queue 未结案行：85 行 / 43 条因子
 |---|---|---|
 | 实证仅模型层 | 22 | 是 |
 | 公式缺失 | 15 | 否 |
-| 其他 | 7 | 否 |
+| 其他 | 8 | 否 |
 | 参数不明 | 3 | 否 |
 | 疑似重复 | 2 | 否 |
 
-机器可代做：22 条；必须人工：27 条
+机器可代做：22 条；必须人工：28 条
 
 **理由可能已过时**（公式已补齐 / 全文已拿到 / 面板已可算）：24 条 —— 这些可以直接复核结案
 
@@ -32,15 +32,16 @@ review_queue 未结案行：85 行 / 43 条因子
 
 **结案动作**：改 `screening_status` 后跑 `score_dict.py --sync-db` → `freeze_factors.py` → `export_all.py`，并把 `review_queue.resolved` 置 1。
 
-优先级：{'P1': 21, 'P2': 20, 'P3': 8}
+优先级：{'P1': 22, 'P2': 20, 'P3': 8}
 
 ## 建议执行顺序
 
-### P1（21 条）
+### P1（22 条）
 
 | 因子 | 主动作 | 机器 | 阻塞 | 门槛 |
 |---|---|---|---|---|
 | amihud_20 | 其他 | 否 | Z | 人工给结论 |
+| amplitude_20 | 其他 | 否 | Z | 人工给结论 |
 | dividend_yield_rankic | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | dw_candle_five_price_proxy | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | dw_gtr | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |

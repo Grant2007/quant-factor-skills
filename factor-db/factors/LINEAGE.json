@@ -1,6 +1,6 @@
 {
  "generated_from": "factor_dict.json",
- "n_factors": 130,
+ "n_factors": 134,
  "note": "由 factor-db/scripts/freeze_factors.py 生成；factor_dict.json 是唯一真源，此处只登记不编辑",
  "entries": [
   {
@@ -9,10 +9,10 @@
    "family": "amihud_20",
    "frozen_version": "catalog_definition",
    "fingerprint": "b696b3e0c87144ff",
-   "record_sha256": "01242a50440988c5",
+   "record_sha256": "6bfe17bb862d3768",
    "frozen_file": "factors/amihud_20.json",
    "card_file": "factors/cards/amihud_20.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "公开因子库",
     "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
@@ -23,6 +23,28 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=AMIHUD_20）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "b696b3e0c87144ff"
+   }
+  },
+  {
+   "slug": "amplitude_20",
+   "factor_name": "amplitude_20",
+   "family": "amplitude_20",
+   "frozen_version": "catalog_definition",
+   "fingerprint": "ec003f030915dbfb",
+   "record_sha256": "1c9380d377dc84ff",
+   "frozen_file": "factors/amplitude_20.json",
+   "card_file": "factors/cards/amplitude_20.md",
+   "frozen_at": "2026-12-23T02:18:18Z",
+   "lineage": {
+    "source_type": "公开因子库",
+    "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+    "source_url": "https://github.com/Hanming-C/factor-catalog",
+    "authors_institution": "Hanming-C (GitHub factor-catalog)",
+    "evidence_level": "metadata",
+    "access_status": "public_prose_archive",
+    "formula_page": "factor-library/A股中低频因子库.csv（因子ID=AMPLITUDE_20）+ factor-library/因子字典.csv 实测列",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "ec003f030915dbfb"
    }
   },
   {
@@ -75,10 +97,10 @@
    "family": "audit_book_to_price",
    "frozen_version": "paper_definition",
    "fingerprint": "eeb3ea32aeaea4f6",
-   "record_sha256": "6dab7049270d8a8b",
+   "record_sha256": "53a04c43a87b9a9f",
    "frozen_file": "factors/audit_book_to_price.json",
    "card_file": "factors/cards/audit_book_to_price.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
@@ -141,10 +163,10 @@
    "family": "audit_low_turnover",
    "frozen_version": "paper_definition",
    "fingerprint": "7627f523cb9a203b",
-   "record_sha256": "54e60b466b281246",
+   "record_sha256": "b2d222dd2d50a686",
    "frozen_file": "factors/audit_low_turnover.json",
    "card_file": "factors/cards/audit_low_turnover.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
@@ -515,10 +537,10 @@
    "family": "dw_gtr",
    "frozen_version": "paper_definition",
    "fingerprint": "92f36cf2a117f2e5",
-   "record_sha256": "7e3094ca444e3a36",
+   "record_sha256": "760636fa2cbc9fc0",
    "frozen_file": "factors/dw_gtr.json",
    "card_file": "factors/cards/dw_gtr.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "券商研报",
     "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
@@ -1703,10 +1725,10 @@
    "family": "inter_max_strev",
    "frozen_version": "paper_definition",
    "fingerprint": "c5ef1332c50025e0",
-   "record_sha256": "626c7af8265f295e",
+   "record_sha256": "7eef97efdd20af2b",
    "frozen_file": "factors/inter_max_strev.json",
    "card_file": "factors/cards/inter_max_strev.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
@@ -1769,10 +1791,10 @@
    "family": "inter_mom_sue",
    "frozen_version": "paper_definition",
    "fingerprint": "feaecccec6ae34ed",
-   "record_sha256": "0988125284bce45d",
+   "record_sha256": "fbca6137b489a3a1",
    "frozen_file": "factors/inter_mom_sue.json",
    "card_file": "factors/cards/inter_mom_sue.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
@@ -1813,10 +1835,10 @@
    "family": "intraday_rev_20",
    "frozen_version": "catalog_definition",
    "fingerprint": "f0660f6da00d72d2",
-   "record_sha256": "2a2aaecdc54ea5ba",
+   "record_sha256": "e8ae001e3117a77f",
    "frozen_file": "factors/intraday_rev_20.json",
    "card_file": "factors/cards/intraday_rev_20.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "公开因子库",
     "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
@@ -1835,10 +1857,10 @@
    "family": "kdj",
    "frozen_version": "paper_definition",
    "fingerprint": "70f1c309e16c72cc",
-   "record_sha256": "a1c51cdc94cc664f",
+   "record_sha256": "94632abfec648925",
    "frozen_file": "factors/kdj.json",
    "card_file": "factors/cards/kdj.md",
-   "frozen_at": "2026-12-22T10:01:13Z",
+   "frozen_at": "2026-12-23T02:12:54Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
@@ -1849,6 +1871,28 @@
     "formula_page": "arXiv:2510.21147 §2.1 (p.10)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "70f1c309e16c72cc"
+   }
+  },
+  {
+   "slug": "kplus_20",
+   "factor_name": "kplus_20",
+   "family": "kplus_20",
+   "frozen_version": "catalog_definition",
+   "fingerprint": "2bf7155e3ab36f01",
+   "record_sha256": "e51ff88d4b5f3e0a",
+   "frozen_file": "factors/kplus_20.json",
+   "card_file": "factors/cards/kplus_20.md",
+   "frozen_at": "2026-12-23T02:18:18Z",
+   "lineage": {
+    "source_type": "公开因子库",
+    "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+    "source_url": "https://github.com/Hanming-C/factor-catalog",
+    "authors_institution": "Hanming-C (GitHub factor-catalog)",
+    "evidence_level": "metadata",
+    "access_status": "public_prose_archive",
+    "formula_page": "factor-library/A股中低频因子库.csv（因子ID=KPLUS_20）+ factor-library/因子字典.csv 实测列",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "2bf7155e3ab36f01"
    }
   },
   {
@@ -1923,10 +1967,10 @@
    "family": "lex_range_position",
    "frozen_version": "paper_definition",
    "fingerprint": "2ee42b61d116caab",
-   "record_sha256": "40ede9df2c812bb8",
+   "record_sha256": "cfab3bc29907847b",
    "frozen_file": "factors/lex_range_position.json",
    "card_file": "factors/cards/lex_range_position.md",
-   "frozen_at": "2026-12-22T10:01:13Z",
+   "frozen_at": "2026-12-23T02:12:54Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
@@ -2121,10 +2165,10 @@
    "family": "lottery_max",
    "frozen_version": "paper_definition",
    "fingerprint": "82e71da463702fb9",
-   "record_sha256": "e346c2ee5d70bf58",
+   "record_sha256": "5b8a3903f46eef97",
    "frozen_file": "factors/lottery_max.json",
    "card_file": "factors/cards/lottery_max.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
@@ -2297,10 +2341,10 @@
    "family": "mo_pb",
    "frozen_version": "paper_definition",
    "fingerprint": "3c386d3532543e1a",
-   "record_sha256": "5d97481afc332f9e",
+   "record_sha256": "beaad13d24881dc5",
    "frozen_file": "factors/mo_pb.json",
    "card_file": "factors/cards/mo_pb.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
@@ -2473,10 +2517,10 @@
    "family": "momentum_12_1",
    "frozen_version": "paper_definition",
    "fingerprint": "1f770f8b80355e7a",
-   "record_sha256": "1e99d09b5a36b2e5",
+   "record_sha256": "233c847e9cf8f7e9",
    "frozen_file": "factors/momentum_12_1.json",
    "card_file": "factors/cards/momentum_12_1.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
@@ -2517,10 +2561,10 @@
    "family": "nret_20",
    "frozen_version": "catalog_definition",
    "fingerprint": "f08af5b84a05ad35",
-   "record_sha256": "c395c6e883535d48",
+   "record_sha256": "b02d081fe98db4ea",
    "frozen_file": "factors/nret_20.json",
    "card_file": "factors/cards/nret_20.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "公开因子库",
     "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
@@ -2553,6 +2597,28 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "c53b7dad2ac15a8f"
+   }
+  },
+  {
+   "slug": "plus_20",
+   "factor_name": "plus_20",
+   "family": "plus_20",
+   "frozen_version": "catalog_definition",
+   "fingerprint": "50813253ecfd7caa",
+   "record_sha256": "880e88a6def56a1a",
+   "frozen_file": "factors/plus_20.json",
+   "card_file": "factors/cards/plus_20.md",
+   "frozen_at": "2026-12-23T02:18:18Z",
+   "lineage": {
+    "source_type": "公开因子库",
+    "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+    "source_url": "https://github.com/Hanming-C/factor-catalog",
+    "authors_institution": "Hanming-C (GitHub factor-catalog)",
+    "evidence_level": "metadata",
+    "access_status": "public_prose_archive",
+    "formula_page": "factor-library/A股中低频因子库.csv（因子ID=PLUS_20）+ factor-library/因子字典.csv 实测列",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "50813253ecfd7caa"
    }
   },
   {
@@ -2627,10 +2693,10 @@
    "family": "reversal",
    "frozen_version": "paper_definition",
    "fingerprint": "ffd8c5a70f5caeb5",
-   "record_sha256": "24a15b6c49f33005",
+   "record_sha256": "74556dee0d0df386",
    "frozen_file": "factors/reversal_1m.json",
    "card_file": "factors/cards/reversal_1m.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage",
@@ -2754,6 +2820,28 @@
    }
   },
   {
+   "slug": "shadow_ratio_20",
+   "factor_name": "shadow_ratio_20",
+   "family": "shadow_ratio_20",
+   "frozen_version": "catalog_definition",
+   "fingerprint": "df72649d6ee2e729",
+   "record_sha256": "0114c731f2af86b2",
+   "frozen_file": "factors/shadow_ratio_20.json",
+   "card_file": "factors/cards/shadow_ratio_20.md",
+   "frozen_at": "2026-12-23T02:18:18Z",
+   "lineage": {
+    "source_type": "公开因子库",
+    "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+    "source_url": "https://github.com/Hanming-C/factor-catalog",
+    "authors_institution": "Hanming-C (GitHub factor-catalog)",
+    "evidence_level": "metadata",
+    "access_status": "public_prose_archive",
+    "formula_page": "factor-library/A股中低频因子库.csv（因子ID=SHADOW_RATIO_20）+ factor-library/因子字典.csv 实测列",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "df72649d6ee2e729"
+   }
+  },
+  {
    "slug": "standardized_earnings_surprise",
    "factor_name": "standardized_earnings_surprise",
    "family": "standardized_earnings_su",
@@ -2781,10 +2869,10 @@
    "family": "turnover_20",
    "frozen_version": "catalog_definition",
    "fingerprint": "52e30528a4c420d2",
-   "record_sha256": "c4a65ae3f64613a7",
+   "record_sha256": "afc7fd8de86f40c9",
    "frozen_file": "factors/turnover_20.json",
    "card_file": "factors/cards/turnover_20.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "公开因子库",
     "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
@@ -2803,10 +2891,10 @@
    "family": "turnover_change",
    "frozen_version": "catalog_definition",
    "fingerprint": "821dd2943cfaa95c",
-   "record_sha256": "edb9dcb140bd2125",
+   "record_sha256": "9d018a878ce5367c",
    "frozen_file": "factors/turnover_change.json",
    "card_file": "factors/cards/turnover_change.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "公开因子库",
     "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
@@ -2825,10 +2913,10 @@
    "family": "turnover_vol_60",
    "frozen_version": "catalog_definition",
    "fingerprint": "461a616c92e0ea03",
-   "record_sha256": "07b0cf98d5304c78",
+   "record_sha256": "8ea3979b2fe1e18d",
    "frozen_file": "factors/turnover_vol_60.json",
    "card_file": "factors/cards/turnover_vol_60.md",
-   "frozen_at": "2026-12-23T01:57:28Z",
+   "frozen_at": "2026-12-23T02:18:18Z",
    "lineage": {
     "source_type": "公开因子库",
     "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",

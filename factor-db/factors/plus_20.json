@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "factor_name": "plus_20",
+  "slug": "plus_20",
+  "frozen_version": "catalog_definition",
+  "frozen_at": "2026-12-23T02:18:18Z",
+  "fingerprint": "50813253ecfd7caa",
+  "record_sha256": "880e88a6def56a1a",
+  "frozen_file": "factors/plus_20.json",
+  "lineage": {
+   "source_type": "公开因子库",
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog",
+   "authors_institution": "Hanming-C (GitHub factor-catalog)",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "formula_page": "factor-library/A股中低频因子库.csv（因子ID=PLUS_20）+ factor-library/因子字典.csv 实测列",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "50813253ecfd7caa"
+  }
+ },
+ "record": {
+  "factor_name": "plus_20",
+  "category": "技术/K线微结构",
+  "hypothesis_tag": "公开因子库-技术/K线微结构",
+  "source_type": "公开因子库",
+  "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+  "authors_institution": "Hanming-C (GitHub factor-catalog)",
+  "source_url": "https://github.com/Hanming-C/factor-catalog",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "影线差 PLUS：下影线减上影线（以今收为参照），衡量下影线代表的承接强度。catalog 口径：过去20日 mean((2·close−high−low)/prev_close)。",
+  "definition": "PLUS=(2·收盘−最高−最低)/昨收，20日均值（下影线−上影线，以今收为参照）",
+  "calc_expr": "MEAN((2 * close - high - low) / prev_close, 20)",
+  "direction": "positive",
+  "direction_basis": "catalog 自报复现实测 IC=0.0012（ICIR=0.006, t=0.18），方向按 IC 符号记为 positive",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "PLUS=(2·收盘−最高−最低)/昨收，20日均值（下影线−上影线，以今收为参照）",
+    "normalized_formula": "MEAN((2 * close - high - low) / prev_close, 20)",
+    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=PLUS_20）+ factor-library/因子字典.csv 实测列"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "high",
+    "meaning": "最高价（复权基准）"
+   },
+   {
+    "symbol": "low",
+    "meaning": "最低价（复权基准）"
+   },
+   {
+    "symbol": "close",
+    "meaning": "收盘价（复权基准）"
+   },
+   {
+    "symbol": "prev_close",
+    "meaning": "前一交易日收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（最高、最低、收盘、昨收）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.0012,
+   "icir": 0.006,
+   "t_stat": 0.18,
+   "rank_ic_mean": null,
+   "long_short_annual_return": null,
+   "net_annual": -0.0519,
+   "source_quote": "catalog_dictionary_1125.csv（factor=PLUS_20）: ic=0.0012, t=0.18, icir=0.006, net=-0.0519, evidence=本库实测（真实A股面板 2020–2026）"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：rank_ic,residual_ic,cost_adjusted_return,parameter_perturbation",
+   "点时规则：catalog 注明「t日收盘后可得」",
+   "catalog 实施注意：原文PLUS20月度IC约-0.05；呈反转特征，与NRet20相关性近零，可作KPLUS的分解对照"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "50813253ecfd7caa",
+  "abstract": "影线差 PLUS：下影线减上影线（以今收为参照），衡量下影线代表的承接强度。catalog 口径：过去20日 mean((2·close−high−low)/prev_close)。 外部定义：PLUS=(2·收盘−最高−最低)/昨收，20日均值（下影线−上影线，以今收为参照）",
+  "validator_report": {
+   "factor_name": "plus_20",
+   "passed_schema": false,
+   "schema_errors": [
+    "category: '技术/K线微结构' is not one of ['估值因子', '盈利质量因子', '成长因子', '动量与反转因子', '低波动因子', '流动性因子', '分析师预期因子', '事件驱动因子', '特色因子']"
+   ],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P1"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "std_formula": "MEAN((2 * close - high - low) / prev_close, 20)",
+  "std_fields": [
+   "close",
+   "high",
+   "low",
+   "prev_close"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true,
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1",
+  "gate_validation": {
+   "source": "am-upstream batch_run_16/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "rank_ic",
+    "residual_ic",
+    "cost_adjusted_return"
+   ],
+   "rank_ic_mean": -0.0036,
+   "rank_ic_t": -0.522076,
+   "net_annualized": -0.067747,
+   "style_r2": 0.20077,
+   "retention": 1.552877,
+   "coverage": 0.994643
+  }
+ }
+}

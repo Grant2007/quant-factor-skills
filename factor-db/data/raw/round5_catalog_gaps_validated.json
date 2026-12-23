@@ -1,388 +1,35 @@
 [
  {
-  "factor_name": "amihud_20",
-  "category": "流动性因子",
-  "hypothesis_tag": "公开因子库-流动性",
+  "factor_name": "amplitude_20",
+  "category": "低波动因子",
+  "hypothesis_tag": "公开因子库-低波动",
   "source_type": "公开因子库",
   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
   "authors_institution": "Hanming-C (GitHub factor-catalog)",
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "access_status": "public_prose_archive",
   "evidence_level": "metadata",
-  "financial_logic": "单位成交额能推动多少价格变化：非流动性越高越难交易。catalog 口径：过去20日 mean(|日收益|/日成交额)。",
-  "definition": "过去20日 mean(|日收益| / 日成交额)；成交额用同一货币单位。",
-  "calc_expr": "MEAN(ABS(daily_return) / total_turnover, 20)",
-  "direction": "negative",
-  "direction_basis": "catalog 自报复现实测 IC=-0.0122（ICIR=-0.0869, t=-2.57），方向按 IC 符号记为 negative",
+  "financial_logic": "高低价振幅：日内最高最低区间相对昨收的宽度，振幅越大代表当日价格发现越剧烈。catalog 口径：过去20日 mean((high−low)/prev_close)。",
+  "definition": "mean20((最高−最低)/昨收)",
+  "calc_expr": "MEAN((high - low) / prev_close, 20)",
+  "direction": "positive",
+  "direction_basis": "catalog 自报复现实测 IC=0.0739（ICIR=0.2697, t=7.99），方向按 IC 符号记为 positive",
   "formula_versions": [
    {
     "version_label": "catalog_definition",
-    "raw_formula": "过去20日 mean(|日收益| / 日成交额)；成交额用同一货币单位。",
-    "normalized_formula": "MEAN(ABS(daily_return) / total_turnover, 20)",
-    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=AMIHUD_20）+ factor-library/因子字典.csv 实测列"
+    "raw_formula": "mean20((最高−最低)/昨收)",
+    "normalized_formula": "MEAN((high - low) / prev_close, 20)",
+    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=AMPLITUDE_20）+ factor-library/因子字典.csv 实测列"
    }
   ],
   "variables": [
    {
-    "symbol": "daily_return",
-    "meaning": "复权日收益率"
+    "symbol": "high",
+    "meaning": "最高价（复权基准）"
    },
    {
-    "symbol": "total_turnover",
-    "meaning": "日成交额"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（复权日收益、成交额）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "single_factor",
-   "ic_mean": -0.0122,
-   "icir": -0.0869,
-   "t_stat": -2.57,
-   "rank_ic_mean": null,
-   "long_short_annual_return": null,
-   "net_annual": -0.0561,
-   "source_quote": "catalog_dictionary_1125.csv（factor=AMIHUD_20）: ic=-0.0122, t=-2.57, icir=-0.0869, net=-0.0561, evidence=本库实测（真实A股面板 2020–2026）"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
-   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
-   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
-  },
-  "screening_status": "needs_human_review",
-  "needs_human_review_reasons": [
-   "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
-  ],
-  "open_issues": [
-   "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
-   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：cost_adjusted_return",
-   "点时规则：catalog 注明「截至决策时点」",
-   "catalog 实施注意：成交额近零、停牌需处理；量纲取log或按截面缩放。"
-  ],
-  "evidence_tier": "single_factor_metric",
-  "_fingerprint": "b696b3e0c87144ff",
-  "abstract": "单位成交额能推动多少价格变化：非流动性越高越难交易。catalog 口径：过去20日 mean(|日收益|/日成交额)。 外部定义：过去20日 mean(|日收益| / 日成交额)；成交额用同一货币单位。",
-  "validator_report": {
-   "factor_name": "amihud_20",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [],
-   "needs_human_review_reasons": [
-    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
-   ],
-   "recommended_status": "needs_human_review",
-   "review_priority": null
-  }
- },
- {
-  "factor_name": "turnover_20",
-  "category": "流动性因子",
-  "hypothesis_tag": "公开因子库-流动性",
-  "source_type": "公开因子库",
-  "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
-  "authors_institution": "Hanming-C (GitHub factor-catalog)",
-  "source_url": "https://github.com/Hanming-C/factor-catalog",
-  "access_status": "public_prose_archive",
-  "evidence_level": "metadata",
-  "financial_logic": "换手率越高说明交易活跃/拥挤。catalog 口径：过去20个交易日每日换手率均值。",
-  "definition": "过去20个交易日每日换手率均值。",
-  "calc_expr": "MEAN(turnover_rate, 20)",
-  "direction": "positive",
-  "direction_basis": "catalog 自报复现实测 IC=0.0493（ICIR=0.1792, t=5.31），方向按 IC 符号记为 positive",
-  "formula_versions": [
-   {
-    "version_label": "catalog_definition",
-    "raw_formula": "过去20个交易日每日换手率均值。",
-    "normalized_formula": "MEAN(turnover_rate, 20)",
-    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=TURNOVER_20）+ factor-library/因子字典.csv 实测列"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "turnover_rate",
-    "meaning": "日换手率"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（成交股数、流通股本）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "single_factor",
-   "ic_mean": 0.0493,
-   "icir": 0.1792,
-   "t_stat": 5.31,
-   "rank_ic_mean": null,
-   "long_short_annual_return": null,
-   "net_annual": -0.0883,
-   "source_quote": "catalog_dictionary_1125.csv（factor=TURNOVER_20）: ic=0.0493, t=5.31, icir=0.1792, net=-0.0883, evidence=本库实测（真实A股面板 2020–2026）"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
-   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
-   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
-  },
-  "screening_status": "needs_human_review",
-  "needs_human_review_reasons": [
-   "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
-  ],
-  "open_issues": [
-   "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
-   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return",
-   "点时规则：catalog 注明「使用点时流通股本」",
-   "catalog 实施注意：高换手可能同时代表投机和拥挤；作为选股因子需中性化。",
-   "与我方 audit_low_turnover 同族不同式：那条只用当日换手（-turnover_t），本条是 20 日均值"
-  ],
-  "evidence_tier": "single_factor_metric",
-  "_fingerprint": "52e30528a4c420d2",
-  "abstract": "换手率越高说明交易活跃/拥挤。catalog 口径：过去20个交易日每日换手率均值。 外部定义：过去20个交易日每日换手率均值。",
-  "validator_report": {
-   "factor_name": "turnover_20",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [],
-   "needs_human_review_reasons": [
-    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
-   ],
-   "recommended_status": "needs_human_review",
-   "review_priority": null
-  }
- },
- {
-  "factor_name": "turnover_change",
-  "category": "流动性因子",
-  "hypothesis_tag": "公开因子库-流动性",
-  "source_type": "公开因子库",
-  "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
-  "authors_institution": "Hanming-C (GitHub factor-catalog)",
-  "source_url": "https://github.com/Hanming-C/factor-catalog",
-  "access_status": "public_prose_archive",
-  "evidence_level": "metadata",
-  "financial_logic": "短期换手相对长期换手的抬升，代理交易活跃度/情绪变化。catalog 口径：20日均换手 / 252日均换手 − 1。",
-  "definition": "过去20日平均换手率 / 过去252日平均换手率 − 1。",
-  "calc_expr": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
-  "direction": "positive",
-  "direction_basis": "catalog 自报复现实测 IC=0.0341（ICIR=0.2366, t=7.01），方向按 IC 符号记为 positive",
-  "formula_versions": [
-   {
-    "version_label": "catalog_definition",
-    "raw_formula": "过去20日平均换手率 / 过去252日平均换手率 − 1。",
-    "normalized_formula": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
-    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=TURNOVER_CHANGE）+ factor-library/因子字典.csv 实测列"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "turnover_rate",
-    "meaning": "日换手率（20日 / 252日两个窗口）"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（成交股数、点时流通股本）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "single_factor",
-   "ic_mean": 0.0341,
-   "icir": 0.2366,
-   "t_stat": 7.01,
-   "rank_ic_mean": null,
-   "long_short_annual_return": null,
-   "net_annual": 0.0056,
-   "source_quote": "catalog_dictionary_1125.csv（factor=TURNOVER_CHANGE）: ic=0.0341, t=7.01, icir=0.2366, net=0.0056, evidence=本库实测（真实A股面板 2020–2026）"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
-   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
-   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
-  },
-  "screening_status": "needs_human_review",
-  "needs_human_review_reasons": [
-   "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
-  ],
-  "open_issues": [
-   "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
-   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic",
-   "点时规则：catalog 注明「截至截面时点」",
-   "catalog 实施注意：极端事件/指数调整会导致跳升；单独做稳健性测试。"
-  ],
-  "evidence_tier": "single_factor_metric",
-  "_fingerprint": "821dd2943cfaa95c",
-  "abstract": "短期换手相对长期换手的抬升，代理交易活跃度/情绪变化。catalog 口径：20日均换手 / 252日均换手 − 1。 外部定义：过去20日平均换手率 / 过去252日平均换手率 − 1。",
-  "validator_report": {
-   "factor_name": "turnover_change",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [],
-   "needs_human_review_reasons": [
-    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
-   ],
-   "recommended_status": "needs_human_review",
-   "review_priority": null
-  }
- },
- {
-  "factor_name": "turnover_vol_60",
-  "category": "流动性因子",
-  "hypothesis_tag": "公开因子库-流动性",
-  "source_type": "公开因子库",
-  "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
-  "authors_institution": "Hanming-C (GitHub factor-catalog)",
-  "source_url": "https://github.com/Hanming-C/factor-catalog",
-  "access_status": "public_prose_archive",
-  "evidence_level": "metadata",
-  "financial_logic": "换手率的波动性（活跃度稳定性）。catalog 口径：60日换手率标准差 / 均值。",
-  "definition": "过去60日换手率标准差 / max(均值, epsilon)。",
-  "calc_expr": "STD(turnover_rate, 60) / MEAN(turnover_rate, 60)",
-  "direction": "positive",
-  "direction_basis": "catalog 自报复现实测 IC=0.0206（ICIR=0.1322, t=3.91），方向按 IC 符号记为 positive",
-  "formula_versions": [
-   {
-    "version_label": "catalog_definition",
-    "raw_formula": "过去60日换手率标准差 / max(均值, epsilon)。",
-    "normalized_formula": "STD(turnover_rate, 60) / MEAN(turnover_rate, 60)",
-    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=TURNOVER_VOL_60）+ factor-library/因子字典.csv 实测列"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "turnover_rate",
-    "meaning": "日换手率"
-   }
-  ],
-  "required_data": [
-   {
-    "field": "A股日频行情（每日换手率）",
-    "data_category": "行情量价",
-    "availability": "常规公开/本地库可得"
-   }
-  ],
-  "frequency": "日频",
-  "market": "A股",
-  "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
-  "reported_metrics": {
-   "is_author_claimed": true,
-   "metric_scope": "single_factor",
-   "ic_mean": 0.0206,
-   "icir": 0.1322,
-   "t_stat": 3.91,
-   "rank_ic_mean": null,
-   "long_short_annual_return": null,
-   "net_annual": -0.0398,
-   "source_quote": "catalog_dictionary_1125.csv（factor=TURNOVER_VOL_60）: ic=0.0206, t=3.91, icir=0.1322, net=-0.0398, evidence=本库实测（真实A股面板 2020–2026）"
-  },
-  "factor_intrinsic_eval": {
-   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
-   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
-   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
-  },
-  "reproducibility_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
-  },
-  "research_quality_eval": {
-   "score_100": null,
-   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
-  },
-  "screening_status": "needs_human_review",
-  "needs_human_review_reasons": [
-   "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
-  ],
-  "open_issues": [
-   "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
-   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return",
-   "点时规则：catalog 注明「截至决策时点」",
-   "catalog 实施注意：均值接近0时失稳；要设最小成交额/上市天数门槛。"
-  ],
-  "evidence_tier": "single_factor_metric",
-  "_fingerprint": "461a616c92e0ea03",
-  "abstract": "换手率的波动性（活跃度稳定性）。catalog 口径：60日换手率标准差 / 均值。 外部定义：过去60日换手率标准差 / max(均值, epsilon)。",
-  "validator_report": {
-   "factor_name": "turnover_vol_60",
-   "passed_schema": true,
-   "schema_errors": [],
-   "hard_reject_reasons": [],
-   "needs_human_review_reasons": [
-    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
-   ],
-   "recommended_status": "needs_human_review",
-   "review_priority": null
-  }
- },
- {
-  "factor_name": "nret_20",
-  "category": "动量与反转因子",
-  "hypothesis_tag": "公开因子库-动量与反转",
-  "source_type": "公开因子库",
-  "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
-  "authors_institution": "Hanming-C (GitHub factor-catalog)",
-  "source_url": "https://github.com/Hanming-C/factor-catalog",
-  "access_status": "public_prose_archive",
-  "evidence_level": "metadata",
-  "financial_logic": "隔夜收益（开盘/昨收−1）的信息含量，catalog 称 NRet20 呈动量特征且与 PLUS20 近零相关。",
-  "definition": "NRet=开盘/昨收−1，取20日均值",
-  "calc_expr": "MEAN(open / prev_close - 1, 20)",
-  "direction": "negative",
-  "direction_basis": "catalog 自报复现实测 IC=-0.011（ICIR=-0.082, t=-2.43），方向按 IC 符号记为 negative",
-  "formula_versions": [
-   {
-    "version_label": "catalog_definition",
-    "raw_formula": "NRet=开盘/昨收−1，取20日均值",
-    "normalized_formula": "MEAN(open / prev_close - 1, 20)",
-    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=NRET_20）+ factor-library/因子字典.csv 实测列"
-   }
-  ],
-  "variables": [
-   {
-    "symbol": "open",
-    "meaning": "开盘价（复权基准）"
+    "symbol": "low",
+    "meaning": "最低价（复权基准）"
    },
    {
     "symbol": "prev_close",
@@ -391,7 +38,7 @@
   ],
   "required_data": [
    {
-    "field": "A股日频行情（开盘价、昨收）",
+    "field": "A股日频行情（最高、最低、昨收）",
     "data_category": "行情量价",
     "availability": "常规公开/本地库可得"
    }
@@ -402,13 +49,13 @@
   "reported_metrics": {
    "is_author_claimed": true,
    "metric_scope": "single_factor",
-   "ic_mean": -0.011,
-   "icir": -0.082,
-   "t_stat": -2.43,
+   "ic_mean": 0.0739,
+   "icir": 0.2697,
+   "t_stat": 7.99,
    "rank_ic_mean": null,
    "long_short_annual_return": null,
-   "net_annual": -0.1091,
-   "source_quote": "catalog_dictionary_1125.csv（factor=NRET_20）: ic=-0.011, t=-2.43, icir=-0.082, net=-0.1091, evidence=本库实测（真实A股面板 2020–2026）"
+   "net_annual": -0.0367,
+   "source_quote": "catalog_dictionary_1125.csv（factor=AMPLITUDE_20）: ic=0.0739, t=7.99, icir=0.2697, net=-0.0367, evidence=本库实测（真实A股面板 2020–2026）"
   },
   "factor_intrinsic_eval": {
    "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
@@ -429,16 +76,15 @@
   ],
   "open_issues": [
    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
-   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return,dd_vol_ratio",
-   "点时规则：catalog 注明「t日开盘价+前日收盘即可」",
-   "catalog 实施注意：原文称NRet20呈动量特征且与PLUS20近零相关；隔夜信息在A股受涨跌停/停牌影响需过滤",
-   "与我方 momentum_12_1 / reversal_1m 同属动量族，但只用隔夜腿（open/prev_close）"
+   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return",
+   "点时规则：catalog 注明「t日收盘后可得」",
+   "catalog 实施注意：东吴指出振幅=两影线相加会混合方向相反信息；本因子用作对照，预期高风格暴露"
   ],
   "evidence_tier": "single_factor_metric",
-  "_fingerprint": "f08af5b84a05ad35",
-  "abstract": "隔夜收益（开盘/昨收−1）的信息含量，catalog 称 NRet20 呈动量特征且与 PLUS20 近零相关。 外部定义：NRet=开盘/昨收−1，取20日均值",
+  "_fingerprint": "ec003f030915dbfb",
+  "abstract": "高低价振幅：日内最高最低区间相对昨收的宽度，振幅越大代表当日价格发现越剧烈。catalog 口径：过去20日 mean((high−low)/prev_close)。 外部定义：mean20((最高−最低)/昨收)",
   "validator_report": {
-   "factor_name": "nret_20",
+   "factor_name": "amplitude_20",
    "passed_schema": true,
    "schema_errors": [],
    "hard_reject_reasons": [],
@@ -450,32 +96,36 @@
   }
  },
  {
-  "factor_name": "intraday_rev_20",
-  "category": "动量与反转因子",
-  "hypothesis_tag": "公开因子库-动量与反转",
+  "factor_name": "shadow_ratio_20",
+  "category": "技术/收盘位置",
+  "hypothesis_tag": "公开因子库-技术/收盘位置",
   "source_type": "公开因子库",
   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
   "authors_institution": "Hanming-C (GitHub factor-catalog)",
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "access_status": "public_prose_archive",
   "evidence_level": "metadata",
-  "financial_logic": "日内收益（收盘/开盘−1）的后续反转，catalog 口径取 20 日均值并加负号。",
-  "definition": "−mean20(收盘/开盘−1)",
-  "calc_expr": "-MEAN(close / open - 1, 20)",
+  "financial_logic": "收盘价在当日区间中的位置，越靠近最高说明买盘越强。catalog 口径：过去20日 mean((close−low)/(high−low))。",
+  "definition": "mean20((收盘−最低)/(最高−最低))",
+  "calc_expr": "MEAN((close - low) / (high - low), 20)",
   "direction": "positive",
-  "direction_basis": "catalog 自报复现实测 IC=0.017（ICIR=0.0845, t=2.5），方向按 IC 符号记为 positive",
+  "direction_basis": "catalog 自报复现实测 IC=0.013（ICIR=0.0645, t=1.91），方向按 IC 符号记为 positive",
   "formula_versions": [
    {
     "version_label": "catalog_definition",
-    "raw_formula": "−mean20(收盘/开盘−1)",
-    "normalized_formula": "-MEAN(close / open - 1, 20)",
-    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=INTRADAY_REV_20）+ factor-library/因子字典.csv 实测列"
+    "raw_formula": "mean20((收盘−最低)/(最高−最低))",
+    "normalized_formula": "MEAN((close - low) / (high - low), 20)",
+    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=SHADOW_RATIO_20）+ factor-library/因子字典.csv 实测列"
    }
   ],
   "variables": [
    {
-    "symbol": "open",
-    "meaning": "开盘价（复权基准）"
+    "symbol": "high",
+    "meaning": "最高价（复权基准）"
+   },
+   {
+    "symbol": "low",
+    "meaning": "最低价（复权基准）"
    },
    {
     "symbol": "close",
@@ -484,7 +134,7 @@
   ],
   "required_data": [
    {
-    "field": "A股日频行情（开盘、收盘）",
+    "field": "A股日频行情（最高、最低、收盘）",
     "data_category": "行情量价",
     "availability": "常规公开/本地库可得"
    }
@@ -495,13 +145,13 @@
   "reported_metrics": {
    "is_author_claimed": true,
    "metric_scope": "single_factor",
-   "ic_mean": 0.017,
-   "icir": 0.0845,
-   "t_stat": 2.5,
+   "ic_mean": 0.013,
+   "icir": 0.0645,
+   "t_stat": 1.91,
    "rank_ic_mean": null,
    "long_short_annual_return": null,
-   "net_annual": -0.0986,
-   "source_quote": "catalog_dictionary_1125.csv（factor=INTRADAY_REV_20）: ic=0.017, t=2.5, icir=0.0845, net=-0.0986, evidence=本库实测（真实A股面板 2020–2026）"
+   "net_annual": -0.0101,
+   "source_quote": "catalog_dictionary_1125.csv（factor=SHADOW_RATIO_20）: ic=0.013, t=1.91, icir=0.0645, net=-0.0101, evidence=本库实测（真实A股面板 2020–2026）"
   },
   "factor_intrinsic_eval": {
    "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
@@ -516,29 +166,238 @@
    "score_100": null,
    "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
   },
-  "screening_status": "needs_human_review",
+  "screening_status": "rejected",
   "needs_human_review_reasons": [
    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
   ],
   "open_issues": [
    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
-   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：cost_adjusted_return",
+   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return",
    "点时规则：catalog 注明「t日收盘后可得」",
-   "catalog 实施注意：天风双周报称近一周1个月日内反转表现最优；日内收益与隔夜收益信息结构不同",
-   "与我方 reversal_1m 同属反转族，但只用日内腿（close/open）"
+   "catalog 实施注意：与PLUS同源但为比率口径，可检验'影线相减优于相加'的说法"
   ],
   "evidence_tier": "single_factor_metric",
-  "_fingerprint": "f0660f6da00d72d2",
-  "abstract": "日内收益（收盘/开盘−1）的后续反转，catalog 口径取 20 日均值并加负号。 外部定义：−mean20(收盘/开盘−1)",
+  "_fingerprint": "df72649d6ee2e729",
+  "abstract": "收盘价在当日区间中的位置，越靠近最高说明买盘越强。catalog 口径：过去20日 mean((close−low)/(high−low))。 外部定义：mean20((收盘−最低)/(最高−最低))",
   "validator_report": {
-   "factor_name": "intraday_rev_20",
-   "passed_schema": true,
-   "schema_errors": [],
+   "factor_name": "shadow_ratio_20",
+   "passed_schema": false,
+   "schema_errors": [
+    "category: '技术/收盘位置' is not one of ['估值因子', '盈利质量因子', '成长因子', '动量与反转因子', '低波动因子', '流动性因子', '分析师预期因子', '事件驱动因子', '特色因子']"
+   ],
    "hard_reject_reasons": [],
    "needs_human_review_reasons": [
     "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
    ],
-   "recommended_status": "needs_human_review",
+   "recommended_status": "rejected",
+   "review_priority": null
+  }
+ },
+ {
+  "factor_name": "plus_20",
+  "category": "技术/K线微结构",
+  "hypothesis_tag": "公开因子库-技术/K线微结构",
+  "source_type": "公开因子库",
+  "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+  "authors_institution": "Hanming-C (GitHub factor-catalog)",
+  "source_url": "https://github.com/Hanming-C/factor-catalog",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "影线差 PLUS：下影线减上影线（以今收为参照），衡量下影线代表的承接强度。catalog 口径：过去20日 mean((2·close−high−low)/prev_close)。",
+  "definition": "PLUS=(2·收盘−最高−最低)/昨收，20日均值（下影线−上影线，以今收为参照）",
+  "calc_expr": "MEAN((2 * close - high - low) / prev_close, 20)",
+  "direction": "positive",
+  "direction_basis": "catalog 自报复现实测 IC=0.0012（ICIR=0.006, t=0.18），方向按 IC 符号记为 positive",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "PLUS=(2·收盘−最高−最低)/昨收，20日均值（下影线−上影线，以今收为参照）",
+    "normalized_formula": "MEAN((2 * close - high - low) / prev_close, 20)",
+    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=PLUS_20）+ factor-library/因子字典.csv 实测列"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "high",
+    "meaning": "最高价（复权基准）"
+   },
+   {
+    "symbol": "low",
+    "meaning": "最低价（复权基准）"
+   },
+   {
+    "symbol": "close",
+    "meaning": "收盘价（复权基准）"
+   },
+   {
+    "symbol": "prev_close",
+    "meaning": "前一交易日收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（最高、最低、收盘、昨收）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.0012,
+   "icir": 0.006,
+   "t_stat": 0.18,
+   "rank_ic_mean": null,
+   "long_short_annual_return": null,
+   "net_annual": -0.0519,
+   "source_quote": "catalog_dictionary_1125.csv（factor=PLUS_20）: ic=0.0012, t=0.18, icir=0.006, net=-0.0519, evidence=本库实测（真实A股面板 2020–2026）"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：rank_ic,residual_ic,cost_adjusted_return,parameter_perturbation",
+   "点时规则：catalog 注明「t日收盘后可得」",
+   "catalog 实施注意：原文PLUS20月度IC约-0.05；呈反转特征，与NRet20相关性近零，可作KPLUS的分解对照"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "50813253ecfd7caa",
+  "abstract": "影线差 PLUS：下影线减上影线（以今收为参照），衡量下影线代表的承接强度。catalog 口径：过去20日 mean((2·close−high−low)/prev_close)。 外部定义：PLUS=(2·收盘−最高−最低)/昨收，20日均值（下影线−上影线，以今收为参照）",
+  "validator_report": {
+   "factor_name": "plus_20",
+   "passed_schema": false,
+   "schema_errors": [
+    "category: '技术/K线微结构' is not one of ['估值因子', '盈利质量因子', '成长因子', '动量与反转因子', '低波动因子', '流动性因子', '分析师预期因子', '事件驱动因子', '特色因子']"
+   ],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": null
+  }
+ },
+ {
+  "factor_name": "kplus_20",
+  "category": "技术/K线微结构",
+  "hypothesis_tag": "公开因子库-技术/K线微结构",
+  "source_type": "公开因子库",
+  "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+  "authors_institution": "Hanming-C (GitHub factor-catalog)",
+  "source_url": "https://github.com/Hanming-C/factor-catalog",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "K 线复合因子 KPLUS = PLUS − NRet，同时刻画影线承接与隔夜跳空的相对强弱。catalog 口径：过去20日 mean((2·close−high−low)/prev_close − (open/prev_close−1))。",
+  "definition": "KPLUS=PLUS−NRet；PLUS=(2·收盘−最高−最低)/昨收，NRet=开盘/昨收−1；取20日均值（原文再作市值中性化）",
+  "calc_expr": "MEAN((2 * close - high - low) / prev_close - (open / prev_close - 1), 20)",
+  "direction": "negative",
+  "direction_basis": "catalog 自报复现实测 IC=-0.0037（ICIR=-0.0213, t=-0.63），方向按 IC 符号记为 negative",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "KPLUS=PLUS−NRet；PLUS=(2·收盘−最高−最低)/昨收，NRet=开盘/昨收−1；取20日均值（原文再作市值中性化）",
+    "normalized_formula": "MEAN((2 * close - high - low) / prev_close - (open / prev_close - 1), 20)",
+    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=KPLUS_20）+ factor-library/因子字典.csv 实测列"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "high",
+    "meaning": "最高价（复权基准）"
+   },
+   {
+    "symbol": "low",
+    "meaning": "最低价（复权基准）"
+   },
+   {
+    "symbol": "close",
+    "meaning": "收盘价（复权基准）"
+   },
+   {
+    "symbol": "prev_close",
+    "meaning": "前一交易日收盘价"
+   },
+   {
+    "symbol": "open",
+    "meaning": "开盘价（复权基准）"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开盘、最高、最低、收盘、昨收）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": -0.0037,
+   "icir": -0.0213,
+   "t_stat": -0.63,
+   "rank_ic_mean": null,
+   "long_short_annual_return": null,
+   "net_annual": -0.1119,
+   "source_quote": "catalog_dictionary_1125.csv（factor=KPLUS_20）: ic=-0.0037, t=-0.63, icir=-0.0213, net=-0.1119, evidence=本库实测（真实A股面板 2020–2026）"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：rank_ic,cost_adjusted_return,parameter_perturbation",
+   "点时规则：catalog 注明「仅用当日及前一日价量，t日收盘后可得，无点时问题」",
+   "catalog 实施注意：原文样本为全体A股（IC -0.049）；第三方复现纯多头含成本仅+6.7%，收益偏空头端，A股做空受限；沪深300大盘股上信号弱"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "2bf7155e3ab36f01",
+  "abstract": "K 线复合因子 KPLUS = PLUS − NRet，同时刻画影线承接与隔夜跳空的相对强弱。catalog 口径：过去20日 mean((2·close−high−low)/prev_close − (open/prev_close−1))。 外部定义：KPLUS=PLUS−NRet；PLUS=(2·收盘−最高−最低)/昨收，NRet=开盘/昨收−1；取20日均值（原文再作市值中性化）",
+  "validator_report": {
+   "factor_name": "kplus_20",
+   "passed_schema": false,
+   "schema_errors": [
+    "category: '技术/K线微结构' is not one of ['估值因子', '盈利质量因子', '成长因子', '动量与反转因子', '低波动因子', '流动性因子', '分析师预期因子', '事件驱动因子', '特色因子']"
+   ],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "recommended_status": "rejected",
    "review_priority": null
   }
  }

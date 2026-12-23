@@ -59,7 +59,10 @@
 | TURNOVER_VOL_60 | 60日换手率变异系数 | 流动性因子 | std60(turnover_rate)/mean60(turnover_rate) | turnover_rate | 同上 |
 | NRET_20 | 隔夜收益动量（20日） | 动量与反转因子 | mean20(open/prev_close - 1) | open, prev_close | 依赖 2026-12-22 新补的 open/prev_close 两列 |
 | INTRADAY_REV_20 | 日内收益反转（20日） | 动量与反转因子 | -mean20(close/open - 1) | open, close | 依赖新补的 open 列 |
-| AMPLITUDE_20 | 高低价振幅（20日） | 低波动因子 | mean20((high - low)/prev_close) | high, low, prev_close | 面板缺 high/low → 暂不可补，列出待补字段 |
+| AMPLITUDE_20 | 高低价振幅（20日） | 低波动因子 | mean20((high - low)/prev_close) | high, low, prev_close | 2026-12-23 补 high/low 后已可算 |
+| SHADOW_RATIO_20 | 收盘价日内区间位置（20日） | 技术/收盘位置 | mean20((close - low)/(high - low)) | high, low, close | 2026-12-23 补 high/low 后已可算 |
+| PLUS_20 | 影线差PLUS（今收基准，20日） | 技术/K线微结构 | mean20((2*close - high - low)/prev_close) | high, low, close, prev_close | 2026-12-23 补 high/low 后已可算 |
+| KPLUS_20 | K线复合因子KPLUS（20日） | 技术/K线微结构 | mean20((2*close - high - low)/prev_close - (open/prev_close - 1)) | high, low, open, close, prev_close | KPLUS=PLUS-NRet；2026-12-23 补 high/low 后已可算 |
 | IVOL_60_MKT | 市场模型特质波动率（60日） | 低波动因子 | std60(OLS残差: daily_return ~ index_return)*sqrt(252) | daily_return, index_return | 面板缺指数收益 → 暂不可补 |
 
 **字段阻塞（面板没有、暂不可补）**：high / low（4 条量价微结构）、指数收益（2 条），以及全部财务科目类（BP/EP/ROE/... 只能靠面板已有的 pb/pe_ttm/ps_ttm/pcf_ttm 近似）。

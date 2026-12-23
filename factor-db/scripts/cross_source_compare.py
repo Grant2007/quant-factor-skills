@@ -37,6 +37,8 @@ PANEL_COLS = [
     "circulation_a", "listed_date", "de_listed_date", "is_st", "is_suspended",
     "turnover_rate", "float_mkt_cap", "daily_return", "stock_return",
     "pe_ttm", "pb", "ps_ttm", "pcf_ttm", "open", "prev_close",
+    # 2026-12-23 七期: high/low (4 条 K 线微结构因子), eps_q/sue (inter_mom_sue)
+    "high", "low", "eps_q", "sue",
 ]
 
 # 同因子对照（概念级，已逐条核对公式）：我方名 -> (catalog 因子ID, getFactorFromPaper 中文名)
@@ -85,7 +87,17 @@ GAPS = [
      "依赖新补的 open 列"),
     ("AMPLITUDE_20", "高低价振幅（20日）", "低波动因子",
      "mean20((high - low)/prev_close)", "high, low, prev_close",
-     "面板缺 high/low → 暂不可补，列出待补字段"),
+     "2026-12-23 补 high/low 后已可算"),
+    ("SHADOW_RATIO_20", "收盘价日内区间位置（20日）", "技术/收盘位置",
+     "mean20((close - low)/(high - low))", "high, low, close",
+     "2026-12-23 补 high/low 后已可算"),
+    ("PLUS_20", "影线差PLUS（今收基准，20日）", "技术/K线微结构",
+     "mean20((2*close - high - low)/prev_close)", "high, low, close, prev_close",
+     "2026-12-23 补 high/low 后已可算"),
+    ("KPLUS_20", "K线复合因子KPLUS（20日）", "技术/K线微结构",
+     "mean20((2*close - high - low)/prev_close - (open/prev_close - 1))",
+     "high, low, open, close, prev_close",
+     "KPLUS=PLUS-NRet；2026-12-23 补 high/low 后已可算"),
     ("IVOL_60_MKT", "市场模型特质波动率（60日）", "低波动因子",
      "std60(OLS残差: daily_return ~ index_return)*sqrt(252)", "daily_return, index_return",
      "面板缺指数收益 → 暂不可补"),

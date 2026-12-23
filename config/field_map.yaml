@@ -29,9 +29,9 @@ fields:
   流通股本:    {token: circulation_a,   in_panel: true,  panel_expr: circulation_a}
   换手率:      {token: turnover_rate,   in_panel: true,  panel_expr: volume / circulation_a}
   流通市值:    {token: float_mkt_cap,   in_panel: true,  panel_expr: close * circulation_a}
-  开盘价:      {token: open,            in_panel: false, panel_expr: ""}
-  最高价:      {token: high,            in_panel: false, panel_expr: ""}
-  最低价:      {token: low,             in_panel: false, panel_expr: ""}
+  开盘价:      {token: open,            in_panel: true,  panel_expr: open}
+  最高价:      {token: high,            in_panel: true,  panel_expr: high}
+  最低价:      {token: low,             in_panel: true,  panel_expr: low}
 
   # ---- 规模 / 估值（需外部财务或市值） ----
   总市值:          {token: mkt_cap,           in_panel: false, panel_expr: ""}
@@ -81,6 +81,9 @@ ascii_fields:
   # （如公开因子库补录的 6 条）直接用这些 token。登记后才不会判成 unmapped。
   close: {token: close, in_panel: true}
   open: {token: open, in_panel: true}
+  # 2026-12-23 七期: high/low 已补进面板（add_panel_high_low_cols.py）
+  high: {token: high, in_panel: true}
+  low: {token: low, in_panel: true}
   prev_close: {token: prev_close, in_panel: true}
   volume: {token: volume, in_panel: true}
   total_turnover: {token: total_turnover, in_panel: true}

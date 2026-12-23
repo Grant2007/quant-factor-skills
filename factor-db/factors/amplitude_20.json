@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "factor_name": "amplitude_20",
+  "slug": "amplitude_20",
+  "frozen_version": "catalog_definition",
+  "frozen_at": "2026-12-23T02:18:18Z",
+  "fingerprint": "ec003f030915dbfb",
+  "record_sha256": "1c9380d377dc84ff",
+  "frozen_file": "factors/amplitude_20.json",
+  "lineage": {
+   "source_type": "公开因子库",
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog",
+   "authors_institution": "Hanming-C (GitHub factor-catalog)",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "formula_page": "factor-library/A股中低频因子库.csv（因子ID=AMPLITUDE_20）+ factor-library/因子字典.csv 实测列",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "ec003f030915dbfb"
+  }
+ },
+ "record": {
+  "factor_name": "amplitude_20",
+  "category": "低波动因子",
+  "hypothesis_tag": "公开因子库-低波动",
+  "source_type": "公开因子库",
+  "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+  "authors_institution": "Hanming-C (GitHub factor-catalog)",
+  "source_url": "https://github.com/Hanming-C/factor-catalog",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "高低价振幅：日内最高最低区间相对昨收的宽度，振幅越大代表当日价格发现越剧烈。catalog 口径：过去20日 mean((high−low)/prev_close)。",
+  "definition": "mean20((最高−最低)/昨收)",
+  "calc_expr": "MEAN((high - low) / prev_close, 20)",
+  "direction": "positive",
+  "direction_basis": "catalog 自报复现实测 IC=0.0739（ICIR=0.2697, t=7.99），方向按 IC 符号记为 positive",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "mean20((最高−最低)/昨收)",
+    "normalized_formula": "MEAN((high - low) / prev_close, 20)",
+    "source_page_table": "factor-library/A股中低频因子库.csv（因子ID=AMPLITUDE_20）+ factor-library/因子字典.csv 实测列"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "high",
+    "meaning": "最高价（复权基准）"
+   },
+   {
+    "symbol": "low",
+    "meaning": "最低价（复权基准）"
+   },
+   {
+    "symbol": "prev_close",
+    "meaning": "前一交易日收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（最高、最低、昨收）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.0739,
+   "icir": 0.2697,
+   "t_stat": 7.99,
+   "rank_ic_mean": null,
+   "long_short_annual_return": null,
+   "net_annual": -0.0367,
+   "source_quote": "catalog_dictionary_1125.csv（factor=AMPLITUDE_20）: ic=0.0739, t=7.99, icir=0.2697, net=-0.0367, evidence=本库实测（真实A股面板 2020–2026）"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+   "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return",
+   "点时规则：catalog 注明「t日收盘后可得」",
+   "catalog 实施注意：东吴指出振幅=两影线相加会混合方向相反信息；本因子用作对照，预期高风格暴露"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "ec003f030915dbfb",
+  "abstract": "高低价振幅：日内最高最低区间相对昨收的宽度，振幅越大代表当日价格发现越剧烈。catalog 口径：过去20日 mean((high−low)/prev_close)。 外部定义：mean20((最高−最低)/昨收)",
+  "validator_report": {
+   "factor_name": "amplitude_20",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [],
+   "needs_human_review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "recommended_status": "needs_human_review",
+   "review_priority": "P1"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "MEAN((high - low) / prev_close, 20)",
+  "std_fields": [
+   "high",
+   "low",
+   "prev_close"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true,
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1",
+  "gate_validation": {
+   "source": "am-upstream batch_run_16/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "residual_ic",
+    "cost_adjusted_return"
+   ],
+   "rank_ic_mean": 0.068545,
+   "rank_ic_t": 7.462432,
+   "net_annualized": -0.04984,
+   "style_r2": 0.634158,
+   "retention": 0.466945,
+   "coverage": 0.994643
+  }
+ }
+}
