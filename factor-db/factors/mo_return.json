@@ -3,9 +3,9 @@
   "factor_name": "mo_return",
   "slug": "mo_return",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T06:46:40Z",
+  "frozen_at": "2026-12-23T07:08:35Z",
   "fingerprint": "0aa80ca3cd24981e",
-  "record_sha256": "fe566e8c2f133006",
+  "record_sha256": "f6c2ff57a86f3c18",
   "frozen_file": "factors/mo_return.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,7 +121,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_24/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_25/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",

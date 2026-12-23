@@ -3,9 +3,9 @@
   "factor_name": "turnover_vol_60",
   "slug": "turnover_vol_60",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T06:46:40Z",
+  "frozen_at": "2026-12-23T07:08:35Z",
   "fingerprint": "461a616c92e0ea03",
-  "record_sha256": "e7526a2a4f7280c6",
+  "record_sha256": "7e9345c8a9b4f28c",
   "frozen_file": "factors/turnover_vol_60.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -122,7 +122,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_24/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_25/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"

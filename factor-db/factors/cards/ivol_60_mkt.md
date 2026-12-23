@@ -1,7 +1,7 @@
 ## ivol_60_mkt
 
 - **分类**：低波动因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`bc40bcbd821c8d70` ｜ **冻结**：2026-12-23T06:46:40Z
+- **版本**：catalog_definition ｜ **指纹**：`bc40bcbd821c8d70` ｜ **冻结**：2026-12-23T07:08:35Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：市场模型特质波动率：个股日收益对沪深300日收益回归，取过去60日 OLS 残差的标准差并年化（×√252）。残差波动越小时，个股特有风险越小。catalog 口径：std60(OLS残差: daily_return ~ index_return)×√252。
@@ -34,7 +34,7 @@ STD(RESIDUAL(daily_return, index_return, 60), 60) * 252 ^ 0.5
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/ivol_60_mkt.json` ｜ **记录 sha**：`01b14f1e6afb9d99`
+**冻结文件**：`factors/ivol_60_mkt.json` ｜ **记录 sha**：`94de54346531fc75`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准

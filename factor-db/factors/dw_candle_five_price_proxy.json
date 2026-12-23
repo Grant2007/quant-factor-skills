@@ -3,9 +3,9 @@
   "factor_name": "dw_candle_five_price_proxy",
   "slug": "dw_candle_five_price_proxy",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:48:42Z",
+  "frozen_at": "2026-12-23T07:08:35Z",
   "fingerprint": "2bb7ab00f03cdb0b",
-  "record_sha256": "980de7db72883760",
+  "record_sha256": "f3353ede3fbf9f65",
   "frozen_file": "factors/dw_candle_five_price_proxy.json",
   "lineage": {
    "source_type": "券商研报",
@@ -122,11 +122,34 @@
   "review_priority": "P1",
   "abstract": "研究结论 前言：传统日收益率只使用昨日收盘价和今日收盘价，能够概括全天净涨跌，却难以刻画开盘后真实发生的价格路径。本篇报告中，东吴量化在以往“技术分析拥抱选股因子”系列研究第二篇《上下影线，蜡烛好还是威廉好？》对K线影线的研究的基础上，重新审视一根K线中的五个关键价格，尝试从最高价、最...",
   "std_formula": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
-  "std_fields": [],
-  "std_in_panel": false,
-  "std_status": "unmapped",
+  "std_fields": [
+   "close",
+   "high",
+   "low",
+   "open",
+   "prev_close"
+  ],
+  "std_in_panel": true,
+  "std_status": "partial",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:因子",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_25/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "rank_ic",
+    "cost_adjusted_return",
+    "parameter_perturbation"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.01186,
+   "rank_ic_mean": 0.002689,
+   "rank_ic_t": 0.459824,
+   "net_annualized": -0.020897,
+   "style_r2": 0.184513,
+   "retention": 1.88412,
+   "coverage": 0.994643
+  }
  }
 }
