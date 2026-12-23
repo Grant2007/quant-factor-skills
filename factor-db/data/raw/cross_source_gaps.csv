@@ -9,4 +9,4 @@ AMPLITUDE_20,高低价振幅（20日）,低波动因子,mean20((high - low)/prev
 SHADOW_RATIO_20,收盘价日内区间位置（20日）,技术/收盘位置,mean20((close - low)/(high - low)),"high, low, close",Y,2026-12-23 补 high/low 后已可算
 PLUS_20,影线差PLUS（今收基准，20日）,技术/K线微结构,mean20((2*close - high - low)/prev_close),"high, low, close, prev_close",Y,2026-12-23 补 high/low 后已可算
 KPLUS_20,K线复合因子KPLUS（20日）,技术/K线微结构,mean20((2*close - high - low)/prev_close - (open/prev_close - 1)),"high, low, open, close, prev_close",Y,KPLUS=PLUS-NRet；2026-12-23 补 high/low 后已可算
-IVOL_60_MKT,市场模型特质波动率（60日）,低波动因子,std60(OLS残差: daily_return ~ index_return)*sqrt(252),"daily_return, index_return",N,面板缺指数收益 → 暂不可补
+IVOL_60_MKT,市场模型特质波动率（60日）,低波动因子,std60(OLS残差: daily_return ~ index_return)*sqrt(252),"daily_return, index_return",Y,2026-12-23 补 index_return（沪深300，add_panel_index_cols.py）后已可算

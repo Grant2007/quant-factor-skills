@@ -6,7 +6,7 @@
 
 | | 我方 factor_dict | factor-catalog | getFactorFromPaper |
 |---|---|---|---|
-| 条数 | 130 | 1125（精选 48）| 60 |
+| 条数 | 134 | 1125（精选 48）| 60 |
 | 名字语言 | 全英文 snake_case（0 条含中文）| 976/1125 是中文名 | 全中文名 |
 | 命名风格 | `lottery_max` / `audit_low_turnover` | `MAXRET_20` / `TURNOVER_20` | `最大日收益（21 日）` |
 | 主键 | `factor_name` + `_fingerprint` | `factor`（tier/rank_in_tier）| `factor_id`（LIT_ 前缀）|
@@ -15,7 +15,7 @@
 | 分级 | `dict_tier` + `screening_status` + `review_priority` | `tier` A20/B40/C1065 | `trust_tier` 全 C |
 | 类别体系 | 7 类（我方：估值/盈利质量/成长/动量反转/低波动/流动性/特色）| 以「技术/…」细分 12+ 类为主 | 5 类（技术/风险/基本面/基础/情绪）|
 
-**精确字符串归一命中**：我方↔catalog 仅 **6** 条，我方↔getFactorFromPaper **0** 条 —— 所以跨源对照必须做概念级映射（下表），字符串匹配会得出「没重叠」的假结论。
+**精确字符串归一命中**：我方↔catalog 仅 **10** 条，我方↔getFactorFromPaper **0** 条 —— 所以跨源对照必须做概念级映射（下表），字符串匹配会得出「没重叠」的假结论。
 
 ## 二、同因子对照（概念级，已核对公式）
 
@@ -63,7 +63,7 @@
 | SHADOW_RATIO_20 | 收盘价日内区间位置（20日） | 技术/收盘位置 | mean20((close - low)/(high - low)) | high, low, close | 2026-12-23 补 high/low 后已可算 |
 | PLUS_20 | 影线差PLUS（今收基准，20日） | 技术/K线微结构 | mean20((2*close - high - low)/prev_close) | high, low, close, prev_close | 2026-12-23 补 high/low 后已可算 |
 | KPLUS_20 | K线复合因子KPLUS（20日） | 技术/K线微结构 | mean20((2*close - high - low)/prev_close - (open/prev_close - 1)) | high, low, open, close, prev_close | KPLUS=PLUS-NRet；2026-12-23 补 high/low 后已可算 |
-| IVOL_60_MKT | 市场模型特质波动率（60日） | 低波动因子 | std60(OLS残差: daily_return ~ index_return)*sqrt(252) | daily_return, index_return | 面板缺指数收益 → 暂不可补 |
+| IVOL_60_MKT | 市场模型特质波动率（60日） | 低波动因子 | std60(OLS残差: daily_return ~ index_return)*sqrt(252) | daily_return, index_return | 2026-12-23 补 index_return（沪深300，add_panel_index_cols.py）后已可算 |
 
 **字段阻塞（面板没有、暂不可补）**：high / low（4 条量价微结构）、指数收益（2 条），以及全部财务科目类（BP/EP/ROE/... 只能靠面板已有的 pb/pe_ttm/ps_ttm/pcf_ttm 近似）。
 

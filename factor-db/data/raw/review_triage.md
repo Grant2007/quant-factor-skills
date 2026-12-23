@@ -1,8 +1,8 @@
 # 人工复核分诊（只读，确定性规则）
 
-待复核因子：**50** 条（screening_status=needs_human_review，占字典 134 条的 37%）
-review_queue 未结案行：86 行 / 44 条因子
-其中真·待复核：86 行；历史遗留（已 rejected 仍挂 open）：0 行 / 0 条因子
+待复核因子：**51** 条（screening_status=needs_human_review，占字典 135 条的 38%）
+review_queue 未结案行：87 行 / 45 条因子
+其中真·待复核：87 行；历史遗留（已 rejected 仍挂 open）：0 行 / 0 条因子
 
 ## 主动作分布
 
@@ -10,11 +10,11 @@ review_queue 未结案行：86 行 / 44 条因子
 |---|---|---|
 | 实证仅模型层 | 22 | 是 |
 | 公式缺失 | 15 | 否 |
-| 其他 | 8 | 否 |
+| 其他 | 9 | 否 |
 | 参数不明 | 3 | 否 |
 | 疑似重复 | 2 | 否 |
 
-机器可代做：22 条；必须人工：28 条
+机器可代做：22 条；必须人工：29 条
 
 **理由可能已过时**（公式已补齐 / 全文已拿到 / 面板已可算）：24 条 —— 这些可以直接复核结案
 
@@ -32,11 +32,11 @@ review_queue 未结案行：86 行 / 44 条因子
 
 **结案动作**：改 `screening_status` 后跑 `score_dict.py --sync-db` → `freeze_factors.py` → `export_all.py`，并把 `review_queue.resolved` 置 1。
 
-优先级：{'P1': 22, 'P2': 20, 'P3': 8}
+优先级：{'P1': 23, 'P2': 20, 'P3': 8}
 
 ## 建议执行顺序
 
-### P1（22 条）
+### P1（23 条）
 
 | 因子 | 主动作 | 机器 | 阻塞 | 门槛 |
 |---|---|---|---|---|
@@ -51,6 +51,7 @@ review_queue 未结案行：86 行 / 44 条因子
 | hibor_8865bfb1 | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | hibor_d6d7fee4 | 公式缺失 | 否 | A+B | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | intraday_rev_20 | 其他 | 否 | Z | 人工给结论 |
+| ivol_60_mkt | 其他 | 否 | Z | 人工给结论 |
 | kdj | 参数不明 | 否 | E | 参数写入 formula_versions 或 open_issues 注销 |
 | macd | 参数不明 | 否 | E | 参数写入 formula_versions 或 open_issues 注销 |
 | rsi | 参数不明 | 否 | E | 参数写入 formula_versions 或 open_issues 注销 |

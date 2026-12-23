@@ -3,9 +3,9 @@
   "factor_name": "mo_pb",
   "slug": "mo_pb",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T02:18:18Z",
+  "frozen_at": "2026-12-23T02:51:57Z",
   "fingerprint": "3c386d3532543e1a",
-  "record_sha256": "beaad13d24881dc5",
+  "record_sha256": "dd75b1e8d7f644a8",
   "frozen_file": "factors/mo_pb.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,7 +121,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_16/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_17/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"

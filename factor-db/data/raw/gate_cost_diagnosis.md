@@ -1,6 +1,6 @@
 # 成本门诊断：降换手能不能救活 cost_adjusted_return
 
-数据源：`C:\QuantResearch\am-upstream\runtime\l2\batch_run_16\batch_summary.csv`（19 条）只读，不改任何库/字典。
+数据源：`C:\QuantResearch\am-upstream\runtime\l2\batch_run_17\batch_summary.csv`（20 条）只读，不改任何库/字典。
 八门 runner 尚未写成 qfs 的常驻步骤，本报告是一次性诊断（可重跑复现）。
 
 ## 一、恒等式（口径）
@@ -16,11 +16,11 @@ stride = 10 → 25.2 个调仓周期/年，round_trip_cost = 0.003
 
 | 门 | 失败条数 |
 |---|---|
-| `residual_ic` | 14 |
+| `residual_ic` | 15 |
 | `cost_adjusted_return` | 14 |
 | `rank_ic` | 5 |
 | `coverage` | 3 |
-| `style_r2` | 1 |
+| `style_r2` | 2 |
 | `dd_vol_ratio` | 1 |
 | `parameter_perturbation` | 1 |
 

@@ -58,6 +58,8 @@ NAME = {
     "SHADOW_RATIO_20": "shadow_ratio_20",
     "PLUS_20": "plus_20",
     "KPLUS_20": "kplus_20",
+    # 2026-12-23 七期 B：index_return 补进面板后可算
+    "IVOL_60_MKT": "ivol_60_mkt",
 }
 
 # calc_expr 用面板 ASCII 字段名（只换名，不改语义；窗口写法与外部原文一致）
@@ -73,6 +75,8 @@ CALC = {
     "SHADOW_RATIO_20": "MEAN((close - low) / (high - low), 20)",
     "PLUS_20": "MEAN((2 * close - high - low) / prev_close, 20)",
     "KPLUS_20": "MEAN((2 * close - high - low) / prev_close - (open / prev_close - 1), 20)",
+    # 2026-12-23 七期 B：市场模型特质波动率（OLS 残差波动 × sqrt(252)）
+    "IVOL_60_MKT": "STD(RESIDUAL(daily_return, index_return, 60), 60) * 252 ^ 0.5",
 }
 
 CATEGORY = {
@@ -86,6 +90,7 @@ CATEGORY = {
     "SHADOW_RATIO_20": "技术/收盘位置",
     "PLUS_20": "技术/K线微结构",
     "KPLUS_20": "技术/K线微结构",
+    "IVOL_60_MKT": "低波动因子",
 }
 
 LOGIC = {
@@ -99,6 +104,7 @@ LOGIC = {
     "SHADOW_RATIO_20": "收盘价在当日区间中的位置，越靠近最高说明买盘越强。catalog 口径：过去20日 mean((close−low)/(high−low))。",
     "PLUS_20": "影线差 PLUS：下影线减上影线（以今收为参照），衡量下影线代表的承接强度。catalog 口径：过去20日 mean((2·close−high−low)/prev_close)。",
     "KPLUS_20": "K 线复合因子 KPLUS = PLUS − NRet，同时刻画影线承接与隔夜跳空的相对强弱。catalog 口径：过去20日 mean((2·close−high−low)/prev_close − (open/prev_close−1))。",
+    "IVOL_60_MKT": "市场模型特质波动率：个股日收益对沪深300日收益回归，取过去60日 OLS 残差的标准差并年化（×√252）。残差波动越小时，个股特有风险越小。catalog 口径：std60(OLS残差: daily_return ~ index_return)×√252。",
 }
 
 # 与我方既有条目的关系（避免看起来像重复收录）
@@ -124,6 +130,7 @@ VAR = {
     "KPLUS_20": [("high", "最高价（复权基准）"), ("low", "最低价（复权基准）"),
                  ("close", "收盘价（复权基准）"), ("prev_close", "前一交易日收盘价"),
                  ("open", "开盘价（复权基准）")],
+    "IVOL_60_MKT": [("daily_return", "复权日收益率"), ("index_return", "沪深300指数日收益率")],
 }
 
 

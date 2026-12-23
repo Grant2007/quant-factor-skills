@@ -39,6 +39,8 @@ PANEL_COLS = [
     "pe_ttm", "pb", "ps_ttm", "pcf_ttm", "open", "prev_close",
     # 2026-12-23 七期: high/low (4 条 K 线微结构因子), eps_q/sue (inter_mom_sue)
     "high", "low", "eps_q", "sue",
+    # 2026-12-23 七期 B: index_return (CSI300) -> IVOL_60_MKT
+    "index_return",
 ]
 
 # 同因子对照（概念级，已逐条核对公式）：我方名 -> (catalog 因子ID, getFactorFromPaper 中文名)
@@ -100,7 +102,7 @@ GAPS = [
      "KPLUS=PLUS-NRet；2026-12-23 补 high/low 后已可算"),
     ("IVOL_60_MKT", "市场模型特质波动率（60日）", "低波动因子",
      "std60(OLS残差: daily_return ~ index_return)*sqrt(252)", "daily_return, index_return",
-     "面板缺指数收益 → 暂不可补"),
+     "2026-12-23 补 index_return（沪深300，add_panel_index_cols.py）后已可算"),
 ]
 
 

@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-23 02:18 UTC",
+ "generated_at": "2026-12-23 02:51 UTC",
  "dictionary": {
-  "total": 134,
+  "total": 135,
   "categories": {
    "估值因子": 18,
    "盈利质量因子": 17,
    "成长因子": 6,
-   "低波动因子": 7,
+   "低波动因子": 8,
    "动量与反转因子": 26,
    "特色因子": 47,
    "流动性因子": 10,
@@ -15,47 +15,47 @@
   },
   "statuses": {
    "rejected": 83,
-   "needs_human_review": 50,
+   "needs_human_review": 51,
    "qualified_candidate": 1
   },
   "dict_tiers": {
    "dictionary_only": 83,
-   "candidate": 51
+   "candidate": 52
   },
   "evidence_tiers": {
    "model_level_only": 80,
-   "single_factor_metric": 49,
+   "single_factor_metric": 50,
    "single_factor_portfolio": 5
   },
   "frequencies": {
-   "日频": 111,
+   "日频": 112,
    "月频": 22,
    "高频/逐笔(不适用中低频)": 1
   },
   "markets": {
-   "A股": 123,
+   "A股": 124,
    "跨市场含A股": 11
   },
   "evidence_levels": {
    "full_text": 85,
    "prose_archive": 39,
-   "metadata": 10
+   "metadata": 11
   },
   "source_types": {
    "高校论文": 75,
    "券商研报": 49,
-   "公开因子库": 10
+   "公开因子库": 11
   },
   "hit_types": {
    "factor_repro": 40,
-   "factor_mining": 55,
+   "factor_mining": 56,
    "method": 4,
    "strategy": 14,
    "market_view": 8,
    "factor_watch": 7,
    "other": 6
   },
-  "factor_research": 102
+  "factor_research": 103
  },
  "factors": [
   {
@@ -1631,8 +1631,8 @@
    ],
    "std_formula": "MOM12_1 = close_{t-21} / close_{t-252} - 1",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "233c847e9cf8f7e9",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "16b3a3b5c4f1f1dd",
    "frozen_file": "factors/momentum_12_1.json"
   },
   {
@@ -1695,8 +1695,8 @@
    ],
    "std_formula": "REV1M = -(close_t / close_{t-21} - 1)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "74556dee0d0df386",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "88e94952dc410a35",
    "frozen_file": "factors/reversal_1m.json"
   },
   {
@@ -1889,8 +1889,8 @@
    ],
    "std_formula": "MAX = max(r_d) past_20d（Bali 2011）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "5b8a3903f46eef97",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "0245855f259d9e3c",
    "frozen_file": "factors/lottery_max.json"
   },
   {
@@ -2353,8 +2353,8 @@
    "std_fields": [],
    "std_formula": "z(momentum_12_1 × standardized_earnings_surprise)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "fbca6137b489a3a1",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "8132ef9b940f7919",
    "frozen_file": "factors/inter_mom_sue.json"
   },
   {
@@ -2419,8 +2419,8 @@
    "std_fields": [],
    "std_formula": "z(lottery_max × reversal_1m)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "7eef97efdd20af2b",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "643e08f5fb9dd5b6",
    "frozen_file": "factors/inter_max_strev.json"
   },
   {
@@ -3496,8 +3496,8 @@
    ],
    "std_formula": "BP = 1 / PB（only_if PB>0）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "53a04c43a87b9a9f",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "242259b1e981b519",
    "frozen_file": "factors/audit_book_to_price.json"
   },
   {
@@ -4012,8 +4012,8 @@
    ],
    "std_formula": "LOWTO = -turnover_t",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "b2d222dd2d50a686",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "e669ae3aff2805d3",
    "frozen_file": "factors/audit_low_turnover.json"
   },
   {
@@ -4140,8 +4140,8 @@
    ],
    "std_formula": "P/B monthly_mean",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "beaad13d24881dc5",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "dd75b1e8d7f644a8",
    "frozen_file": "factors/mo_pb.json"
   },
   {
@@ -5328,8 +5328,8 @@
    ],
    "std_formula": "GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（month_end，cs_industry_mv_neutralize）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "760636fa2cbc9fc0",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "1667c11e66e8dc46",
    "frozen_file": "factors/dw_gtr.json"
   },
   {
@@ -8355,8 +8355,8 @@
    ],
    "std_formula": "MEAN(ABS(daily_return) / total_turnover, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "6bfe17bb862d3768",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "67fcbe5392fab632",
    "frozen_file": "factors/amihud_20.json"
   },
   {
@@ -8423,8 +8423,8 @@
    ],
    "std_formula": "MEAN(turnover_rate, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "afc7fd8de86f40c9",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "0e5133f89f1c39fe",
    "frozen_file": "factors/turnover_20.json"
   },
   {
@@ -8490,8 +8490,8 @@
    ],
    "std_formula": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "9d018a878ce5367c",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "d1af2886cccdd753",
    "frozen_file": "factors/turnover_change.json"
   },
   {
@@ -8557,8 +8557,8 @@
    ],
    "std_formula": "STD(turnover_rate, 60) / MEAN(turnover_rate, 60)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "8ea3979b2fe1e18d",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "77a4e45caca89aca",
    "frozen_file": "factors/turnover_vol_60.json"
   },
   {
@@ -8628,8 +8628,8 @@
    ],
    "std_formula": "MEAN(open / prev_close - 1, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "b02d081fe98db4ea",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "a06f3e4572886b23",
    "frozen_file": "factors/nret_20.json"
   },
   {
@@ -8701,8 +8701,8 @@
    ],
    "std_formula": "-MEAN(close / open - 1, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "e8ae001e3117a77f",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "73f0ba4aa6a3748a",
    "frozen_file": "factors/intraday_rev_20.json"
   },
   {
@@ -8778,8 +8778,8 @@
    ],
    "std_formula": "MEAN((high - low) / prev_close, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "1c9380d377dc84ff",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "bf6c5ddb212018f4",
    "frozen_file": "factors/amplitude_20.json"
   },
   {
@@ -8855,8 +8855,8 @@
    ],
    "std_formula": "MEAN((close - low) / (high - low), 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "0114c731f2af86b2",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "66c134f6ccdc509d",
    "frozen_file": "factors/shadow_ratio_20.json"
   },
   {
@@ -8937,8 +8937,8 @@
    ],
    "std_formula": "MEAN((2 * close - high - low) / prev_close, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "880e88a6def56a1a",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "1279df1d6a8d1f46",
    "frozen_file": "factors/plus_20.json"
   },
   {
@@ -9024,9 +9024,80 @@
    ],
    "std_formula": "MEAN((2 * close - high - low) / prev_close - (open / prev_close - 1), 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:18:18Z",
-   "record_sha256": "e51ff88d4b5f3e0a",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "9060671b9ff3c3de",
    "frozen_file": "factors/kplus_20.json"
+  },
+  {
+   "id": 157,
+   "name": "ivol_60_mkt",
+   "category": "低波动因子",
+   "hypothesis_tag": "公开因子库-低波动",
+   "source_type": "公开因子库",
+   "hit_type": "factor_mining",
+   "hit_type_reason": "title:因子",
+   "is_factor_research": true,
+   "direction": "positive",
+   "direction_basis": "catalog 自报复现实测 IC=0.0705（ICIR=0.2844, t=8.42），方向按 IC 符号记为 positive",
+   "calc_expr": "STD(RESIDUAL(daily_return, index_return, 60), 60) * 252 ^ 0.5",
+   "raw_formula": "std60(OLS残差: r_i ~ r_CSI300)×√252",
+   "normalized_formula": "STD(RESIDUAL(daily_return, index_return, 60), 60) * 252 ^ 0.5",
+   "definition": "std60(OLS残差: r_i ~ r_CSI300)×√252",
+   "financial_logic": "市场模型特质波动率：个股日收益对沪深300日收益回归，取过去60日 OLS 残差的标准差并年化（×√252）。残差波动越小时，个股特有风险越小。catalog 口径：std60(OLS残差: daily_return ~ index_return)×√252。",
+   "variables": [
+    {
+     "symbol": "daily_return",
+     "meaning": "复权日收益率"
+    },
+    {
+     "symbol": "index_return",
+     "meaning": "沪深300指数日收益率"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "2020–2026（catalog 自报复现：CSI300 真实面板，deterministic_validation）",
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog",
+   "authors_institution": "Hanming-C (GitHub factor-catalog)",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "screening_status": "needs_human_review",
+   "dict_tier": "candidate",
+   "review_reasons": [
+    "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
+   ],
+   "open_issues": [
+    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
+    "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：style_r2,residual_ic",
+    "点时规则：catalog 注明「t日收盘后可得」",
+    "catalog 实施注意：单因子市场模型口径（非FF3）；用于补全库内缺数据源的IVOL_60；高风格暴露预期"
+   ],
+   "metrics": {
+    "ic_mean": 0.0705,
+    "rank_ic_mean": null,
+    "icir": 0.2844,
+    "t_stat": 8.42,
+    "ls_return": null,
+    "quote": "catalog_dictionary_1125.csv（factor=IVOL_60_MKT）: ic=0.0705, t=8.42, icir=0.2844, net=0.0364, evidence=本库实测（真实A股面板 2020–2026）"
+   },
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.88,
+   "review_priority": "P1",
+   "std_status": "ok",
+   "std_in_panel": true,
+   "std_fields": [
+    "daily_return"
+   ],
+   "std_formula": "STD(RESIDUAL(daily_return, index_return, 60), 60) * 252 ^ 0.5",
+   "frozen_version": "catalog_definition",
+   "frozen_at": "2026-12-23T02:51:57Z",
+   "record_sha256": "6789c19719888876",
+   "frozen_file": "factors/ivol_60_mkt.json"
   }
  ],
  "papers": [
@@ -9072,10 +9143,10 @@
   }
  ],
  "stats": {
-  "n_factors": 134,
+  "n_factors": 135,
   "n_categories": 9,
   "n_sources": 50,
-  "n_review_open": 86,
+  "n_review_open": 87,
   "n_runs": 4
  },
  "tracking": [
