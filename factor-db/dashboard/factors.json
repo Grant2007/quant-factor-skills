@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 08:13 UTC",
+ "generated_at": "2026-12-23 08:24 UTC",
  "dictionary": {
   "total": 135,
   "categories": {
@@ -127,7 +127,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "8ad2be314b484e30",
-   "frozen_file": "factors/book_to_price.json"
+   "frozen_file": "factors/book_to_price.json",
+   "duplicate_of": null
   },
   {
    "id": 2,
@@ -197,7 +198,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "c6367fdb8b8b4c18",
-   "frozen_file": "factors/sales_to_price.json"
+   "frozen_file": "factors/sales_to_price.json",
+   "duplicate_of": null
   },
   {
    "id": 3,
@@ -267,7 +269,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "a47839856672b844",
-   "frozen_file": "factors/earnings_yield.json"
+   "frozen_file": "factors/earnings_yield.json",
+   "duplicate_of": null
   },
   {
    "id": 4,
@@ -337,7 +340,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "df6893bb90f178b4",
-   "frozen_file": "factors/dividend_yield.json"
+   "frozen_file": "factors/dividend_yield.json",
+   "duplicate_of": null
   },
   {
    "id": 5,
@@ -408,7 +412,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "64a38f60b61572c0",
-   "frozen_file": "factors/roa.json"
+   "frozen_file": "factors/roa.json",
+   "duplicate_of": null
   },
   {
    "id": 6,
@@ -479,7 +484,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "78aa6fd5680d69f6",
-   "frozen_file": "factors/roe.json"
+   "frozen_file": "factors/roe.json",
+   "duplicate_of": null
   },
   {
    "id": 7,
@@ -549,7 +555,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "156846950a39ef53",
-   "frozen_file": "factors/gross_margin.json"
+   "frozen_file": "factors/gross_margin.json",
+   "duplicate_of": null
   },
   {
    "id": 8,
@@ -619,7 +626,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "d929a4513eb21220",
-   "frozen_file": "factors/net_margin.json"
+   "frozen_file": "factors/net_margin.json",
+   "duplicate_of": null
   },
   {
    "id": 9,
@@ -689,7 +697,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "9945aca5bac1ccc4",
-   "frozen_file": "factors/asset_turnover.json"
+   "frozen_file": "factors/asset_turnover.json",
+   "duplicate_of": null
   },
   {
    "id": 10,
@@ -759,7 +768,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "1091191b4e5e8c5c",
-   "frozen_file": "factors/cfo_to_net_income.json"
+   "frozen_file": "factors/cfo_to_net_income.json",
+   "duplicate_of": null
   },
   {
    "id": 11,
@@ -826,7 +836,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "1be2c9724ecde9cc",
-   "frozen_file": "factors/percent_accruals.json"
+   "frozen_file": "factors/percent_accruals.json",
+   "duplicate_of": null
   },
   {
    "id": 12,
@@ -896,7 +907,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "3e8a97f7596f02c3",
-   "frozen_file": "factors/receivables_to_profit.json"
+   "frozen_file": "factors/receivables_to_profit.json",
+   "duplicate_of": null
   },
   {
    "id": 13,
@@ -971,7 +983,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "722fe8bc2c65bd16",
-   "frozen_file": "factors/working_capital_to_sales.json"
+   "frozen_file": "factors/working_capital_to_sales.json",
+   "duplicate_of": null
   },
   {
    "id": 14,
@@ -1036,7 +1049,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "67edc9600be50d49",
-   "frozen_file": "factors/sales_growth.json"
+   "frozen_file": "factors/sales_growth.json",
+   "duplicate_of": null
   },
   {
    "id": 15,
@@ -1101,7 +1115,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "1a494e16cc05be96",
-   "frozen_file": "factors/earnings_growth.json"
+   "frozen_file": "factors/earnings_growth.json",
+   "duplicate_of": null
   },
   {
    "id": 16,
@@ -1166,7 +1181,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "c565a82e3238d5b9",
-   "frozen_file": "factors/asset_growth.json"
+   "frozen_file": "factors/asset_growth.json",
+   "duplicate_of": null
   },
   {
    "id": 17,
@@ -1231,7 +1247,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "7b58feb55b52bdd6",
-   "frozen_file": "factors/delta_gross_margin.json"
+   "frozen_file": "factors/delta_gross_margin.json",
+   "duplicate_of": null
   },
   {
    "id": 18,
@@ -1297,7 +1314,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "2655820c86d9cfab",
-   "frozen_file": "factors/standardized_earnings_surprise.json"
+   "frozen_file": "factors/standardized_earnings_surprise.json",
+   "duplicate_of": null
   },
   {
    "id": 19,
@@ -1360,7 +1378,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "3b3c29df2dc8767d",
-   "frozen_file": "factors/earnings_variability.json"
+   "frozen_file": "factors/earnings_variability.json",
+   "duplicate_of": null
   },
   {
    "id": 20,
@@ -1430,7 +1449,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "8f8ebdf593821719",
-   "frozen_file": "factors/market_beta.json"
+   "frozen_file": "factors/market_beta.json",
+   "duplicate_of": null
   },
   {
    "id": 21,
@@ -1500,7 +1520,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "14cf84db391afe21",
-   "frozen_file": "factors/debt_to_asset.json"
+   "frozen_file": "factors/debt_to_asset.json",
+   "duplicate_of": null
   },
   {
    "id": 22,
@@ -1570,7 +1591,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "7fedeadea09819f5",
-   "frozen_file": "factors/current_ratio.json"
+   "frozen_file": "factors/current_ratio.json",
+   "duplicate_of": null
   },
   {
    "id": 23,
@@ -1634,7 +1656,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "e9d8ed1fded696c5",
-   "frozen_file": "factors/momentum_12_1.json"
+   "frozen_file": "factors/momentum_12_1.json",
+   "duplicate_of": null
   },
   {
    "id": 24,
@@ -1698,7 +1721,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "ab3b9ef1c58c79b2",
-   "frozen_file": "factors/reversal_1m.json"
+   "frozen_file": "factors/reversal_1m.json",
+   "duplicate_of": null
   },
   {
    "id": 25,
@@ -1765,7 +1789,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "21107e23c294f40e",
-   "frozen_file": "factors/bollinger_zscore.json"
+   "frozen_file": "factors/bollinger_zscore.json",
+   "duplicate_of": null
   },
   {
    "id": 26,
@@ -1828,7 +1853,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "833bb729992f8437",
-   "frozen_file": "factors/ppo.json"
+   "frozen_file": "factors/ppo.json",
+   "duplicate_of": null
   },
   {
    "id": 27,
@@ -1892,7 +1918,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "53adbff20ddf0c38",
-   "frozen_file": "factors/lottery_max.json"
+   "frozen_file": "factors/lottery_max.json",
+   "duplicate_of": null
   },
   {
    "id": 28,
@@ -1958,7 +1985,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "61de67d9caf5a4af",
-   "frozen_file": "factors/inter_bp_mom.json"
+   "frozen_file": "factors/inter_bp_mom.json",
+   "duplicate_of": null
   },
   {
    "id": 29,
@@ -2024,7 +2052,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "1f646d2bc19a611a",
-   "frozen_file": "factors/inter_bp_roa.json"
+   "frozen_file": "factors/inter_bp_roa.json",
+   "duplicate_of": null
   },
   {
    "id": 30,
@@ -2090,7 +2119,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "6443d07310677dc2",
-   "frozen_file": "factors/inter_bp_gm.json"
+   "frozen_file": "factors/inter_bp_gm.json",
+   "duplicate_of": null
   },
   {
    "id": 31,
@@ -2158,7 +2188,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "2132aed874d64602",
-   "frozen_file": "factors/inter_gm_turnover.json"
+   "frozen_file": "factors/inter_gm_turnover.json",
+   "duplicate_of": null
   },
   {
    "id": 32,
@@ -2224,7 +2255,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "143c5a00027aace0",
-   "frozen_file": "factors/inter_beta_max.json"
+   "frozen_file": "factors/inter_beta_max.json",
+   "duplicate_of": null
   },
   {
    "id": 33,
@@ -2290,7 +2322,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "84797f2db5e1eefa",
-   "frozen_file": "factors/inter_mom_rev.json"
+   "frozen_file": "factors/inter_mom_rev.json",
+   "duplicate_of": null
   },
   {
    "id": 34,
@@ -2359,7 +2392,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "991607360d1e688e",
-   "frozen_file": "factors/inter_mom_sue.json"
+   "frozen_file": "factors/inter_mom_sue.json",
+   "duplicate_of": null
   },
   {
    "id": 35,
@@ -2428,7 +2462,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "5aa7102dfb4ee9a5",
-   "frozen_file": "factors/inter_max_strev.json"
+   "frozen_file": "factors/inter_max_strev.json",
+   "duplicate_of": null
   },
   {
    "id": 36,
@@ -2494,7 +2529,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "26459993edea0b72",
-   "frozen_file": "factors/inter_mom_epsvol.json"
+   "frozen_file": "factors/inter_mom_epsvol.json",
+   "duplicate_of": null
   },
   {
    "id": 37,
@@ -2560,7 +2596,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "7394a45ade4fd3e3",
-   "frozen_file": "factors/inter_bp_sg.json"
+   "frozen_file": "factors/inter_bp_sg.json",
+   "duplicate_of": null
   },
   {
    "id": 38,
@@ -2626,7 +2663,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "a34b3abd71949a15",
-   "frozen_file": "factors/inter_sue_epsvol.json"
+   "frozen_file": "factors/inter_sue_epsvol.json",
+   "duplicate_of": null
   },
   {
    "id": 39,
@@ -2692,7 +2730,8 @@
    "frozen_version": "standard_definition_from_name",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "ae7762534869e49b",
-   "frozen_file": "factors/inter_bp_cfo.json"
+   "frozen_file": "factors/inter_bp_cfo.json",
+   "duplicate_of": null
   },
   {
    "id": 40,
@@ -2760,7 +2799,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "2fd64e302a595405",
-   "frozen_file": "factors/lex_momentum.json"
+   "frozen_file": "factors/lex_momentum.json",
+   "duplicate_of": null
   },
   {
    "id": 41,
@@ -2828,7 +2868,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "b8f14462d4dec397",
-   "frozen_file": "factors/lex_realized_vol.json"
+   "frozen_file": "factors/lex_realized_vol.json",
+   "duplicate_of": null
   },
   {
    "id": 42,
@@ -2896,7 +2937,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "ea7bae7a887bd3c8",
-   "frozen_file": "factors/lex_trend_slope.json"
+   "frozen_file": "factors/lex_trend_slope.json",
+   "duplicate_of": null
   },
   {
    "id": 43,
@@ -2964,7 +3006,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "eecc5dca4a58d6ae",
-   "frozen_file": "factors/lex_trend_strength.json"
+   "frozen_file": "factors/lex_trend_strength.json",
+   "duplicate_of": null
   },
   {
    "id": 44,
@@ -3038,7 +3081,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "3859e00392031733",
-   "frozen_file": "factors/lex_range_position.json"
+   "frozen_file": "factors/lex_range_position.json",
+   "duplicate_of": null
   },
   {
    "id": 45,
@@ -3102,7 +3146,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "3a379497d62a7246",
-   "frozen_file": "factors/lex_updown_balance.json"
+   "frozen_file": "factors/lex_updown_balance.json",
+   "duplicate_of": null
   },
   {
    "id": 46,
@@ -3170,7 +3215,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "13825ed56bd9f3c1",
-   "frozen_file": "factors/lex_return_balance.json"
+   "frozen_file": "factors/lex_return_balance.json",
+   "duplicate_of": null
   },
   {
    "id": 47,
@@ -3238,7 +3284,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "c6ddaf96a7c99b30",
-   "frozen_file": "factors/lex_relative_volume.json"
+   "frozen_file": "factors/lex_relative_volume.json",
+   "duplicate_of": null
   },
   {
    "id": 48,
@@ -3306,7 +3353,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "e88c9a0449d604b2",
-   "frozen_file": "factors/lex_volume_variability.json"
+   "frozen_file": "factors/lex_volume_variability.json",
+   "duplicate_of": null
   },
   {
    "id": 49,
@@ -3374,7 +3422,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "f540795e12540134",
-   "frozen_file": "factors/lex_volume_trend.json"
+   "frozen_file": "factors/lex_volume_trend.json",
+   "duplicate_of": null
   },
   {
    "id": 50,
@@ -3447,7 +3496,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "b20351d08ca91c08",
-   "frozen_file": "factors/lex_price_volume_confirmation.json"
+   "frozen_file": "factors/lex_price_volume_confirmation.json",
+   "duplicate_of": null
   },
   {
    "id": 51,
@@ -3512,7 +3562,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "105ca000212fd07d",
-   "frozen_file": "factors/audit_book_to_price.json"
+   "frozen_file": "factors/audit_book_to_price.json",
+   "duplicate_of": null
   },
   {
    "id": 52,
@@ -3578,7 +3629,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "538493cb64e1da04",
-   "frozen_file": "factors/audit_earnings_yield.json"
+   "frozen_file": "factors/audit_earnings_yield.json",
+   "duplicate_of": null
   },
   {
    "id": 53,
@@ -3648,7 +3700,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "a75efe08da6d5d32",
-   "frozen_file": "factors/audit_dividend_yield.json"
+   "frozen_file": "factors/audit_dividend_yield.json",
+   "duplicate_of": null
   },
   {
    "id": 54,
@@ -3711,7 +3764,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "c276312ddc59f601",
-   "frozen_file": "factors/audit_mom_12_1.json"
+   "frozen_file": "factors/audit_mom_12_1.json",
+   "duplicate_of": null
   },
   {
    "id": 55,
@@ -3774,7 +3828,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "61e6969ee5c8c8a5",
-   "frozen_file": "factors/audit_mom_6_1.json"
+   "frozen_file": "factors/audit_mom_6_1.json",
+   "duplicate_of": null
   },
   {
    "id": 56,
@@ -3837,7 +3892,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "d8994c1086e74aac",
-   "frozen_file": "factors/audit_reversal_1m.json"
+   "frozen_file": "factors/audit_reversal_1m.json",
+   "duplicate_of": null
   },
   {
    "id": 57,
@@ -3900,7 +3956,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "d8efda25b6ab66ca",
-   "frozen_file": "factors/audit_low_volatility.json"
+   "frozen_file": "factors/audit_low_volatility.json",
+   "duplicate_of": null
   },
   {
    "id": 58,
@@ -3963,7 +4020,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "d5435dbf52ef54d5",
-   "frozen_file": "factors/audit_small_size.json"
+   "frozen_file": "factors/audit_small_size.json",
+   "duplicate_of": null
   },
   {
    "id": 59,
@@ -4028,7 +4086,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "7713c0ba4c146a6a",
-   "frozen_file": "factors/audit_low_turnover.json"
+   "frozen_file": "factors/audit_low_turnover.json",
+   "duplicate_of": null
   },
   {
    "id": 60,
@@ -4092,7 +4151,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "4b1e2eb03dd63280",
-   "frozen_file": "factors/mo_pe.json"
+   "frozen_file": "factors/mo_pe.json",
+   "duplicate_of": null
   },
   {
    "id": 61,
@@ -4156,7 +4216,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "0921915b13417fe2",
-   "frozen_file": "factors/mo_pb.json"
+   "frozen_file": "factors/mo_pb.json",
+   "duplicate_of": null
   },
   {
    "id": 62,
@@ -4220,7 +4281,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "a78a09f6b7634551",
-   "frozen_file": "factors/mo_ps.json"
+   "frozen_file": "factors/mo_ps.json",
+   "duplicate_of": null
   },
   {
    "id": 63,
@@ -4284,7 +4346,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "46c1a79156dedd04",
-   "frozen_file": "factors/mo_pcf.json"
+   "frozen_file": "factors/mo_pcf.json",
+   "duplicate_of": null
   },
   {
    "id": 64,
@@ -4349,7 +4412,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T08:12:39Z",
    "record_sha256": "21a7dbf77cdad830",
-   "frozen_file": "factors/mo_return.json"
+   "frozen_file": "factors/mo_return.json",
+   "duplicate_of": "reversal_1m"
   },
   {
    "id": 65,
@@ -4414,7 +4478,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T08:12:39Z",
    "record_sha256": "94d1ca0ee404ac36",
-   "frozen_file": "factors/mo_turnover.json"
+   "frozen_file": "factors/mo_turnover.json",
+   "duplicate_of": "turnover_20"
   },
   {
    "id": 66,
@@ -4478,7 +4543,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "26b2bdb095525588",
-   "frozen_file": "factors/mo_volatility.json"
+   "frozen_file": "factors/mo_volatility.json",
+   "duplicate_of": null
   },
   {
    "id": 67,
@@ -4542,7 +4608,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "32ed587611b96d6f",
-   "frozen_file": "factors/mo_mom_3m.json"
+   "frozen_file": "factors/mo_mom_3m.json",
+   "duplicate_of": null
   },
   {
    "id": 68,
@@ -4606,7 +4673,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "812c66f224e82d24",
-   "frozen_file": "factors/mo_mom_6m.json"
+   "frozen_file": "factors/mo_mom_6m.json",
+   "duplicate_of": null
   },
   {
    "id": 69,
@@ -4670,7 +4738,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "72f4377cab642f90",
-   "frozen_file": "factors/mo_mom_12m.json"
+   "frozen_file": "factors/mo_mom_12m.json",
+   "duplicate_of": null
   },
   {
    "id": 70,
@@ -4734,7 +4803,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "18c78c03e8bdd1bd",
-   "frozen_file": "factors/mo_roe.json"
+   "frozen_file": "factors/mo_roe.json",
+   "duplicate_of": null
   },
   {
    "id": 71,
@@ -4796,7 +4866,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "9157d159a62d9e04",
-   "frozen_file": "factors/mo_np_margin.json"
+   "frozen_file": "factors/mo_np_margin.json",
+   "duplicate_of": null
   },
   {
    "id": 72,
@@ -4860,7 +4931,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "ae3529c37cb26337",
-   "frozen_file": "factors/mo_log_mcap.json"
+   "frozen_file": "factors/mo_log_mcap.json",
+   "duplicate_of": null
   },
   {
    "id": 73,
@@ -4924,7 +4996,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "3b87b1ddf3008645",
-   "frozen_file": "factors/macd.json"
+   "frozen_file": "factors/macd.json",
+   "duplicate_of": null
   },
   {
    "id": 74,
@@ -4986,7 +5059,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "8c6bed26c6af022d",
-   "frozen_file": "factors/rsi.json"
+   "frozen_file": "factors/rsi.json",
+   "duplicate_of": null
   },
   {
    "id": 75,
@@ -5060,7 +5134,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "85e12e2b1ac85540",
-   "frozen_file": "factors/kdj.json"
+   "frozen_file": "factors/kdj.json",
+   "duplicate_of": null
   },
   {
    "id": 76,
@@ -5131,7 +5206,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "c324ae5550f5fcde",
-   "frozen_file": "factors/dividend_yield_rankic.json"
+   "frozen_file": "factors/dividend_yield_rankic.json",
+   "duplicate_of": null
   },
   {
    "id": 77,
@@ -5211,7 +5287,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "984c305177a28478",
-   "frozen_file": "factors/price_to_sales_ttm.json"
+   "frozen_file": "factors/price_to_sales_ttm.json",
+   "duplicate_of": null
   },
   {
    "id": 78,
@@ -5287,7 +5364,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T10:01:13Z",
    "record_sha256": "0a508debc4b04813",
-   "frozen_file": "factors/dw_rpv.json"
+   "frozen_file": "factors/dw_rpv.json",
+   "duplicate_of": null
   },
   {
    "id": 79,
@@ -5356,7 +5434,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "c564470c0a425beb",
-   "frozen_file": "factors/dw_gtr.json"
+   "frozen_file": "factors/dw_gtr.json",
+   "duplicate_of": null
   },
   {
    "id": 80,
@@ -5427,7 +5506,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "8286282d8ab432f6",
-   "frozen_file": "factors/dw_utd.json"
+   "frozen_file": "factors/dw_utd.json",
+   "duplicate_of": null
   },
   {
    "id": 81,
@@ -5500,7 +5580,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "5572caf77f24587e",
-   "frozen_file": "factors/dw_momentum_volume_adjusted.json"
+   "frozen_file": "factors/dw_momentum_volume_adjusted.json",
+   "duplicate_of": null
   },
   {
    "id": 82,
@@ -5578,7 +5659,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-23T08:12:39Z",
    "record_sha256": "076dd25136bbce42",
-   "frozen_file": "factors/dw_candle_five_price_proxy.json"
+   "frozen_file": "factors/dw_candle_five_price_proxy.json",
+   "duplicate_of": "kplus_20"
   },
   {
    "id": 83,
@@ -5644,7 +5726,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "7f35f390ec5c7e14",
-   "frozen_file": "factors/dw_e2e_fundamental_nn.json"
+   "frozen_file": "factors/dw_e2e_fundamental_nn.json",
+   "duplicate_of": null
   },
   {
    "id": 84,
@@ -5713,7 +5796,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "97eda3fa6854acc2",
-   "frozen_file": "factors/ct_state_regression_relative_advantage.json"
+   "frozen_file": "factors/ct_state_regression_relative_advantage.json",
+   "duplicate_of": null
   },
   {
    "id": 85,
@@ -5778,7 +5862,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "19f4cd3e534545b1",
-   "frozen_file": "factors/hf_dividend_multi_factor_score.json"
+   "frozen_file": "factors/hf_dividend_multi_factor_score.json",
+   "duplicate_of": null
   },
   {
    "id": 86,
@@ -5845,7 +5930,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "78aa95b553293d31",
-   "frozen_file": "factors/ky_smart_money_factor.json"
+   "frozen_file": "factors/ky_smart_money_factor.json",
+   "duplicate_of": null
   },
   {
    "id": 88,
@@ -5922,7 +6008,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "2949819697f56260",
-   "frozen_file": "factors/hibor_924f158e.json"
+   "frozen_file": "factors/hibor_924f158e.json",
+   "duplicate_of": null
   },
   {
    "id": 89,
@@ -5985,7 +6072,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "222bd86231136771",
-   "frozen_file": "factors/hibor_f751d0a4.json"
+   "frozen_file": "factors/hibor_f751d0a4.json",
+   "duplicate_of": null
   },
   {
    "id": 91,
@@ -6061,7 +6149,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "0fd3dbbd6204b503",
-   "frozen_file": "factors/hibor_d6d7fee4.json"
+   "frozen_file": "factors/hibor_d6d7fee4.json",
+   "duplicate_of": null
   },
   {
    "id": 92,
@@ -6143,7 +6232,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T07:32:06Z",
    "record_sha256": "5bdddac3d5d5982e",
-   "frozen_file": "factors/hibor_6cebfdfe.json"
+   "frozen_file": "factors/hibor_6cebfdfe.json",
+   "duplicate_of": null
   },
   {
    "id": 93,
@@ -6225,7 +6315,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "b2b53f9a44cc9c06",
-   "frozen_file": "factors/hibor_ad6e2bdf.json"
+   "frozen_file": "factors/hibor_ad6e2bdf.json",
+   "duplicate_of": null
   },
   {
    "id": 96,
@@ -6288,7 +6379,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "c0e6e0a479dd1383",
-   "frozen_file": "factors/hibor_7fca5139.json"
+   "frozen_file": "factors/hibor_7fca5139.json",
+   "duplicate_of": null
   },
   {
    "id": 100,
@@ -6351,7 +6443,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T07:02:16Z",
    "record_sha256": "4ccc9f421e923485",
-   "frozen_file": "factors/hibor_3e41f407.json"
+   "frozen_file": "factors/hibor_3e41f407.json",
+   "duplicate_of": null
   },
   {
    "id": 101,
@@ -6414,7 +6507,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "7b82189cd30bce0a",
-   "frozen_file": "factors/hibor_9006f52d.json"
+   "frozen_file": "factors/hibor_9006f52d.json",
+   "duplicate_of": null
   },
   {
    "id": 103,
@@ -6477,7 +6571,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "408ed921d7e13cf3",
-   "frozen_file": "factors/hibor_55a9c538.json"
+   "frozen_file": "factors/hibor_55a9c538.json",
+   "duplicate_of": null
   },
   {
    "id": 112,
@@ -6540,7 +6635,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "740882903889aa03",
-   "frozen_file": "factors/hibor_2ac8fb20.json"
+   "frozen_file": "factors/hibor_2ac8fb20.json",
+   "duplicate_of": null
   },
   {
    "id": 118,
@@ -6617,7 +6713,8 @@
    "frozen_version": "paper_definition",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "f36685175c2b3ce1",
-   "frozen_file": "factors/hibor_8865bfb1.json"
+   "frozen_file": "factors/hibor_8865bfb1.json",
+   "duplicate_of": null
   },
   {
    "id": 120,
@@ -6680,7 +6777,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "49b0f22a9a6aa0c4",
-   "frozen_file": "factors/hibor_45ca8e9d.json"
+   "frozen_file": "factors/hibor_45ca8e9d.json",
+   "duplicate_of": null
   },
   {
    "id": 121,
@@ -6743,7 +6841,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:59:32Z",
    "record_sha256": "12bc6efa4e65ed55",
-   "frozen_file": "factors/hibor_8bebef30.json"
+   "frozen_file": "factors/hibor_8bebef30.json",
+   "duplicate_of": null
   },
   {
    "id": 122,
@@ -6806,7 +6905,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "1ae5d8a61f0d39ca",
-   "frozen_file": "factors/hibor_d0c3382f.json"
+   "frozen_file": "factors/hibor_d0c3382f.json",
+   "duplicate_of": null
   },
   {
    "id": 123,
@@ -6869,7 +6969,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "0c3382267d3c434b",
-   "frozen_file": "factors/hibor_2df0d385.json"
+   "frozen_file": "factors/hibor_2df0d385.json",
+   "duplicate_of": null
   },
   {
    "id": 124,
@@ -6932,7 +7033,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "317780dcc2c98d70",
-   "frozen_file": "factors/hibor_b354f3dc.json"
+   "frozen_file": "factors/hibor_b354f3dc.json",
+   "duplicate_of": null
   },
   {
    "id": 125,
@@ -6995,7 +7097,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:52:54Z",
    "record_sha256": "114f715463fc4de4",
-   "frozen_file": "factors/hibor_604126a9.json"
+   "frozen_file": "factors/hibor_604126a9.json",
+   "duplicate_of": null
   },
   {
    "id": 126,
@@ -7058,7 +7161,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "49bbdd911f674627",
-   "frozen_file": "factors/hibor_7655819b.json"
+   "frozen_file": "factors/hibor_7655819b.json",
+   "duplicate_of": null
   },
   {
    "id": 127,
@@ -7121,7 +7225,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "fc68b86483175c18",
-   "frozen_file": "factors/hibor_97bfeca7.json"
+   "frozen_file": "factors/hibor_97bfeca7.json",
+   "duplicate_of": null
   },
   {
    "id": 128,
@@ -7184,7 +7289,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "ec98b3901053fdd8",
-   "frozen_file": "factors/hibor_137936ad.json"
+   "frozen_file": "factors/hibor_137936ad.json",
+   "duplicate_of": null
   },
   {
    "id": 129,
@@ -7247,7 +7353,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:59:32Z",
    "record_sha256": "e4d02783101f52e1",
-   "frozen_file": "factors/hibor_dff4debb.json"
+   "frozen_file": "factors/hibor_dff4debb.json",
+   "duplicate_of": null
   },
   {
    "id": 130,
@@ -7310,7 +7417,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:59:32Z",
    "record_sha256": "c8db9eea00af458f",
-   "frozen_file": "factors/hibor_c2e9bfc0.json"
+   "frozen_file": "factors/hibor_c2e9bfc0.json",
+   "duplicate_of": null
   },
   {
    "id": 131,
@@ -7373,7 +7481,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "7ab6dc0420b1fbe8",
-   "frozen_file": "factors/hibor_34fa0816.json"
+   "frozen_file": "factors/hibor_34fa0816.json",
+   "duplicate_of": null
   },
   {
    "id": 132,
@@ -7436,7 +7545,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "765db55aa508df26",
-   "frozen_file": "factors/hibor_d9b189f6.json"
+   "frozen_file": "factors/hibor_d9b189f6.json",
+   "duplicate_of": null
   },
   {
    "id": 133,
@@ -7499,7 +7609,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "07bc0e5c79481542",
-   "frozen_file": "factors/hibor_2649a08c.json"
+   "frozen_file": "factors/hibor_2649a08c.json",
+   "duplicate_of": null
   },
   {
    "id": 134,
@@ -7562,7 +7673,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:52:54Z",
    "record_sha256": "1c0fc8727febfd7d",
-   "frozen_file": "factors/hibor_91b6d593.json"
+   "frozen_file": "factors/hibor_91b6d593.json",
+   "duplicate_of": null
   },
   {
    "id": 135,
@@ -7625,7 +7737,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "0b3e85a1511b7b41",
-   "frozen_file": "factors/hibor_d1a4b074.json"
+   "frozen_file": "factors/hibor_d1a4b074.json",
+   "duplicate_of": null
   },
   {
    "id": 136,
@@ -7688,7 +7801,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:59:32Z",
    "record_sha256": "5201b12dddf0f7d2",
-   "frozen_file": "factors/hibor_54649b0a.json"
+   "frozen_file": "factors/hibor_54649b0a.json",
+   "duplicate_of": null
   },
   {
    "id": 137,
@@ -7751,7 +7865,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "e3c61fa75a2397fa",
-   "frozen_file": "factors/hibor_996c1e27.json"
+   "frozen_file": "factors/hibor_996c1e27.json",
+   "duplicate_of": null
   },
   {
    "id": 138,
@@ -7814,7 +7929,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "8edec11e736df285",
-   "frozen_file": "factors/hibor_ae1177c9.json"
+   "frozen_file": "factors/hibor_ae1177c9.json",
+   "duplicate_of": null
   },
   {
    "id": 139,
@@ -7877,7 +7993,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:59:32Z",
    "record_sha256": "34c09a19e5f5fd6a",
-   "frozen_file": "factors/hibor_e809c129.json"
+   "frozen_file": "factors/hibor_e809c129.json",
+   "duplicate_of": null
   },
   {
    "id": 140,
@@ -7940,7 +8057,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "85fccac5ffd6e966",
-   "frozen_file": "factors/hibor_9e3cd76e.json"
+   "frozen_file": "factors/hibor_9e3cd76e.json",
+   "duplicate_of": null
   },
   {
    "id": 141,
@@ -8003,7 +8121,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "c238764f0328a5c3",
-   "frozen_file": "factors/hibor_e1ec05e7.json"
+   "frozen_file": "factors/hibor_e1ec05e7.json",
+   "duplicate_of": null
   },
   {
    "id": 142,
@@ -8066,7 +8185,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "e9d2cdd14579ce97",
-   "frozen_file": "factors/hibor_6710cd74.json"
+   "frozen_file": "factors/hibor_6710cd74.json",
+   "duplicate_of": null
   },
   {
    "id": 143,
@@ -8129,7 +8249,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "59346e7289f782ff",
-   "frozen_file": "factors/hibor_35be6f44.json"
+   "frozen_file": "factors/hibor_35be6f44.json",
+   "duplicate_of": null
   },
   {
    "id": 144,
@@ -8192,7 +8313,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:59:32Z",
    "record_sha256": "f9c670747ac8225a",
-   "frozen_file": "factors/hibor_461460d7.json"
+   "frozen_file": "factors/hibor_461460d7.json",
+   "duplicate_of": null
   },
   {
    "id": 145,
@@ -8255,7 +8377,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "e18f22891d3aa424",
-   "frozen_file": "factors/hibor_e75aeec6.json"
+   "frozen_file": "factors/hibor_e75aeec6.json",
+   "duplicate_of": null
   },
   {
    "id": 146,
@@ -8318,7 +8441,8 @@
    "frozen_version": "broker_public_abstract",
    "frozen_at": "2026-12-22T06:48:42Z",
    "record_sha256": "09eae444d3bd0b85",
-   "frozen_file": "factors/hibor_c8aa39d1.json"
+   "frozen_file": "factors/hibor_c8aa39d1.json",
+   "duplicate_of": null
   },
   {
    "id": 147,
@@ -8390,7 +8514,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "1a437102c0711e00",
-   "frozen_file": "factors/amihud_20.json"
+   "frozen_file": "factors/amihud_20.json",
+   "duplicate_of": null
   },
   {
    "id": 148,
@@ -8458,7 +8583,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "00030fa5e76ae070",
-   "frozen_file": "factors/turnover_20.json"
+   "frozen_file": "factors/turnover_20.json",
+   "duplicate_of": null
   },
   {
    "id": 149,
@@ -8525,7 +8651,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "df30d46998a98b5b",
-   "frozen_file": "factors/turnover_change.json"
+   "frozen_file": "factors/turnover_change.json",
+   "duplicate_of": null
   },
   {
    "id": 150,
@@ -8592,7 +8719,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "bb93d0b65137d71d",
-   "frozen_file": "factors/turnover_vol_60.json"
+   "frozen_file": "factors/turnover_vol_60.json",
+   "duplicate_of": null
   },
   {
    "id": 151,
@@ -8663,7 +8791,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "25540a67d4f50157",
-   "frozen_file": "factors/nret_20.json"
+   "frozen_file": "factors/nret_20.json",
+   "duplicate_of": null
   },
   {
    "id": 152,
@@ -8736,7 +8865,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "365da43645d4e666",
-   "frozen_file": "factors/intraday_rev_20.json"
+   "frozen_file": "factors/intraday_rev_20.json",
+   "duplicate_of": null
   },
   {
    "id": 153,
@@ -8813,7 +8943,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "2455344b66c89121",
-   "frozen_file": "factors/amplitude_20.json"
+   "frozen_file": "factors/amplitude_20.json",
+   "duplicate_of": null
   },
   {
    "id": 154,
@@ -8890,7 +9021,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "0482d599ca1ac320",
-   "frozen_file": "factors/shadow_ratio_20.json"
+   "frozen_file": "factors/shadow_ratio_20.json",
+   "duplicate_of": null
   },
   {
    "id": 155,
@@ -8972,7 +9104,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "a9a69e7f63e3b1be",
-   "frozen_file": "factors/plus_20.json"
+   "frozen_file": "factors/plus_20.json",
+   "duplicate_of": null
   },
   {
    "id": 156,
@@ -9059,7 +9192,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "6734099f3a59ca13",
-   "frozen_file": "factors/kplus_20.json"
+   "frozen_file": "factors/kplus_20.json",
+   "duplicate_of": null
   },
   {
    "id": 157,
@@ -9130,7 +9264,8 @@
    "frozen_version": "catalog_definition",
    "frozen_at": "2026-12-23T07:52:42Z",
    "record_sha256": "0be46b20fcb12bff",
-   "frozen_file": "factors/ivol_60_mkt.json"
+   "frozen_file": "factors/ivol_60_mkt.json",
+   "duplicate_of": null
   }
  ],
  "papers": [

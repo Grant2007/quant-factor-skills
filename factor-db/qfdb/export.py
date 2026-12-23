@@ -21,6 +21,8 @@ DICT_COLUMNS = [
     "std_status", "std_in_panel", "std_fields", "std_formula",
     # 2026-12-22 ⑥ 正式入库：冻结版本 / 冻结时间 / 记录 sha（来自 factors/LINEAGE.json）
     "frozen_version", "frozen_at", "record_sha256", "frozen_file",
+    # 2026-12-24 十五期：reference_only 的行要看得见它重复了谁（否则状态无解释）
+    "duplicate_of",
 ]
 
 FACTORLAB_COLUMNS = [
@@ -80,6 +82,7 @@ def export_dict_csv(records: List[Dict[str, Any]], path: Path) -> int:
                 # ⑥ 正式入库：冻结信息由 export_all 从 factors/LINEAGE.json 合并进来
                 r.get("frozen_version"), r.get("frozen_at"),
                 r.get("record_sha256"), r.get("frozen_file"),
+                r.get("duplicate_of") or "",
             ])
     return len(records)
 
@@ -116,6 +119,8 @@ def export_factorlab(records: List[Dict[str, Any]], path: Path) -> int:
             "hit_type": r.get("hit_type"),
             "is_factor_research": r.get("is_factor_research"),
             "screening_status": r.get("screening_status"),
+            # 2026-12-24 十五期：reference_only 的副本指向的正本（空 = 不是重复副本）
+            "duplicate_of": r.get("duplicate_of") or "",
         })
     path.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
     return len(rows)

@@ -26,7 +26,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "sales_to_price",
@@ -55,7 +56,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "earnings_yield",
@@ -84,7 +86,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "dividend_yield",
@@ -113,7 +116,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "roa",
@@ -143,7 +147,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "roe",
@@ -173,7 +178,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "gross_margin",
@@ -202,7 +208,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "net_margin",
@@ -231,7 +238,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "asset_turnover",
@@ -260,7 +268,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "cfo_to_net_income",
@@ -289,7 +298,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "percent_accruals",
@@ -315,7 +325,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "receivables_to_profit",
@@ -344,7 +355,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "working_capital_to_sales",
@@ -374,7 +386,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "sales_growth",
@@ -402,7 +415,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "earnings_growth",
@@ -430,7 +444,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "asset_growth",
@@ -458,7 +473,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "delta_gross_margin",
@@ -486,7 +502,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "standardized_earnings_surprise",
@@ -512,7 +529,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "earnings_variability",
@@ -538,7 +556,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "market_beta",
@@ -567,7 +586,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "debt_to_asset",
@@ -596,7 +616,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "current_ratio",
@@ -625,7 +646,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "momentum_12_1",
@@ -653,7 +675,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "reversal_1m",
@@ -681,7 +704,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "bollinger_zscore",
@@ -707,7 +731,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "ppo",
@@ -733,7 +758,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lottery_max",
@@ -761,7 +787,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_bp_mom",
@@ -787,7 +814,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_bp_roa",
@@ -813,7 +841,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_bp_gm",
@@ -839,7 +868,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_gm_turnover",
@@ -867,7 +897,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_beta_max",
@@ -893,7 +924,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_mom_rev",
@@ -919,7 +951,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_mom_sue",
@@ -948,7 +981,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_max_strev",
@@ -977,7 +1011,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_mom_epsvol",
@@ -1003,7 +1038,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_bp_sg",
@@ -1029,7 +1065,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_sue_epsvol",
@@ -1055,7 +1092,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "inter_bp_cfo",
@@ -1081,7 +1119,8 @@
   "source_url": "https://arxiv.org/abs/2607.20168",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_momentum",
@@ -1109,7 +1148,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_realized_vol",
@@ -1137,7 +1177,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_trend_slope",
@@ -1165,7 +1206,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_trend_strength",
@@ -1193,7 +1235,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_range_position",
@@ -1223,7 +1266,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_updown_balance",
@@ -1251,7 +1295,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_return_balance",
@@ -1279,7 +1324,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_relative_volume",
@@ -1307,7 +1353,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_volume_variability",
@@ -1335,7 +1382,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_volume_trend",
@@ -1363,7 +1411,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "lex_price_volume_confirmation",
@@ -1392,7 +1441,8 @@
   "source_url": "https://arxiv.org/abs/2612.23417",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "audit_book_to_price",
@@ -1420,7 +1470,8 @@
   "source_url": "https://arxiv.org/abs/2610.01213",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "audit_earnings_yield",
@@ -1449,7 +1500,8 @@
   "source_url": "https://arxiv.org/abs/2610.01213",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "audit_dividend_yield",
@@ -1478,7 +1530,8 @@
   "source_url": "https://arxiv.org/abs/2610.01213",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "audit_mom_12_1",
@@ -1504,7 +1557,8 @@
   "source_url": "https://arxiv.org/abs/2610.01213",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "audit_mom_6_1",
@@ -1530,7 +1584,8 @@
   "source_url": "https://arxiv.org/abs/2610.01213",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "audit_reversal_1m",
@@ -1556,7 +1611,8 @@
   "source_url": "https://arxiv.org/abs/2610.01213",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "audit_low_volatility",
@@ -1582,7 +1638,8 @@
   "source_url": "https://arxiv.org/abs/2610.01213",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "audit_small_size",
@@ -1608,7 +1665,8 @@
   "source_url": "https://arxiv.org/abs/2610.01213",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "audit_low_turnover",
@@ -1636,7 +1694,8 @@
   "source_url": "https://arxiv.org/abs/2610.01213",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_pe",
@@ -1664,7 +1723,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_pb",
@@ -1692,7 +1752,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_ps",
@@ -1720,7 +1781,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_pcf",
@@ -1748,7 +1810,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_return",
@@ -1776,7 +1839,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "reference_only"
+  "screening_status": "reference_only",
+  "duplicate_of": "reversal_1m"
  },
  {
   "factor_name": "mo_turnover",
@@ -1804,7 +1868,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "reference_only"
+  "screening_status": "reference_only",
+  "duplicate_of": "turnover_20"
  },
  {
   "factor_name": "mo_volatility",
@@ -1832,7 +1897,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_mom_3m",
@@ -1860,7 +1926,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_mom_6m",
@@ -1888,7 +1955,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_mom_12m",
@@ -1916,7 +1984,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_roe",
@@ -1944,7 +2013,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_np_margin",
@@ -1970,7 +2040,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "mo_log_mcap",
@@ -1998,7 +2069,8 @@
   "source_url": "https://arxiv.org/abs/2606.12843",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "macd",
@@ -2026,7 +2098,8 @@
   "source_url": "https://arxiv.org/abs/2510.21147",
   "hit_type": "method",
   "is_factor_research": false,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "rsi",
@@ -2052,7 +2125,8 @@
   "source_url": "https://arxiv.org/abs/2510.21147",
   "hit_type": "method",
   "is_factor_research": false,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "kdj",
@@ -2082,7 +2156,8 @@
   "source_url": "https://arxiv.org/abs/2510.21147",
   "hit_type": "method",
   "is_factor_research": false,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "dividend_yield_rankic",
@@ -2111,7 +2186,8 @@
   "source_url": "https://www.hibor.com.cn/data/787fa4fbf4ce16d424228a9fcc408a9b.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "price_to_sales_ttm",
@@ -2140,7 +2216,8 @@
   "source_url": "https://www.hibor.com.cn/data/613091f969a9462991981d5e53bc1a40.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "dw_rpv",
@@ -2171,7 +2248,8 @@
   "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "dw_gtr",
@@ -2199,7 +2277,8 @@
   "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "dw_utd",
@@ -2229,7 +2308,8 @@
   "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "dw_momentum_volume_adjusted",
@@ -2257,7 +2337,8 @@
   "source_url": "https://www.hibor.com.cn/data/1491c03a1bf6eda964dd86619cdeadb4.html",
   "hit_type": "factor_repro",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "dw_candle_five_price_proxy",
@@ -2289,7 +2370,8 @@
   "source_url": "https://www.hibor.com.cn/data/5dd912d980863ef1d47028c8152240d5.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "reference_only"
+  "screening_status": "reference_only",
+  "duplicate_of": "kplus_20"
  },
  {
   "factor_name": "dw_e2e_fundamental_nn",
@@ -2315,7 +2397,8 @@
   "source_url": "https://www.hibor.com.cn/data/5ed15ec518d31600f3a880f185ee3975.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "ct_state_regression_relative_advantage",
@@ -2341,7 +2424,8 @@
   "source_url": "https://www.hibor.com.cn/data/a251520e36f3e1c08146f1224dd86d37.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hf_dividend_multi_factor_score",
@@ -2367,7 +2451,8 @@
   "source_url": "https://www.hibor.com.cn/data/818046d704d78401a7ecf425a779ca40.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "ky_smart_money_factor",
@@ -2393,7 +2478,8 @@
   "source_url": "https://www.hibor.com.cn/data/82c981ad385a8c625688d4b5d4f89ada.html",
   "hit_type": "method",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_924f158e",
@@ -2424,7 +2510,8 @@
   "source_url": "https://www.hibor.com.cn/data/5340e19b61c04879e0802d2e3b5c3f50.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_f751d0a4",
@@ -2450,7 +2537,8 @@
   "source_url": "https://www.hibor.com.cn/data/f0170191b9cad2d700fd72320edb177f.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_d6d7fee4",
@@ -2480,7 +2568,8 @@
   "source_url": "https://www.hibor.com.cn/data/aab000ae1be7315ed9c1ef4dc705e9dc.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_6cebfdfe",
@@ -2508,7 +2597,8 @@
   "source_url": "https://www.hibor.com.cn/data/37ff645786840dba7f6cd06a80f33a82.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_ad6e2bdf",
@@ -2536,7 +2626,8 @@
   "source_url": "https://www.hibor.com.cn/data/d0dde2d65bd4d5b72bad2b7a10f87167.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_7fca5139",
@@ -2562,7 +2653,8 @@
   "source_url": "https://www.hibor.com.cn/data/58678a8071e63392de21bd889fb54254.html",
   "hit_type": "market_view",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_3e41f407",
@@ -2588,7 +2680,8 @@
   "source_url": "https://www.hibor.com.cn/data/1ecc868126fdbea196a10a7e48877215.html",
   "hit_type": "factor_watch",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_9006f52d",
@@ -2614,7 +2707,8 @@
   "source_url": "https://www.hibor.com.cn/data/1c8746d92d74f01cdca0da46825c5ba2.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_55a9c538",
@@ -2640,7 +2734,8 @@
   "source_url": "https://www.hibor.com.cn/data/f6d521bc3280a7b9641a137625cf7156.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_2ac8fb20",
@@ -2666,7 +2761,8 @@
   "source_url": "https://www.hibor.com.cn/data/c980f6295846f3b22d44a77531bc7054.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_8865bfb1",
@@ -2692,7 +2788,8 @@
   "source_url": "https://www.hibor.com.cn/data/1bffccda706446c1f2c687d9fad04057.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_45ca8e9d",
@@ -2718,7 +2815,8 @@
   "source_url": "https://www.hibor.com.cn/data/e09ec86fecf6bb08d025c37dfbe83162.html",
   "hit_type": "market_view",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_8bebef30",
@@ -2744,7 +2842,8 @@
   "source_url": "https://www.hibor.com.cn/data/6e3cd8990a955391a42df40666471095.html",
   "hit_type": "factor_watch",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_d0c3382f",
@@ -2770,7 +2869,8 @@
   "source_url": "https://www.hibor.com.cn/data/dd96d6a9d4e7dfecc96b5d224929cd9f.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_2df0d385",
@@ -2796,7 +2896,8 @@
   "source_url": "https://www.hibor.com.cn/data/58855bf35247b03ecb802fbd8a506155.html",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_b354f3dc",
@@ -2822,7 +2923,8 @@
   "source_url": "https://www.hibor.com.cn/data/b7a305d0c54b58994035d6188a93111a.html",
   "hit_type": "other",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_604126a9",
@@ -2848,7 +2950,8 @@
   "source_url": "https://www.hibor.com.cn/data/7d3857d87bd02600eb6a0f48e469c24d.html",
   "hit_type": "market_view",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_7655819b",
@@ -2874,7 +2977,8 @@
   "source_url": "https://www.hibor.com.cn/data/47c94d2f908aa97d6a4afad7d3131906.html",
   "hit_type": "market_view",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_97bfeca7",
@@ -2900,7 +3004,8 @@
   "source_url": "https://www.hibor.com.cn/data/e560be38b4df0fcda468f1a1061621ce.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_137936ad",
@@ -2926,7 +3031,8 @@
   "source_url": "https://www.hibor.com.cn/data/d270199996123c3346699227a1d26e69.html",
   "hit_type": "market_view",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_dff4debb",
@@ -2952,7 +3058,8 @@
   "source_url": "https://www.hibor.com.cn/data/ae5236f8b3b74942075e27bc75350b99.html",
   "hit_type": "factor_watch",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_c2e9bfc0",
@@ -2978,7 +3085,8 @@
   "source_url": "https://www.hibor.com.cn/data/bc15b3d5833777032fa2db6147182937.html",
   "hit_type": "factor_watch",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_34fa0816",
@@ -3004,7 +3112,8 @@
   "source_url": "https://www.hibor.com.cn/data/d7d41ed6dffb151cb6405648caddecfe.html",
   "hit_type": "other",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_d9b189f6",
@@ -3030,7 +3139,8 @@
   "source_url": "https://www.hibor.com.cn/data/702f5a96e0d5699595891dcf2dac29af.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_2649a08c",
@@ -3056,7 +3166,8 @@
   "source_url": "https://www.hibor.com.cn/data/1655388beb7d96c8931c3acbcffb49ec.html",
   "hit_type": "other",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_91b6d593",
@@ -3082,7 +3193,8 @@
   "source_url": "https://www.hibor.com.cn/data/412b5ef809e5e6b29a251ae554e50939.html",
   "hit_type": "market_view",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_d1a4b074",
@@ -3108,7 +3220,8 @@
   "source_url": "https://www.hibor.com.cn/data/84f38003c00f8a17bcb96ff1920767f0.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_54649b0a",
@@ -3134,7 +3247,8 @@
   "source_url": "https://www.hibor.com.cn/data/391b936a4118ed3d224524a9830e938b.html",
   "hit_type": "factor_watch",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_996c1e27",
@@ -3160,7 +3274,8 @@
   "source_url": "https://www.hibor.com.cn/data/a5a3c9939b115c56ec15367b458ff8f0.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_ae1177c9",
@@ -3186,7 +3301,8 @@
   "source_url": "https://www.hibor.com.cn/data/60a70eda286f93756b6f425162ea6eb1.html",
   "hit_type": "other",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_e809c129",
@@ -3212,7 +3328,8 @@
   "source_url": "https://www.hibor.com.cn/data/4b9e27a84c35c1290dae1ddb2e008f30.html",
   "hit_type": "factor_watch",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_9e3cd76e",
@@ -3238,7 +3355,8 @@
   "source_url": "https://www.hibor.com.cn/data/1283b6247f95308f4ddc41970ffa57e2.html",
   "hit_type": "market_view",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_e1ec05e7",
@@ -3264,7 +3382,8 @@
   "source_url": "https://www.hibor.com.cn/data/d13ce9ba1cbee98040bd62b1927eb045.html",
   "hit_type": "market_view",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_6710cd74",
@@ -3290,7 +3409,8 @@
   "source_url": "https://www.hibor.com.cn/data/6ba81844ce99dece60664bdacbae56b4.html",
   "hit_type": "other",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_35be6f44",
@@ -3316,7 +3436,8 @@
   "source_url": "https://www.hibor.com.cn/data/51ff86bb1bd1e834bc3a7844d1a9137d.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_461460d7",
@@ -3342,7 +3463,8 @@
   "source_url": "https://www.hibor.com.cn/data/c3ff47f8b90384bc02562cb7d3a39021.html",
   "hit_type": "factor_watch",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_e75aeec6",
@@ -3368,7 +3490,8 @@
   "source_url": "https://www.hibor.com.cn/data/80cee73ef6fa37d2797222c25beeea7d.html",
   "hit_type": "strategy",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "hibor_c8aa39d1",
@@ -3394,7 +3517,8 @@
   "source_url": "https://www.hibor.com.cn/data/7316cd978ef2c28dc5384d08045f5921.html",
   "hit_type": "other",
   "is_factor_research": false,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "amihud_20",
@@ -3423,7 +3547,8 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "turnover_20",
@@ -3451,7 +3576,8 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "turnover_change",
@@ -3479,7 +3605,8 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "turnover_vol_60",
@@ -3507,7 +3634,8 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "nret_20",
@@ -3536,7 +3664,8 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "qualified_candidate"
+  "screening_status": "qualified_candidate",
+  "duplicate_of": ""
  },
  {
   "factor_name": "intraday_rev_20",
@@ -3565,7 +3694,8 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "amplitude_20",
@@ -3595,7 +3725,8 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  },
  {
   "factor_name": "shadow_ratio_20",
@@ -3625,7 +3756,8 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "plus_20",
@@ -3656,7 +3788,8 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "kplus_20",
@@ -3688,7 +3821,8 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "rejected"
+  "screening_status": "rejected",
+  "duplicate_of": ""
  },
  {
   "factor_name": "ivol_60_mkt",
@@ -3716,6 +3850,7 @@
   "source_url": "https://github.com/Hanming-C/factor-catalog",
   "hit_type": "factor_mining",
   "is_factor_research": true,
-  "screening_status": "needs_human_review"
+  "screening_status": "needs_human_review",
+  "duplicate_of": ""
  }
 ]

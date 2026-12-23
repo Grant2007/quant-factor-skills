@@ -72,6 +72,8 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
             "frozen_at": r.get("frozen_at"),
             "record_sha256": r.get("record_sha256"),
             "frozen_file": r.get("frozen_file"),
+            # 2026-12-24 十五期：reference_only 的副本指向的正本（None = 不是重复副本）
+            "duplicate_of": r.get("duplicate_of"),
         })
 
     payload = {
