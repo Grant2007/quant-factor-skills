@@ -2,7 +2,7 @@
 
 生成时间：2026-12-22（`scripts/close_legacy_reviews.py --apply`）
 
-- 当前 open：**85** 行；累计已结案 **187** 行（重跑幂等，closed=0）
+- 当前 open：**45** 行；累计已结案 **187** 行（重跑幂等，closed=0）
 
 ## 1. 历史遗留：因子已定案（rejected / qualified_candidate）仍挂 open
 
@@ -53,6 +53,13 @@
 
 - `mo_mom_6m` vs `mo_mom_3m`：rank_ic -0.007293 ≠ 0.014531
 - `mo_mom_12m` vs `mo_mom_3m`：rank_ic -0.030136 ≠ 0.014531
+
+## 4. 复核理由要「补单因子实证 / 按本地 8 门重算」—— 八门已兑现
+
+累计结案 **48** 行。八门是 `screening_status` 的唯一 true source：
+这些行的理由要求补单因子 IC / 分层检验 / 按 8 门重算，而它们在 `batch_run_2x` 里已经跑过，
+要求已满足，人不必再补。仍未跑八门的（`mo_pe`/`mo_ps`/`mo_pcf` 等 14 行）保持 open。
+
 
 ## 口径
 

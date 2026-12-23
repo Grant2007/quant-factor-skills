@@ -11,6 +11,10 @@
      但八门实测算出的指标向量与 <X> **不同值**（同一面板/参数/构造，同值才算重复）
      → 判为「不重复」，结案（2026-12-24 十一期，配合 gate_duplicate_scan.py）。
 
+  4. 待补「单因子实证」已被八门兑现：复核理由要求「补单因子 IC / 分层检验 / 按本地 8 门
+     重算再定级」，而该因子现在**已有八门结果**（gate_validation.status 非空）
+     → 要求已满足，结案（2026-12-24 十二期）。八门是唯一 true source，人不必再补。
+
 幂等：只对 resolved=0 的行动；重跑第二遍 changed=0。
 不改 screening_status、不改 factor_dict.json（这一步只管队列卫生）。
 
@@ -33,6 +37,8 @@ OUT = ROOT / "data" / "raw" / "review_queue_cleanup.md"
 
 STALE_FORMULA_REASON = "未给出该特征的显式公式"
 DUP_SUSPECT_REASON = "疑似与既有"
+# 4) 复核理由要求「补单因子实证 / 按本地 8 门重算」，但八门其实已经跑过
+GATE_WANTED_REASONS = ("需补单因子 IC", "单因子回测校准", "单因子IC缺失", "需按本地 8 门重算")
 # 八门指标向量里用来判「是不是同一个信号」的字段（与 gate_duplicate_scan.py 同源）
 GATE_VEC = ("rank_ic_mean", "rank_ic_t", "net_annualized", "style_r2", "retention", "coverage")
 
@@ -102,6 +108,27 @@ def main() -> int:
         (dup_confirmed if v1 == v2 else dup_refuted).append(row)
     dup_refuted_ids = [r["id"] for r in dup_refuted]
 
+    # 4) 复核理由要「补单因子实证 / 按本地 8 门重算」，但八门已经跑过（有 gate_validation）
+    gate_wanted, gate_unmet = [], []
+    for row in con.execute(
+        """SELECT q.id, q.reason, f.factor_name FROM review_queue q
+           JOIN factors f ON f.id = q.factor_id
+           WHERE q.resolved = 0"""
+    ).fetchall():
+        if not any(p in (row["reason"] or "") for p in GATE_WANTED_REASONS):
+            continue
+        gv = (by_name.get(row["factor_name"]) or {}).get("gate_validation") or {}
+        (gate_wanted if gv.get("status") else gate_unmet).append(row)
+    gate_wanted_ids = [r["id"] for r in gate_wanted]
+
+    # 累计口径（从库里现状数）
+    gate_done = [row["factor_name"] for row in con.execute(
+        """SELECT DISTINCT f.factor_name, q.reason FROM review_queue q
+           JOIN factors f ON f.id=q.factor_id WHERE q.resolved=1"""
+    ).fetchall()
+        if any(p in (row["reason"] or "") for p in GATE_WANTED_REASONS)
+        and ((by_name.get(row["factor_name"]) or {}).get("gate_validation") or {}).get("status")]
+
     # 累计口径：从库里现状数（重跑第二遍 closed=0 时报告也不会变空）
     dup_done, dup_reason = [], {}
     for row in con.execute(
@@ -122,12 +149,13 @@ def main() -> int:
     print(f"[3] 疑似重复被八门否证（指标向量不同值）: {len(dup_refuted)} 行 -> {[r['factor_name'] for r in dup_refuted]}")
     if dup_confirmed:
         print(f"    仍是真重复（向量同值，留给 reference_only 决策）: {[r['factor_name'] for r in dup_confirmed]}")
+    print(f"[4] 理由要「补单因子实证/按 8 门重算」但八门已跑: {len(gate_wanted)} 行 -> 结案；仍未跑八门 {len(gate_unmet)} 行")
 
     if not args.apply:
         return 0
 
-    # 三类会有重叠（已 rejected 的因子也可能挂在第 2 类）→ 按 id 去重，避免重复计数
-    ids = list(dict.fromkeys(legacy_ids + stale_ids + dup_refuted_ids))
+    # 四类会有重叠（已 rejected 的因子也可能挂在第 2 类）→ 按 id 去重，避免重复计数
+    ids = list(dict.fromkeys(legacy_ids + stale_ids + dup_refuted_ids + gate_wanted_ids))
     legacy_set = set(legacy_ids)
     stale_only = [r for r in stale if r["id"] not in legacy_set]
     print(f"  第 2 类中不属第 1 类的：{len(stale_only)} 行")
@@ -204,6 +232,15 @@ def main() -> int:
     if dup_confirmed:
         lines.append("")
         lines.append(f"仍是真重复、留给 `reference_only` 决策：{[r['factor_name'] for r in dup_confirmed]}")
+    lines += [
+        "",
+        "## 4. 复核理由要「补单因子实证 / 按本地 8 门重算」—— 八门已兑现",
+        "",
+        f"累计结案 **{len(gate_done)}** 行。八门是 `screening_status` 的唯一 true source：",
+        "这些行的理由要求补单因子 IC / 分层检验 / 按 8 门重算，而它们在 `batch_run_2x` 里已经跑过，",
+        f"要求已满足，人不必再补。仍未跑八门的（`mo_pe`/`mo_ps`/`mo_pcf` 等 {len(gate_unmet)} 行）保持 open。",
+        "",
+    ]
     lines += [
         "",
         "## 口径",
