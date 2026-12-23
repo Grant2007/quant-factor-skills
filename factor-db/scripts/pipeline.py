@@ -65,6 +65,9 @@ STEPS = {
     # 2026-12-23 七期 A 复核：分位收益剖面（只读 panel + factor_values → data/raw/
     # gate_quantile_profile.md）。回答「rank_ic>0 却 gross<0 是不是信号挤在中段」。
     "quantile_profile": ("gate_quantile_profile.py", []),
+    # 2026-12-23 七期 A 收尾：构造实验（等权/市值加权/只做多头/去规模中性化）。
+    # 实测：市值加权全线更差，只做多头能救 3/12 条 -> 空头腿是主要亏损来源。
+    "construction_probe": ("gate_construction_probe.py", []),
     "score": ("../../scripts/score_dict.py", ["--sync-db"]),
     # 2026-12-22 五期：review_queue 卫生（已 rejected 因子仍挂 open 的遗留行 + 理由已过时的行）
     # 只动 review_queue.resolved，不改字典；幂等（只对 resolved=0 操作）。放在 freeze/export
@@ -114,6 +117,7 @@ def main() -> int:
         plan += ["broker", "broker_enrich"]
     plan += ["broker_tracking", "broker_pool", "ingest", "ingest2", "normalize",
              "catalog_gaps", "hit_type", "gate_results", "cost_diag", "quantile_profile",
+             "construction_probe",
              "score", "review_clean", "freeze", "export"]
 
     print("plan:", " -> ".join(plan))
