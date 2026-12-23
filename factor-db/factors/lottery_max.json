@@ -3,9 +3,9 @@
   "factor_name": "lottery_max",
   "slug": "lottery_max",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T10:20:14Z",
+  "frozen_at": "2026-12-23T01:19:49Z",
   "fingerprint": "82e71da463702fb9",
-  "record_sha256": "f782034755d37c2d",
+  "record_sha256": "4a8bb9cb44072371",
   "frozen_file": "factors/lottery_max.json",
   "lineage": {
    "source_type": "高校论文",
@@ -118,7 +118,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_13/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_14/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",

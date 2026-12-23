@@ -24,6 +24,17 @@ QFS = ROOT.parent
 DICT = QFS / "factor_dict.json"
 DEFAULT_BATCH = Path(r"C:\QuantResearch\am-upstream\runtime\l2\batch_run_13\batch_summary.csv")
 
+
+def _latest_batch() -> Path:
+    """Newest `runtime/l2/batch_run*/batch_summary.csv` (by mtime).
+
+    2026-12-22 六期 A: 原来写死 batch_run_13 会让新批次（14 条，含 inter_max_strev）
+    的结果永远写不进字典；改成取最新批次，旧批次目录仍然保留可追溯。
+    """
+    root = DEFAULT_BATCH.parents[1]
+    cands = sorted(root.glob("batch_run*/batch_summary.csv"), key=lambda p: p.stat().st_mtime)
+    return cands[-1] if cands else DEFAULT_BATCH
+
 GATE_KEYS = {
     "status": "status",
     "failed_gates": "failed_gates",
@@ -45,7 +56,7 @@ def _num(v):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--batch", default=str(DEFAULT_BATCH))
+    ap.add_argument("--batch", default=str(_latest_batch()))
     ap.add_argument("--apply", action="store_true")
     args = ap.parse_args()
 
