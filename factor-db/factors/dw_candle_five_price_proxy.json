@@ -3,9 +3,9 @@
   "factor_name": "dw_candle_five_price_proxy",
   "slug": "dw_candle_five_price_proxy",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T09:13:55Z",
+  "frozen_at": "2026-12-23T09:50:22Z",
   "fingerprint": "2bb7ab00f03cdb0b",
-  "record_sha256": "484ae27888f9401b",
+  "record_sha256": "15d867d4e0621839",
   "frozen_file": "factors/dw_candle_five_price_proxy.json",
   "lineage": {
    "source_type": "券商研报",
@@ -136,7 +136,7 @@
   "hit_type_reason": "title:因子",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_27/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -156,7 +156,7 @@
   "duplicate_of_evidence": {
    "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
    "script": "factor-db/scripts/gate_duplicate_scan.py",
-   "batch": "batch_run_27",
+   "batch": "batch_run_28",
    "rank_ic": 0.002689,
    "rank_ic_t": 0.459824,
    "net_annualized": -0.020897,

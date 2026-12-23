@@ -3,9 +3,9 @@
   "factor_name": "mo_pe",
   "slug": "mo_pe",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T07:32:06Z",
+  "frozen_at": "2026-12-23T09:50:22Z",
   "fingerprint": "8e6ae37557bfa5cb",
-  "record_sha256": "4b1e2eb03dd63280",
+  "record_sha256": "71dcb63cd111cc06",
   "frozen_file": "factors/mo_pe.json",
   "lineage": {
    "source_type": "高校论文",
@@ -87,7 +87,8 @@
    "实证指标为模型层而非单因子，需人工以单因子回测校准"
   ],
   "open_issues": [
-   "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对"
+   "rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对",
+   "八门口径代算：字典写静态 P/E·P/S·P/CF，面板只有 TTM 报价（pe_ttm/ps_ttm/pcf_ttm），按 TTM 代算"
   ],
   "evidence_tier": "single_factor_metric",
   "_fingerprint": "8e6ae37557bfa5cb",
@@ -113,12 +114,29 @@
   "abstract": "We present an interpretable machine learning pipeline to decompose cross-sectional equity return predictability into auditable factor contributions. We apply an XGBoost model with TreeSHAP attribution and conduct stress testing on 3,632 Chinese A-share stocks from 2009 until 2019. On prediction, using 60-month rolling windows over 55 months of out-of-sample data, XGBoost obtains a mean AUC of 0.547 (rank IC = 0.119) and +2.38%/month (Newey-West t = 5.94; annualized Sharpe 2.23) long-short spread for the top vs bottom quintiles. This alpha is persistent after adjusting for the Carhart four-factor model (+2.31%/month; t = 7.48). On interpretation, SHAP decomposition indicates that behavioral signals (turnover and momentum) account for 58.2% of predictive attribution compared to 10.7% for valuation ratios, on average, across 50 industry groups. Ablation analysis serves to cross-validate this ranking and provides evidence that SHAP and ablation diverge in a manner that highlights feature substitutability structure that is largely invisible to either method used in isolation.",
   "std_formula": "P/E monthly_mean",
   "std_fields": [
-   "pe"
+   "pe_ttm"
   ],
-  "std_in_panel": false,
+  "std_in_panel": true,
   "std_status": "ok",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:factor",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "residual_ic",
+    "cost_adjusted_return"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.015759,
+   "direction_declared": "positive",
+   "rank_ic_mean": 0.040746,
+   "rank_ic_t": 5.617388,
+   "net_annualized": -0.029924,
+   "style_r2": 0.044164,
+   "retention": 0.007153,
+   "coverage": 0.994911
+  }
  }
 }

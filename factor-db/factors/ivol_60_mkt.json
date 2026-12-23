@@ -3,9 +3,9 @@
   "factor_name": "ivol_60_mkt",
   "slug": "ivol_60_mkt",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T09:13:55Z",
+  "frozen_at": "2026-12-23T09:50:22Z",
   "fingerprint": "bc40bcbd821c8d70",
-  "record_sha256": "ee9cdcd3d0f5bfb2",
+  "record_sha256": "e0ab834d846149e7",
   "frozen_file": "factors/ivol_60_mkt.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -119,7 +119,7 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_27/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "style_r2",

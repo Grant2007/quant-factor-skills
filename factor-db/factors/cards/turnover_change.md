@@ -1,7 +1,7 @@
 ## turnover_change
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`821dd2943cfaa95c` ｜ **冻结**：2026-12-23T09:13:55Z
+- **版本**：catalog_definition ｜ **指纹**：`821dd2943cfaa95c` ｜ **冻结**：2026-12-23T09:50:22Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：短期换手相对长期换手的抬升，代理交易活跃度/情绪变化。catalog 口径：20日均换手 / 252日均换手 − 1。
@@ -33,7 +33,7 @@ MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/turnover_change.json` ｜ **记录 sha**：`18cfa033a9c2fd44`
+**冻结文件**：`factors/turnover_change.json` ｜ **记录 sha**：`2613486daa3f7617`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准

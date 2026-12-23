@@ -3,9 +3,9 @@
   "factor_name": "mo_volatility",
   "slug": "mo_volatility",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T09:13:55Z",
+  "frozen_at": "2026-12-23T09:50:22Z",
   "fingerprint": "eec58f81e5c39b50",
-  "record_sha256": "6bdee6131b09a472",
+  "record_sha256": "29d042a7d6a8de00",
   "frozen_file": "factors/mo_volatility.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,7 +121,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_27/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",

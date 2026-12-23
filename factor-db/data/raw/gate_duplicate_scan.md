@@ -1,6 +1,6 @@
 # 八门实测重复扫描（验证器确认的等价因子）
 
-数据源：`C:\QuantResearch\am-upstream\runtime\l2\batch_run_27\batch_summary.csv`（44 条）只读，不改任何库/字典。
+数据源：`C:\QuantResearch\am-upstream\runtime\l2\batch_run_28\batch_summary.csv`（47 条）只读，不改任何库/字典。
 判据：指标向量逐位同值（同一面板 / 同一参数 / 同一构造）⇒ 在这份数据上是同一个信号。
 **只证明「我们数据上等价」，不证明原文公式等价** —— 请照 calc_expr 人工确认。
 

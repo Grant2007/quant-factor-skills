@@ -3,9 +3,9 @@
   "factor_name": "amplitude_20",
   "slug": "amplitude_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T09:13:55Z",
+  "frozen_at": "2026-12-23T09:50:22Z",
   "fingerprint": "ec003f030915dbfb",
-  "record_sha256": "da7bb3be4e421efc",
+  "record_sha256": "8e28c3c59c38599b",
   "frozen_file": "factors/amplitude_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -132,7 +132,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_27/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",

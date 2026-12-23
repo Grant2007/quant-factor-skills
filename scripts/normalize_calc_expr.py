@@ -57,6 +57,11 @@ MANUAL_FIELDS: dict[str, list[str]] = {
     # （= net_income_attr_ttm / equity_attr，那两列面板仍没有）也误标成面板可得。
     "mo_roe": ["roe"],
     "mo_np_margin": ["np_margin"],
+    # 2026-12-24 十七期：字典写静态 P/E、P/S、P/CF，面板只有 TTM 报价（pe_ttm/ps_ttm/pcf_ttm）。
+    # 同样逐因子登记：全局把 ascii token PE/PS/PCF 置 in_panel 会误伤 audit_earnings_yield 等。
+    "mo_pe": ["pe_ttm"],
+    "mo_ps": ["ps_ttm"],
+    "mo_pcf": ["pcf_ttm"],
 }
 
 
