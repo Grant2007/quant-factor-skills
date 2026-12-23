@@ -2495,10 +2495,10 @@
    "family": "mo_turnover",
    "frozen_version": "paper_definition",
    "fingerprint": "bb63e6a8d83d2ecc",
-   "record_sha256": "b482b553a88d50c7",
+   "record_sha256": "3e55e98a5a6af79f",
    "frozen_file": "factors/mo_turnover.json",
    "card_file": "factors/cards/mo_turnover.md",
-   "frozen_at": "2026-12-23T06:13:48Z",
+   "frozen_at": "2026-12-23T06:22:20Z",
    "lineage": {
     "source_type": "高校论文",
     "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",

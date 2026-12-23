@@ -102,6 +102,9 @@ phrases:
   月末计算: month_end
   # 窗口修饰词，不是数据列：替换成 ASCII 但不进 std_fields（否则 required_fields 会缺真字段）
   月度均值: monthly_mean
+  # 2026-12-24 九期: 同义写法，mo_turnover 的 calc_expr 用的是「月度平均换手率」，
+  # 原来只映射「月度均值」→ 该条 std_formula 残留中文、std_status=partial（同族 mo_pb 已 ok）
+  月度平均: monthly_mean
   横截面市值中性化: cs_industry_mv_neutralize
   月内累计收益率: monthly_cum_return
   月内日收益率标准差: monthly_daily_ret_std

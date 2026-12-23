@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 06:13 UTC",
+ "generated_at": "2026-12-23 06:22 UTC",
  "dictionary": {
   "total": 135,
   "categories": {
@@ -4400,15 +4400,15 @@
    "score_final": 81.8,
    "score_completeness": 0.88,
    "review_priority": "P3",
-   "std_status": "partial",
+   "std_status": "ok",
    "std_in_panel": true,
    "std_fields": [
     "turnover_rate"
    ],
-   "std_formula": "月度平均turnover_rate",
+   "std_formula": "monthly_meanturnover_rate",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T06:13:48Z",
-   "record_sha256": "b482b553a88d50c7",
+   "frozen_at": "2026-12-23T06:22:20Z",
+   "record_sha256": "3e55e98a5a6af79f",
    "frozen_file": "factors/mo_turnover.json"
   },
   {

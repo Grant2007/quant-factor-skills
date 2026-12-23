@@ -1779,15 +1779,15 @@
  {
   "factor_name": "mo_turnover",
   "calc_expr": "月度平均换手率",
-  "std_formula": "月度平均turnover_rate",
+  "std_formula": "monthly_meanturnover_rate",
   "std_fields": [
    "turnover_rate"
   ],
-  "std_status": "partial",
+  "std_status": "ok",
   "std_in_panel": true,
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T06:13:48Z",
-  "record_sha256": "b482b553a88d50c7",
+  "frozen_at": "2026-12-23T06:22:20Z",
+  "record_sha256": "3e55e98a5a6af79f",
   "frozen_file": "factors/mo_turnover.json",
   "category": "流动性因子",
   "frequency": "月频",
