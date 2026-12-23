@@ -116,6 +116,7 @@ function detail(x) {
       <div class="k">命中类型</div><div><code>${esc(x.hit_type || "-")}</code>${x.is_factor_research ? ` <span class="tag ok">因子类</span>` : ` <span class="tag warn">非因子类</span>`}${x.hit_type_reason ? ` <span class="mono">${esc(x.hit_type_reason)}</span>` : ""}<br><span class="mono">因子挖掘/复现/跟踪才算因子类；观市·行业·方法类不进提取队列</span></div>
       <div class="k">冻结版本</div><div><span class="mono">${esc(x.frozen_version || "-")}</span>${x.frozen_at ? ` <span class="tag">${esc(x.frozen_at)}</span>` : ""}${x.record_sha256 ? `<br><span class="mono">记录 sha：${esc(x.record_sha256)}</span>` : ""}${x.frozen_file ? `<br><span class="mono">${esc(x.frozen_file)}</span>` : ""}</div>
       <div class="k">金融逻辑</div><div>${esc(x.financial_logic)}</div>
+      ${x.duplicate_of ? `<div class="k">重复关系</div><div>与 <code>${esc(x.duplicate_of)}</code> 八门指标向量逐位同值 → 留档副本，不入策略池</div>` : ""}
       <div class="k">样本期</div><div>${esc(x.sample_period)}</div>
       <div class="k">来源</div><div>${esc(x.source_title)}<br><span class="mono">${esc(x.source_url)}</span> · ${esc(x.authors_institution)}</div>
       <div class="k">实证指标</div><div>${metricRows.length ? metricRows.map(([k, v]) => `${k}: <code>${esc(v)}</code>`).join(" · ") : "<span class='tag'>无单因子指标</span>"}</div>
