@@ -3,9 +3,9 @@
   "factor_name": "inter_max_strev",
   "slug": "inter_max_strev",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T03:35:08Z",
+  "frozen_at": "2026-12-23T04:22:29Z",
   "fingerprint": "c5ef1332c50025e0",
-  "record_sha256": "e3e895246f6424da",
+  "record_sha256": "389a5f48f742390b",
   "frozen_file": "factors/inter_max_strev.json",
   "lineage": {
    "source_type": "高校论文",
@@ -119,7 +119,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_18/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_19/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",

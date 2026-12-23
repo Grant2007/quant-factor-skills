@@ -3,9 +3,9 @@
   "factor_name": "lex_relative_volume",
   "slug": "lex_relative_volume",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T10:01:13Z",
+  "frozen_at": "2026-12-23T04:22:29Z",
   "fingerprint": "3bbf7b1a4d1b19fe",
-  "record_sha256": "1f0c59a58119b3b0",
+  "record_sha256": "7d36464a61184069",
   "frozen_file": "factors/lex_relative_volume.json",
   "lineage": {
    "source_type": "高校论文",
@@ -120,6 +120,20 @@
   "std_status": "ok",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:factor",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_19/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "rank_ic",
+    "cost_adjusted_return"
+   ],
+   "rank_ic_mean": -0.002879,
+   "rank_ic_t": -0.639595,
+   "net_annualized": -0.072472,
+   "style_r2": 0.067948,
+   "retention": 4.311663,
+   "coverage": 0.994911
+  }
  }
 }
