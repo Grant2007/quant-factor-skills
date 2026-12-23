@@ -3,9 +3,9 @@
   "factor_name": "dw_gtr",
   "slug": "dw_gtr",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T04:22:29Z",
+  "frozen_at": "2026-12-23T05:01:45Z",
   "fingerprint": "92f36cf2a117f2e5",
-  "record_sha256": "8928cb18efc5b60b",
+  "record_sha256": "bcb29ecd66a71274",
   "frozen_file": "factors/dw_gtr.json",
   "lineage": {
    "source_type": "券商研报",
@@ -127,7 +127,7 @@
   "hit_type_reason": "title:因子",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_19/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_20/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",

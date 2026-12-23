@@ -3,9 +3,9 @@
   "factor_name": "amihud_20",
   "slug": "amihud_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T04:22:29Z",
+  "frozen_at": "2026-12-23T05:01:45Z",
   "fingerprint": "b696b3e0c87144ff",
-  "record_sha256": "6198c513e2e51949",
+  "record_sha256": "dfe82a806b55ac6f",
   "frozen_file": "factors/amihud_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -127,7 +127,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_19/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_20/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"

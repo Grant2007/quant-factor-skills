@@ -3,9 +3,9 @@
   "factor_name": "mo_turnover",
   "slug": "mo_turnover",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T07:32:06Z",
+  "frozen_at": "2026-12-23T05:01:45Z",
   "fingerprint": "bb63e6a8d83d2ecc",
-  "record_sha256": "72e117dbd22d887a",
+  "record_sha256": "fc3250e9f3fb1288",
   "frozen_file": "factors/mo_turnover.json",
   "lineage": {
    "source_type": "高校论文",
@@ -119,6 +119,20 @@
   "std_status": "partial",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:factor",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_20/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "residual_ic",
+    "cost_adjusted_return"
+   ],
+   "rank_ic_mean": 0.0488,
+   "rank_ic_t": 5.218873,
+   "net_annualized": -0.090438,
+   "style_r2": 0.529731,
+   "retention": 0.075596,
+   "coverage": 0.994911
+  }
  }
 }
