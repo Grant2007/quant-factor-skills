@@ -40,7 +40,7 @@ validated：['nret_20']
 
 1. 成本门的 14 条里，**12 条 gross 就是负的** —— 降换手/降成本都救不回来；只有 2 条 gross>0，且它们**同时还卡在别的门**（见上表最后一列）。
 2. 因此**任何换手政策（长 stride / 缓冲带）最多只能让 0 条转 validated** —— 真正的瓶颈不是成本，是**多空分位收益本身为负**。
-3. 更硬的证据：**8 条因子 rank_ic 为正、gross 却为负**（`audit_low_turnover`, `lottery_max`, `reversal_1m`, `turnover_20`, `turnover_change`, `intraday_rev_20` 等）—— 秩相关是正的，但头部 20% 减尾部 20% 的等权收益是负的，说明信号集中在中段/极端分位被风格反转吃掉。
+3. 更硬的证据：**8 条因子 rank_ic 为正、gross 却为负**（`audit_low_turnover`, `lottery_max`, `reversal_1m`, `turnover_20`, `turnover_change`, `intraday_rev_20` 等）—— 秩相关是正的，但头部 20% 减尾部 20% 的等权收益是负的。分位剖面实测见 `gate_quantile_profile.md`：7/8 条 Q4−Q0 为负，且 **5/8 条是两端高于中段的 U 形**，所以不是「信号集中在中段」，而是**两端同时抬升、多空价差被稀释**。
 
 → 下一步该动的不是成本参数，而是**分位构造**（等权 vs 市值加权、头部/尾部是否对称、以及 residual_ic 修正后的残差因子是否还有 spread）。
 
