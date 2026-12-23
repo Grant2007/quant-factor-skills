@@ -3,9 +3,9 @@
   "factor_name": "lex_trend_strength",
   "slug": "lex_trend_strength",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "a9cb2414126073b0",
-  "record_sha256": "936a5fed0fb1c879",
+  "record_sha256": "ca88b429b78bbb64",
   "frozen_file": "factors/lex_trend_strength.json",
   "lineage": {
    "source_type": "高校论文",
@@ -128,6 +128,8 @@
     "rank_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.003694,
    "rank_ic_mean": 0.009001,
    "rank_ic_t": 2.33017,
    "net_annualized": -0.022697,

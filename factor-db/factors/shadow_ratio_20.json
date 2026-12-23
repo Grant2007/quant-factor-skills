@@ -3,9 +3,9 @@
   "factor_name": "shadow_ratio_20",
   "slug": "shadow_ratio_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "df72649d6ee2e729",
-  "record_sha256": "33259ce76cbd7288",
+  "record_sha256": "aa042e55f64d865c",
   "frozen_file": "factors/shadow_ratio_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -140,6 +140,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.001026,
+   "direction_declared": "positive",
    "rank_ic_mean": -0.013104,
    "rank_ic_t": -1.915163,
    "net_annualized": -0.114324,

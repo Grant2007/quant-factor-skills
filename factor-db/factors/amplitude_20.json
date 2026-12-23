@@ -3,9 +3,9 @@
   "factor_name": "amplitude_20",
   "slug": "amplitude_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "ec003f030915dbfb",
-  "record_sha256": "bb33b9e3113f5934",
+  "record_sha256": "86afbc4ddf93a0da",
   "frozen_file": "factors/amplitude_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -138,6 +138,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.043849,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.068545,
    "rank_ic_t": 7.462432,
    "net_annualized": -0.04984,

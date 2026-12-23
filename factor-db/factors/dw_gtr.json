@@ -3,9 +3,9 @@
   "factor_name": "dw_gtr",
   "slug": "dw_gtr",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "92f36cf2a117f2e5",
-  "record_sha256": "cd4d041c71d2fba0",
+  "record_sha256": "156019773b28f579",
   "frozen_file": "factors/dw_gtr.json",
   "lineage": {
    "source_type": "券商研报",
@@ -133,6 +133,8 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.005598,
    "rank_ic_mean": 0.01579,
    "rank_ic_t": 4.678475,
    "net_annualized": -0.033674,

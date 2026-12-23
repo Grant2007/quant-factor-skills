@@ -3,9 +3,9 @@
   "factor_name": "amihud_20",
   "slug": "amihud_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "b696b3e0c87144ff",
-  "record_sha256": "5106c5cec5363af7",
+  "record_sha256": "875b026334d82b00",
   "frozen_file": "factors/amihud_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -132,6 +132,9 @@
    "failed_gates": [
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.009275,
+   "direction_declared": "negative",
    "rank_ic_mean": -0.015406,
    "rank_ic_t": -3.349558,
    "net_annualized": -0.081758,

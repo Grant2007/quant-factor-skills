@@ -3,9 +3,9 @@
   "factor_name": "kplus_20",
   "slug": "kplus_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "2bf7155e3ab36f01",
-  "record_sha256": "464a762fbfd2d7ab",
+  "record_sha256": "c44274a9f3f70aca",
   "frozen_file": "factors/kplus_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -151,6 +151,8 @@
     "cost_adjusted_return",
     "parameter_perturbation"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.01186,
    "rank_ic_mean": 0.002689,
    "rank_ic_t": 0.459824,
    "net_annualized": -0.020897,

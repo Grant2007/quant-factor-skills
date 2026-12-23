@@ -3,9 +3,9 @@
   "factor_name": "lottery_max",
   "slug": "lottery_max",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "82e71da463702fb9",
-  "record_sha256": "50b190af6f168c27",
+  "record_sha256": "ee2c1bc9594949fc",
   "frozen_file": "factors/lottery_max.json",
   "lineage": {
    "source_type": "高校论文",
@@ -124,6 +124,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.031745,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.051759,
    "rank_ic_t": 6.75174,
    "net_annualized": -0.076852,

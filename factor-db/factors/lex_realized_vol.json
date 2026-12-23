@@ -3,9 +3,9 @@
   "factor_name": "lex_realized_vol",
   "slug": "lex_realized_vol",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "ecb4ce414e22daa3",
-  "record_sha256": "d2fe8af31cbf1ea9",
+  "record_sha256": "e6e9ad3c774cce92",
   "frozen_file": "factors/lex_realized_vol.json",
   "lineage": {
    "source_type": "高校论文",
@@ -128,6 +128,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.013246,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.039892,
    "rank_ic_t": 5.00202,
    "net_annualized": -0.106022,

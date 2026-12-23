@@ -3,9 +3,9 @@
   "factor_name": "macd",
   "slug": "macd",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "09b02706c0591bc1",
-  "record_sha256": "9c287c84f1c6152f",
+  "record_sha256": "0b007d71a59cb4d5",
   "frozen_file": "factors/macd.json",
   "lineage": {
    "source_type": "高校论文",
@@ -124,6 +124,8 @@
     "rank_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.019301,
    "rank_ic_mean": 0.003177,
    "rank_ic_t": 0.500674,
    "net_annualized": -0.071672,

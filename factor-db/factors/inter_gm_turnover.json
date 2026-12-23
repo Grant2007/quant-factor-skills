@@ -3,9 +3,9 @@
   "factor_name": "inter_gm_turnover",
   "slug": "inter_gm_turnover",
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "b852424163e63b4b",
-  "record_sha256": "c82be62672a6fd50",
+  "record_sha256": "f2fc970d898c8a5b",
   "frozen_file": "factors/inter_gm_turnover.json",
   "lineage": {
    "source_type": "高校论文",
@@ -131,6 +131,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.036676,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.041699,
    "rank_ic_t": 5.341093,
    "net_annualized": -0.091739,

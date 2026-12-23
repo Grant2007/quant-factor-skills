@@ -23,6 +23,24 @@ ROOT = Path(__file__).resolve().parents[1]
 QFS = ROOT.parent
 DICT = QFS / "factor_dict.json"
 DEFAULT_BATCH = Path(r"C:\QuantResearch\am-upstream\runtime\l2\batch_run_13\batch_summary.csv")
+RUNS = Path(r"C:\QuantResearch\am-upstream\data\factor_lab\validation_runs")
+
+
+def _training_direction(fid: str):
+    """Direction the validator actually applied, plus the train-segment IC.
+
+    deterministic_validation.py:830 does `direction = 1.0 if train_mean >= 0
+    else -1.0`, i.e. the sign comes from the training segment and neither the
+    dictionary `direction` nor SPECS.direction is the source of truth (they
+    disagree on 7 factors; SPECS matches the applied sign on 16/32).  Record
+    what was really used, otherwise a reader reads `direction: positive` and
+    assumes the long/short legs were built that way.
+    """
+    p = RUNS / fid / "validation_result.json"
+    if not p.is_file():
+        return None, None
+    tr = json.loads(p.read_text(encoding="utf-8")).get("training") or {}
+    return tr.get("direction"), tr.get("primary_rank_ic_mean")
 
 
 def _latest_batch() -> Path:
@@ -81,6 +99,15 @@ def main() -> int:
             "status": row["status"],
             "failed_gates": failed,
         }
+        # 2026-12-24 八期: record the sign the validator really applied
+        # (training-segment IC sign), not the dictionary's declared direction.
+        used, train_ic = _training_direction(rec["factor_name"])
+        if used is not None:
+            gate["direction_used"] = "positive" if used > 0 else "negative"
+            gate["train_rank_ic"] = round(float(train_ic), 6)
+            declared = (rec.get("direction") or "").strip().lower()
+            if declared and declared != gate["direction_used"]:
+                gate["direction_declared"] = declared
         for k, col in GATE_KEYS.items():
             if k in ("status", "failed_gates"):
                 continue

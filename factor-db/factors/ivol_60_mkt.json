@@ -3,9 +3,9 @@
   "factor_name": "ivol_60_mkt",
   "slug": "ivol_60_mkt",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "bc40bcbd821c8d70",
-  "record_sha256": "af5773b5c14f238a",
+  "record_sha256": "3421609004d00363",
   "frozen_file": "factors/ivol_60_mkt.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -125,6 +125,9 @@
     "style_r2",
     "residual_ic"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.053785,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.069556,
    "rank_ic_t": 8.350102,
    "net_annualized": 0.043244,

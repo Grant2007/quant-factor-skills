@@ -3,9 +3,9 @@
   "factor_name": "inter_max_strev",
   "slug": "inter_max_strev",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "c5ef1332c50025e0",
-  "record_sha256": "4803aea63ca26273",
+  "record_sha256": "127bf60ee202b3d8",
   "frozen_file": "factors/inter_max_strev.json",
   "lineage": {
    "source_type": "高校论文",
@@ -126,6 +126,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.023501,
+   "direction_declared": "negative",
    "rank_ic_mean": 0.006281,
    "rank_ic_t": 0.875015,
    "net_annualized": -0.072954,

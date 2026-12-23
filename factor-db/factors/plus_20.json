@@ -3,9 +3,9 @@
   "factor_name": "plus_20",
   "slug": "plus_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "50813253ecfd7caa",
-  "record_sha256": "a299a3a6b435f0ba",
+  "record_sha256": "d4e0978892f07cfa",
   "frozen_file": "factors/plus_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -146,6 +146,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.011504,
+   "direction_declared": "positive",
    "rank_ic_mean": -0.0036,
    "rank_ic_t": -0.522076,
    "net_annualized": -0.067747,

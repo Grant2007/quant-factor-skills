@@ -3,9 +3,9 @@
   "factor_name": "turnover_20",
   "slug": "turnover_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "52e30528a4c420d2",
-  "record_sha256": "ab4da685b204fa76",
+  "record_sha256": "d0fa6117b4b3941f",
   "frozen_file": "factors/turnover_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -129,6 +129,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.060196,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.0488,
    "rank_ic_t": 5.218873,
    "net_annualized": -0.090438,

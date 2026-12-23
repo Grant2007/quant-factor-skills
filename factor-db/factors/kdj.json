@@ -3,9 +3,9 @@
   "factor_name": "kdj",
   "slug": "kdj",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "70f1c309e16c72cc",
-  "record_sha256": "63c9470475b6557d",
+  "record_sha256": "1fb7bb7e5bcc00e3",
   "frozen_file": "factors/kdj.json",
   "lineage": {
    "source_type": "高校论文",
@@ -135,6 +135,8 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.01692,
    "rank_ic_mean": 0.006129,
    "rank_ic_t": 0.914706,
    "net_annualized": -0.009841,

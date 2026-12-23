@@ -3,9 +3,9 @@
   "factor_name": "turnover_vol_60",
   "slug": "turnover_vol_60",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "461a616c92e0ea03",
-  "record_sha256": "5c21ef80032f159a",
+  "record_sha256": "fefc324df32c89fb",
   "frozen_file": "factors/turnover_vol_60.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -127,6 +127,9 @@
    "failed_gates": [
     "residual_ic"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.030887,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.027145,
    "rank_ic_t": 5.260203,
    "net_annualized": 0.018395,

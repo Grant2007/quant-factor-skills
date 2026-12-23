@@ -206,6 +206,9 @@
     "style_r2",
     "residual_ic"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.007267,
+   "direction_declared": "negative",
    "rank_ic_mean": 0.034175,
    "rank_ic_t": 4.018231,
    "net_annualized": 0.078576,
@@ -319,6 +322,8 @@
     "rank_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.01906,
    "rank_ic_mean": 0.009345,
    "rank_ic_t": 1.290003,
    "net_annualized": -0.070888,
@@ -432,6 +437,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.031745,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.051759,
    "rank_ic_t": 6.75174,
    "net_annualized": -0.076852,
@@ -549,6 +557,9 @@
     "cost_adjusted_return",
     "dd_vol_ratio"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.000425,
+   "direction_declared": "positive",
    "rank_ic_mean": -0.006188,
    "rank_ic_t": -1.952516,
    "net_annualized": -0.080107,
@@ -664,6 +675,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.023501,
+   "direction_declared": "negative",
    "rank_ic_mean": 0.006281,
    "rank_ic_t": 0.875015,
    "net_annualized": -0.072954,
@@ -781,6 +795,8 @@
     "rank_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.016015,
    "rank_ic_mean": 0.008738,
    "rank_ic_t": 1.20625,
    "net_annualized": -0.135914,
@@ -898,6 +914,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.013246,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.039892,
    "rank_ic_t": 5.00202,
    "net_annualized": -0.106022,
@@ -1015,6 +1034,9 @@
     "rank_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.011788,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.004162,
    "rank_ic_t": 0.586498,
    "net_annualized": -0.108708,
@@ -1132,6 +1154,8 @@
     "rank_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.003694,
    "rank_ic_mean": 0.009001,
    "rank_ic_t": 2.33017,
    "net_annualized": -0.022697,
@@ -1257,6 +1281,8 @@
     "cost_adjusted_return",
     "parameter_perturbation"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.015701,
    "rank_ic_mean": 0.001408,
    "rank_ic_t": 0.212373,
    "net_annualized": -0.027939,
@@ -1471,6 +1497,9 @@
     "rank_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.006753,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.006847,
    "rank_ic_t": 0.979044,
    "net_annualized": -0.151668,
@@ -1588,6 +1617,9 @@
     "rank_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.00291,
+   "direction_declared": "positive",
    "rank_ic_mean": -0.002879,
    "rank_ic_t": -0.639595,
    "net_annualized": -0.072472,
@@ -1705,6 +1737,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.011486,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.014914,
    "rank_ic_t": 3.85812,
    "net_annualized": -0.016835,
@@ -2128,6 +2163,9 @@
    "failed_gates": [
     "residual_ic"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.015374,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.053028,
    "rank_ic_t": 6.371814,
    "net_annualized": 0.036766,
@@ -2548,6 +2586,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.060196,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.0488,
    "rank_ic_t": 5.218873,
    "net_annualized": -0.090438,
@@ -3365,6 +3406,8 @@
     "rank_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.019301,
    "rank_ic_mean": 0.003177,
    "rank_ic_t": 0.500674,
    "net_annualized": -0.071672,
@@ -3586,6 +3629,8 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.01692,
    "rank_ic_mean": 0.006129,
    "rank_ic_t": 0.914706,
    "net_annualized": -0.009841,
@@ -6443,6 +6488,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.036676,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.041699,
    "rank_ic_t": 5.341093,
    "net_annualized": -0.091739,
@@ -7176,6 +7224,8 @@
    "failed_gates": [
     "residual_ic"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.00622,
    "rank_ic_mean": 0.055284,
    "rank_ic_t": 6.690927,
    "net_annualized": 0.028536,
@@ -8002,6 +8052,8 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.050243,
    "rank_ic_mean": 0.051187,
    "rank_ic_t": 5.803225,
    "net_annualized": -0.078417,
@@ -8475,6 +8527,8 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.005598,
    "rank_ic_mean": 0.01579,
    "rank_ic_t": 4.678475,
    "net_annualized": -0.033674,
@@ -13329,6 +13383,9 @@
    "failed_gates": [
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.009275,
+   "direction_declared": "negative",
    "rank_ic_mean": -0.015406,
    "rank_ic_t": -3.349558,
    "net_annualized": -0.081758,
@@ -13447,6 +13504,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.060196,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.0488,
    "rank_ic_t": 5.218873,
    "net_annualized": -0.090438,
@@ -13565,6 +13625,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.043033,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.024764,
    "rank_ic_t": 4.973914,
    "net_annualized": -0.050261,
@@ -13681,6 +13744,9 @@
    "failed_gates": [
     "residual_ic"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.030887,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.027145,
    "rank_ic_t": 5.260203,
    "net_annualized": 0.018395,
@@ -13800,6 +13866,9 @@
    "source": "am-upstream batch_run_21/batch_summary.csv (8 gates)",
    "status": "validated",
    "failed_gates": [],
+   "direction_used": "positive",
+   "train_rank_ic": 0.004333,
+   "direction_declared": "negative",
    "rank_ic_mean": 0.013892,
    "rank_ic_t": 2.97472,
    "net_annualized": 0.007029,
@@ -13922,6 +13991,8 @@
    "failed_gates": [
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.019507,
    "rank_ic_mean": 0.01295,
    "rank_ic_t": 1.896073,
    "net_annualized": -0.119921,
@@ -14049,6 +14120,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.043849,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.068545,
    "rank_ic_t": 7.462432,
    "net_annualized": -0.04984,
@@ -14178,6 +14252,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.001026,
+   "direction_declared": "positive",
    "rank_ic_mean": -0.013104,
    "rank_ic_t": -1.915163,
    "net_annualized": -0.114324,
@@ -14313,6 +14390,9 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.011504,
+   "direction_declared": "positive",
    "rank_ic_mean": -0.0036,
    "rank_ic_t": -0.522076,
    "net_annualized": -0.067747,
@@ -14453,6 +14533,8 @@
     "cost_adjusted_return",
     "parameter_perturbation"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.01186,
    "rank_ic_mean": 0.002689,
    "rank_ic_t": 0.459824,
    "net_annualized": -0.020897,
@@ -14567,6 +14649,9 @@
     "style_r2",
     "residual_ic"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.053785,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.069556,
    "rank_ic_t": 8.350102,
    "net_annualized": 0.043244,

@@ -3,9 +3,9 @@
   "factor_name": "audit_low_turnover",
   "slug": "audit_low_turnover",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "7627f523cb9a203b",
-  "record_sha256": "02a298e58d7cee9c",
+  "record_sha256": "af1c077ae10ed314",
   "frozen_file": "factors/audit_low_turnover.json",
   "lineage": {
    "source_type": "高校论文",
@@ -127,6 +127,8 @@
     "residual_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.050243,
    "rank_ic_mean": 0.051187,
    "rank_ic_t": 5.803225,
    "net_annualized": -0.078417,

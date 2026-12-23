@@ -3,9 +3,9 @@
   "factor_name": "intraday_rev_20",
   "slug": "intraday_rev_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "f0660f6da00d72d2",
-  "record_sha256": "fe81981127166f1a",
+  "record_sha256": "3dc048996792292c",
   "frozen_file": "factors/intraday_rev_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -133,6 +133,8 @@
    "failed_gates": [
     "cost_adjusted_return"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.019507,
    "rank_ic_mean": 0.01295,
    "rank_ic_t": 1.896073,
    "net_annualized": -0.119921,

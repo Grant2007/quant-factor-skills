@@ -3,9 +3,9 @@
   "factor_name": "momentum_12_1",
   "slug": "momentum_12_1",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "1f770f8b80355e7a",
-  "record_sha256": "41b1af9f0579e30c",
+  "record_sha256": "0f7e500e2bf9a34b",
   "frozen_file": "factors/momentum_12_1.json",
   "lineage": {
    "source_type": "高校论文",
@@ -125,6 +125,9 @@
     "style_r2",
     "residual_ic"
    ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.007267,
+   "direction_declared": "negative",
    "rank_ic_mean": 0.034175,
    "rank_ic_t": 4.018231,
    "net_annualized": 0.078576,

@@ -3,9 +3,9 @@
   "factor_name": "lex_trend_slope",
   "slug": "lex_trend_slope",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:21:13Z",
+  "frozen_at": "2026-12-23T05:30:33Z",
   "fingerprint": "230c6eed8edfa95d",
-  "record_sha256": "54c42331890321a5",
+  "record_sha256": "8919e85e7146669b",
   "frozen_file": "factors/lex_trend_slope.json",
   "lineage": {
    "source_type": "高校论文",
@@ -128,6 +128,9 @@
     "rank_ic",
     "cost_adjusted_return"
    ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.011788,
+   "direction_declared": "positive",
    "rank_ic_mean": 0.004162,
    "rank_ic_t": 0.586498,
    "net_annualized": -0.108708,
