@@ -3,9 +3,9 @@
   "factor_name": "macd",
   "slug": "macd",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T10:01:13Z",
+  "frozen_at": "2026-12-23T03:35:08Z",
   "fingerprint": "09b02706c0591bc1",
-  "record_sha256": "62da317fc1dbe3d2",
+  "record_sha256": "afab072f1a5ffd94",
   "frozen_file": "factors/macd.json",
   "lineage": {
    "source_type": "高校论文",
@@ -116,6 +116,20 @@
   "std_status": "ok",
   "hit_type": "method",
   "hit_type_reason": "title:agent",
-  "is_factor_research": false
+  "is_factor_research": false,
+  "gate_validation": {
+   "source": "am-upstream batch_run_18/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "rank_ic",
+    "cost_adjusted_return"
+   ],
+   "rank_ic_mean": 0.003177,
+   "rank_ic_t": 0.500674,
+   "net_annualized": -0.071672,
+   "style_r2": 0.109742,
+   "retention": 2.160689,
+   "coverage": 1.0
+  }
  }
 }

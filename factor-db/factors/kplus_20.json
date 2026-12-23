@@ -3,9 +3,9 @@
   "factor_name": "kplus_20",
   "slug": "kplus_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T02:51:57Z",
+  "frozen_at": "2026-12-23T03:35:08Z",
   "fingerprint": "2bf7155e3ab36f01",
-  "record_sha256": "9060671b9ff3c3de",
+  "record_sha256": "19113551daed5ed6",
   "frozen_file": "factors/kplus_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -144,7 +144,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_17/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_18/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 02:51 UTC",
+ "generated_at": "2026-12-23 03:35 UTC",
  "dictionary": {
   "total": 135,
   "categories": {
@@ -1631,8 +1631,8 @@
    ],
    "std_formula": "MOM12_1 = close_{t-21} / close_{t-252} - 1",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "16b3a3b5c4f1f1dd",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "7217d44d82e9d501",
    "frozen_file": "factors/momentum_12_1.json"
   },
   {
@@ -1695,8 +1695,8 @@
    ],
    "std_formula": "REV1M = -(close_t / close_{t-21} - 1)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "88e94952dc410a35",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "9deedbbfbcf0cf23",
    "frozen_file": "factors/reversal_1m.json"
   },
   {
@@ -1889,8 +1889,8 @@
    ],
    "std_formula": "MAX = max(r_d) past_20d（Bali 2011）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "0245855f259d9e3c",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "99a65f5714215228",
    "frozen_file": "factors/lottery_max.json"
   },
   {
@@ -2353,8 +2353,8 @@
    "std_fields": [],
    "std_formula": "z(momentum_12_1 × standardized_earnings_surprise)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "8132ef9b940f7919",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "8d7bc9a4ecb08afb",
    "frozen_file": "factors/inter_mom_sue.json"
   },
   {
@@ -2419,8 +2419,8 @@
    "std_fields": [],
    "std_formula": "z(lottery_max × reversal_1m)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "643e08f5fb9dd5b6",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "e3e895246f6424da",
    "frozen_file": "factors/inter_max_strev.json"
   },
   {
@@ -3496,8 +3496,8 @@
    ],
    "std_formula": "BP = 1 / PB（only_if PB>0）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "242259b1e981b519",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "75dd8cf08d890021",
    "frozen_file": "factors/audit_book_to_price.json"
   },
   {
@@ -4012,8 +4012,8 @@
    ],
    "std_formula": "LOWTO = -turnover_t",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "e669ae3aff2805d3",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "43785975f38074ad",
    "frozen_file": "factors/audit_low_turnover.json"
   },
   {
@@ -4140,8 +4140,8 @@
    ],
    "std_formula": "P/B monthly_mean",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "dd75b1e8d7f644a8",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "691e4b2f7a4df6fb",
    "frozen_file": "factors/mo_pb.json"
   },
   {
@@ -4896,8 +4896,8 @@
    ],
    "std_formula": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-22T10:01:13Z",
-   "record_sha256": "62da317fc1dbe3d2",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "afab072f1a5ffd94",
    "frozen_file": "factors/macd.json"
   },
   {
@@ -5032,8 +5032,8 @@
    ],
    "std_formula": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:12:54Z",
-   "record_sha256": "94632abfec648925",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "0e76d53c49e0deba",
    "frozen_file": "factors/kdj.json"
   },
   {
@@ -5328,8 +5328,8 @@
    ],
    "std_formula": "GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（month_end，cs_industry_mv_neutralize）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "1667c11e66e8dc46",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "31bf90f3cc7d1131",
    "frozen_file": "factors/dw_gtr.json"
   },
   {
@@ -8355,8 +8355,8 @@
    ],
    "std_formula": "MEAN(ABS(daily_return) / total_turnover, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "67fcbe5392fab632",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "773e1f07202c9435",
    "frozen_file": "factors/amihud_20.json"
   },
   {
@@ -8423,8 +8423,8 @@
    ],
    "std_formula": "MEAN(turnover_rate, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "0e5133f89f1c39fe",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "5c7ebbf356f403b1",
    "frozen_file": "factors/turnover_20.json"
   },
   {
@@ -8490,8 +8490,8 @@
    ],
    "std_formula": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "d1af2886cccdd753",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "13525e1bc434a0a8",
    "frozen_file": "factors/turnover_change.json"
   },
   {
@@ -8557,8 +8557,8 @@
    ],
    "std_formula": "STD(turnover_rate, 60) / MEAN(turnover_rate, 60)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "77a4e45caca89aca",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "c8d5210d2dc09f5b",
    "frozen_file": "factors/turnover_vol_60.json"
   },
   {
@@ -8628,8 +8628,8 @@
    ],
    "std_formula": "MEAN(open / prev_close - 1, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "a06f3e4572886b23",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "4909d8b37a22c0bb",
    "frozen_file": "factors/nret_20.json"
   },
   {
@@ -8701,8 +8701,8 @@
    ],
    "std_formula": "-MEAN(close / open - 1, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "73f0ba4aa6a3748a",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "31cbf3ef47f17773",
    "frozen_file": "factors/intraday_rev_20.json"
   },
   {
@@ -8778,8 +8778,8 @@
    ],
    "std_formula": "MEAN((high - low) / prev_close, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "bf6c5ddb212018f4",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "ac3fe89128748ddd",
    "frozen_file": "factors/amplitude_20.json"
   },
   {
@@ -8855,8 +8855,8 @@
    ],
    "std_formula": "MEAN((close - low) / (high - low), 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "66c134f6ccdc509d",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "318956dca5f1a384",
    "frozen_file": "factors/shadow_ratio_20.json"
   },
   {
@@ -8937,8 +8937,8 @@
    ],
    "std_formula": "MEAN((2 * close - high - low) / prev_close, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "1279df1d6a8d1f46",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "a2a945c60c284f2f",
    "frozen_file": "factors/plus_20.json"
   },
   {
@@ -9024,8 +9024,8 @@
    ],
    "std_formula": "MEAN((2 * close - high - low) / prev_close - (open / prev_close - 1), 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "9060671b9ff3c3de",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "19113551daed5ed6",
    "frozen_file": "factors/kplus_20.json"
   },
   {
@@ -9095,8 +9095,8 @@
    ],
    "std_formula": "STD(RESIDUAL(daily_return, index_return, 60), 60) * 252 ^ 0.5",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-23T02:51:57Z",
-   "record_sha256": "6789c19719888876",
+   "frozen_at": "2026-12-23T03:35:08Z",
+   "record_sha256": "799718cb0390be22",
    "frozen_file": "factors/ivol_60_mkt.json"
   }
  ],
