@@ -53,7 +53,8 @@ fields:
   归母净资产:    {token: equity_attr,         in_panel: false, panel_expr: ""}
   经营活动现金流净额: {token: cfo,            in_panel: false, panel_expr: ""}
   应收账款:      {token: receivables,         in_panel: false, panel_expr: ""}
-  毛利率:        {token: gross_margin,        in_panel: false, panel_expr: ""}
+  # 2026-12-24 九期: 面板已补 gross_margin（akshare 销售毛利率，按公告日 PIT）
+  毛利率:        {token: gross_margin,        in_panel: true,  panel_expr: gross_margin}
 
 # 常用 TTM 口径后缀：这些中文括注直接换成 _ttm 字段名
 ttm_suffix:

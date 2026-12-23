@@ -31,6 +31,18 @@ FMAP = QFS / "config" / "field_map.yaml"
 
 CJK = re.compile(r"[\u4e00-\u9fff]")
 
+# 2026-12-24 九期: 这些因子的 calc_expr 是「文字描述」（mean(up_day) - mean(down_day)、
+# z(a × b) 之类），里没有 ASCII 字段 token，normalize 认不出任何列 → std_fields=[]、
+# std_in_panel=false。但它们的字段确实都在 28 列面板里（且已过八门）。
+# 手工登记一份显式覆盖，避免下次 normalize --apply 把登记清空。
+MANUAL_FIELDS: dict[str, list[str]] = {
+    "lex_updown_balance": ["close"],
+    "lex_volume_trend": ["volume"],
+    "lex_price_volume_confirmation": ["close", "volume"],
+    "inter_max_strev": ["daily_return", "close"],
+    "inter_mom_sue": ["close", "sue"],
+}
+
 
 def load_map(path: Path) -> dict:
     import yaml
@@ -128,6 +140,10 @@ def main() -> int:
     changed = 0
     for r in records:
         std, used, in_panel, status = normalize(r.get("calc_expr") or "", mp)
+        manual = MANUAL_FIELDS.get(r.get("factor_name") or "")
+        if manual:
+            used = list(manual)
+            in_panel = True
         new = {
             "std_formula": std,
             "std_fields": used,

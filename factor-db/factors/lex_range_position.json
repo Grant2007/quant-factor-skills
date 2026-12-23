@@ -3,9 +3,9 @@
   "factor_name": "lex_range_position",
   "slug": "lex_range_position",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T05:48:24Z",
+  "frozen_at": "2026-12-23T06:13:48Z",
   "fingerprint": "2ee42b61d116caab",
-  "record_sha256": "ecf500d9489b20b1",
+  "record_sha256": "40d5bd653538c1b4",
   "frozen_file": "factors/lex_range_position.json",
   "lineage": {
    "source_type": "高校论文",
@@ -128,7 +128,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_22/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_23/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",

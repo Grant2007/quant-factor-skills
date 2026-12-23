@@ -3,9 +3,9 @@
   "factor_name": "delta_gross_margin",
   "slug": "delta_gross_margin",
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-22T06:48:42Z",
+  "frozen_at": "2026-12-23T06:13:48Z",
   "fingerprint": "8087486c3366b101",
-  "record_sha256": "5b807af9a36d576a",
+  "record_sha256": "3b4f1d46f98b83b2",
   "frozen_file": "factors/delta_gross_margin.json",
   "lineage": {
    "source_type": "高校论文",
@@ -115,10 +115,27 @@
   "std_fields": [
    "gross_margin"
   ],
-  "std_in_panel": false,
+  "std_in_panel": true,
   "std_status": "ok",
   "hit_type": "factor_repro",
   "hit_type_reason": "abstract:out-of-sample",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_23/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "coverage",
+    "cost_adjusted_return"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.008845,
+   "direction_declared": "positive",
+   "rank_ic_mean": -0.012738,
+   "rank_ic_t": -4.180257,
+   "net_annualized": -0.020091,
+   "style_r2": 0.036945,
+   "retention": 1.408556,
+   "coverage": 0.77497
+  }
  }
 }
