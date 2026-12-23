@@ -4,6 +4,8 @@
 - **版本**：paper_definition ｜ **指纹**：`0aa80ca3cd24981e` ｜ **冻结**：2026-12-23T08:12:39Z
 - **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
+**重复关系**：与 `reversal_1m` 八门指标向量逐位同值（batch_run_26：rank_ic 0.009345 / t 1.290003 / net -0.070888）→ 本行只是留档副本，不入策略池。
+
 **投资逻辑**：Behavioral 组：短期反转/动量混合。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
 **定义**：Behavioral 组：短期反转/动量混合。

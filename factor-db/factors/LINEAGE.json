@@ -23,7 +23,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=AMIHUD_20）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "b696b3e0c87144ff"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "amplitude_20",
@@ -45,7 +46,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=AMPLITUDE_20）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "ec003f030915dbfb"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "asset_growth",
@@ -67,7 +69,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "f311e6dd9202bdc1"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "asset_turnover",
@@ -89,7 +92,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "0193315068bc2388"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "audit_book_to_price",
@@ -111,7 +115,8 @@
     "formula_page": "arXiv:2610.01213 Table 2 (p.4)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "eeb3ea32aeaea4f6"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "audit_dividend_yield",
@@ -133,7 +138,8 @@
     "formula_page": "arXiv:2610.01213 Table 2 (p.4)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "ab6b809d0ae2d0cd"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "audit_earnings_yield",
@@ -155,7 +161,8 @@
     "formula_page": "arXiv:2610.01213 Table 2 (p.4)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "54fe067a949ba75a"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "audit_low_turnover",
@@ -177,7 +184,8 @@
     "formula_page": "arXiv:2610.01213 Table 2 (p.4)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "7627f523cb9a203b"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "audit_low_volatility",
@@ -199,7 +207,8 @@
     "formula_page": "arXiv:2610.01213 Table 2 (p.4)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "4f75f592502eed2f"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "audit_mom_12_1",
@@ -221,7 +230,8 @@
     "formula_page": "arXiv:2610.01213 Table 2 (p.4)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "b7bfaf5234f25d8b"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "audit_mom_6_1",
@@ -243,7 +253,8 @@
     "formula_page": "arXiv:2610.01213 Table 2 (p.4)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "bc5b53fd45f80758"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "audit_reversal_1m",
@@ -265,7 +276,8 @@
     "formula_page": "arXiv:2610.01213 Table 2 (p.4)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "72328ca864b25c0d"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "audit_small_size",
@@ -287,7 +299,8 @@
     "formula_page": "arXiv:2610.01213 Table 2 (p.4)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "26b50455660d9158"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "bollinger_zscore",
@@ -309,7 +322,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "ba7d3ff39ae64a92"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "book_to_price",
@@ -331,7 +345,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "bfc38654ab1c62c4"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "cfo_to_net_income",
@@ -353,7 +368,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "263b74e5ae255f37"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "ct_state_regression_relative_advantage",
@@ -375,7 +391,8 @@
     "formula_page": "慧博详情页摘要（2026-11-17，26页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "d83b1b73cb78180f"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "current_ratio",
@@ -397,7 +414,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "0cc86f6284bebefb"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "debt_to_asset",
@@ -419,7 +437,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "34ebac41eca1d11c"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "delta_gross_margin",
@@ -441,7 +460,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "8087486c3366b101"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "dividend_yield",
@@ -463,7 +483,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "8c2520a29f4731e5"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "dividend_yield_rankic",
@@ -485,7 +506,8 @@
     "formula_page": "慧博详情页摘要（2026-11-27，12页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "df0a744047a119b7"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "dw_candle_five_price_proxy",
@@ -507,7 +529,8 @@
     "formula_page": "东吴证券《“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线》PDF p8 §4.1 因子构造",
     "added_by": "add_dict_factors.py",
     "fingerprint": "2bb7ab00f03cdb0b"
-   }
+   },
+   "duplicate_of": "kplus_20"
   },
   {
    "slug": "dw_e2e_fundamental_nn",
@@ -529,7 +552,8 @@
     "formula_page": "慧博详情页摘要（2026-11-27，43页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "abd5d62cfd2c2657"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "dw_gtr",
@@ -551,7 +575,8 @@
     "formula_page": "东吴证券《“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》PDF p12-13 §7.1 因子构造",
     "added_by": "add_dict_factors.py",
     "fingerprint": "92f36cf2a117f2e5"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "dw_momentum_volume_adjusted",
@@ -573,7 +598,8 @@
     "formula_page": "东吴证券《“求索动量因子”系列研究（五）：成交量对动量因子的修正》PDF p8/p13/p15/p22-23（§1.2、§1.3.5、§2、§3.2）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "441467c891e88984"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "dw_rpv",
@@ -595,7 +621,8 @@
     "formula_page": "东吴证券《“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》PDF p10 §5.1 因子构造",
     "added_by": "add_dict_factors.py",
     "fingerprint": "660c11de53a4ff37"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "dw_utd",
@@ -617,7 +644,8 @@
     "formula_page": "东吴证券《“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》PDF p20-21 §13.1 因子构造",
     "added_by": "add_dict_factors.py",
     "fingerprint": "b9f90f562dcf2094"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "earnings_growth",
@@ -639,7 +667,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "d5e5b8788ec9b935"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "earnings_variability",
@@ -661,7 +690,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "0fd1d30b64091f27"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "earnings_yield",
@@ -683,7 +713,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "3aa62de867d2005a"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "gross_margin",
@@ -705,7 +736,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "27584cec5d1bda4e"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hf_dividend_multi_factor_score",
@@ -727,7 +759,8 @@
     "formula_page": "慧博详情页摘要（2026-12-04，21页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "262ebf609d375bec"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_137936ad",
@@ -749,7 +782,8 @@
     "formula_page": "慧博摘要（2026-12-08，12页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "bbff689fa1919b30"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_2649a08c",
@@ -771,7 +805,8 @@
     "formula_page": "慧博摘要（2026-12-03，9页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "2840640416ab4fcd"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_2ac8fb20",
@@ -793,7 +828,8 @@
     "formula_page": "慧博摘要（2026-11-20，13页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "1f4230d4d26b3567"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_2df0d385",
@@ -815,7 +851,8 @@
     "formula_page": "慧博摘要（2026-12-18，21页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "63d4c0a95d41ff0a"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_34fa0816",
@@ -837,7 +874,8 @@
     "formula_page": "慧博摘要（2026-12-06，12页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "f5dd10ac6c7661ca"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_35be6f44",
@@ -859,7 +897,8 @@
     "formula_page": "慧博摘要（2026-11-16，8页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "80355ba14375b017"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_3e41f407",
@@ -881,7 +920,8 @@
     "formula_page": "慧博摘要（2026-12-05，11页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "8ff57c87a5d36e19"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_45ca8e9d",
@@ -903,7 +943,8 @@
     "formula_page": "慧博摘要（2026-12-22，12页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "64e359defdb5f271"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_461460d7",
@@ -925,7 +966,8 @@
     "formula_page": "慧博摘要（2026-11-16，15页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "5cb03b8b7243d1c6"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_54649b0a",
@@ -947,7 +989,8 @@
     "formula_page": "慧博摘要（2026-12-01，12页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "1c06ae6a0da026ee"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_55a9c538",
@@ -969,7 +1012,8 @@
     "formula_page": "慧博摘要（2026-12-04，19页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "786ac869838193c9"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_604126a9",
@@ -991,7 +1035,8 @@
     "formula_page": "慧博摘要（2026-12-17，23页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "0b8e11d128738ca4"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_6710cd74",
@@ -1013,7 +1058,8 @@
     "formula_page": "慧博摘要（2026-11-18，11页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "0c578ee831eacd5c"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_6cebfdfe",
@@ -1035,7 +1081,8 @@
     "formula_page": "华福证券《由指数四维状态驱动宽基择时》PDF p9「四维状态刻画的因子构成与算法说明」表、p35 策略总体框架",
     "added_by": "add_dict_factors.py",
     "fingerprint": "b379a70bd7f4f110"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_7655819b",
@@ -1057,7 +1104,8 @@
     "formula_page": "慧博摘要（2026-12-15，12页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "49c4fc11194e31db"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_7fca5139",
@@ -1079,7 +1127,8 @@
     "formula_page": "慧博摘要（2026-12-08，11页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "e46d4642d2ccab4f"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_8865bfb1",
@@ -1101,7 +1150,8 @@
     "formula_page": "东吴证券《资产配置系列之三：如何构建统一的风格轮动和行业配置框架？》PDF p10 表4（估值吸引力）、p12 表8（成交微观结构）、p14 四模块合成规则、p14 表10 RankIC",
     "added_by": "add_dict_factors.py",
     "fingerprint": "369aeeec0f68c003"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_8bebef30",
@@ -1123,7 +1173,8 @@
     "formula_page": "慧博摘要（2026-12-21，11页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "3b9e87f34faacd59"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_9006f52d",
@@ -1145,7 +1196,8 @@
     "formula_page": "慧博摘要（2026-12-05，26页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "80ef3c59a529432c"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_91b6d593",
@@ -1167,7 +1219,8 @@
     "formula_page": "慧博摘要（2026-12-01，12页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "c736d7b24bf83a48"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_924f158e",
@@ -1189,7 +1242,8 @@
     "formula_page": "华西证券《风格轮动选股策略》PDF p7「8类风格篮子」表、p6 组合设置、p8 配置评分、p17 分年度超额",
     "added_by": "add_dict_factors.py",
     "fingerprint": "f8b963140d541362"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_97bfeca7",
@@ -1211,7 +1265,8 @@
     "formula_page": "慧博摘要（2026-12-09，13页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "eb5c29e5ab295cb4"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_996c1e27",
@@ -1233,7 +1288,8 @@
     "formula_page": "慧博摘要（2026-11-30，8页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "7e81ea5f616bf13f"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_9e3cd76e",
@@ -1255,7 +1311,8 @@
     "formula_page": "慧博摘要（2026-11-24，13页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "727c34760b63cb9d"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_ad6e2bdf",
@@ -1277,7 +1334,8 @@
     "formula_page": "西南证券《ESG投资现状分析及多因子选股策略跟踪》PDF p11 表3「多因子分类及描述」、p11 §2.1 ESG股票池、p15 §2.2 ESG复合多因子 + 表8",
     "added_by": "add_dict_factors.py",
     "fingerprint": "b8227db1c82afbed"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_ae1177c9",
@@ -1299,7 +1357,8 @@
     "formula_page": "慧博摘要（2026-11-24，16页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "fa7e1437b28fe7d2"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_b354f3dc",
@@ -1321,7 +1380,8 @@
     "formula_page": "慧博摘要（2026-12-18，11页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "895ea08d6e4c431e"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_c2e9bfc0",
@@ -1343,7 +1403,8 @@
     "formula_page": "慧博摘要（2026-12-07，12页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "cabc91bcd740917d"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_c8aa39d1",
@@ -1365,7 +1426,8 @@
     "formula_page": "慧博摘要（2026-11-11，25页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "1ac914cf8655f5a3"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_d0c3382f",
@@ -1387,7 +1449,8 @@
     "formula_page": "慧博摘要（2026-12-18，29页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "d59892fed3209cab"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_d1a4b074",
@@ -1409,7 +1472,8 @@
     "formula_page": "慧博摘要（2026-12-01，7页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "0f159afc521774e8"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_d6d7fee4",
@@ -1431,7 +1495,8 @@
     "formula_page": "光大证券《量化选股系列报告之十六：绝对收益视角下的组合轮动》PDF p6 表1「成长三因子定义」、p7 因子 IC、p8 组合业绩",
     "added_by": "add_dict_factors.py",
     "fingerprint": "13f0a7e61944eb48"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_d9b189f6",
@@ -1453,7 +1518,8 @@
     "formula_page": "慧博摘要（2026-12-04，16页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "883448be5f1eaf76"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_dff4debb",
@@ -1475,7 +1541,8 @@
     "formula_page": "慧博摘要（2026-12-07，12页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "96b99b1430d5ae87"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_e1ec05e7",
@@ -1497,7 +1564,8 @@
     "formula_page": "慧博摘要（2026-11-18，1页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "344032f9391a7105"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_e75aeec6",
@@ -1519,7 +1587,8 @@
     "formula_page": "慧博摘要（2026-11-15，9页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "a7d5edd5df26c571"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_e809c129",
@@ -1541,7 +1610,8 @@
     "formula_page": "慧博摘要（2026-11-24，12页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "becb7ed34322f7e8"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "hibor_f751d0a4",
@@ -1563,7 +1633,8 @@
     "formula_page": "慧博摘要（2026-12-16，30页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "e2f9230e51e8c195"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_beta_max",
@@ -1585,7 +1656,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "818b8190306c69e2"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_bp_cfo",
@@ -1607,7 +1679,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "d5e8bec9a62ca934"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_bp_gm",
@@ -1629,7 +1702,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "6925a7d8353ba3d7"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_bp_mom",
@@ -1651,7 +1725,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "b14eccf0034032f3"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_bp_roa",
@@ -1673,7 +1748,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "de384ea1cb96db01"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_bp_sg",
@@ -1695,7 +1771,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "f3482e4aa23d56d7"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_gm_turnover",
@@ -1717,7 +1794,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "b852424163e63b4b"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_max_strev",
@@ -1739,7 +1817,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "c5ef1332c50025e0"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_mom_epsvol",
@@ -1761,7 +1840,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "91fc0ce5f754a3b8"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_mom_rev",
@@ -1783,7 +1863,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "c8a352f824cdc309"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_mom_sue",
@@ -1805,7 +1886,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "feaecccec6ae34ed"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "inter_sue_epsvol",
@@ -1827,7 +1909,8 @@
     "formula_page": "arXiv:2607.20168 §3.3, Table 2 (p.6)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "8644632edc330794"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "intraday_rev_20",
@@ -1849,7 +1932,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=INTRADAY_REV_20）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "f0660f6da00d72d2"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "ivol_60_mkt",
@@ -1871,7 +1955,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=IVOL_60_MKT）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "bc40bcbd821c8d70"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "kdj",
@@ -1893,7 +1978,8 @@
     "formula_page": "arXiv:2510.21147 §2.1 (p.10)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "70f1c309e16c72cc"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "kplus_20",
@@ -1915,7 +2001,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=KPLUS_20）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "2bf7155e3ab36f01"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "ky_smart_money_factor",
@@ -1937,7 +2024,8 @@
     "formula_page": "慧博详情页摘要（2026-12-16，20页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "0dda31bb04e8cf63"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_momentum",
@@ -1959,7 +2047,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "9b33149b2a5bf15a"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_price_volume_confirmation",
@@ -1981,7 +2070,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "53bad80929f378a9"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_range_position",
@@ -2003,7 +2093,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "2ee42b61d116caab"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_realized_vol",
@@ -2025,7 +2116,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "ecb4ce414e22daa3"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_relative_volume",
@@ -2047,7 +2139,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "3bbf7b1a4d1b19fe"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_return_balance",
@@ -2069,7 +2162,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "f116e28677122419"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_trend_slope",
@@ -2091,7 +2185,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "230c6eed8edfa95d"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_trend_strength",
@@ -2113,7 +2208,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "a9cb2414126073b0"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_updown_balance",
@@ -2135,7 +2231,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "8d40a1e2ec508a35"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_volume_trend",
@@ -2157,7 +2254,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "931fd7bf97f91f9e"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lex_volume_variability",
@@ -2179,7 +2277,8 @@
     "formula_page": "arXiv:2612.23417 Appendix A, Table 5 (p.14) — Qlib Alpha158 同源算子",
     "added_by": "add_dict_factors.py",
     "fingerprint": "a7156ef9250c2a7f"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "lottery_max",
@@ -2201,7 +2300,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "82e71da463702fb9"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "macd",
@@ -2223,7 +2323,8 @@
     "formula_page": "arXiv:2510.21147 §2.1 (p.10)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "09b02706c0591bc1"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "market_beta",
@@ -2245,7 +2346,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "7ba0b7fbd9d5b401"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_log_mcap",
@@ -2267,7 +2369,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "695de54769a32a37"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_mom_12m",
@@ -2289,7 +2392,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "d8407ab23976e4fd"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_mom_3m",
@@ -2311,7 +2415,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "121f464dbb2ff8f1"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_mom_6m",
@@ -2333,7 +2438,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "1085f26927adbc01"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_np_margin",
@@ -2355,7 +2461,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "11e96037036f5c0c"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_pb",
@@ -2377,7 +2484,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "3c386d3532543e1a"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_pcf",
@@ -2399,7 +2507,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "5493f0a9f045cd9e"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_pe",
@@ -2421,7 +2530,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "8e6ae37557bfa5cb"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_ps",
@@ -2443,7 +2553,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "4b41570e188b3758"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_return",
@@ -2465,7 +2576,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "0aa80ca3cd24981e"
-   }
+   },
+   "duplicate_of": "reversal_1m"
   },
   {
    "slug": "mo_roe",
@@ -2487,7 +2599,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "fda92245f68937b6"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "mo_turnover",
@@ -2509,7 +2622,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "bb63e6a8d83d2ecc"
-   }
+   },
+   "duplicate_of": "turnover_20"
   },
   {
    "slug": "mo_volatility",
@@ -2531,7 +2645,8 @@
     "formula_page": "arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "eec58f81e5c39b50"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "momentum_12_1",
@@ -2553,7 +2668,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "1f770f8b80355e7a"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "net_margin",
@@ -2575,7 +2691,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "467bb8d40d6b51e9"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "nret_20",
@@ -2597,7 +2714,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=NRET_20）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "f08af5b84a05ad35"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "percent_accruals",
@@ -2619,7 +2737,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "c53b7dad2ac15a8f"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "plus_20",
@@ -2641,7 +2760,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=PLUS_20）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "50813253ecfd7caa"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "ppo",
@@ -2663,7 +2783,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "5a269412f38ecdbb"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "price_to_sales_ttm",
@@ -2685,7 +2806,8 @@
     "formula_page": "慧博详情页摘要（2026-11-27，15页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "f449bd4ac2e7285a"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "receivables_to_profit",
@@ -2707,7 +2829,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "1eaaabab3e7af62f"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "reversal_1m",
@@ -2729,7 +2852,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "ffd8c5a70f5caeb5"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "roa",
@@ -2751,7 +2875,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "2c762a26cd50058f"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "roe",
@@ -2773,7 +2898,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "03404e9f90650202"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "rsi",
@@ -2795,7 +2921,8 @@
     "formula_page": "arXiv:2510.21147 §2.1 (p.10)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "abce833e8087401f"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "sales_growth",
@@ -2817,7 +2944,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "340daa1ed123850c"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "sales_to_price",
@@ -2839,7 +2967,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "e4aac6447962b2ff"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "shadow_ratio_20",
@@ -2861,7 +2990,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=SHADOW_RATIO_20）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "df72649d6ee2e729"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "standardized_earnings_surprise",
@@ -2883,7 +3013,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "87c8bfd316381885"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "turnover_20",
@@ -2905,7 +3036,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=TURNOVER_20）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "52e30528a4c420d2"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "turnover_change",
@@ -2927,7 +3059,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=TURNOVER_CHANGE）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "821dd2943cfaa95c"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "turnover_vol_60",
@@ -2949,7 +3082,8 @@
     "formula_page": "factor-library/A股中低频因子库.csv（因子ID=TURNOVER_VOL_60）+ factor-library/因子字典.csv 实测列",
     "added_by": "add_dict_factors.py",
     "fingerprint": "461a616c92e0ea03"
-   }
+   },
+   "duplicate_of": null
   },
   {
    "slug": "working_capital_to_sales",
@@ -2971,7 +3105,8 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "05b1e8be54c9b872"
-   }
+   },
+   "duplicate_of": null
   }
  ]
 }

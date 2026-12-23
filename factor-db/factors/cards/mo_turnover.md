@@ -4,6 +4,8 @@
 - **版本**：paper_definition ｜ **指纹**：`bb63e6a8d83d2ecc` ｜ **冻结**：2026-12-23T08:12:39Z
 - **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
+**重复关系**：与 `turnover_20` 八门指标向量逐位同值（batch_run_26：rank_ic 0.0488 / t 5.218873 / net -0.090438）→ 本行只是留档副本，不入策略池。
+
 **投资逻辑**：Behavioral 组：SHAP 排名第1（16.5%），高换手伴随后续低收益。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
 **定义**：Behavioral 组：SHAP 排名第1（16.5%），高换手伴随后续低收益。

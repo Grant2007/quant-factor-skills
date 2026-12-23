@@ -72,6 +72,16 @@ def card(rec: dict, meta: dict) -> str:
         f"- **版本**：{meta['frozen_version']} ｜ **指纹**：`{meta['fingerprint']}` ｜ **冻结**：{meta['frozen_at']}",
         f"- **状态**：{rec.get('screening_status')} ｜ **dict_tier**：{rec.get('dict_tier')} ｜ **复核优先级**：{rec.get('review_priority')} ｜ **得分**：{rec.get('score_final')}",
         "",
+    ]
+    if rec.get("duplicate_of"):
+        ev = rec.get("duplicate_of_evidence") or {}
+        lines += [
+            f"**重复关系**：与 `{rec['duplicate_of']}` 八门指标向量逐位同值"
+            f"（{ev.get('batch', '—')}：rank_ic {ev.get('rank_ic')} / t {ev.get('rank_ic_t')} / "
+            f"net {ev.get('net_annualized')}）→ 本行只是留档副本，不入策略池。",
+            "",
+        ]
+    lines += [
         f"**投资逻辑**：{rec.get('financial_logic', '').strip()}",
         "",
         f"**定义**：{rec.get('definition', '').strip()}",
@@ -179,6 +189,8 @@ def main() -> int:
             "card_file": f"factors/cards/{sl}.md",
             "frozen_at": frozen_at,
             "lineage": meta["lineage"],
+            # 2026-12-24 十五期：重复副本指向的正本（None = 不是副本）
+            "duplicate_of": rec.get("duplicate_of"),
         })
 
     entries.sort(key=lambda e: e["factor_name"])
