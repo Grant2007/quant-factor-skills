@@ -3014,7 +3014,7 @@ z(gross_margin × turnover)
 ## inter_max_strev
 
 - **分类**：特色因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`c5ef1332c50025e0` ｜ **冻结**：2026-12-23T05:48:24Z
+- **版本**：paper_definition ｜ **指纹**：`c5ef1332c50025e0` ｜ **冻结**：2026-12-23T05:54:09Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：84.4
 
 **投资逻辑**：Lottery × short-term reversal 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Nartea et al. (2017); Bali et al. (2011)）。
@@ -3027,7 +3027,9 @@ z(gross_margin × turnover)
 z(lottery_max × reversal_1m)
 ```
 
-- 标准化（ASCII）：`z(lottery_max × reversal_1m)`（ok，面板可得：False）
+- 标准化（ASCII）：`z(lottery_max × reversal_1m)`（ok，面板可得：True）
+
+- 字段：daily_return, close
 
 - 原始式：`max × strev`
 - 出处：arXiv:2607.20168 §3.3, Table 2 (p.6)
@@ -3045,7 +3047,7 @@ z(lottery_max × reversal_1m)
 
 **血缘**：高校论文《Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage》（Junchi Shen，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2607.20168
 
-**冻结文件**：`factors/inter_max_strev.json` ｜ **记录 sha**：`43f405dadc85ca90`
+**冻结文件**：`factors/inter_max_strev.json` ｜ **记录 sha**：`b3229488533201fe`
 
 **待解决**：
 - 两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表
@@ -3131,7 +3133,7 @@ z(momentum_12_1 × analyst_revision)
 ## inter_mom_sue
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`feaecccec6ae34ed` ｜ **冻结**：2026-12-23T05:48:24Z
+- **版本**：paper_definition ｜ **指纹**：`feaecccec6ae34ed` ｜ **冻结**：2026-12-23T05:54:09Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：84.4
 
 **投资逻辑**：Momentum × earnings surprise 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Chan et al. (1996)）。
@@ -3144,7 +3146,9 @@ z(momentum_12_1 × analyst_revision)
 z(momentum_12_1 × standardized_earnings_surprise)
 ```
 
-- 标准化（ASCII）：`z(momentum_12_1 × standardized_earnings_surprise)`（ok，面板可得：False）
+- 标准化（ASCII）：`z(momentum_12_1 × standardized_earnings_surprise)`（ok，面板可得：True）
+
+- 字段：close, sue
 
 - 原始式：`mom × sue`
 - 出处：arXiv:2607.20168 §3.3, Table 2 (p.6)
@@ -3162,7 +3166,7 @@ z(momentum_12_1 × standardized_earnings_surprise)
 
 **血缘**：高校论文《Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage》（Junchi Shen，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2607.20168
 
-**冻结文件**：`factors/inter_mom_sue.json` ｜ **记录 sha**：`3f3396f972e2faef`
+**冻结文件**：`factors/inter_mom_sue.json` ｜ **记录 sha**：`c77f94a4f17d9f41`
 
 **待解决**：
 - 两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表

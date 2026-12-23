@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 05:48 UTC",
+ "generated_at": "2026-12-23 05:54 UTC",
  "dictionary": {
   "total": 135,
   "categories": {
@@ -2349,12 +2349,15 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "close",
+    "sue"
+   ],
    "std_formula": "z(momentum_12_1 × standardized_earnings_surprise)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T05:48:24Z",
-   "record_sha256": "3f3396f972e2faef",
+   "frozen_at": "2026-12-23T05:54:09Z",
+   "record_sha256": "c77f94a4f17d9f41",
    "frozen_file": "factors/inter_mom_sue.json"
   },
   {
@@ -2415,12 +2418,15 @@
    "score_completeness": 0.88,
    "review_priority": "P2",
    "std_status": "ok",
-   "std_in_panel": false,
-   "std_fields": [],
+   "std_in_panel": true,
+   "std_fields": [
+    "daily_return",
+    "close"
+   ],
    "std_formula": "z(lottery_max × reversal_1m)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-23T05:48:24Z",
-   "record_sha256": "43f405dadc85ca90",
+   "frozen_at": "2026-12-23T05:54:09Z",
+   "record_sha256": "b3229488533201fe",
    "frozen_file": "factors/inter_max_strev.json"
   },
   {
