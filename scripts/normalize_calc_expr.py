@@ -41,6 +41,14 @@ MANUAL_FIELDS: dict[str, list[str]] = {
     "lex_price_volume_confirmation": ["close", "volume"],
     "inter_max_strev": ["daily_return", "close"],
     "inter_mom_sue": ["close", "sue"],
+    # 2026-12-24 九期：4 条 mo_* 的 calc_expr 是中文收益描述（「过去3个月累计收益」），
+    # 短语映射后已经没有中文、status=ok，但式子本身没有 ASCII 字段 token → std_fields=[]
+    # 会跟 ok 自相矛盾。它们全是 close 收益率（同族 momentum_12_1 = DELAY(CLOSE,21)/
+    # DELAY(CLOSE,252)-1，已 in_panel）→ 手工登记 close。
+    "mo_return": ["close"],
+    "mo_mom_3m": ["close"],
+    "mo_mom_6m": ["close"],
+    "mo_mom_12m": ["close"],
 }
 
 

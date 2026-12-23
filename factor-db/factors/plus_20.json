@@ -3,9 +3,9 @@
   "factor_name": "plus_20",
   "slug": "plus_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-23T06:13:48Z",
+  "frozen_at": "2026-12-23T06:46:40Z",
   "fingerprint": "50813253ecfd7caa",
-  "record_sha256": "5887aabd607a329c",
+  "record_sha256": "af76f175af48fde0",
   "frozen_file": "factors/plus_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -139,7 +139,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_23/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_24/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",

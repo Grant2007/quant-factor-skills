@@ -105,6 +105,11 @@ phrases:
   # 2026-12-24 九期: 同义写法，mo_turnover 的 calc_expr 用的是「月度平均换手率」，
   # 原来只映射「月度均值」→ 该条 std_formula 残留中文、std_status=partial（同族 mo_pb 已 ok）
   月度平均: monthly_mean
+  # 2026-12-24 九期: 4 条 mo_* 的 calc_expr 里「累计收益」没有映射 → 残留中文 → std_fields=[]、
+  # std_status=unmapped（其实全是 close 收益率，同族 momentum_12_1 已 in_panel）。
+  累计收益: cum_return
+  # mo_return 收尾的筛选口径（剔除不足 10 交易日的股票月）——纯文字说明，映射成 ASCII 即可。
+  （剔除<10交易日的股票月）: (drop months with <10 trading days)
   横截面市值中性化: cs_industry_mv_neutralize
   月内累计收益率: monthly_cum_return
   月内日收益率标准差: monthly_daily_ret_std
