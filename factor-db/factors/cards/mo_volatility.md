@@ -1,7 +1,7 @@
 ## mo_volatility
 
 - **分类**：低波动因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`eec58f81e5c39b50` ｜ **冻结**：2026-12-22T06:48:42Z
+- **版本**：paper_definition ｜ **指纹**：`eec58f81e5c39b50` ｜ **冻结**：2026-12-23T07:52:42Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Behavioral 组：高波动负向预测。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -14,7 +14,9 @@
 月内日收益率标准差
 ```
 
-- 标准化（ASCII）：`monthly_daily_ret_std`（ok，面板可得：False）
+- 标准化（ASCII）：`monthly_daily_ret_std`（ok，面板可得：True）
+
+- 字段：daily_return
 
 - 原始式：`Intra-month return volatility`
 - 出处：arXiv:2606.12843 §III.A (p.4); Table I/IV (p.6-8)
@@ -31,7 +33,7 @@
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_volatility.json` ｜ **记录 sha**：`662c8681257a88d2`
+**冻结文件**：`factors/mo_volatility.json` ｜ **记录 sha**：`26b2bdb095525588`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对

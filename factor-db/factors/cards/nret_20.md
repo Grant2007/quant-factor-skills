@@ -1,7 +1,7 @@
 ## nret_20
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`f08af5b84a05ad35` ｜ **冻结**：2026-12-23T07:08:35Z
+- **版本**：catalog_definition ｜ **指纹**：`f08af5b84a05ad35` ｜ **冻结**：2026-12-23T07:52:42Z
 - **状态**：qualified_candidate ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：隔夜收益（开盘/昨收−1）的信息含量，catalog 称 NRet20 呈动量特征且与 PLUS20 近零相关。
@@ -34,7 +34,7 @@ MEAN(open / prev_close - 1, 20)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/nret_20.json` ｜ **记录 sha**：`0a3826eebe17a8c7`
+**冻结文件**：`factors/nret_20.json` ｜ **记录 sha**：`25540a67d4f50157`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准

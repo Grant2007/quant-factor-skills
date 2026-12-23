@@ -49,6 +49,9 @@ MANUAL_FIELDS: dict[str, list[str]] = {
     "mo_mom_3m": ["close"],
     "mo_mom_6m": ["close"],
     "mo_mom_12m": ["close"],
+    # 2026-12-24 十四期：mo_volatility = 月内日收益率标准差，calc_expr 是中文描述（无 ASCII
+    # 字段 token）→ normalize 会给出 std_fields=[]。按门输入同一口径（STD(RETURN,21)）登记 daily_return。
+    "mo_volatility": ["daily_return"],
 }
 
 

@@ -1,22 +1,22 @@
 # 人工复核分诊（只读，确定性规则）
 
 待复核因子：**51** 条（screening_status=needs_human_review，占字典 135 条的 38%）
-review_queue 未结案行：87 行 / 45 条因子
-其中真·待复核：87 行；历史遗留（已 rejected 仍挂 open）：0 行 / 0 条因子
+review_queue 未结案行：45 行 / 21 条因子
+其中真·待复核：45 行；历史遗留（已 rejected 仍挂 open）：0 行 / 0 条因子
 
 ## 主动作分布
 
 | 主动作 | 条数 | 机器可代做 |
 |---|---|---|
-| 实证仅模型层 | 22 | 是 |
 | 公式缺失 | 15 | 否 |
+| 实证仅模型层 | 13 | 是 |
+| 单因子IC缺失 | 11 | 是 |
 | 其他 | 9 | 否 |
 | 参数不明 | 3 | 否 |
-| 疑似重复 | 2 | 否 |
 
-机器可代做：22 条；必须人工：29 条
+机器可代做：24 条；必须人工：27 条
 
-**理由可能已过时**（公式已补齐 / 全文已拿到 / 面板已可算）：31 条 —— 这些可以直接复核结案
+**理由可能已过时**（公式已补齐 / 全文已拿到 / 面板已可算）：21 条 —— 这些可以直接复核结案
 
 ## 复核标准（五条判定）
 
@@ -77,25 +77,25 @@ review_queue 未结案行：87 行 / 45 条因子
 | momentum_12_1 | 公式缺失 | 否 | A | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | reversal_1m | 公式缺失 | 否 | A | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
 | standardized_earnings_surprise | 公式缺失 | 否 | A | std_status 从 unmapped/partial 变 ok，且 calc_expr 不再是占位 |
-| lex_momentum | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
-| lex_price_volume_confirmation | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
-| lex_range_position | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
-| lex_realized_vol | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
-| lex_relative_volume | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
-| lex_return_balance | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
-| lex_trend_slope | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
-| lex_trend_strength | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
-| lex_updown_balance | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
-| lex_volume_trend | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
-| lex_volume_variability | 实证仅模型层 | 是 | C+D | residual_ic 通过即可升级；否则按验证结果降级 |
+| lex_momentum | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
+| lex_price_volume_confirmation | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
+| lex_range_position | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
+| lex_realized_vol | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
+| lex_relative_volume | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
+| lex_return_balance | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
+| lex_trend_slope | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
+| lex_trend_strength | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
+| lex_updown_balance | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
+| lex_volume_trend | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
+| lex_volume_variability | 单因子IC缺失 | 是 | D | rank_ic 显著且 residual_ic 通过 |
 
 ### P3（8 条）
 
 | 因子 | 主动作 | 机器 | 阻塞 | 门槛 |
 |---|---|---|---|---|
-| mo_mom_12m | 疑似重复 | 否 | C+F | 同族重复则标 reference_only，否则留 candidate |
-| mo_mom_6m | 疑似重复 | 否 | C+F | 同族重复则标 reference_only，否则留 candidate |
+| mo_mom_12m | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_mom_3m | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
+| mo_mom_6m | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_np_margin | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_return | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |
 | mo_roe | 实证仅模型层 | 是 | C | residual_ic 通过即可升级；否则按验证结果降级 |

@@ -3,9 +3,9 @@
   "factor_name": "lex_momentum",
   "slug": "lex_momentum",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T07:08:35Z",
+  "frozen_at": "2026-12-23T07:52:42Z",
   "fingerprint": "9b33149b2a5bf15a",
-  "record_sha256": "1f1ab051960f0250",
+  "record_sha256": "2fd64e302a595405",
   "frozen_file": "factors/lex_momentum.json",
   "lineage": {
    "source_type": "高校论文",
@@ -122,7 +122,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_25/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_26/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
