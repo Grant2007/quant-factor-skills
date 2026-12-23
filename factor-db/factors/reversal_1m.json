@@ -3,9 +3,9 @@
   "factor_name": "reversal_1m",
   "slug": "reversal_1m",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T01:19:49Z",
+  "frozen_at": "2026-12-23T01:57:28Z",
   "fingerprint": "ffd8c5a70f5caeb5",
-  "record_sha256": "8a675a7df1037f37",
+  "record_sha256": "24a15b6c49f33005",
   "frozen_file": "factors/reversal_1m.json",
   "lineage": {
    "source_type": "高校论文",
@@ -118,7 +118,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_14/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_15/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",

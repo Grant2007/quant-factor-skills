@@ -3,9 +3,9 @@
   "factor_name": "inter_mom_sue",
   "slug": "inter_mom_sue",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T06:48:42Z",
+  "frozen_at": "2026-12-23T01:57:28Z",
   "fingerprint": "feaecccec6ae34ed",
-  "record_sha256": "a9e6e7e6b318b3be",
+  "record_sha256": "0988125284bce45d",
   "frozen_file": "factors/inter_mom_sue.json",
   "lineage": {
    "source_type": "高校论文",
@@ -83,8 +83,10 @@
    "score_100": 75.0,
    "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
-  "screening_status": "qualified_candidate",
-  "needs_human_review_reasons": [],
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "本地八门实测未通过（失败门：coverage、rank_ic、residual_ic、cost_adjusted_return、dd_vol_ratio），需按验证结果降级复核"
+  ],
   "open_issues": [
    "两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表"
   ],
@@ -96,8 +98,9 @@
    "schema_errors": [],
    "hard_reject_reasons": [],
    "needs_human_review_reasons": [],
-   "recommended_status": "qualified_candidate",
-   "review_priority": "P2"
+   "recommended_status": "needs_human_review",
+   "review_priority": "P2",
+   "gate_evidence": "am-upstream batch_run_15/batch_summary.csv (8 gates)"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -114,6 +117,23 @@
   "std_status": "ok",
   "hit_type": "factor_repro",
   "hit_type_reason": "abstract:out-of-sample",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_15/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "coverage",
+    "rank_ic",
+    "residual_ic",
+    "cost_adjusted_return",
+    "dd_vol_ratio"
+   ],
+   "rank_ic_mean": -0.006188,
+   "rank_ic_t": -1.952516,
+   "net_annualized": -0.080107,
+   "style_r2": 0.17983,
+   "retention": 2.274625,
+   "coverage": 0.921871
+  }
  }
 }

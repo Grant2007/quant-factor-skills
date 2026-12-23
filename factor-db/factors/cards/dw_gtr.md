@@ -1,7 +1,7 @@
 ## dw_gtr
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`92f36cf2a117f2e5` ｜ **冻结**：2026-12-23T01:19:49Z
+- **版本**：paper_definition ｜ **指纹**：`92f36cf2a117f2e5` ｜ **冻结**：2026-12-23T01:57:28Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。
@@ -34,7 +34,7 @@ GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（月末计算
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html
 
-**冻结文件**：`factors/dw_gtr.json` ｜ **记录 sha**：`f94eae7496608cf0`
+**冻结文件**：`factors/dw_gtr.json` ｜ **记录 sha**：`7e3094ca444e3a36`
 
 **待解决**：
 - 公式已从 PDF 正文补齐；尚需按本地面板落实现
