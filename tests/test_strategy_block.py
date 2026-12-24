@@ -82,6 +82,25 @@ def test_missing_source_returns_none(sd, tmp_path):
     assert sd.build_strategy_block(broken) is None
 
 
+def test_weighted_composites_carry_weights_and_dedupe_record(sd):
+    """v2「先挑再合」三个信号必须在，且权重归一化、去重记录有名字。"""
+    block = sd.build_strategy_block()
+    by_name = {s["name"]: s for s in block["signals"]}
+    for name in ("composite_icir", "composite_icir_dedup", "composite_icir_top3"):
+        assert name in by_name, name
+        sig = by_name[name]
+        assert sig["weights"], name
+        assert sum(sig["weights"].values()) == pytest.approx(1.0, abs=1e-4), name
+        assert sig["weight_rule"], name
+        # 有权的因子必须是 members 的子集（不能出现没参与合成的因子拿权重）
+        assert set(sig["weights"]) <= set(sig["members"]), name
+    dedup = by_name["composite_icir_dedup"]
+    assert dedup["dropped_duplicates"], "去重那条必须留下「谁被谁顶掉」的记录"
+    assert block["headline_signal"] == "composite_icir_dedup"
+    # 基线等权不能有权重（它没按 IC 加权）—— 防止把「等权」误当成「加权」
+    assert by_name["composite_pool"]["weights"] == {}
+
+
 def test_payload_carries_the_block():
     dd = _load("dashboard_data_under_test_8", FD / "qfdb" / "dashboard_data.py")
     out = FD / "dashboard" / "factors.json"

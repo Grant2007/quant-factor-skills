@@ -343,7 +343,13 @@ function renderStrategy() {
     const tag = x.kind === "composite" ? `<span class="tag ok">合成</span>`
       : (x.in_validated_pool ? `<span class="tag ok">入池</span>` : `<span class="tag warn">候补</span>`);
     const nm = `<strong>${esc(x.label || x.name)}</strong>` +
-      (x.kind === "composite" ? `<div class="note mono">${esc((x.members || []).join(" + "))}</div>` : "");
+      (x.kind === "composite"
+        ? `<div class="note mono">${esc((x.members || []).map(m => {
+            const w = (x.weights || {})[m];
+            return w ? `${m} ${(w * 100).toFixed(0)}%` : m;
+          }).join(" + "))}</div>` +
+          (x.weight_rule ? `<div class="note">${esc(x.weight_rule)}</div>` : "")
+        : "");
     const seg = (label, m) => `<tr>
       <td>${label === "全样本" ? nm : ""}</td><td>${label === "全样本" ? tag : ""}</td>
       <td class="mono">${esc(label)}</td>

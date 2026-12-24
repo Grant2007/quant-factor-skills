@@ -21,6 +21,9 @@ STRATEGY_BRIEF = Path(
 SIGNAL_LABELS = {
     "composite_validated_pool": "合格池合成（八门全过的那些）",
     "composite_pool": "全池合成（合格池 + 只差一门的候补）",
+    "composite_icir": "按训练期 ICIR 加权合成",
+    "composite_icir_dedup": "ICIR 加权 + 去重合成（顶部信号）",
+    "composite_icir_top3": "去重后 ICIR 前 3 名等权",
 }
 
 METRIC_KEYS = (
@@ -56,6 +59,9 @@ def build_strategy_block(path: Path | str | None = None) -> Dict[str, Any] | Non
                 "failed_gates": item.get("failed_gates") or [],
                 "direction_used": item.get("direction_used"),
                 "gate_net_annualized": item.get("gate_net_annualized"),
+                "weights": item.get("weights") or {},
+                "weight_rule": item.get("weight_rule"),
+                "dropped_duplicates": item.get("dropped_duplicates") or [],
                 "full": _segment(item.get("full") or {}),
                 "oos": _segment(item.get("oos") or {}),
                 "yearly": item.get("yearly") or [],
