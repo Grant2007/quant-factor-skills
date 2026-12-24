@@ -1,7 +1,7 @@
 ## shadow_ratio_20
 
 - **分类**：技术/收盘位置 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`df72649d6ee2e729` ｜ **冻结**：2026-12-23T09:50:22Z
+- **版本**：catalog_definition ｜ **指纹**：`df72649d6ee2e729` ｜ **冻结**：2026-12-24T01:47:39Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：收盘价在当日区间中的位置，越靠近最高说明买盘越强。catalog 口径：过去20日 mean((close−low)/(high−low))。
@@ -35,7 +35,7 @@ MEAN((close - low) / (high - low), 20)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/shadow_ratio_20.json` ｜ **记录 sha**：`ee55be1f7bc5379e`
+**冻结文件**：`factors/shadow_ratio_20.json` ｜ **记录 sha**：`50544197935dd4e2`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准

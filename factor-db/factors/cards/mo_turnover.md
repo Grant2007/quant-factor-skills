@@ -1,10 +1,10 @@
 ## mo_turnover
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`bb63e6a8d83d2ecc` ｜ **冻结**：2026-12-23T09:50:22Z
+- **版本**：paper_definition ｜ **指纹**：`bb63e6a8d83d2ecc` ｜ **冻结**：2026-12-24T01:47:39Z
 - **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
-**重复关系**：与 `turnover_20` 八门指标向量逐位同值（batch_run_28：rank_ic 0.0488 / t 5.218873 / net -0.090438）→ 本行只是留档副本，不入策略池。
+**重复关系**：与 `turnover_20` 八门指标向量逐位同值（batch_run_29：rank_ic 0.0488 / t 5.218873 / net -0.090438）→ 本行只是留档副本，不入策略池。
 
 **投资逻辑**：Behavioral 组：SHAP 排名第1（16.5%），高换手伴随后续低收益。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
@@ -35,7 +35,7 @@
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_turnover.json` ｜ **记录 sha**：`cced13580a95ca97`
+**冻结文件**：`factors/mo_turnover.json` ｜ **记录 sha**：`3175fb1893d4f900`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对

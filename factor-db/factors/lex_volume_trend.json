@@ -3,9 +3,9 @@
   "factor_name": "lex_volume_trend",
   "slug": "lex_volume_trend",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T09:50:22Z",
+  "frozen_at": "2026-12-24T01:47:39Z",
   "fingerprint": "931fd7bf97f91f9e",
-  "record_sha256": "7edc8467d02fe483",
+  "record_sha256": "153492ab5d31e76b",
   "frozen_file": "factors/lex_volume_trend.json",
   "lineage": {
    "source_type": "高校论文",
@@ -122,7 +122,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",

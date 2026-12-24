@@ -3,9 +3,9 @@
   "factor_name": "lex_realized_vol",
   "slug": "lex_realized_vol",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T09:50:22Z",
+  "frozen_at": "2026-12-24T01:47:39Z",
   "fingerprint": "ecb4ce414e22daa3",
-  "record_sha256": "eff75ba7d6001a04",
+  "record_sha256": "b82ea23314a7ebf8",
   "frozen_file": "factors/lex_realized_vol.json",
   "lineage": {
    "source_type": "高校论文",
@@ -122,7 +122,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",

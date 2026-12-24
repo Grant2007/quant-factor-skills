@@ -199,7 +199,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -316,7 +316,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -431,7 +431,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -551,7 +551,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -674,7 +674,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -795,7 +795,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -914,7 +914,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -1034,7 +1034,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -1154,7 +1154,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -1279,7 +1279,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -1396,7 +1396,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return",
@@ -1516,7 +1516,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -1636,7 +1636,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -1756,7 +1756,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -1876,7 +1876,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -2000,7 +2000,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"
@@ -2119,7 +2119,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -2238,7 +2238,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
@@ -2357,7 +2357,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -2477,7 +2477,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -2597,7 +2597,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -2617,7 +2617,7 @@
   "duplicate_of_evidence": {
    "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
    "script": "factor-db/scripts/gate_duplicate_scan.py",
-   "batch": "batch_run_28",
+   "batch": "batch_run_29",
    "rank_ic": 0.009345,
    "rank_ic_t": 1.290003,
    "net_annualized": -0.070888,
@@ -2727,7 +2727,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -2747,7 +2747,7 @@
   "duplicate_of_evidence": {
    "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
    "script": "factor-db/scripts/gate_duplicate_scan.py",
-   "batch": "batch_run_28",
+   "batch": "batch_run_29",
    "rank_ic": 0.0488,
    "rank_ic_t": 5.218873,
    "net_annualized": -0.090438,
@@ -2856,7 +2856,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -2975,7 +2975,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -3094,7 +3094,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -3214,7 +3214,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -3335,7 +3335,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
@@ -3453,7 +3453,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -3566,11 +3566,27 @@
   "std_fields": [
    "mkt_cap"
   ],
-  "std_in_panel": false,
+  "std_in_panel": true,
   "std_status": "ok",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:factor",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "residual_ic",
+    "cost_adjusted_return"
+   ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.018146,
+   "rank_ic_mean": 0.02098,
+   "rank_ic_t": 5.631774,
+   "net_annualized": -0.006883,
+   "style_r2": 0.41658,
+   "retention": 0.160304,
+   "coverage": 1.0
+  }
  },
  {
   "factor_name": "macd",
@@ -3671,7 +3687,7 @@
   "hit_type_reason": "title:agent",
   "is_factor_research": false,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -3893,7 +3909,7 @@
   "hit_type_reason": "title:agent",
   "is_factor_research": false,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -5713,7 +5729,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -6769,7 +6785,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -7507,7 +7523,7 @@
   "hit_type_reason": "abstract:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
@@ -8334,7 +8350,7 @@
   "hit_type_reason": "abstract:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -8809,7 +8825,7 @@
   "hit_type_reason": "title:因子",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -9176,7 +9192,7 @@
   "hit_type_reason": "title:因子",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -9196,7 +9212,7 @@
   "duplicate_of_evidence": {
    "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
    "script": "factor-db/scripts/gate_duplicate_scan.py",
-   "batch": "batch_run_28",
+   "batch": "batch_run_29",
    "rank_ic": 0.002689,
    "rank_ic_t": 0.459824,
    "net_annualized": -0.020897,
@@ -13700,7 +13716,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"
@@ -13820,7 +13836,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -13940,7 +13956,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -14061,7 +14077,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
@@ -14185,7 +14201,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "validated",
    "failed_gates": [],
    "direction_used": "positive",
@@ -14308,7 +14324,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"
@@ -14436,7 +14452,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -14568,7 +14584,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
@@ -14705,7 +14721,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -14848,7 +14864,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -14965,7 +14981,7 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "style_r2",

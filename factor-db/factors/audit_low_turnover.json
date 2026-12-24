@@ -3,9 +3,9 @@
   "factor_name": "audit_low_turnover",
   "slug": "audit_low_turnover",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-23T09:50:22Z",
+  "frozen_at": "2026-12-24T01:47:39Z",
   "fingerprint": "7627f523cb9a203b",
-  "record_sha256": "153e7e99f371e1a3",
+  "record_sha256": "9b2eb94515ba4b38",
   "frozen_file": "factors/audit_low_turnover.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,7 +121,7 @@
   "hit_type_reason": "abstract:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_28/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",

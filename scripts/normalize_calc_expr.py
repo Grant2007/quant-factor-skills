@@ -62,6 +62,10 @@ MANUAL_FIELDS: dict[str, list[str]] = {
     "mo_pe": ["pe_ttm"],
     "mo_ps": ["ps_ttm"],
     "mo_pcf": ["pcf_ttm"],
+    # 2026-12-24 十八期：面板补 mkt_cap = close * total_share（baostock totalShare，按 pubDate PIT）。
+    # 同样逐因子登记：全局把 token mkt_cap 置 in_panel 会连带 earnings_yield /
+    # dividend_yield / price_to_sales_ttm / hibor_* 的「面板可得」判断（它们还缺别的列）。
+    "mo_log_mcap": ["mkt_cap"],
 }
 
 

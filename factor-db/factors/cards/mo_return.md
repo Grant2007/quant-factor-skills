@@ -1,10 +1,10 @@
 ## mo_return
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`0aa80ca3cd24981e` ｜ **冻结**：2026-12-23T09:50:22Z
+- **版本**：paper_definition ｜ **指纹**：`0aa80ca3cd24981e` ｜ **冻结**：2026-12-24T01:47:39Z
 - **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
-**重复关系**：与 `reversal_1m` 八门指标向量逐位同值（batch_run_28：rank_ic 0.009345 / t 1.290003 / net -0.070888）→ 本行只是留档副本，不入策略池。
+**重复关系**：与 `reversal_1m` 八门指标向量逐位同值（batch_run_29：rank_ic 0.009345 / t 1.290003 / net -0.070888）→ 本行只是留档副本，不入策略池。
 
 **投资逻辑**：Behavioral 组：短期反转/动量混合。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
 
@@ -35,7 +35,7 @@
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_return.json` ｜ **记录 sha**：`b2ad9960230d8761`
+**冻结文件**：`factors/mo_return.json` ｜ **记录 sha**：`9eedade88c0ba684`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
