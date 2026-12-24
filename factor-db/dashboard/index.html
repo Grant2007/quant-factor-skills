@@ -14,6 +14,7 @@
     <button class="tab" data-view="factors">因子字典</button>
     <button class="tab" data-view="pool">合格因子池</button>
     <button class="tab" data-view="gates">八门实测</button>
+    <button class="tab" data-view="strategy">策略回测</button>
     <button class="tab" data-view="review">人工复核队列</button>
     <button class="tab" data-view="papers">来源论文</button>
     <button class="tab" data-view="tracking">跟踪线索</button>
@@ -86,6 +87,33 @@
         <span class="count" id="g-count"></span>
       </div>
       <div id="gate-table"></div>
+    </div>
+  </section>
+
+  <section id="view-strategy" class="view">
+    <div class="card">
+      <h3>策略回测 — 把合格因子池拼成可回测的选股策略</h3>
+      <p class="note" id="strat-rule"></p>
+      <div class="kpis" id="strat-kpis"></div>
+      <p class="note" id="strat-src"></p>
+    </div>
+    <div class="card">
+      <h3>净值曲线（顶部信号）</h3>
+      <div id="strat-curve"></div>
+      <p class="note">灰线 = 基准（面板内的全市场等权指数 <code>index_return</code> 累计），蓝线 = 策略净值。鼠标移到图上可看当日数值。</p>
+    </div>
+    <div class="card">
+      <h3>各信号对比（全样本 / 样本外）</h3>
+      <p class="note">单个因子 = 只用这一条因子选股；<b>合成</b> = 把多条因子的排名取平均后再选股。<b>全池合成</b>含「只差一门」的候补因子，所以它的表现不等于合格池的表现。</p>
+      <div id="strat-table"></div>
+    </div>
+    <div class="card">
+      <h3>顶部信号逐年表现</h3>
+      <div id="strat-yearly"></div>
+    </div>
+    <div class="card">
+      <h3>口径与已知局限</h3>
+      <ul class="clean" id="strat-notes"></ul>
     </div>
   </section>
 

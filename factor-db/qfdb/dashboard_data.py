@@ -8,6 +8,25 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 
+def _load_strategy_block():
+    """第 ⑧ 环（策略构建）的 payload 块。
+
+    单独放 qfdb/strategy_data.py（只搬运 am 的产出）。这里用文件路径懒加载，
+    避免本模块被以「单文件」方式 import 时（tests 里就是这么干的）找不到包。
+    """
+    import importlib.util
+
+    path = Path(__file__).resolve().with_name("strategy_data.py")
+    if not path.is_file():
+        return None
+    spec = importlib.util.spec_from_file_location("qfdb_strategy_data", str(path))
+    if spec is None or spec.loader is None:
+        return None
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.build_strategy_block()
+
+
 # 八门顺序（与 am configs/validation_gates.yaml 的 gates.order 一致，用于页面固定列序）
 GATE_ORDER = ["coverage", "rank_ic", "oos_seal", "style_r2", "residual_ic",
               "cost_adjusted_return", "dd_vol_ratio", "parameter_perturbation"]
@@ -205,6 +224,8 @@ def build_payload(records: List[Dict[str, Any]], stats: Dict[str, Any], out_path
         "stats": stats,
         "gates": gate_summary(items),
         "pool": build_pool(items),
+        # 2026-12-24 二十一期（第 ⑧ 环）：合格池拼成 top-N 策略的回测结果（只搬运 am 的产出）
+        "strategy": _load_strategy_block(),
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")

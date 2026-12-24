@@ -21,6 +21,7 @@ async function boot() {
   renderTable();
   renderPool();
   renderGates();
+  renderStrategy();
   renderReview();
   renderPapers();
   renderTracking();
@@ -292,6 +293,108 @@ function renderTracking() {
       <td>${(r.factor_vocab || []).map(v => `<code>${esc(v)}</code>`).join(" ") || "-"}</td>
       <td>${(r.metric_quotes || []).map(q => `<div class="mono">${esc(q)}</div>`).join("") || "-"}</td></tr>`).join("") +
     "</table>";
+}
+
+function pct(v, d) {
+  if (v === null || v === undefined || v === "") return "-";
+  const n = Number(v);
+  if (!isFinite(n)) return "-";
+  return (n * 100).toFixed(d === undefined ? 2 : d) + "%";
+}
+
+function renderStrategy() {
+  const s = S.data.strategy;
+  const rule = document.getElementById("strat-rule");
+  if (!s) {
+    rule.textContent = "还没有策略回测结果（am-upstream 的 runtime/l2/strategy_run/strategy_brief.json 没找到）。";
+    return;
+  }
+  const h = (s.signals || []).find(x => x.name === s.headline_signal) || {};
+  rule.innerHTML =
+    `做法：每 <b>${esc(s.stride)}</b> 个交易日调一次仓，按信号打分取前 <b>${esc(s.top_n)}</b> 只等权买入，` +
+    `换手扣 <b>${pct(s.round_trip_total, 2)}</b> 的单边成本（来回合计）。` +
+    `<br>顶部信号 = <b>${esc(s.headline_label || s.headline_signal)}</b>，含 ${(h.members || []).length} 条因子：` +
+    `<code>${esc((h.members || []).join("、"))}</code>`;
+
+  const f = h.full || {}, o = h.oos || {};
+  const k = [
+    [pct(f.annualized_return), "年化收益（全样本）"],
+    [pct(f.annualized_excess), "年化超额（对基准）"],
+    [pct(f.max_drawdown), "最大回撤"],
+    [fmt(f.sharpe, 2), "夏普比"],
+    [pct(o.annualized_return), "年化收益（样本外）"],
+    [pct(o.annualized_excess), "年化超额（样本外）"],
+    [f.observations || 0, "净值天数"],
+  ];
+  document.getElementById("strat-kpis").innerHTML = k.map(([n, l]) =>
+    `<div class="kpi"><div class="n">${esc(n)}</div><div class="l">${esc(l)}</div></div>`).join("");
+
+  document.getElementById("strat-src").innerHTML =
+    `区间：顶部信号 ${esc(f.start_date || "-")} → ${esc(f.end_date || "-")}；` +
+    `样本外 = ${esc((s.segment_definition || {}).oos || "最后一段")}。` +
+    `<br>数据来源：<span class="mono">${esc(s.source_file || "-")}</span>（只搬运，不重算）`;
+
+  drawStrategyCurve(s.nav_curve || []);
+
+  const head = `<tr><th style="width:210px">信号</th><th style="width:120px">类型</th>
+    <th style="width:90px">样本</th><th>年化</th><th>基准年化</th><th>年化超额</th>
+    <th>波动</th><th>最大回撤</th><th>夏普</th><th style="width:70px">换手</th></tr>`;
+  const rowsHtml = (s.signals || []).map(x => {
+    const tag = x.kind === "composite" ? `<span class="tag ok">合成</span>`
+      : (x.in_validated_pool ? `<span class="tag ok">入池</span>` : `<span class="tag warn">候补</span>`);
+    const nm = `<strong>${esc(x.label || x.name)}</strong>` +
+      (x.kind === "composite" ? `<div class="note mono">${esc((x.members || []).join(" + "))}</div>` : "");
+    const seg = (label, m) => `<tr>
+      <td>${label === "全样本" ? nm : ""}</td><td>${label === "全样本" ? tag : ""}</td>
+      <td class="mono">${esc(label)}</td>
+      <td class="mono">${pct(m.annualized_return)}</td>
+      <td class="mono">${pct(m.benchmark_annualized)}</td>
+      <td class="mono">${pct(m.annualized_excess)}</td>
+      <td class="mono">${pct(m.volatility)}</td>
+      <td class="mono">${pct(m.max_drawdown)}</td>
+      <td class="mono">${fmt(m.sharpe, 2)}</td>
+      <td class="mono">${fmt(m.mean_turnover, 2)}</td></tr>`;
+    return seg("全样本", x.full || {}) + seg("样本外", x.oos || {});
+  }).join("");
+  document.getElementById("strat-table").innerHTML =
+    `<table>${head}${rowsHtml}</table>`;
+
+  const yearly = h.yearly || [];
+  document.getElementById("strat-yearly").innerHTML = yearly.length
+    ? `<table><tr><th style="width:80px">年份</th><th style="width:70px">天数</th>
+        <th>策略收益</th><th>基准收益</th><th>超额</th></tr>` +
+      yearly.map(y => `<tr><td class="mono">${esc(y.year)}</td><td class="mono">${esc(y.days)}</td>
+        <td class="mono">${pct(y.strategy_return)}</td>
+        <td class="mono">${pct(y.benchmark_return)}</td>
+        <td class="mono">${pct(y.excess_return)}</td></tr>`).join("") + "</table>"
+    : "<p class='note'>无。</p>";
+
+  document.getElementById("strat-notes").innerHTML =
+    (s.notes || []).map(n => `<li>${esc(n)}</li>`).join("") ||
+    "<li>暂无说明</li>";
+}
+
+function drawStrategyCurve(curve) {
+  const box = document.getElementById("strat-curve");
+  if (!curve.length) { box.innerHTML = "<p class='note'>无净值数据。</p>"; return; }
+  const W = 900, H = 300, PAD = 34;
+  const navs = curve.map(c => c.nav), bms = curve.map(c => c.benchmark);
+  const lo = Math.min(...navs, ...bms), hi = Math.max(...navs, ...bms);
+  const span = (hi - lo) || 1;
+  const x = i => PAD + (i * (W - PAD - 12) / Math.max(curve.length - 1, 1));
+  const y = v => H - PAD - ((v - lo) / span) * (H - PAD - 14);
+  const poly = arr => arr.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
+  const years = [];
+  curve.forEach((c, i) => { if (i === 0 || c.date.slice(0, 4) !== curve[i - 1].date.slice(0, 4)) years.push([i, c.date.slice(0, 4)]); });
+  const gridLines = [lo, lo + span / 2, hi].map(v =>
+    `<line x1="${PAD}" y1="${y(v).toFixed(1)}" x2="${W - 12}" y2="${y(v).toFixed(1)}" stroke="#2a2f3a"/>` +
+    `<text x="2" y="${(y(v) + 4).toFixed(1)}" fill="#9aa3b2" font-size="10">${v.toFixed(2)}</text>`).join("");
+  box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" preserveAspectRatio="none">` +
+    gridLines +
+    `<polyline fill="none" stroke="#5a6478" stroke-width="1.2" points="${poly(bms)}"/>` +
+    `<polyline fill="none" stroke="#4cc2ff" stroke-width="1.6" points="${poly(navs)}"/>` +
+    years.map(([i, yr]) => `<text x="${x(i).toFixed(1)}" y="${H - 10}" fill="#9aa3b2" font-size="10">${yr}</text>`).join("") +
+    `</svg>`;
 }
 
 document.querySelectorAll(".tab[data-view]").forEach(t => t.onclick = () => {
