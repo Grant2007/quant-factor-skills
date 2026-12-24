@@ -1,6 +1,6 @@
 {
  "generated_from": "factor_dict.json",
- "n_factors": 135,
+ "n_factors": 141,
  "note": "由 factor-db/scripts/freeze_factors.py 生成；factor_dict.json 是唯一真源，此处只登记不编辑",
  "entries": [
   {
@@ -2649,6 +2649,29 @@
    "duplicate_of": null
   },
   {
+   "slug": "mom_24_1",
+   "factor_name": "mom_24_1",
+   "family": "mom_24_1",
+   "frozen_version": "catalog_definition",
+   "fingerprint": "d4eb2c00663700d5",
+   "record_sha256": "3d42f03a29c29006",
+   "frozen_file": "factors/mom_24_1.json",
+   "card_file": "factors/cards/mom_24_1.md",
+   "frozen_at": "2026-12-24T10:49:11Z",
+   "lineage": {
+    "source_type": "公开因子库",
+    "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+    "source_url": "https://arxiv.org/pdf/1601.00991",
+    "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+    "evidence_level": "metadata",
+    "access_status": "public_prose_archive",
+    "formula_page": "catalog_dictionary_1125.csv（factor=长期动量 MOM_24_1）p13 图表7",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "d4eb2c00663700d5"
+   },
+   "duplicate_of": null
+  },
+  {
    "slug": "momentum_12_1",
    "factor_name": "momentum_12_1",
    "family": "momentum_12_1",
@@ -3105,6 +3128,121 @@
     "formula_page": "arXiv:2607.20168 §3.1, Table 1 (p.5)",
     "added_by": "add_dict_factors.py",
     "fingerprint": "05b1e8be54c9b872"
+   },
+   "duplicate_of": null
+  },
+  {
+   "slug": "wq_alpha13",
+   "factor_name": "wq_alpha13",
+   "family": "wq_alpha13",
+   "frozen_version": "catalog_definition",
+   "fingerprint": "49484f4c4f98e8c3",
+   "record_sha256": "c7342b4d827878a6",
+   "frozen_file": "factors/wq_alpha13.json",
+   "card_file": "factors/cards/wq_alpha13.md",
+   "frozen_at": "2026-12-24T10:49:11Z",
+   "lineage": {
+    "source_type": "公开因子库",
+    "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+    "source_url": "https://arxiv.org/pdf/1601.00991",
+    "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+    "evidence_level": "metadata",
+    "access_status": "public_prose_archive",
+    "formula_page": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#13）p13 图表7",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "49484f4c4f98e8c3"
+   },
+   "duplicate_of": null
+  },
+  {
+   "slug": "wq_alpha15",
+   "factor_name": "wq_alpha15",
+   "family": "wq_alpha15",
+   "frozen_version": "catalog_definition",
+   "fingerprint": "71cff9b86cf7f39b",
+   "record_sha256": "756bced484fc3ecd",
+   "frozen_file": "factors/wq_alpha15.json",
+   "card_file": "factors/cards/wq_alpha15.md",
+   "frozen_at": "2026-12-24T10:49:11Z",
+   "lineage": {
+    "source_type": "公开因子库",
+    "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+    "source_url": "https://arxiv.org/pdf/1601.00991",
+    "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+    "evidence_level": "metadata",
+    "access_status": "public_prose_archive",
+    "formula_page": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#15）p13 图表7",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "71cff9b86cf7f39b"
+   },
+   "duplicate_of": null
+  },
+  {
+   "slug": "wq_alpha16",
+   "factor_name": "wq_alpha16",
+   "family": "wq_alpha16",
+   "frozen_version": "catalog_definition",
+   "fingerprint": "2c766d68a67b0c1f",
+   "record_sha256": "c585e9d8d8f4a34d",
+   "frozen_file": "factors/wq_alpha16.json",
+   "card_file": "factors/cards/wq_alpha16.md",
+   "frozen_at": "2026-12-24T10:49:11Z",
+   "lineage": {
+    "source_type": "公开因子库",
+    "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+    "source_url": "https://arxiv.org/pdf/1601.00991",
+    "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+    "evidence_level": "metadata",
+    "access_status": "public_prose_archive",
+    "formula_page": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#16）p13 图表7",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "2c766d68a67b0c1f"
+   },
+   "duplicate_of": null
+  },
+  {
+   "slug": "wq_alpha3",
+   "factor_name": "wq_alpha3",
+   "family": "wq_alpha3",
+   "frozen_version": "catalog_definition",
+   "fingerprint": "d390c6f119b0a422",
+   "record_sha256": "30d0c9c2e25be530",
+   "frozen_file": "factors/wq_alpha3.json",
+   "card_file": "factors/cards/wq_alpha3.md",
+   "frozen_at": "2026-12-24T10:49:11Z",
+   "lineage": {
+    "source_type": "公开因子库",
+    "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+    "source_url": "https://arxiv.org/pdf/1601.00991",
+    "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+    "evidence_level": "metadata",
+    "access_status": "public_prose_archive",
+    "formula_page": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#3）p13 图表7",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "d390c6f119b0a422"
+   },
+   "duplicate_of": null
+  },
+  {
+   "slug": "wq_alpha44",
+   "factor_name": "wq_alpha44",
+   "family": "wq_alpha44",
+   "frozen_version": "catalog_definition",
+   "fingerprint": "797c22584721d91f",
+   "record_sha256": "6351251526cb2541",
+   "frozen_file": "factors/wq_alpha44.json",
+   "card_file": "factors/cards/wq_alpha44.md",
+   "frozen_at": "2026-12-24T10:49:11Z",
+   "lineage": {
+    "source_type": "公开因子库",
+    "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+    "source_url": "https://arxiv.org/pdf/1601.00991",
+    "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+    "evidence_level": "metadata",
+    "access_status": "public_prose_archive",
+    "formula_page": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#44）p13 图表7",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "797c22584721d91f"
    },
    "duplicate_of": null
   }

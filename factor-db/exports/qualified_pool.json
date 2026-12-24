@@ -31,6 +31,34 @@
  ],
  "near_pass": [
   {
+   "name": "wq_alpha16",
+   "category": "技术/价量相关性",
+   "frequency": "日频",
+   "std_formula": "-1 * RANK(COV(RANK(HIGH), RANK(VOLUME), 5))",
+   "std_fields": [
+    "high",
+    "volume"
+   ],
+   "direction_used": "positive",
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.022282,
+   "rank_ic_t": 6.904676,
+   "net_annualized": -0.046196,
+   "style_r2": 0.043688,
+   "retention": 0.554125,
+   "coverage": 0.998967,
+   "train_rank_ic": 0.024781,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "catalog_definition",
+   "record_sha256": "c585e9d8d8f4a34d",
+   "frozen_file": "factors/wq_alpha16.json",
+   "score_final": 91.0,
+   "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+   "source_url": "https://arxiv.org/pdf/1601.00991"
+  },
+  {
    "name": "audit_book_to_price",
    "category": "估值因子",
    "frequency": "月频",
@@ -56,6 +84,34 @@
    "score_final": 80.2,
    "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
    "source_url": "https://arxiv.org/abs/2610.01213"
+  },
+  {
+   "name": "wq_alpha3",
+   "category": "技术/价量相关性",
+   "frequency": "日频",
+   "std_formula": "-1 * RANK(CORR(RANK(OPEN), RANK(VOLUME), 10))",
+   "std_fields": [
+    "open",
+    "volume"
+   ],
+   "direction_used": "positive",
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.019355,
+   "rank_ic_t": 6.529835,
+   "net_annualized": -0.059763,
+   "style_r2": 0.034126,
+   "retention": 0.716639,
+   "coverage": 0.990018,
+   "train_rank_ic": 0.022947,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "catalog_definition",
+   "record_sha256": "30d0c9c2e25be530",
+   "frozen_file": "factors/wq_alpha3.json",
+   "score_final": 91.0,
+   "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+   "source_url": "https://arxiv.org/pdf/1601.00991"
   },
   {
    "name": "mo_pb",
@@ -85,6 +141,34 @@
    "source_url": "https://arxiv.org/abs/2606.12843"
   },
   {
+   "name": "wq_alpha13",
+   "category": "技术/价量相关性",
+   "frequency": "日频",
+   "std_formula": "-1 * RANK(COV(RANK(CLOSE), RANK(VOLUME), 5))",
+   "std_fields": [
+    "close",
+    "volume"
+   ],
+   "direction_used": "positive",
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.020326,
+   "rank_ic_t": 6.179,
+   "net_annualized": -0.066265,
+   "style_r2": 0.037132,
+   "retention": 0.696023,
+   "coverage": 0.998967,
+   "train_rank_ic": 0.021449,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "catalog_definition",
+   "record_sha256": "c7342b4d827878a6",
+   "frozen_file": "factors/wq_alpha13.json",
+   "score_final": 91.0,
+   "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+   "source_url": "https://arxiv.org/pdf/1601.00991"
+  },
+  {
    "name": "lex_price_volume_confirmation",
    "category": "特色因子",
    "frequency": "日频",
@@ -111,6 +195,34 @@
    "score_final": 79.4,
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
    "source_url": "https://arxiv.org/abs/2612.23417"
+  },
+  {
+   "name": "wq_alpha44",
+   "category": "技术/价量相关性",
+   "frequency": "日频",
+   "std_formula": "-1 * CORR(HIGH, RANK(VOLUME), 5)",
+   "std_fields": [
+    "high",
+    "volume"
+   ],
+   "direction_used": "positive",
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.019128,
+   "rank_ic_t": 5.343141,
+   "net_annualized": -0.031546,
+   "style_r2": 0.040751,
+   "retention": 0.847733,
+   "coverage": 0.998121,
+   "train_rank_ic": 0.024336,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "catalog_definition",
+   "record_sha256": "6351251526cb2541",
+   "frozen_file": "factors/wq_alpha44.json",
+   "score_final": 91.0,
+   "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+   "source_url": "https://arxiv.org/pdf/1601.00991"
   },
   {
    "name": "turnover_vol_60",
@@ -223,5 +335,5 @@
    "source_url": "https://github.com/Hanming-C/factor-catalog"
   }
  ],
- "n_near_pass": 7
+ "n_near_pass": 11
 }

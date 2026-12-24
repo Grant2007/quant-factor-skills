@@ -54,7 +54,10 @@ def tmp_dict(tmp_path: Path) -> Path:
 def test_dictionary_invariants():
     """字典本体的一致性：无重复、分级与状态对得上、指纹可复算。"""
     d = json.loads(DICT.read_text(encoding="utf-8"))
-    assert len(d) == 135, f"字典条数变了: {len(d)}"
+    assert len(d) == 141, f"字典条数变了: {len(d)}"
+    # 141 = 135 + 6 条「抓新因子补位」（2026-12-24 廿二期 round6_wq_records.py --apply：
+    #        5 条 WorldQuant Alpha101（量价秩相关族）+ 1 条长期动量 mom_24_1；库存 4 条
+    #        未过八门的都是自研/自抓，用户明确「不行就换新的」）
     # 135 = 130 + 4 条 K 线微结构 + 1 条 ivol_60_mkt（2026-12-23 七期 A/B）
     # 130 = 124 + 6 条「跨源对照可算缺口」（2026-12-22 五期 catalog_gaps_to_records.py --apply：
     #        Hanming-C/factor-catalog 有、我方没有、字段全在 22 列真值面板内的因子）

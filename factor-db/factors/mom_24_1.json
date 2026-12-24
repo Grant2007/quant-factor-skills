@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "factor_name": "mom_24_1",
+  "slug": "mom_24_1",
+  "frozen_version": "catalog_definition",
+  "frozen_at": "2026-12-24T10:49:11Z",
+  "fingerprint": "d4eb2c00663700d5",
+  "record_sha256": "3d42f03a29c29006",
+  "frozen_file": "factors/mom_24_1.json",
+  "lineage": {
+   "source_type": "公开因子库",
+   "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+   "source_url": "https://arxiv.org/pdf/1601.00991",
+   "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "formula_page": "catalog_dictionary_1125.csv（factor=长期动量 MOM_24_1）p13 图表7",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "d4eb2c00663700d5"
+  }
+ },
+ "record": {
+  "factor_name": "mom_24_1",
+  "category": "动量与反转因子",
+  "hypothesis_tag": "公开因子库-动量与反转",
+  "source_type": "公开因子库",
+  "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+  "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+  "source_url": "https://arxiv.org/pdf/1601.00991",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "24 个月长期动量、跳过最近 1 个月：close(t−21)/close(t−504)−1，长期趋势延续。",
+  "definition": "close[t-504]/close[t-21]-1（24个月动量，跳过最近1月）",
+  "calc_expr": "DELAY(CLOSE, 21) / DELAY(CLOSE, 504) - 1",
+  "direction": "positive",
+  "direction_basis": "catalog 公式以 -1 * 开头且自报复现 Rank IC 为正（原文口径 ic=未披露 已含方向符号）",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "close[t-504]/close[t-21]-1（24个月动量，跳过最近1月）",
+    "normalized_formula": "DELAY(CLOSE, 21) / DELAY(CLOSE, 504) - 1",
+    "source_page_table": "catalog_dictionary_1125.csv（factor=长期动量 MOM_24_1）p13 图表7"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价（复权）"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（日线收盘价）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "华泰测试区间 2010-01-04 ~ 2019-04-30（全A，T=20 月频，未中性化）；我方拟用 2020-01 ~ 2026-08 面板独立重算",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": null,
+   "rank_ic_mean": null,
+   "icir": null,
+   "t_stat": null,
+   "long_short_annual_return": null,
+   "net_annual": null,
+   "source_quote": "catalog_dictionary_1125.csv（factor=长期动量 MOM_24_1）: ic=未披露, icir=, 未披露（原文称长期动量因子出色）"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "证据来自券商研报披露的 Rank IC/IC_IR（未自算），需按本地 8 门重算后定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同",
+   "研报口径的 T=20 月频调仓未复刻：我方按日频面板逐日重算，不做 20 日降频",
+   "catalog 的 ic 为百分数口径（如 4.96 表示 4.96%），入库时已除以 100 记为小数 IC"
+  ],
+  "evidence_tier": "model_level_only",
+  "_fingerprint": "d4eb2c00663700d5",
+  "abstract": "24 个月长期动量、跳过最近 1 个月：close(t−21)/close(t−504)−1，长期趋势延续。 原文公式：close[t-504]/close[t-21]-1（24个月动量，跳过最近1月）",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "DELAY(CLOSE, 21) / DELAY(CLOSE, 504) - 1",
+  "std_fields": [
+   "close"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "coverage",
+    "cost_adjusted_return"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.004982,
+   "direction_declared": "positive",
+   "rank_ic_mean": -0.047101,
+   "rank_ic_t": -5.612714,
+   "net_annualized": -0.160739,
+   "style_r2": 0.420621,
+   "retention": 0.826005,
+   "coverage": 0.831642
+  },
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true,
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P1"
+ }
+}

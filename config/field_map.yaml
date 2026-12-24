@@ -92,6 +92,12 @@ ascii_fields:
   daily_return: {token: daily_return, in_panel: true}
   # 2026-12-24 十期: 研报常用的 NaN-free 记号写法 C_t / H_t / L_t / O_t / C_{t-1}
   # （dw_candle_five_price_proxy 的 calc_expr 就是这种写法 → 之前 unmapped）
+  # 2026-12-24 廿二期: 研报/公开因子库常用的全大写价量记号（Alpha101 原文口径）
+  CLOSE: {token: close, in_panel: true}
+  OPEN: {token: open, in_panel: true}
+  HIGH: {token: high, in_panel: true}
+  LOW: {token: low, in_panel: true}
+  VOLUME: {token: volume, in_panel: true}
   C_t: {token: close, in_panel: true}
   H_t: {token: high, in_panel: true}
   L_t: {token: low, in_panel: true}

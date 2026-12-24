@@ -15004,5 +15004,677 @@
   "score_final": 91.0,
   "score_evidence_completeness": 0.88,
   "review_priority": "P1"
+ },
+ {
+  "factor_name": "wq_alpha3",
+  "category": "技术/价量相关性",
+  "hypothesis_tag": "公开因子库-技术/价量相关性",
+  "source_type": "公开因子库",
+  "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+  "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+  "source_url": "https://arxiv.org/pdf/1601.00991",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "开盘价与成交量的横截面秩相关性取负：开盘相对全市场的强弱与成交活跃度越同向，未来收益越低。",
+  "definition": "-1 * correlation(rank(OPEN), rank(VOLUME), 10)",
+  "calc_expr": "-1 * RANK(CORR(RANK(OPEN), RANK(VOLUME), 10))",
+  "direction": "negative",
+  "direction_basis": "catalog 公式以 -1 * 开头且自报复现 Rank IC 为正（原文口径 ic=4.96 已含方向符号）",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "-1 * correlation(rank(OPEN), rank(VOLUME), 10)",
+    "normalized_formula": "-1 * RANK(CORR(RANK(OPEN), RANK(VOLUME), 10))",
+    "source_page_table": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#3）p13 图表7"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "OPEN",
+    "meaning": "开盘价"
+   },
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（日频 OPEN/CLOSE/HIGH/LOW/VOLUME/VWAP，全A 股票池，T=20 交易日（月频）调仓）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "华泰测试区间 2010-01-04 ~ 2019-04-30（全A，T=20 月频，未中性化）；我方拟用 2020-01 ~ 2026-08 面板独立重算",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.0496,
+   "rank_ic_mean": null,
+   "icir": 0.91,
+   "t_stat": null,
+   "long_short_annual_return": null,
+   "net_annual": null,
+   "source_quote": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#3）: ic=4.96, icir=0.91, Rank IC 均值 4.96%、IC_IR（非年化）0.91、IC>0 占比 83.70%；T=20 月频、因子未中性化；样本 2010/1/4–2019/4/30"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "证据来自券商研报披露的 Rank IC/IC_IR（未自算），需按本地 8 门重算后定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同",
+   "研报口径的 T=20 月频调仓未复刻：我方按日频面板逐日重算，不做 20 日降频",
+   "catalog 的 ic 为百分数口径（如 4.96 表示 4.96%），入库时已除以 100 记为小数 IC"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "d390c6f119b0a422",
+  "abstract": "开盘价与成交量的横截面秩相关性取负：开盘相对全市场的强弱与成交活跃度越同向，未来收益越低。 原文公式：-1 * correlation(rank(OPEN), rank(VOLUME), 10)",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "-1 * RANK(CORR(RANK(OPEN), RANK(VOLUME), 10))",
+  "std_fields": [
+   "open",
+   "volume"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.022947,
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.019355,
+   "rank_ic_t": 6.529835,
+   "net_annualized": -0.059763,
+   "style_r2": 0.034126,
+   "retention": 0.716639,
+   "coverage": 0.990018
+  },
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true,
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1"
+ },
+ {
+  "factor_name": "wq_alpha13",
+  "category": "技术/价量相关性",
+  "hypothesis_tag": "公开因子库-技术/价量相关性",
+  "source_type": "公开因子库",
+  "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+  "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+  "source_url": "https://arxiv.org/pdf/1601.00991",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "收盘价秩与成交量秩的 5 日滚动协方差取负：价格分位与成交分位共同走高（放量上涨）的股票被看低。",
+  "definition": "-1 * rank(covariance(rank(CLOSE), rank(VOLUME), 5))",
+  "calc_expr": "-1 * RANK(COV(RANK(CLOSE), RANK(VOLUME), 5))",
+  "direction": "negative",
+  "direction_basis": "catalog 公式以 -1 * 开头且自报复现 Rank IC 为正（原文口径 ic=5.92 已含方向符号）",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "-1 * rank(covariance(rank(CLOSE), rank(VOLUME), 5))",
+    "normalized_formula": "-1 * RANK(COV(RANK(CLOSE), RANK(VOLUME), 5))",
+    "source_page_table": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#13）p13 图表7"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   },
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（日频 OPEN/CLOSE/HIGH/LOW/VOLUME/VWAP，全A 股票池，T=20 交易日（月频）调仓）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "华泰测试区间 2010-01-04 ~ 2019-04-30（全A，T=20 月频，未中性化）；我方拟用 2020-01 ~ 2026-08 面板独立重算",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.0592,
+   "rank_ic_mean": null,
+   "icir": 0.95,
+   "t_stat": null,
+   "long_short_annual_return": null,
+   "net_annual": null,
+   "source_quote": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#13）: ic=5.92, icir=0.95, Rank IC 均值 5.92%、IC_IR（非年化）0.95、IC>0 占比 83.30%；T=20 月频、因子未中性化；样本 2010/1/4–2019/4/30"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "证据来自券商研报披露的 Rank IC/IC_IR（未自算），需按本地 8 门重算后定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同",
+   "研报口径的 T=20 月频调仓未复刻：我方按日频面板逐日重算，不做 20 日降频",
+   "catalog 的 ic 为百分数口径（如 4.96 表示 4.96%），入库时已除以 100 记为小数 IC"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "49484f4c4f98e8c3",
+  "abstract": "收盘价秩与成交量秩的 5 日滚动协方差取负：价格分位与成交分位共同走高（放量上涨）的股票被看低。 原文公式：-1 * rank(covariance(rank(CLOSE), rank(VOLUME), 5))",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "-1 * RANK(COV(RANK(CLOSE), RANK(VOLUME), 5))",
+  "std_fields": [
+   "close",
+   "volume"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.021449,
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.020326,
+   "rank_ic_t": 6.179,
+   "net_annualized": -0.066265,
+   "style_r2": 0.037132,
+   "retention": 0.696023,
+   "coverage": 0.998967
+  },
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true,
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1"
+ },
+ {
+  "factor_name": "wq_alpha16",
+  "category": "技术/价量相关性",
+  "hypothesis_tag": "公开因子库-技术/价量相关性",
+  "source_type": "公开因子库",
+  "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+  "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+  "source_url": "https://arxiv.org/pdf/1601.00991",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "最高价秩与成交量秩的 5 日滚动协方差取负：日内高点与放量同步的股票次月偏弱。",
+  "definition": "-1 * rank(covariance(rank(HIGH), rank(VOLUME), 5))",
+  "calc_expr": "-1 * RANK(COV(RANK(HIGH), RANK(VOLUME), 5))",
+  "direction": "negative",
+  "direction_basis": "catalog 公式以 -1 * 开头且自报复现 Rank IC 为正（原文口径 ic=5.73 已含方向符号）",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "-1 * rank(covariance(rank(HIGH), rank(VOLUME), 5))",
+    "normalized_formula": "-1 * RANK(COV(RANK(HIGH), RANK(VOLUME), 5))",
+    "source_page_table": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#16）p13 图表7"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "HIGH",
+    "meaning": "最高价"
+   },
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（日频 OPEN/CLOSE/HIGH/LOW/VOLUME/VWAP，全A 股票池，T=20 交易日（月频）调仓）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "华泰测试区间 2010-01-04 ~ 2019-04-30（全A，T=20 月频，未中性化）；我方拟用 2020-01 ~ 2026-08 面板独立重算",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.057300000000000004,
+   "rank_ic_mean": null,
+   "icir": 0.91,
+   "t_stat": null,
+   "long_short_annual_return": null,
+   "net_annual": null,
+   "source_quote": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#16）: ic=5.73, icir=0.91, Rank IC 均值 5.73%、IC_IR（非年化）0.91、IC>0 占比 82.37%；T=20 月频、因子未中性化；样本 2010/1/4–2019/4/30"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "证据来自券商研报披露的 Rank IC/IC_IR（未自算），需按本地 8 门重算后定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同",
+   "研报口径的 T=20 月频调仓未复刻：我方按日频面板逐日重算，不做 20 日降频",
+   "catalog 的 ic 为百分数口径（如 4.96 表示 4.96%），入库时已除以 100 记为小数 IC"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "2c766d68a67b0c1f",
+  "abstract": "最高价秩与成交量秩的 5 日滚动协方差取负：日内高点与放量同步的股票次月偏弱。 原文公式：-1 * rank(covariance(rank(HIGH), rank(VOLUME), 5))",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "-1 * RANK(COV(RANK(HIGH), RANK(VOLUME), 5))",
+  "std_fields": [
+   "high",
+   "volume"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.024781,
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.022282,
+   "rank_ic_t": 6.904676,
+   "net_annualized": -0.046196,
+   "style_r2": 0.043688,
+   "retention": 0.554125,
+   "coverage": 0.998967
+  },
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true,
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1"
+ },
+ {
+  "factor_name": "wq_alpha44",
+  "category": "技术/价量相关性",
+  "hypothesis_tag": "公开因子库-技术/价量相关性",
+  "source_type": "公开因子库",
+  "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+  "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+  "source_url": "https://arxiv.org/pdf/1601.00991",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "最高价与成交量秩的 5 日滚动相关系数取负：量价同向（价升量增）的股票被看低。",
+  "definition": "-1 * correlation(HIGH, rank(VOLUME), 5)",
+  "calc_expr": "-1 * CORR(HIGH, RANK(VOLUME), 5)",
+  "direction": "negative",
+  "direction_basis": "catalog 公式以 -1 * 开头且自报复现 Rank IC 为正（原文口径 ic=5.96 已含方向符号）",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "-1 * correlation(HIGH, rank(VOLUME), 5)",
+    "normalized_formula": "-1 * CORR(HIGH, RANK(VOLUME), 5)",
+    "source_page_table": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#44）p13 图表7"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "HIGH",
+    "meaning": "最高价"
+   },
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（日频 OPEN/CLOSE/HIGH/LOW/VOLUME/VWAP，全A 股票池，T=20 交易日（月频）调仓）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "华泰测试区间 2010-01-04 ~ 2019-04-30（全A，T=20 月频，未中性化）；我方拟用 2020-01 ~ 2026-08 面板独立重算",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.0596,
+   "rank_ic_mean": null,
+   "icir": 0.89,
+   "t_stat": null,
+   "long_short_annual_return": null,
+   "net_annual": null,
+   "source_quote": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#44）: ic=5.96, icir=0.89, Rank IC 均值 5.96%、IC_IR（非年化）0.89、IC>0 占比 83.04%；T=20 月频、因子未中性化；样本 2010/1/4–2019/4/30"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "证据来自券商研报披露的 Rank IC/IC_IR（未自算），需按本地 8 门重算后定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同",
+   "研报口径的 T=20 月频调仓未复刻：我方按日频面板逐日重算，不做 20 日降频",
+   "catalog 的 ic 为百分数口径（如 4.96 表示 4.96%），入库时已除以 100 记为小数 IC"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "797c22584721d91f",
+  "abstract": "最高价与成交量秩的 5 日滚动相关系数取负：量价同向（价升量增）的股票被看低。 原文公式：-1 * correlation(HIGH, rank(VOLUME), 5)",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "-1 * CORR(HIGH, RANK(VOLUME), 5)",
+  "std_fields": [
+   "high",
+   "volume"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.024336,
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.019128,
+   "rank_ic_t": 5.343141,
+   "net_annualized": -0.031546,
+   "style_r2": 0.040751,
+   "retention": 0.847733,
+   "coverage": 0.998121
+  },
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true,
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1"
+ },
+ {
+  "factor_name": "wq_alpha15",
+  "category": "技术/价量相关性",
+  "hypothesis_tag": "公开因子库-技术/价量相关性",
+  "source_type": "公开因子库",
+  "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+  "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+  "source_url": "https://arxiv.org/pdf/1601.00991",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "最高价秩与成交量秩的 3 日相关系数取横截面秩后再 3 日求和并取负：短窗口量价共振越强的股票越弱。",
+  "definition": "-1 * sum(rank(correlation(rank(HIGH), rank(VOLUME), 3)), 3)",
+  "calc_expr": "-1 * SUM(RANK(CORR(RANK(HIGH), RANK(VOLUME), 3)), 3)",
+  "direction": "negative",
+  "direction_basis": "catalog 公式以 -1 * 开头且自报复现 Rank IC 为正（原文口径 ic=4.57 已含方向符号）",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "-1 * sum(rank(correlation(rank(HIGH), rank(VOLUME), 3)), 3)",
+    "normalized_formula": "-1 * SUM(RANK(CORR(RANK(HIGH), RANK(VOLUME), 3)), 3)",
+    "source_page_table": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#15）p13 图表7"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "HIGH",
+    "meaning": "最高价"
+   },
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（日频 OPEN/CLOSE/HIGH/LOW/VOLUME/VWAP，全A 股票池，T=20 交易日（月频）调仓）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "华泰测试区间 2010-01-04 ~ 2019-04-30（全A，T=20 月频，未中性化）；我方拟用 2020-01 ~ 2026-08 面板独立重算",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.045700000000000005,
+   "rank_ic_mean": null,
+   "icir": 0.85,
+   "t_stat": null,
+   "long_short_annual_return": null,
+   "net_annual": null,
+   "source_quote": "catalog_dictionary_1125.csv（factor=WorldQuant Alpha#15）: ic=4.57, icir=0.85, Rank IC 均值 4.57%、IC_IR（非年化）0.85、IC>0 占比 82.77%；T=20 月频、因子未中性化；样本 2010/1/4–2019/4/30"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "证据来自券商研报披露的 Rank IC/IC_IR（未自算），需按本地 8 门重算后定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同",
+   "研报口径的 T=20 月频调仓未复刻：我方按日频面板逐日重算，不做 20 日降频",
+   "catalog 的 ic 为百分数口径（如 4.96 表示 4.96%），入库时已除以 100 记为小数 IC"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "71cff9b86cf7f39b",
+  "abstract": "最高价秩与成交量秩的 3 日相关系数取横截面秩后再 3 日求和并取负：短窗口量价共振越强的股票越弱。 原文公式：-1 * sum(rank(correlation(rank(HIGH), rank(VOLUME), 3)), 3)",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "-1 * SUM(RANK(CORR(RANK(HIGH), RANK(VOLUME), 3)), 3)",
+  "std_fields": [
+   "high",
+   "volume"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "coverage",
+    "rank_ic",
+    "cost_adjusted_return",
+    "dd_vol_ratio",
+    "parameter_perturbation"
+   ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.012371,
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.00369,
+   "rank_ic_t": 1.483194,
+   "net_annualized": -0.112036,
+   "style_r2": 0.020728,
+   "retention": 0.938602,
+   "coverage": 0.901333
+  },
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true,
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1"
+ },
+ {
+  "factor_name": "mom_24_1",
+  "category": "动量与反转因子",
+  "hypothesis_tag": "公开因子库-动量与反转",
+  "source_type": "公开因子库",
+  "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
+  "authors_institution": "华泰证券 / WorldQuant (Kakushadze 2016)",
+  "source_url": "https://arxiv.org/pdf/1601.00991",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "24 个月长期动量、跳过最近 1 个月：close(t−21)/close(t−504)−1，长期趋势延续。",
+  "definition": "close[t-504]/close[t-21]-1（24个月动量，跳过最近1月）",
+  "calc_expr": "DELAY(CLOSE, 21) / DELAY(CLOSE, 504) - 1",
+  "direction": "positive",
+  "direction_basis": "catalog 公式以 -1 * 开头且自报复现 Rank IC 为正（原文口径 ic=未披露 已含方向符号）",
+  "formula_versions": [
+   {
+    "version_label": "catalog_definition",
+    "raw_formula": "close[t-504]/close[t-21]-1（24个月动量，跳过最近1月）",
+    "normalized_formula": "DELAY(CLOSE, 21) / DELAY(CLOSE, 504) - 1",
+    "source_page_table": "catalog_dictionary_1125.csv（factor=长期动量 MOM_24_1）p13 图表7"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价（复权）"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（日线收盘价）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "华泰测试区间 2010-01-04 ~ 2019-04-30（全A，T=20 月频，未中性化）；我方拟用 2020-01 ~ 2026-08 面板独立重算",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "single_factor",
+   "ic_mean": null,
+   "rank_ic_mean": null,
+   "icir": null,
+   "t_stat": null,
+   "long_short_annual_return": null,
+   "net_annual": null,
+   "source_quote": "catalog_dictionary_1125.csv（factor=长期动量 MOM_24_1）: ic=未披露, icir=, 未披露（原文称长期动量因子出色）"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "证据来自券商研报披露的 Rank IC/IC_IR（未自算），需按本地 8 门重算后定级"
+  ],
+  "open_issues": [
+   "我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同",
+   "研报口径的 T=20 月频调仓未复刻：我方按日频面板逐日重算，不做 20 日降频",
+   "catalog 的 ic 为百分数口径（如 4.96 表示 4.96%），入库时已除以 100 记为小数 IC"
+  ],
+  "evidence_tier": "model_level_only",
+  "_fingerprint": "d4eb2c00663700d5",
+  "abstract": "24 个月长期动量、跳过最近 1 个月：close(t−21)/close(t−504)−1，长期趋势延续。 原文公式：close[t-504]/close[t-21]-1（24个月动量，跳过最近1月）",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "DELAY(CLOSE, 21) / DELAY(CLOSE, 504) - 1",
+  "std_fields": [
+   "close"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "status": "rejected",
+   "failed_gates": [
+    "coverage",
+    "cost_adjusted_return"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.004982,
+   "direction_declared": "positive",
+   "rank_ic_mean": -0.047101,
+   "rank_ic_t": -5.612714,
+   "net_annualized": -0.160739,
+   "style_r2": 0.420621,
+   "retention": 0.826005,
+   "coverage": 0.831642
+  },
+  "hit_type": "factor_mining",
+  "hit_type_reason": "title:因子",
+  "is_factor_research": true,
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.73,
+  "review_priority": "P1"
  }
 ]
