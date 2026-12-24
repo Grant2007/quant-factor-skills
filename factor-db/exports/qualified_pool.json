@@ -1,0 +1,227 @@
+{
+ "rule": "八门（8 道验证关）全部通过 = status validated；指标全部由我们用面板真数据重算",
+ "n": 1,
+ "entries": [
+  {
+   "name": "nret_20",
+   "category": "动量与反转因子",
+   "frequency": "日频",
+   "std_formula": "MEAN(open / prev_close - 1, 20)",
+   "std_fields": [
+    "open",
+    "prev_close"
+   ],
+   "direction_used": "positive",
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.013892,
+   "rank_ic_t": 2.97472,
+   "net_annualized": 0.007029,
+   "style_r2": 0.166616,
+   "retention": 0.590599,
+   "coverage": 0.994643,
+   "train_rank_ic": 0.004333,
+   "failed_gates": [],
+   "frozen_version": "catalog_definition",
+   "record_sha256": "868bad4d58b3f67c",
+   "frozen_file": "factors/nret_20.json",
+   "score_final": 91.0,
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog"
+  }
+ ],
+ "near_pass": [
+  {
+   "name": "audit_book_to_price",
+   "category": "估值因子",
+   "frequency": "月频",
+   "std_formula": "BP = 1 / PB（only_if PB>0）",
+   "std_fields": [
+    "pb"
+   ],
+   "direction_used": "positive",
+   "direction_declared": null,
+   "rank_ic_mean": 0.055284,
+   "rank_ic_t": 6.690927,
+   "net_annualized": 0.028536,
+   "style_r2": 0.160608,
+   "retention": 0.383976,
+   "coverage": 1.0,
+   "train_rank_ic": 0.00622,
+   "failed_gates": [
+    "residual_ic"
+   ],
+   "frozen_version": "paper_definition",
+   "record_sha256": "e61de2e9c2eb2f5a",
+   "frozen_file": "factors/audit_book_to_price.json",
+   "score_final": 80.2,
+   "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
+   "source_url": "https://arxiv.org/abs/2610.01213"
+  },
+  {
+   "name": "mo_pb",
+   "category": "估值因子",
+   "frequency": "月频",
+   "std_formula": "P/B monthly_mean",
+   "std_fields": [
+    "pb"
+   ],
+   "direction_used": "negative",
+   "direction_declared": "positive",
+   "rank_ic_mean": 0.053028,
+   "rank_ic_t": 6.371814,
+   "net_annualized": 0.036766,
+   "style_r2": 0.257097,
+   "retention": 0.436585,
+   "coverage": 0.994911,
+   "train_rank_ic": -0.015374,
+   "failed_gates": [
+    "residual_ic"
+   ],
+   "frozen_version": "paper_definition",
+   "record_sha256": "9a414884d568dd2b",
+   "frozen_file": "factors/mo_pb.json",
+   "score_final": 85.4,
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843"
+  },
+  {
+   "name": "lex_price_volume_confirmation",
+   "category": "特色因子",
+   "frequency": "日频",
+   "std_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
+   "std_fields": [
+    "close",
+    "volume"
+   ],
+   "direction_used": "negative",
+   "direction_declared": "positive",
+   "rank_ic_mean": 0.028624,
+   "rank_ic_t": 5.553633,
+   "net_annualized": -0.034081,
+   "style_r2": 0.087653,
+   "retention": 0.76329,
+   "coverage": 0.994643,
+   "train_rank_ic": -0.029936,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "paper_definition",
+   "record_sha256": "0e40861a8cedf1fc",
+   "frozen_file": "factors/lex_price_volume_confirmation.json",
+   "score_final": 79.4,
+   "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+   "source_url": "https://arxiv.org/abs/2612.23417"
+  },
+  {
+   "name": "turnover_vol_60",
+   "category": "流动性因子",
+   "frequency": "日频",
+   "std_formula": "STD(turnover_rate, 60) / MEAN(turnover_rate, 60)",
+   "std_fields": [
+    "turnover_rate"
+   ],
+   "direction_used": "negative",
+   "direction_declared": "positive",
+   "rank_ic_mean": 0.027145,
+   "rank_ic_t": 5.260203,
+   "net_annualized": 0.018395,
+   "style_r2": 0.147922,
+   "retention": 0.198875,
+   "coverage": 0.984754,
+   "train_rank_ic": -0.030887,
+   "failed_gates": [
+    "residual_ic"
+   ],
+   "frozen_version": "catalog_definition",
+   "record_sha256": "51fdc6370f1be2f3",
+   "frozen_file": "factors/turnover_vol_60.json",
+   "score_final": 91.0,
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog"
+  },
+  {
+   "name": "mo_roe",
+   "category": "盈利质量因子",
+   "frequency": "月频",
+   "std_formula": "roe，lag_1q_ffill",
+   "std_fields": [
+    "roe"
+   ],
+   "direction_used": "negative",
+   "direction_declared": "positive",
+   "rank_ic_mean": 0.01174,
+   "rank_ic_t": 2.584039,
+   "net_annualized": 0.023025,
+   "style_r2": 0.073038,
+   "retention": 0.004605,
+   "coverage": 0.977396,
+   "train_rank_ic": -0.011654,
+   "failed_gates": [
+    "residual_ic"
+   ],
+   "frozen_version": "paper_definition",
+   "record_sha256": "dafb7d5abebd8193",
+   "frozen_file": "factors/mo_roe.json",
+   "score_final": 81.8,
+   "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
+   "source_url": "https://arxiv.org/abs/2606.12843"
+  },
+  {
+   "name": "intraday_rev_20",
+   "category": "动量与反转因子",
+   "frequency": "日频",
+   "std_formula": "-MEAN(close / open - 1, 20)",
+   "std_fields": [
+    "close",
+    "open"
+   ],
+   "direction_used": "positive",
+   "direction_declared": null,
+   "rank_ic_mean": 0.01295,
+   "rank_ic_t": 1.896073,
+   "net_annualized": -0.119921,
+   "style_r2": 0.217246,
+   "retention": 0.809038,
+   "coverage": 0.994911,
+   "train_rank_ic": 0.019507,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "catalog_definition",
+   "record_sha256": "a33077338f962ab7",
+   "frozen_file": "factors/intraday_rev_20.json",
+   "score_final": 91.0,
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog"
+  },
+  {
+   "name": "amihud_20",
+   "category": "流动性因子",
+   "frequency": "日频",
+   "std_formula": "MEAN(ABS(daily_return) / total_turnover, 20)",
+   "std_fields": [
+    "total_turnover",
+    "daily_return"
+   ],
+   "direction_used": "positive",
+   "direction_declared": "negative",
+   "rank_ic_mean": -0.015406,
+   "rank_ic_t": -3.349558,
+   "net_annualized": -0.081758,
+   "style_r2": 0.671883,
+   "retention": 1.353946,
+   "coverage": 0.994643,
+   "train_rank_ic": 0.009275,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "catalog_definition",
+   "record_sha256": "bfa105786fcb2808",
+   "frozen_file": "factors/amihud_20.json",
+   "score_final": 91.0,
+   "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
+   "source_url": "https://github.com/Hanming-C/factor-catalog"
+  }
+ ],
+ "n_near_pass": 7
+}

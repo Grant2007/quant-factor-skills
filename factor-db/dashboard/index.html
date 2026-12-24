@@ -11,7 +11,9 @@
   <div class="brand"><span class="dot"></span><strong>Factor&nbsp;DB</strong><span class="sub">A股中低频 · 首轮抓取库</span></div>
   <nav class="tabs">
     <button class="tab active" data-view="overview">总览</button>
-    <button class="tab" data-view="factors">因子库</button>
+    <button class="tab" data-view="factors">因子字典</button>
+    <button class="tab" data-view="pool">合格因子池</button>
+    <button class="tab" data-view="gates">八门实测</button>
     <button class="tab" data-view="review">人工复核队列</button>
     <button class="tab" data-view="papers">来源论文</button>
     <button class="tab" data-view="tracking">跟踪线索</button>
@@ -52,6 +54,39 @@
       <span class="count" id="count"></span>
     </div>
     <div id="table"></div>
+  </section>
+
+  <section id="view-pool" class="view">
+    <div class="card">
+      <h3>合格因子池 — 八门全过，可直接作为策略基础</h3>
+      <p class="note" id="pool-rule"></p>
+      <div id="pool-table"></div>
+    </div>
+    <div class="card">
+      <h3>候补梯队 — 只差一道关</h3>
+      <p class="note">这些因子八门里只差一门没过，<b>不算入池</b>，仅供复审。failed_gates 一栏就是差的那道关。</p>
+      <div id="near-table"></div>
+    </div>
+  </section>
+
+  <section id="view-gates" class="view">
+    <div class="card">
+      <h3>八门实测统计</h3>
+      <p class="note">下面所有数字都是<b>我们自己用行情面板真数据重算</b>的，不是论文自己报的。
+        八门 = 8 道验证关：覆盖度 / IC 显著性 / 样本外封存 / 风格解释度 / 残差 IC / 成本后收益 / 回撤波动比 / 参数扰动。</p>
+      <div class="kpis" id="gate-kpis"></div>
+      <h3 style="margin-top:18px">每道关卡的失败次数</h3>
+      <div id="gate-fails" class="bars"></div>
+      <p class="note" id="gate-src"></p>
+    </div>
+    <div class="card">
+      <h3>逐因子实测明细</h3>
+      <div class="toolbar">
+        <select id="g-status"><option value="">全部结果</option></select>
+        <span class="count" id="g-count"></span>
+      </div>
+      <div id="gate-table"></div>
+    </div>
   </section>
 
   <section id="view-review" class="view">

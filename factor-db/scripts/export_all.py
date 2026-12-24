@@ -63,6 +63,10 @@ def main():
     out = ROOT / "dashboard" / "factors.json"
     prev = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
     payload = build_payload(recs, store.stats(), out, PAPERS)
+    # 2026-12-24 二十期：合格因子池单独落一个文件（八门全过 = 可作策略基础）
+    pool_path = ROOT / "exports" / "qualified_pool.json"
+    pool_path.write_text(json.dumps(payload["pool"], ensure_ascii=False, indent=1),
+                         encoding="utf-8")
     # 券商周报/跟踪类 → 只作为「跟踪线索」附在 payload，不进 factors（无公式、无单因子 IC）
     tl_path = ROOT / "data" / "raw" / "tracking_leads.json"
     if tl_path.exists():
