@@ -3,9 +3,9 @@
   "factor_name": "wq_alpha13",
   "slug": "wq_alpha13",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-24T10:49:11Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "49484f4c4f98e8c3",
-  "record_sha256": "c7342b4d827878a6",
+  "record_sha256": "71ce200a1b564bc5",
   "frozen_file": "factors/wq_alpha13.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -108,19 +108,19 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.021449,
+   "train_rank_ic": 0.02808,
    "direction_declared": "negative",
-   "rank_ic_mean": 0.020326,
-   "rank_ic_t": 6.179,
-   "net_annualized": -0.066265,
+   "rank_ic_mean": 0.022541,
+   "rank_ic_t": 6.710235,
+   "net_annualized": -0.040556,
    "style_r2": 0.037132,
-   "retention": 0.696023,
+   "retention": 0.604844,
    "coverage": 0.998967
   },
   "hit_type": "factor_mining",

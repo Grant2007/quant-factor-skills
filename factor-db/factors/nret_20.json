@@ -3,9 +3,9 @@
   "factor_name": "nret_20",
   "slug": "nret_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "f08af5b84a05ad35",
-  "record_sha256": "868bad4d58b3f67c",
+  "record_sha256": "8ac3ae90f00b1b02",
   "frozen_file": "factors/nret_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -86,8 +86,10 @@
    "score_100": 75.0,
    "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
-  "screening_status": "qualified_candidate",
-  "needs_human_review_reasons": [],
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "本地八门实测未通过（失败门：cost_adjusted_return、dd_vol_ratio），需按验证结果降级复核"
+  ],
   "open_issues": [
    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
    "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return,dd_vol_ratio",
@@ -106,9 +108,9 @@
    "needs_human_review_reasons": [
     "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
    ],
-   "recommended_status": "qualified_candidate",
+   "recommended_status": "needs_human_review",
    "review_priority": "P1",
-   "gate_evidence": "am-upstream batch_run_13/batch_summary.csv (8 gates)"
+   "gate_evidence": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -127,17 +129,19 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
-   "status": "validated",
-   "failed_gates": [],
-   "direction_used": "positive",
-   "train_rank_ic": 0.004333,
-   "direction_declared": "negative",
-   "rank_ic_mean": 0.013892,
-   "rank_ic_t": 2.97472,
-   "net_annualized": 0.007029,
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return",
+    "dd_vol_ratio"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.003677,
+   "rank_ic_mean": -0.029387,
+   "rank_ic_t": -6.421627,
+   "net_annualized": -0.18467,
    "style_r2": 0.166616,
-   "retention": 0.590599,
+   "retention": 0.601794,
    "coverage": 0.994643
   }
  }

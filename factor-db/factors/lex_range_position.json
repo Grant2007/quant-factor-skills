@@ -3,9 +3,9 @@
   "factor_name": "lex_range_position",
   "slug": "lex_range_position",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "2ee42b61d116caab",
-  "record_sha256": "6b6333401c74f6e2",
+  "record_sha256": "d13bc36751e67a82",
   "frozen_file": "factors/lex_range_position.json",
   "lineage": {
    "source_type": "高校论文",
@@ -128,21 +128,21 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
     "residual_ic",
-    "cost_adjusted_return",
-    "parameter_perturbation"
+    "cost_adjusted_return"
    ],
-   "direction_used": "positive",
-   "train_rank_ic": 0.015701,
-   "rank_ic_mean": 0.001408,
-   "rank_ic_t": 0.212373,
-   "net_annualized": -0.027939,
+   "direction_used": "negative",
+   "train_rank_ic": -0.000255,
+   "direction_declared": "positive",
+   "rank_ic_mean": -0.00475,
+   "rank_ic_t": -0.751139,
+   "net_annualized": -0.167838,
    "style_r2": 0.14761,
-   "retention": 5.865886,
+   "retention": 0.037661,
    "coverage": 0.994911
   }
  }

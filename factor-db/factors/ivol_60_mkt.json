@@ -3,9 +3,9 @@
   "factor_name": "ivol_60_mkt",
   "slug": "ivol_60_mkt",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "bc40bcbd821c8d70",
-  "record_sha256": "1959c7dc4b7428d2",
+  "record_sha256": "82d3879786bf839f",
   "frozen_file": "factors/ivol_60_mkt.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -119,20 +119,20 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "style_r2",
     "residual_ic"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.053785,
+   "train_rank_ic": -0.071001,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.069556,
-   "rank_ic_t": 8.350102,
-   "net_annualized": 0.043244,
+   "rank_ic_mean": 0.090996,
+   "rank_ic_t": 10.871529,
+   "net_annualized": 0.023172,
    "style_r2": 0.919645,
-   "retention": 0.26309,
+   "retention": 0.232925,
    "coverage": 0.971415
   },
   "hit_type": "factor_mining",

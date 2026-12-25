@@ -3,9 +3,9 @@
   "factor_name": "lex_updown_balance",
   "slug": "lex_updown_balance",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "8d40a1e2ec508a35",
-  "record_sha256": "e18998f6508a1a58",
+  "record_sha256": "badc639064ea6195",
   "frozen_file": "factors/lex_updown_balance.json",
   "lineage": {
    "source_type": "高校论文",
@@ -118,20 +118,20 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return",
     "dd_vol_ratio"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.012357,
+   "train_rank_ic": -0.02557,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.012676,
-   "rank_ic_t": -2.117381,
-   "net_annualized": -0.149374,
+   "rank_ic_mean": -0.010618,
+   "rank_ic_t": -1.816227,
+   "net_annualized": -0.176012,
    "style_r2": 0.126829,
-   "retention": 0.62032,
+   "retention": 1.146797,
    "coverage": 0.994643
   }
  }

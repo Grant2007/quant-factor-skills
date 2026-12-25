@@ -3,9 +3,9 @@
   "factor_name": "kdj",
   "slug": "kdj",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "70f1c309e16c72cc",
-  "record_sha256": "a078dd0762334b02",
+  "record_sha256": "e14073bc00d0dc23",
   "frozen_file": "factors/kdj.json",
   "lineage": {
    "source_type": "高校论文",
@@ -128,20 +128,18 @@
   "hit_type_reason": "title:agent",
   "is_factor_research": false,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
-    "rank_ic",
-    "residual_ic",
-    "cost_adjusted_return"
+    "residual_ic"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.01692,
-   "rank_ic_mean": 0.006129,
-   "rank_ic_t": 0.914706,
-   "net_annualized": -0.009841,
+   "train_rank_ic": 0.009356,
+   "rank_ic_mean": 0.010806,
+   "rank_ic_t": 1.674236,
+   "net_annualized": 0.052057,
    "style_r2": 0.146498,
-   "retention": 0.69,
+   "retention": 0.381322,
    "coverage": 0.997887
   }
  }

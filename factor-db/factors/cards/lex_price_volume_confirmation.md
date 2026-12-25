@@ -1,7 +1,7 @@
 ## lex_price_volume_confirmation
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`53bad80929f378a9` ｜ **冻结**：2026-12-24T01:47:39Z
+- **版本**：paper_definition ｜ **指纹**：`53bad80929f378a9` ｜ **冻结**：2026-12-25T01:46:43Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：量价确认：低=量价背离，高=量价同向确认；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -35,7 +35,7 @@ CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_price_volume_confirmation.json` ｜ **记录 sha**：`0e40861a8cedf1fc`
+**冻结文件**：`factors/lex_price_volume_confirmation.json` ｜ **记录 sha**：`afb02258f6717fc7`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分

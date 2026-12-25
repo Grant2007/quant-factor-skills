@@ -3,9 +3,9 @@
   "factor_name": "reversal_1m",
   "slug": "reversal_1m",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "ffd8c5a70f5caeb5",
-  "record_sha256": "8acf574b6eed144a",
+  "record_sha256": "acd9ad4d367e0f9f",
   "frozen_file": "factors/reversal_1m.json",
   "lineage": {
    "source_type": "高校论文",
@@ -118,19 +118,20 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
+    "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.01906,
-   "rank_ic_mean": 0.009345,
-   "rank_ic_t": 1.290003,
-   "net_annualized": -0.070888,
+   "train_rank_ic": 0.044866,
+   "rank_ic_mean": 0.010181,
+   "rank_ic_t": 1.444099,
+   "net_annualized": -0.177973,
    "style_r2": 0.268537,
-   "retention": 0.762061,
+   "retention": 0.056092,
    "coverage": 0.994382
   }
  }

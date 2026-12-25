@@ -3,9 +3,9 @@
   "factor_name": "wq_alpha44",
   "slug": "wq_alpha44",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-24T10:49:11Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "797c22584721d91f",
-  "record_sha256": "6351251526cb2541",
+  "record_sha256": "bba1e44de1b9bd9b",
   "frozen_file": "factors/wq_alpha44.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -86,10 +86,8 @@
    "score_100": 75.0,
    "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
-  "screening_status": "needs_human_review",
-  "needs_human_review_reasons": [
-   "证据来自券商研报披露的 Rank IC/IC_IR（未自算），需按本地 8 门重算后定级"
-  ],
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
   "open_issues": [
    "我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同",
    "研报口径的 T=20 月频调仓未复刻：我方按日频面板逐日重算，不做 20 日降频",
@@ -108,19 +106,17 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
-   "status": "rejected",
-   "failed_gates": [
-    "cost_adjusted_return"
-   ],
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "validated",
+   "failed_gates": [],
    "direction_used": "positive",
-   "train_rank_ic": 0.024336,
+   "train_rank_ic": 0.031574,
    "direction_declared": "negative",
-   "rank_ic_mean": 0.019128,
-   "rank_ic_t": 5.343141,
-   "net_annualized": -0.031546,
+   "rank_ic_mean": 0.024155,
+   "rank_ic_t": 6.716422,
+   "net_annualized": 0.004337,
    "style_r2": 0.040751,
-   "retention": 0.847733,
+   "retention": 0.714115,
    "coverage": 0.998121
   },
   "hit_type": "factor_mining",

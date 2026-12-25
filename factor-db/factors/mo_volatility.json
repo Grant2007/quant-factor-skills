@@ -3,9 +3,9 @@
   "factor_name": "mo_volatility",
   "slug": "mo_volatility",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "eec58f81e5c39b50",
-  "record_sha256": "68ae2f7872e0cfc9",
+  "record_sha256": "240d0634397047b4",
   "frozen_file": "factors/mo_volatility.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,20 +121,20 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.036776,
+   "train_rank_ic": -0.048864,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.057663,
-   "rank_ic_t": 6.272605,
-   "net_annualized": -0.080731,
+   "rank_ic_mean": 0.078969,
+   "rank_ic_t": 8.5807,
+   "net_annualized": -0.067553,
    "style_r2": 0.678966,
-   "retention": 0.209079,
+   "retention": 0.288647,
    "coverage": 0.994382
   }
  }

@@ -3,9 +3,9 @@
   "factor_name": "mo_mom_3m",
   "slug": "mo_mom_3m",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "121f464dbb2ff8f1",
-  "record_sha256": "6af3c04e8f1d410e",
+  "record_sha256": "eee8a6b5e8d95946",
   "frozen_file": "factors/mo_mom_3m.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,20 +121,21 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
+    "rank_ic",
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.028269,
+   "train_rank_ic": -0.046153,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.014531,
-   "rank_ic_t": 1.797777,
-   "net_annualized": -0.104367,
+   "rank_ic_mean": 0.012245,
+   "rank_ic_t": 1.600829,
+   "net_annualized": -0.082234,
    "style_r2": 0.449888,
-   "retention": 0.358489,
+   "retention": 0.164511,
    "coverage": 0.983846
   }
  }

@@ -3,9 +3,9 @@
   "factor_name": "lex_trend_strength",
   "slug": "lex_trend_strength",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "a9cb2414126073b0",
-  "record_sha256": "87c6fa36f9bf924d",
+  "record_sha256": "47cf5264bfac897e",
   "frozen_file": "factors/lex_trend_strength.json",
   "lineage": {
    "source_type": "高校论文",
@@ -83,10 +83,8 @@
    "score_100": 75.0,
    "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
-  "screening_status": "needs_human_review",
-  "needs_human_review_reasons": [
-   "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
-  ],
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
   "open_issues": [
    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
   ],
@@ -100,8 +98,9 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review",
-   "review_priority": "P2"
+   "recommended_status": "qualified_candidate",
+   "review_priority": "P2",
+   "gate_evidence": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -122,19 +121,16 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
-   "status": "rejected",
-   "failed_gates": [
-    "rank_ic",
-    "cost_adjusted_return"
-   ],
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "validated",
+   "failed_gates": [],
    "direction_used": "positive",
-   "train_rank_ic": 0.003694,
-   "rank_ic_mean": 0.009001,
-   "rank_ic_t": 2.33017,
-   "net_annualized": -0.022697,
+   "train_rank_ic": 0.008336,
+   "rank_ic_mean": 0.017165,
+   "rank_ic_t": 4.495227,
+   "net_annualized": 0.067201,
    "style_r2": 0.055859,
-   "retention": 1.109323,
+   "retention": 0.717576,
    "coverage": 0.994911
   }
  }

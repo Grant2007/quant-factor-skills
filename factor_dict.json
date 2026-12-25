@@ -199,7 +199,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -207,13 +207,13 @@
     "residual_ic"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.007267,
+   "train_rank_ic": 0.003941,
    "direction_declared": "negative",
-   "rank_ic_mean": 0.034175,
-   "rank_ic_t": 4.018231,
-   "net_annualized": 0.078576,
+   "rank_ic_mean": 0.042483,
+   "rank_ic_t": 4.958405,
+   "net_annualized": 0.071829,
    "style_r2": 0.922538,
-   "retention": 0.301788,
+   "retention": 0.095685,
    "coverage": 0.930405
   }
  },
@@ -316,19 +316,20 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
+    "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.01906,
-   "rank_ic_mean": 0.009345,
-   "rank_ic_t": 1.290003,
-   "net_annualized": -0.070888,
+   "train_rank_ic": 0.044866,
+   "rank_ic_mean": 0.010181,
+   "rank_ic_t": 1.444099,
+   "net_annualized": -0.177973,
    "style_r2": 0.268537,
-   "retention": 0.762061,
+   "retention": 0.056092,
    "coverage": 0.994382
   }
  },
@@ -431,20 +432,20 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.031745,
+   "train_rank_ic": -0.051167,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.051759,
-   "rank_ic_t": 6.75174,
-   "net_annualized": -0.076852,
+   "rank_ic_mean": 0.068951,
+   "rank_ic_t": 8.806013,
+   "net_annualized": -0.058356,
    "style_r2": 0.463458,
-   "retention": 0.134472,
+   "retention": 0.209621,
    "coverage": 0.994643
   }
  },
@@ -551,23 +552,19 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
-    "rank_ic",
-    "residual_ic",
-    "cost_adjusted_return",
-    "dd_vol_ratio"
+    "residual_ic"
    ],
-   "direction_used": "negative",
-   "train_rank_ic": -0.000425,
-   "direction_declared": "positive",
-   "rank_ic_mean": -0.006188,
-   "rank_ic_t": -1.952516,
-   "net_annualized": -0.080107,
+   "direction_used": "positive",
+   "train_rank_ic": 0.003396,
+   "rank_ic_mean": 0.010655,
+   "rank_ic_t": 3.461996,
+   "net_annualized": 0.048682,
    "style_r2": 0.17983,
-   "retention": 2.274625,
+   "retention": 1.428627,
    "coverage": 0.921871
   }
  },
@@ -674,7 +671,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -682,13 +679,13 @@
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.023501,
+   "train_rank_ic": 0.046386,
    "direction_declared": "negative",
-   "rank_ic_mean": 0.006281,
-   "rank_ic_t": 0.875015,
-   "net_annualized": -0.072954,
+   "rank_ic_mean": 0.007961,
+   "rank_ic_t": 1.113948,
+   "net_annualized": -0.166489,
    "style_r2": 0.280729,
-   "retention": 1.151754,
+   "retention": 2.056328,
    "coverage": 0.994382
   }
  },
@@ -795,19 +792,19 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.016015,
-   "rank_ic_mean": 0.008738,
-   "rank_ic_t": 1.20625,
-   "net_annualized": -0.135914,
+   "train_rank_ic": 0.041991,
+   "rank_ic_mean": 0.009196,
+   "rank_ic_t": 1.302653,
+   "net_annualized": -0.214888,
    "style_r2": 0.233773,
-   "retention": 1.242584,
+   "retention": 0.607619,
    "coverage": 0.994643
   }
  },
@@ -914,20 +911,20 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.013246,
+   "train_rank_ic": -0.025284,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.039892,
-   "rank_ic_t": 5.00202,
-   "net_annualized": -0.106022,
+   "rank_ic_mean": 0.055783,
+   "rank_ic_t": 7.192736,
+   "net_annualized": -0.041775,
    "style_r2": 0.44969,
-   "retention": 0.460657,
+   "retention": 0.257586,
    "coverage": 0.994911
   }
  },
@@ -1034,20 +1031,21 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
+    "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.011788,
+   "train_rank_ic": -0.035731,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.004162,
-   "rank_ic_t": 0.586498,
-   "net_annualized": -0.108708,
+   "rank_ic_mean": 0.00716,
+   "rank_ic_t": 0.996778,
+   "net_annualized": -0.171574,
    "style_r2": 0.22249,
-   "retention": 1.762824,
+   "retention": 0.363079,
    "coverage": 0.994911
   }
  },
@@ -1115,10 +1113,8 @@
    "score_100": 75.0,
    "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
-  "screening_status": "needs_human_review",
-  "needs_human_review_reasons": [
-   "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
-  ],
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
   "open_issues": [
    "论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分"
   ],
@@ -1132,8 +1128,9 @@
    "needs_human_review_reasons": [
     "单因子IC缺失：描述符仅以锚字典形式存在，组合后才有 RankIC"
    ],
-   "recommended_status": "needs_human_review",
-   "review_priority": "P2"
+   "recommended_status": "qualified_candidate",
+   "review_priority": "P2",
+   "gate_evidence": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -1154,19 +1151,16 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
-   "status": "rejected",
-   "failed_gates": [
-    "rank_ic",
-    "cost_adjusted_return"
-   ],
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "validated",
+   "failed_gates": [],
    "direction_used": "positive",
-   "train_rank_ic": 0.003694,
-   "rank_ic_mean": 0.009001,
-   "rank_ic_t": 2.33017,
-   "net_annualized": -0.022697,
+   "train_rank_ic": 0.008336,
+   "rank_ic_mean": 0.017165,
+   "rank_ic_t": 4.495227,
+   "net_annualized": 0.067201,
    "style_r2": 0.055859,
-   "retention": 1.109323,
+   "retention": 0.717576,
    "coverage": 0.994911
   }
  },
@@ -1279,21 +1273,21 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
     "residual_ic",
-    "cost_adjusted_return",
-    "parameter_perturbation"
+    "cost_adjusted_return"
    ],
-   "direction_used": "positive",
-   "train_rank_ic": 0.015701,
-   "rank_ic_mean": 0.001408,
-   "rank_ic_t": 0.212373,
-   "net_annualized": -0.027939,
+   "direction_used": "negative",
+   "train_rank_ic": -0.000255,
+   "direction_declared": "positive",
+   "rank_ic_mean": -0.00475,
+   "rank_ic_t": -0.751139,
+   "net_annualized": -0.167838,
    "style_r2": 0.14761,
-   "retention": 5.865886,
+   "retention": 0.037661,
    "coverage": 0.994911
   }
  },
@@ -1396,20 +1390,20 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return",
     "dd_vol_ratio"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.012357,
+   "train_rank_ic": -0.02557,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.012676,
-   "rank_ic_t": -2.117381,
-   "net_annualized": -0.149374,
+   "rank_ic_mean": -0.010618,
+   "rank_ic_t": -1.816227,
+   "net_annualized": -0.176012,
    "style_r2": 0.126829,
-   "retention": 0.62032,
+   "retention": 1.146797,
    "coverage": 0.994643
   }
  },
@@ -1516,20 +1510,22 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
-    "cost_adjusted_return"
+    "residual_ic",
+    "cost_adjusted_return",
+    "dd_vol_ratio"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.006753,
+   "train_rank_ic": -0.033339,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.006847,
-   "rank_ic_t": 0.979044,
-   "net_annualized": -0.151668,
+   "rank_ic_mean": 0.004026,
+   "rank_ic_t": 0.605816,
+   "net_annualized": -0.226607,
    "style_r2": 0.176433,
-   "retention": 1.300831,
+   "retention": 0.194918,
    "coverage": 0.994643
   }
  },
@@ -1636,20 +1632,20 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
-    "cost_adjusted_return"
+    "residual_ic"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.00291,
+   "train_rank_ic": -0.005885,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.002879,
-   "rank_ic_t": -0.639595,
-   "net_annualized": -0.072472,
+   "rank_ic_mean": 0.004571,
+   "rank_ic_t": 1.048085,
+   "net_annualized": 0.017304,
    "style_r2": 0.067948,
-   "retention": 4.311663,
+   "retention": 0.863203,
    "coverage": 0.994911
   }
  },
@@ -1756,20 +1752,19 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
-    "residual_ic",
-    "cost_adjusted_return"
+    "residual_ic"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.011486,
+   "train_rank_ic": -0.017212,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.014914,
-   "rank_ic_t": 3.85812,
-   "net_annualized": -0.016835,
+   "rank_ic_mean": 0.022105,
+   "rank_ic_t": 5.514303,
+   "net_annualized": 0.011089,
    "style_r2": 0.074044,
-   "retention": 0.500699,
+   "retention": 0.020689,
    "coverage": 0.994911
   }
  },
@@ -1876,19 +1871,20 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
-    "cost_adjusted_return"
+    "cost_adjusted_return",
+    "parameter_perturbation"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.004048,
-   "rank_ic_mean": -0.007616,
-   "rank_ic_t": -1.630295,
-   "net_annualized": -0.066873,
+   "train_rank_ic": 0.000448,
+   "rank_ic_mean": -0.002121,
+   "rank_ic_t": -0.472723,
+   "net_annualized": -0.023595,
    "style_r2": 0.056892,
-   "retention": 1.930383,
+   "retention": 2.364113,
    "coverage": 0.994643
   }
  },
@@ -2000,19 +1996,19 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.029936,
+   "train_rank_ic": -0.053389,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.028624,
-   "rank_ic_t": 5.553633,
-   "net_annualized": -0.034081,
+   "rank_ic_mean": 0.029702,
+   "rank_ic_t": 5.650198,
+   "net_annualized": -0.123117,
    "style_r2": 0.087653,
-   "retention": 0.76329,
+   "retention": 0.646007,
    "coverage": 0.994643
   }
  },
@@ -2119,20 +2115,20 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.015759,
+   "train_rank_ic": -0.022984,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.040746,
-   "rank_ic_t": 5.617388,
-   "net_annualized": -0.029924,
+   "rank_ic_mean": 0.049823,
+   "rank_ic_t": 7.135643,
+   "net_annualized": -0.041571,
    "style_r2": 0.044164,
-   "retention": 0.007153,
+   "retention": 0.016256,
    "coverage": 0.994911
   }
  },
@@ -2238,19 +2234,19 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.015374,
+   "train_rank_ic": -0.024576,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.053028,
-   "rank_ic_t": 6.371814,
-   "net_annualized": 0.036766,
+   "rank_ic_mean": 0.071431,
+   "rank_ic_t": 9.003011,
+   "net_annualized": 0.030446,
    "style_r2": 0.257097,
-   "retention": 0.436585,
+   "retention": 0.386439,
    "coverage": 0.994911
   }
  },
@@ -2357,20 +2353,19 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
-    "residual_ic",
-    "cost_adjusted_return"
+    "residual_ic"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.008683,
+   "train_rank_ic": -0.015426,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.029616,
-   "rank_ic_t": 4.81892,
-   "net_annualized": -0.010362,
+   "rank_ic_mean": 0.037957,
+   "rank_ic_t": 6.489703,
+   "net_annualized": 0.002033,
    "style_r2": 0.127126,
-   "retention": 0.093779,
+   "retention": 0.01707,
    "coverage": 0.994911
   }
  },
@@ -2477,7 +2472,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -2485,12 +2480,12 @@
     "dd_vol_ratio"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.002446,
-   "rank_ic_mean": 0.003816,
-   "rank_ic_t": 1.422643,
-   "net_annualized": -0.022884,
+   "train_rank_ic": 0.002401,
+   "rank_ic_mean": 0.000679,
+   "rank_ic_t": 0.24099,
+   "net_annualized": -0.024873,
    "style_r2": 0.011785,
-   "retention": 4.249827,
+   "retention": 21.579143,
    "coverage": 0.994911
   }
  },
@@ -2597,30 +2592,31 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
+    "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.01906,
+   "train_rank_ic": -0.044866,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.009345,
-   "rank_ic_t": 1.290003,
-   "net_annualized": -0.070888,
+   "rank_ic_mean": 0.010181,
+   "rank_ic_t": 1.444099,
+   "net_annualized": -0.177973,
    "style_r2": 0.268537,
-   "retention": 0.762061,
+   "retention": 0.056092,
    "coverage": 0.994382
   },
   "duplicate_of": "reversal_1m",
   "duplicate_of_evidence": {
    "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
    "script": "factor-db/scripts/gate_duplicate_scan.py",
-   "batch": "batch_run_29",
-   "rank_ic": 0.009345,
-   "rank_ic_t": 1.290003,
-   "net_annualized": -0.070888,
+   "batch": "batch_run_32",
+   "rank_ic": 0.010181,
+   "rank_ic_t": 1.444099,
+   "net_annualized": -0.177973,
    "primary_score_final": 84.4
   }
  },
@@ -2727,30 +2723,30 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.060196,
+   "train_rank_ic": -0.08005,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.0488,
-   "rank_ic_t": 5.218873,
-   "net_annualized": -0.090438,
+   "rank_ic_mean": 0.061566,
+   "rank_ic_t": 6.553527,
+   "net_annualized": -0.088098,
    "style_r2": 0.529731,
-   "retention": 0.075596,
+   "retention": 0.166038,
    "coverage": 0.994911
   },
   "duplicate_of": "turnover_20",
   "duplicate_of_evidence": {
    "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
    "script": "factor-db/scripts/gate_duplicate_scan.py",
-   "batch": "batch_run_29",
-   "rank_ic": 0.0488,
-   "rank_ic_t": 5.218873,
-   "net_annualized": -0.090438,
+   "batch": "batch_run_32",
+   "rank_ic": 0.061566,
+   "rank_ic_t": 6.553527,
+   "net_annualized": -0.088098,
    "primary_score_final": 91.0
   }
  },
@@ -2856,20 +2852,20 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.036776,
+   "train_rank_ic": -0.048864,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.057663,
-   "rank_ic_t": 6.272605,
-   "net_annualized": -0.080731,
+   "rank_ic_mean": 0.078969,
+   "rank_ic_t": 8.5807,
+   "net_annualized": -0.067553,
    "style_r2": 0.678966,
-   "retention": 0.209079,
+   "retention": 0.288647,
    "coverage": 0.994382
   }
  },
@@ -2975,20 +2971,21 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
+    "rank_ic",
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.028269,
+   "train_rank_ic": -0.046153,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.014531,
-   "rank_ic_t": 1.797777,
-   "net_annualized": -0.104367,
+   "rank_ic_mean": 0.012245,
+   "rank_ic_t": 1.600829,
+   "net_annualized": -0.082234,
    "style_r2": 0.449888,
-   "retention": 0.358489,
+   "retention": 0.164511,
    "coverage": 0.983846
   }
  },
@@ -3094,7 +3091,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -3102,13 +3099,13 @@
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.016291,
+   "train_rank_ic": -0.024195,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.007293,
-   "rank_ic_t": -0.852234,
-   "net_annualized": -0.117976,
+   "rank_ic_mean": -0.011121,
+   "rank_ic_t": -1.333794,
+   "net_annualized": -0.126406,
    "style_r2": 0.569461,
-   "retention": 0.37729,
+   "retention": 0.084286,
    "coverage": 0.969551
   }
  },
@@ -3214,7 +3211,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -3223,13 +3220,13 @@
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.004652,
+   "train_rank_ic": -0.019071,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.030136,
-   "rank_ic_t": -3.445402,
-   "net_annualized": -0.155018,
+   "rank_ic_mean": -0.037583,
+   "rank_ic_t": -4.220025,
+   "net_annualized": -0.176947,
    "style_r2": 0.992138,
-   "retention": 0.208777,
+   "retention": 0.084189,
    "coverage": 0.930405
   }
  },
@@ -3335,19 +3332,19 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.011654,
+   "train_rank_ic": -0.016383,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.01174,
-   "rank_ic_t": 2.584039,
-   "net_annualized": 0.023025,
+   "rank_ic_mean": 0.0204,
+   "rank_ic_t": 4.607326,
+   "net_annualized": 0.024958,
    "style_r2": 0.073038,
-   "retention": 0.004605,
+   "retention": 0.190723,
    "coverage": 0.977396
   }
  },
@@ -3453,20 +3450,20 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.00403,
+   "train_rank_ic": -0.010725,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.010492,
-   "rank_ic_t": -2.446037,
-   "net_annualized": -0.020461,
+   "rank_ic_mean": -0.013367,
+   "rank_ic_t": -3.215582,
+   "net_annualized": -0.024235,
    "style_r2": 0.052405,
-   "retention": 0.058722,
+   "retention": 0.054693,
    "coverage": 0.977092
   }
  },
@@ -3572,19 +3569,18 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
-    "residual_ic",
-    "cost_adjusted_return"
+    "residual_ic"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.018146,
-   "rank_ic_mean": 0.02098,
-   "rank_ic_t": 5.631774,
-   "net_annualized": -0.006883,
+   "train_rank_ic": 0.01854,
+   "rank_ic_mean": 0.024468,
+   "rank_ic_t": 6.797243,
+   "net_annualized": 0.001108,
    "style_r2": 0.41658,
-   "retention": 0.160304,
+   "retention": 0.309757,
    "coverage": 1.0
   }
  },
@@ -3687,19 +3683,18 @@
   "hit_type_reason": "title:agent",
   "is_factor_research": false,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
-    "rank_ic",
-    "cost_adjusted_return"
+    "rank_ic"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.019301,
-   "rank_ic_mean": 0.003177,
-   "rank_ic_t": 0.500674,
-   "net_annualized": -0.071672,
+   "train_rank_ic": 0.014583,
+   "rank_ic_mean": 0.005078,
+   "rank_ic_t": 0.819986,
+   "net_annualized": 0.04544,
    "style_r2": 0.109742,
-   "retention": 2.160689,
+   "retention": 3.272308,
    "coverage": 1.0
   }
  },
@@ -3909,20 +3904,18 @@
   "hit_type_reason": "title:agent",
   "is_factor_research": false,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
-    "rank_ic",
-    "residual_ic",
-    "cost_adjusted_return"
+    "residual_ic"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.01692,
-   "rank_ic_mean": 0.006129,
-   "rank_ic_t": 0.914706,
-   "net_annualized": -0.009841,
+   "train_rank_ic": 0.009356,
+   "rank_ic_mean": 0.010806,
+   "rank_ic_t": 1.674236,
+   "net_annualized": 0.052057,
    "style_r2": 0.146498,
-   "retention": 0.69,
+   "retention": 0.381322,
    "coverage": 0.997887
   }
  },
@@ -5729,20 +5722,21 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
+    "rank_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.008845,
+   "train_rank_ic": -0.013949,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.012738,
-   "rank_ic_t": -4.180257,
-   "net_annualized": -0.020091,
+   "rank_ic_mean": -0.00967,
+   "rank_ic_t": -3.030142,
+   "net_annualized": -0.015619,
    "style_r2": 0.036945,
-   "retention": 1.408556,
+   "retention": 1.874157,
    "coverage": 0.77497
   }
  },
@@ -6785,7 +6779,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -6793,13 +6787,13 @@
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.036676,
+   "train_rank_ic": -0.051881,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.041699,
-   "rank_ic_t": 5.341093,
-   "net_annualized": -0.091739,
+   "rank_ic_mean": 0.051079,
+   "rank_ic_t": 6.689467,
+   "net_annualized": -0.118873,
    "style_r2": 0.250485,
-   "retention": 0.129267,
+   "retention": 0.127448,
    "coverage": 0.84344
   }
  },
@@ -7523,18 +7517,18 @@
   "hit_type_reason": "abstract:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.00622,
-   "rank_ic_mean": 0.055284,
-   "rank_ic_t": 6.690927,
-   "net_annualized": 0.028536,
+   "train_rank_ic": 0.01585,
+   "rank_ic_mean": 0.074101,
+   "rank_ic_t": 9.422959,
+   "net_annualized": 0.024766,
    "style_r2": 0.160608,
-   "retention": 0.383976,
+   "retention": 0.375002,
    "coverage": 1.0
   }
  },
@@ -8350,19 +8344,19 @@
   "hit_type_reason": "abstract:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.050243,
-   "rank_ic_mean": 0.051187,
-   "rank_ic_t": 5.803225,
-   "net_annualized": -0.078417,
+   "train_rank_ic": 0.065397,
+   "rank_ic_mean": 0.061711,
+   "rank_ic_t": 7.002958,
+   "net_annualized": -0.107554,
    "style_r2": 0.401448,
-   "retention": 0.027394,
+   "retention": 0.172811,
    "coverage": 1.0
   }
  },
@@ -8825,19 +8819,19 @@
   "hit_type_reason": "title:因子",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.005598,
-   "rank_ic_mean": 0.01579,
-   "rank_ic_t": 4.678475,
-   "net_annualized": -0.033674,
+   "train_rank_ic": -0.009174,
+   "rank_ic_mean": 0.011524,
+   "rank_ic_t": 3.370831,
+   "net_annualized": -0.061635,
    "style_r2": 0.059257,
-   "retention": 0.095034,
+   "retention": 0.879925,
    "coverage": 0.994643
   }
  },
@@ -9192,30 +9186,29 @@
   "hit_type_reason": "title:因子",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
-    "rank_ic",
-    "cost_adjusted_return",
-    "parameter_perturbation"
+    "residual_ic",
+    "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.01186,
-   "rank_ic_mean": 0.002689,
-   "rank_ic_t": 0.459824,
-   "net_annualized": -0.020897,
+   "train_rank_ic": -0.019707,
+   "rank_ic_mean": 0.014274,
+   "rank_ic_t": 2.53725,
+   "net_annualized": -0.032754,
    "style_r2": 0.184513,
-   "retention": 1.88412,
+   "retention": 0.452569,
    "coverage": 0.994643
   },
   "duplicate_of": "kplus_20",
   "duplicate_of_evidence": {
    "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
    "script": "factor-db/scripts/gate_duplicate_scan.py",
-   "batch": "batch_run_29",
-   "rank_ic": 0.002689,
-   "rank_ic_t": 0.459824,
-   "net_annualized": -0.020897,
+   "batch": "batch_run_32",
+   "rank_ic": 0.014274,
+   "rank_ic_t": 2.53725,
+   "net_annualized": -0.032754,
    "primary_score_final": 91.0
   }
  },
@@ -13716,19 +13709,19 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.009275,
+   "train_rank_ic": 0.015937,
    "direction_declared": "negative",
-   "rank_ic_mean": -0.015406,
-   "rank_ic_t": -3.349558,
-   "net_annualized": -0.081758,
+   "rank_ic_mean": -0.018132,
+   "rank_ic_t": -4.085565,
+   "net_annualized": -0.078145,
    "style_r2": 0.671883,
-   "retention": 1.353946,
+   "retention": 1.281946,
    "coverage": 0.994643
   }
  },
@@ -13836,20 +13829,20 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.060196,
+   "train_rank_ic": -0.08005,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.0488,
-   "rank_ic_t": 5.218873,
-   "net_annualized": -0.090438,
+   "rank_ic_mean": 0.061566,
+   "rank_ic_t": 6.553527,
+   "net_annualized": -0.088098,
    "style_r2": 0.529731,
-   "retention": 0.075596,
+   "retention": 0.166038,
    "coverage": 0.994911
   }
  },
@@ -13956,7 +13949,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -13964,13 +13957,13 @@
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.043033,
+   "train_rank_ic": -0.063531,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.024764,
-   "rank_ic_t": 4.973914,
-   "net_annualized": -0.050261,
+   "rank_ic_mean": 0.035248,
+   "rank_ic_t": 7.516597,
+   "net_annualized": -0.072702,
    "style_r2": 0.23011,
-   "retention": 0.010206,
+   "retention": 0.016048,
    "coverage": 0.93079
   }
  },
@@ -14077,19 +14070,19 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.030887,
+   "train_rank_ic": -0.039713,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.027145,
-   "rank_ic_t": 5.260203,
-   "net_annualized": 0.018395,
+   "rank_ic_mean": 0.029826,
+   "rank_ic_t": 5.375076,
+   "net_annualized": 0.019802,
    "style_r2": 0.147922,
-   "retention": 0.198875,
+   "retention": 0.167423,
    "coverage": 0.984754
   }
  },
@@ -14160,8 +14153,10 @@
    "score_100": 75.0,
    "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
-  "screening_status": "qualified_candidate",
-  "needs_human_review_reasons": [],
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "本地八门实测未通过（失败门：cost_adjusted_return、dd_vol_ratio），需按验证结果降级复核"
+  ],
   "open_issues": [
    "我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准",
    "catalog 自身复现状态「已复现未通过」；其 next_step：降换手/换 universe 复测：residual_ic,cost_adjusted_return,dd_vol_ratio",
@@ -14180,9 +14175,9 @@
    "needs_human_review_reasons": [
     "证据来自外部因子库的元数据行（无原文全文），需按本地 8 门重算再定级"
    ],
-   "recommended_status": "qualified_candidate",
+   "recommended_status": "needs_human_review",
    "review_priority": "P1",
-   "gate_evidence": "am-upstream batch_run_13/batch_summary.csv (8 gates)"
+   "gate_evidence": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)"
   },
   "added_by": "add_dict_factors.py",
   "dict_tier": "candidate",
@@ -14201,17 +14196,19 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
-   "status": "validated",
-   "failed_gates": [],
-   "direction_used": "positive",
-   "train_rank_ic": 0.004333,
-   "direction_declared": "negative",
-   "rank_ic_mean": 0.013892,
-   "rank_ic_t": 2.97472,
-   "net_annualized": 0.007029,
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return",
+    "dd_vol_ratio"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.003677,
+   "rank_ic_mean": -0.029387,
+   "rank_ic_t": -6.421627,
+   "net_annualized": -0.18467,
    "style_r2": 0.166616,
-   "retention": 0.590599,
+   "retention": 0.601794,
    "coverage": 0.994643
   }
  },
@@ -14324,18 +14321,19 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
+    "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.019507,
-   "rank_ic_mean": 0.01295,
-   "rank_ic_t": 1.896073,
-   "net_annualized": -0.119921,
+   "train_rank_ic": 0.042372,
+   "rank_ic_mean": 0.021517,
+   "rank_ic_t": 3.254719,
+   "net_annualized": -0.188382,
    "style_r2": 0.217246,
-   "retention": 0.809038,
+   "retention": 0.242604,
    "coverage": 0.994911
   }
  },
@@ -14452,20 +14450,20 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.043849,
+   "train_rank_ic": -0.058635,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.068545,
-   "rank_ic_t": 7.462432,
-   "net_annualized": -0.04984,
+   "rank_ic_mean": 0.094613,
+   "rank_ic_t": 10.431116,
+   "net_annualized": -0.040977,
    "style_r2": 0.634158,
-   "retention": 0.466945,
+   "retention": 0.468627,
    "coverage": 0.994643
   }
  },
@@ -14584,20 +14582,20 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.001026,
+   "train_rank_ic": -0.010525,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.013104,
-   "rank_ic_t": -1.915163,
-   "net_annualized": -0.114324,
+   "rank_ic_mean": -0.012545,
+   "rank_ic_t": -1.885003,
+   "net_annualized": -0.091249,
    "style_r2": 0.181578,
-   "retention": 0.084984,
+   "retention": 0.364111,
    "coverage": 0.991307
   }
  },
@@ -14721,21 +14719,20 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
-    "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.011504,
+   "train_rank_ic": -0.025408,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.0036,
-   "rank_ic_t": -0.522076,
-   "net_annualized": -0.067747,
+   "rank_ic_mean": 0.001804,
+   "rank_ic_t": 0.264713,
+   "net_annualized": -0.101889,
    "style_r2": 0.20077,
-   "retention": 1.552877,
+   "retention": 1.340463,
    "coverage": 0.994643
   }
  },
@@ -14864,20 +14861,19 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
-    "rank_ic",
-    "cost_adjusted_return",
-    "parameter_perturbation"
+    "residual_ic",
+    "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.01186,
-   "rank_ic_mean": 0.002689,
-   "rank_ic_t": 0.459824,
-   "net_annualized": -0.020897,
+   "train_rank_ic": -0.019707,
+   "rank_ic_mean": 0.014274,
+   "rank_ic_t": 2.53725,
+   "net_annualized": -0.032754,
    "style_r2": 0.184513,
-   "retention": 1.88412,
+   "retention": 0.452569,
    "coverage": 0.994643
   }
  },
@@ -14981,20 +14977,20 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "style_r2",
     "residual_ic"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.053785,
+   "train_rank_ic": -0.071001,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.069556,
-   "rank_ic_t": 8.350102,
-   "net_annualized": 0.043244,
+   "rank_ic_mean": 0.090996,
+   "rank_ic_t": 10.871529,
+   "net_annualized": 0.023172,
    "style_r2": 0.919645,
-   "retention": 0.26309,
+   "retention": 0.232925,
    "coverage": 0.971415
   },
   "hit_type": "factor_mining",
@@ -15094,19 +15090,19 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.022947,
+   "train_rank_ic": 0.032549,
    "direction_declared": "negative",
-   "rank_ic_mean": 0.019355,
-   "rank_ic_t": 6.529835,
-   "net_annualized": -0.059763,
+   "rank_ic_mean": 0.014647,
+   "rank_ic_t": 4.777262,
+   "net_annualized": -0.044875,
    "style_r2": 0.034126,
-   "retention": 0.716639,
+   "retention": 0.676176,
    "coverage": 0.990018
   },
   "hit_type": "factor_mining",
@@ -15206,19 +15202,19 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.021449,
+   "train_rank_ic": 0.02808,
    "direction_declared": "negative",
-   "rank_ic_mean": 0.020326,
-   "rank_ic_t": 6.179,
-   "net_annualized": -0.066265,
+   "rank_ic_mean": 0.022541,
+   "rank_ic_t": 6.710235,
+   "net_annualized": -0.040556,
    "style_r2": 0.037132,
-   "retention": 0.696023,
+   "retention": 0.604844,
    "coverage": 0.998967
   },
   "hit_type": "factor_mining",
@@ -15318,19 +15314,20 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
+    "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.024781,
+   "train_rank_ic": 0.032091,
    "direction_declared": "negative",
-   "rank_ic_mean": 0.022282,
-   "rank_ic_t": 6.904676,
-   "net_annualized": -0.046196,
+   "rank_ic_mean": 0.027698,
+   "rank_ic_t": 8.340904,
+   "net_annualized": -0.003898,
    "style_r2": 0.043688,
-   "retention": 0.554125,
+   "retention": 0.461621,
    "coverage": 0.998967
   },
   "hit_type": "factor_mining",
@@ -15408,10 +15405,8 @@
    "score_100": 75.0,
    "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
   },
-  "screening_status": "needs_human_review",
-  "needs_human_review_reasons": [
-   "证据来自券商研报披露的 Rank IC/IC_IR（未自算），需按本地 8 门重算后定级"
-  ],
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
   "open_issues": [
    "我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同",
    "研报口径的 T=20 月频调仓未复刻：我方按日频面板逐日重算，不做 20 日降频",
@@ -15430,19 +15425,17 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
-   "status": "rejected",
-   "failed_gates": [
-    "cost_adjusted_return"
-   ],
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "validated",
+   "failed_gates": [],
    "direction_used": "positive",
-   "train_rank_ic": 0.024336,
+   "train_rank_ic": 0.031574,
    "direction_declared": "negative",
-   "rank_ic_mean": 0.019128,
-   "rank_ic_t": 5.343141,
-   "net_annualized": -0.031546,
+   "rank_ic_mean": 0.024155,
+   "rank_ic_t": 6.716422,
+   "net_annualized": 0.004337,
    "style_r2": 0.040751,
-   "retention": 0.847733,
+   "retention": 0.714115,
    "coverage": 0.998121
   },
   "hit_type": "factor_mining",
@@ -15542,23 +15535,23 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
     "rank_ic",
+    "residual_ic",
     "cost_adjusted_return",
-    "dd_vol_ratio",
     "parameter_perturbation"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.012371,
+   "train_rank_ic": 0.016424,
    "direction_declared": "negative",
-   "rank_ic_mean": 0.00369,
-   "rank_ic_t": 1.483194,
-   "net_annualized": -0.112036,
+   "rank_ic_mean": 0.003686,
+   "rank_ic_t": 1.515466,
+   "net_annualized": -0.034119,
    "style_r2": 0.020728,
-   "retention": 0.938602,
+   "retention": 0.002475,
    "coverage": 0.901333
   },
   "hit_type": "factor_mining",
@@ -15653,20 +15646,20 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_30/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.004982,
+   "train_rank_ic": -0.020073,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.047101,
-   "rank_ic_t": -5.612714,
-   "net_annualized": -0.160739,
+   "rank_ic_mean": -0.060113,
+   "rank_ic_t": -7.001358,
+   "net_annualized": -0.152599,
    "style_r2": 0.420621,
-   "retention": 0.826005,
+   "retention": 0.81072,
    "coverage": 0.831642
   },
   "hit_type": "factor_mining",

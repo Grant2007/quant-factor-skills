@@ -3,9 +3,9 @@
   "factor_name": "lex_return_balance",
   "slug": "lex_return_balance",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "f116e28677122419",
-  "record_sha256": "a8ae1599c97bb4e9",
+  "record_sha256": "ced8dc1c8cdc2da8",
   "frozen_file": "factors/lex_return_balance.json",
   "lineage": {
    "source_type": "高校论文",
@@ -122,20 +122,22 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
-    "cost_adjusted_return"
+    "residual_ic",
+    "cost_adjusted_return",
+    "dd_vol_ratio"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.006753,
+   "train_rank_ic": -0.033339,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.006847,
-   "rank_ic_t": 0.979044,
-   "net_annualized": -0.151668,
+   "rank_ic_mean": 0.004026,
+   "rank_ic_t": 0.605816,
+   "net_annualized": -0.226607,
    "style_r2": 0.176433,
-   "retention": 1.300831,
+   "retention": 0.194918,
    "coverage": 0.994643
   }
  }

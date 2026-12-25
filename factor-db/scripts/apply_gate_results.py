@@ -23,7 +23,13 @@ ROOT = Path(__file__).resolve().parents[1]
 QFS = ROOT.parent
 DICT = QFS / "factor_dict.json"
 DEFAULT_BATCH = Path(r"C:\QuantResearch\am-upstream\runtime\l2\batch_run_13\batch_summary.csv")
-RUNS = Path(r"C:\QuantResearch\am-upstream\data\factor_lab\validation_runs")
+
+# 2026-12-25 廿四期：正式口径切到 20 日（primary_horizon=20 / rebalance_stride=20）。
+# 结果目录与配置名成对出现：48 条主批走 validation_gates_h20.yaml（train_start 2020-01-02），
+# 6 条 Alpha101/24 月动量走 validation_gates_h20_wq.yaml（train_start 2020-01-06，否则窗口不够）。
+# 10 日口径的目录/批次保留，可追溯、可切回（见 docs/HOLDING_PERIOD_20D_TRIAL.md）。
+OFFICIAL_CONFIGS = ("validation_gates_h20.yaml", "validation_gates_h20_wq.yaml")
+RUNS = Path(r"C:\QuantResearch\am-upstream\data\factor_lab\validation_runs_h20")
 
 
 def _training_direction(fid: str):
@@ -43,34 +49,35 @@ def _training_direction(fid: str):
     return tr.get("direction"), tr.get("primary_rank_ic_mean")
 
 
-def _latest_batch() -> Path:
-    """Newest `runtime/l2/batch_run*/batch_summary.csv` (by mtime).
+def _official_batches() -> list[Path]:
+    """Official batches: newest one per official config (h20/h20_wq), oldest config first.
 
-    2026-12-22 六期 A: 原来写死 batch_run_13 会让新批次（14 条，含 inter_max_strev）
-    的结果永远写不进字典；改成取最新批次，旧批次目录仍然保留可追溯。
-
-    2026-12-25 廿三期: 新增「口径试验批」之后（validation_gates_h20*.yaml，只换持有期/
-    日期起点、门槛不动），最新批可能不是正式口径。若照旧取最新，试验标签会覆盖字典里
-    正式（10 日）口径的结果。所以默认只认 `batch_manifest.json` 里 `configuration_file`
-    == `validation_gates.yaml` 的批次；试验批要写进字典必须显式传 `--batch`。
-    没有 manifest 的老批次按原样保留（不让历史批次失效）。
+    2026-12-22 六期 A: 原来写死 batch_run_13 会让新批次的结果永远写不进字典。
+    2026-12-25 廿三期: 口径试验批（*_trial / *_h20*）混进来之后不能按 mtime 取最新，
+    否则试验标签会覆盖正式标签 → 只认 `OFFICIAL_CONFIGS` 里的配置。
+    2026-12-25 廿四期: 正式口径切 20 日后，官方口径是**两批**（48 条主批 + 6 条需挪
+    train_start 的新因子），必须合并写，不能只取其中一批。
+    没有 manifest 的老批次按 `validation_gates.yaml` 认（历史批次不失效）。
     """
     root = DEFAULT_BATCH.parents[1]
-    cands = sorted(root.glob("batch_run*/batch_summary.csv"), key=lambda p: p.stat().st_mtime)
-    official = []
-    for p in cands:
+    per_cfg: dict[str, Path] = {}
+    for p in sorted(root.glob("batch_run*/batch_summary.csv"), key=lambda p: p.stat().st_mtime):
         manifest = p.parent / "batch_manifest.json"
-        if not manifest.is_file():
-            official.append(p)
-            continue
-        try:
-            cfg = json.loads(manifest.read_text(encoding="utf-8")).get("configuration_file")
-        except (ValueError, OSError):
-            official.append(p)
-            continue
-        if cfg in (None, "", "validation_gates.yaml"):
-            official.append(p)
-    return official[-1] if official else (cands[-1] if cands else DEFAULT_BATCH)
+        cfg = "validation_gates.yaml"
+        if manifest.is_file():
+            try:
+                cfg = json.loads(manifest.read_text(encoding="utf-8")).get("configuration_file") or cfg
+            except (ValueError, OSError):
+                pass
+        if cfg in OFFICIAL_CONFIGS:
+            per_cfg[cfg] = p          # later mtime wins, per config
+    return [per_cfg[c] for c in OFFICIAL_CONFIGS if c in per_cfg]
+
+
+def _latest_batch() -> Path:
+    """Newest official batch (kept for single-path callers / tests)."""
+    batches = _official_batches()
+    return max(batches, key=lambda p: p.stat().st_mtime) if batches else DEFAULT_BATCH
 
 GATE_KEYS = {
     "status": "status",
@@ -93,15 +100,24 @@ def _num(v):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--batch", default=str(_latest_batch()))
+    ap.add_argument("--batch", action="append", default=None,
+                    help="explicit batch summary (repeatable); default = official batches")
     ap.add_argument("--apply", action="store_true")
     args = ap.parse_args()
 
-    batch = Path(args.batch)
-    if not batch.is_file():
-        print("no batch summary:", batch)
-        return 1
-    rows = {r["factor_id"]: r for r in csv.DictReader(batch.open(encoding="utf-8-sig"))}
+    batches = [Path(b) for b in args.batch] if args.batch else _official_batches()
+    if not batches:
+        batches = [DEFAULT_BATCH]
+    for b in batches:
+        if not b.is_file():
+            print("no batch summary:", b)
+            return 1
+    rows: dict[str, dict] = {}
+    source_names: list[str] = []
+    for b in batches:
+        rows.update({r["factor_id"]: r for r in csv.DictReader(b.open(encoding="utf-8-sig"))})
+        source_names.append(b.parent.name)
+    source_label = " + ".join(source_names)
 
     recs = json.loads(DICT.read_text(encoding="utf-8"))
     before = json.dumps(recs, ensure_ascii=False, sort_keys=True)
@@ -114,7 +130,7 @@ def main() -> int:
         hit += 1
         failed = [g for g in (row.get("failed_gates") or "").split(";") if g]
         gate = {
-            "source": f"am-upstream {batch.parent.name}/batch_summary.csv (8 gates)",
+            "source": f"am-upstream {source_label}/batch_summary.csv (8 gates, primary_horizon=20)",
             "status": row["status"],
             "failed_gates": failed,
         }

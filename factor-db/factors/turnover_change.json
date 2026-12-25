@@ -3,9 +3,9 @@
   "factor_name": "turnover_change",
   "slug": "turnover_change",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "821dd2943cfaa95c",
-  "record_sha256": "278bb510c03137d7",
+  "record_sha256": "64f83e1df4877b78",
   "frozen_file": "factors/turnover_change.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -122,7 +122,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -130,13 +130,13 @@
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.043033,
+   "train_rank_ic": -0.063531,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.024764,
-   "rank_ic_t": 4.973914,
-   "net_annualized": -0.050261,
+   "rank_ic_mean": 0.035248,
+   "rank_ic_t": 7.516597,
+   "net_annualized": -0.072702,
    "style_r2": 0.23011,
-   "retention": 0.010206,
+   "retention": 0.016048,
    "coverage": 0.93079
   }
  }

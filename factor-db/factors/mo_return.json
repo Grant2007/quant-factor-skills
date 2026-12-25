@@ -3,9 +3,9 @@
   "factor_name": "mo_return",
   "slug": "mo_return",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "0aa80ca3cd24981e",
-  "record_sha256": "9eedade88c0ba684",
+  "record_sha256": "c6776c0637a7a6ee",
   "frozen_file": "factors/mo_return.json",
   "lineage": {
    "source_type": "高校论文",
@@ -122,30 +122,31 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
+    "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.01906,
+   "train_rank_ic": -0.044866,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.009345,
-   "rank_ic_t": 1.290003,
-   "net_annualized": -0.070888,
+   "rank_ic_mean": 0.010181,
+   "rank_ic_t": 1.444099,
+   "net_annualized": -0.177973,
    "style_r2": 0.268537,
-   "retention": 0.762061,
+   "retention": 0.056092,
    "coverage": 0.994382
   },
   "duplicate_of": "reversal_1m",
   "duplicate_of_evidence": {
    "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
    "script": "factor-db/scripts/gate_duplicate_scan.py",
-   "batch": "batch_run_29",
-   "rank_ic": 0.009345,
-   "rank_ic_t": 1.290003,
-   "net_annualized": -0.070888,
+   "batch": "batch_run_32",
+   "rank_ic": 0.010181,
+   "rank_ic_t": 1.444099,
+   "net_annualized": -0.177973,
    "primary_score_final": 84.4
   }
  }

@@ -3,9 +3,9 @@
   "factor_name": "kplus_20",
   "slug": "kplus_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "2bf7155e3ab36f01",
-  "record_sha256": "d4fa262740402d98",
+  "record_sha256": "d8c51250bdbc7029",
   "frozen_file": "factors/kplus_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -144,20 +144,19 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
-    "rank_ic",
-    "cost_adjusted_return",
-    "parameter_perturbation"
+    "residual_ic",
+    "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.01186,
-   "rank_ic_mean": 0.002689,
-   "rank_ic_t": 0.459824,
-   "net_annualized": -0.020897,
+   "train_rank_ic": -0.019707,
+   "rank_ic_mean": 0.014274,
+   "rank_ic_t": 2.53725,
+   "net_annualized": -0.032754,
    "style_r2": 0.184513,
-   "retention": 1.88412,
+   "retention": 0.452569,
    "coverage": 0.994643
   }
  }

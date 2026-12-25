@@ -3,9 +3,9 @@
   "factor_name": "mo_log_mcap",
   "slug": "mo_log_mcap",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "695de54769a32a37",
-  "record_sha256": "9416d38cb3c4a22f",
+  "record_sha256": "b242088e6933785f",
   "frozen_file": "factors/mo_log_mcap.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,19 +121,18 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
-    "residual_ic",
-    "cost_adjusted_return"
+    "residual_ic"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.018146,
-   "rank_ic_mean": 0.02098,
-   "rank_ic_t": 5.631774,
-   "net_annualized": -0.006883,
+   "train_rank_ic": 0.01854,
+   "rank_ic_mean": 0.024468,
+   "rank_ic_t": 6.797243,
+   "net_annualized": 0.001108,
    "style_r2": 0.41658,
-   "retention": 0.160304,
+   "retention": 0.309757,
    "coverage": 1.0
   }
  }

@@ -1,19 +1,23 @@
 # -*- coding: utf-8 -*-
-"""廿三期护栏：`apply_gate_results.py` 默认只认「正式口径」批次的批汇总。
+"""廿三/廿四期护栏：`apply_gate_results.py` 默认只认「正式口径」批次，且两批都要合并。
 
-背景（2026-12-25）：为了验证「持有期从 10 天拉到 20 天能不能救回被成本门挡掉的因子」，
-又跑了两批口径试验（`validation_gates_h20.yaml`、`validation_gates_h20_wq.yaml`）。
-它们只改 `primary_horizon` / `rebalance_stride`（以及新因子的 `train_start`），门槛不动。
+背景
+----
+2026-12-25 廿三期：为了验证「持有期 10 → 20 天能不能救回被成本门挡掉的因子」，跑了
+两批口径试验（`validation_gates_h20.yaml` / `validation_gates_h20_wq.yaml`）。它们只改
+`primary_horizon` / `rebalance_stride`（新因子另挪 `train_start`），门槛不动。
 
-但 `apply_gate_results.py` 原来按文件 mtime 取「最新 batch_run*」，于是试验批
-（batch_run_31/32）成了最新 —— 下次一跑就会把 20 日口径的标签写进正式字典，
-覆盖掉 10 日的正式结果。
+原实现按 mtime 取「最新 batch_run*」，于是试验批成了最新 —— 一跑就把 20 日标签写进字典。
 
-这 2 条测试锁住：
-  1) 默认选出来的批次，`batch_manifest.json` 里的 `configuration_file` 必须是
-     `validation_gates.yaml`（正式口径），不是任何 `*_trial.yaml` / `*_h20*.yaml`；
-  2) 选出来的批次必须真的存在 `batch_summary.csv`，且能读到因子行（不是空壳）。
+2026-12-25 廿四期：正式口径**就是 20 日**了，但官方口径是**两批**（48 条主批走 h20、
+6 条 Alpha101/24 月动量走 h20_wq，因为窗口/预热要挪 2 天）。只取一批会漏 6 条因子。
+
+这 3 条测试锁住：
+  1) 默认批次都在正式口径白名单里（h20 / h20_wq），不是 10 日批、也不是别的试验批；
+  2) `_official_batches()` 恰好返回两批，且能覆盖 54 条因子（48 + 6 不重不漏）；
+  3) 选出来的批次确实有 batch_summary.csv 且有因子行。
 """
+import csv
 import importlib.util
 import json
 import sys
@@ -39,22 +43,36 @@ def agr():
                  FD / "scripts" / "apply_gate_results.py")
 
 
-def test_default_batch_is_official_config(agr):
-    batch = agr._latest_batch()
-    manifest = Path(batch).parent / "batch_manifest.json"
-    assert manifest.is_file(), f"选了没有 manifest 的批次: {batch}"
-    cfg = json.loads(manifest.read_text(encoding="utf-8")).get("configuration_file")
-    assert cfg == "validation_gates.yaml", (
-        f"默认批次 {Path(batch).parent.name} 用的是 {cfg}，不是正式口径；"
-        "试验批会把 20 日标签覆盖进字典"
-    )
+def test_default_batches_use_official_config(agr):
+    batches = agr._official_batches()
+    assert batches, "没有识别出任何正式口径批次"
+    for batch in batches:
+        manifest = Path(batch).parent / "batch_manifest.json"
+        assert manifest.is_file(), f"选了没有 manifest 的批次: {batch}"
+        cfg = json.loads(manifest.read_text(encoding="utf-8")).get("configuration_file")
+        assert cfg in agr.OFFICIAL_CONFIGS, (
+            f"批次 {Path(batch).parent.name} 用的是 {cfg}，不在正式口径白名单 "
+            f"{agr.OFFICIAL_CONFIGS} 里"
+        )
 
 
-def test_default_batch_has_rows(agr):
-    batch = Path(agr._latest_batch())
-    assert batch.is_file(), f"批汇总缺失: {batch}"
-    import csv
-    with batch.open(encoding="utf-8-sig") as fh:
-        rows = list(csv.DictReader(fh))
-    assert rows, "批汇总是空的具体因子行"
-    assert all(r.get("factor_id") for r in rows)
+def test_official_batches_merge_all_gated_factors(agr):
+    """两批合并必须覆盖 48 + 6 = 54 条，不重不漏。"""
+    merged = {}
+    for batch in agr._official_batches():
+        with Path(batch).open(encoding="utf-8-sig") as fh:
+            for row in csv.DictReader(fh):
+                merged[row["factor_id"]] = row
+    assert len(merged) == 54, f"合并后只有 {len(merged)} 条（应 54 = 48 主批 + 6 新因子）"
+    # 6 条需挪 train_start 的新因子必须在内，否则说明只取了主批
+    for fid in ("wq_alpha44", "mom_24_1"):
+        assert fid in merged, f"{fid} 不在合并结果里（漏了 h20_wq 那批）"
+
+
+def test_default_batches_have_rows(agr):
+    for batch in agr._official_batches():
+        p = Path(batch)
+        assert p.is_file(), f"批汇总缺失: {p}"
+        with p.open(encoding="utf-8-sig") as fh:
+            rows = list(csv.DictReader(fh))
+        assert rows and all(r.get("factor_id") for r in rows), f"{p} 的因子行为空"

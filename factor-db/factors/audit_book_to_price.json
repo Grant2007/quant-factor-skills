@@ -3,9 +3,9 @@
   "factor_name": "audit_book_to_price",
   "slug": "audit_book_to_price",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "eeb3ea32aeaea4f6",
-  "record_sha256": "e61de2e9c2eb2f5a",
+  "record_sha256": "3a4f9f1b94ce30e4",
   "frozen_file": "factors/audit_book_to_price.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,18 +121,18 @@
   "hit_type_reason": "abstract:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.00622,
-   "rank_ic_mean": 0.055284,
-   "rank_ic_t": 6.690927,
-   "net_annualized": 0.028536,
+   "train_rank_ic": 0.01585,
+   "rank_ic_mean": 0.074101,
+   "rank_ic_t": 9.422959,
+   "net_annualized": 0.024766,
    "style_r2": 0.160608,
-   "retention": 0.383976,
+   "retention": 0.375002,
    "coverage": 1.0
   }
  }

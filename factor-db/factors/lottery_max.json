@@ -3,9 +3,9 @@
   "factor_name": "lottery_max",
   "slug": "lottery_max",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "82e71da463702fb9",
-  "record_sha256": "8bf6e040c959d911",
+  "record_sha256": "9d395ca076574409",
   "frozen_file": "factors/lottery_max.json",
   "lineage": {
    "source_type": "高校论文",
@@ -118,20 +118,20 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.031745,
+   "train_rank_ic": -0.051167,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.051759,
-   "rank_ic_t": 6.75174,
-   "net_annualized": -0.076852,
+   "rank_ic_mean": 0.068951,
+   "rank_ic_t": 8.806013,
+   "net_annualized": -0.058356,
    "style_r2": 0.463458,
-   "retention": 0.134472,
+   "retention": 0.209621,
    "coverage": 0.994643
   }
  }

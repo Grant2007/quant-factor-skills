@@ -3,9 +3,9 @@
   "factor_name": "turnover_20",
   "slug": "turnover_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "52e30528a4c420d2",
-  "record_sha256": "929a1ce6617d8f35",
+  "record_sha256": "f15164f7a27cea9e",
   "frozen_file": "factors/turnover_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -123,20 +123,20 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.060196,
+   "train_rank_ic": -0.08005,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.0488,
-   "rank_ic_t": 5.218873,
-   "net_annualized": -0.090438,
+   "rank_ic_mean": 0.061566,
+   "rank_ic_t": 6.553527,
+   "net_annualized": -0.088098,
    "style_r2": 0.529731,
-   "retention": 0.075596,
+   "retention": 0.166038,
    "coverage": 0.994911
   }
  }

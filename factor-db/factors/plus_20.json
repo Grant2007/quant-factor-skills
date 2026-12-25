@@ -3,9 +3,9 @@
   "factor_name": "plus_20",
   "slug": "plus_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "50813253ecfd7caa",
-  "record_sha256": "a389e326f8bb25f7",
+  "record_sha256": "ff99b1c12d5e6277",
   "frozen_file": "factors/plus_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -139,21 +139,20 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
-    "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.011504,
+   "train_rank_ic": -0.025408,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.0036,
-   "rank_ic_t": -0.522076,
-   "net_annualized": -0.067747,
+   "rank_ic_mean": 0.001804,
+   "rank_ic_t": 0.264713,
+   "net_annualized": -0.101889,
    "style_r2": 0.20077,
-   "retention": 1.552877,
+   "retention": 1.340463,
    "coverage": 0.994643
   }
  }

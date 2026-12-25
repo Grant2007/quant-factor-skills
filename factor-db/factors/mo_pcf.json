@@ -3,9 +3,9 @@
   "factor_name": "mo_pcf",
   "slug": "mo_pcf",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "5493f0a9f045cd9e",
-  "record_sha256": "80db8acedd94d258",
+  "record_sha256": "1dcbb9e5479c87be",
   "frozen_file": "factors/mo_pcf.json",
   "lineage": {
    "source_type": "高校论文",
@@ -122,7 +122,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
@@ -130,12 +130,12 @@
     "dd_vol_ratio"
    ],
    "direction_used": "positive",
-   "train_rank_ic": 0.002446,
-   "rank_ic_mean": 0.003816,
-   "rank_ic_t": 1.422643,
-   "net_annualized": -0.022884,
+   "train_rank_ic": 0.002401,
+   "rank_ic_mean": 0.000679,
+   "rank_ic_t": 0.24099,
+   "net_annualized": -0.024873,
    "style_r2": 0.011785,
-   "retention": 4.249827,
+   "retention": 21.579143,
    "coverage": 0.994911
   }
  }

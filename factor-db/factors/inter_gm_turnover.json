@@ -3,9 +3,9 @@
   "factor_name": "inter_gm_turnover",
   "slug": "inter_gm_turnover",
   "frozen_version": "standard_definition_from_name",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "b852424163e63b4b",
-  "record_sha256": "ffecd58dc844327a",
+  "record_sha256": "af107bff83369f94",
   "frozen_file": "factors/inter_gm_turnover.json",
   "lineage": {
    "source_type": "高校论文",
@@ -124,7 +124,7 @@
   "hit_type_reason": "abstract:out-of-sample",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
@@ -132,13 +132,13 @@
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.036676,
+   "train_rank_ic": -0.051881,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.041699,
-   "rank_ic_t": 5.341093,
-   "net_annualized": -0.091739,
+   "rank_ic_mean": 0.051079,
+   "rank_ic_t": 6.689467,
+   "net_annualized": -0.118873,
    "style_r2": 0.250485,
-   "retention": 0.129267,
+   "retention": 0.127448,
    "coverage": 0.84344
   }
  }

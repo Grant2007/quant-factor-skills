@@ -3,9 +3,9 @@
   "factor_name": "mo_np_margin",
   "slug": "mo_np_margin",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "11e96037036f5c0c",
-  "record_sha256": "9de700d821ba38c2",
+  "record_sha256": "0f2b37f2afa899f8",
   "frozen_file": "factors/mo_np_margin.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,20 +121,20 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.00403,
+   "train_rank_ic": -0.010725,
    "direction_declared": "positive",
-   "rank_ic_mean": -0.010492,
-   "rank_ic_t": -2.446037,
-   "net_annualized": -0.020461,
+   "rank_ic_mean": -0.013367,
+   "rank_ic_t": -3.215582,
+   "net_annualized": -0.024235,
    "style_r2": 0.052405,
-   "retention": 0.058722,
+   "retention": 0.054693,
    "coverage": 0.977092
   }
  }

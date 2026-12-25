@@ -3,9 +3,9 @@
   "factor_name": "lex_trend_slope",
   "slug": "lex_trend_slope",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "230c6eed8edfa95d",
-  "record_sha256": "3739982205df6a2d",
+  "record_sha256": "936c0ba8827e15b6",
   "frozen_file": "factors/lex_trend_slope.json",
   "lineage": {
    "source_type": "高校论文",
@@ -122,20 +122,21 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",
+    "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.011788,
+   "train_rank_ic": -0.035731,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.004162,
-   "rank_ic_t": 0.586498,
-   "net_annualized": -0.108708,
+   "rank_ic_mean": 0.00716,
+   "rank_ic_t": 0.996778,
+   "net_annualized": -0.171574,
    "style_r2": 0.22249,
-   "retention": 1.762824,
+   "retention": 0.363079,
    "coverage": 0.994911
   }
  }

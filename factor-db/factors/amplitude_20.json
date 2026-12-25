@@ -3,9 +3,9 @@
   "factor_name": "amplitude_20",
   "slug": "amplitude_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-24T01:47:39Z",
+  "frozen_at": "2026-12-25T01:46:43Z",
   "fingerprint": "ec003f030915dbfb",
-  "record_sha256": "37ec7e7f8142f39a",
+  "record_sha256": "a48a66314f2bfb82",
   "frozen_file": "factors/amplitude_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -132,20 +132,20 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_29/batch_summary.csv (8 gates)",
+   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
     "cost_adjusted_return"
    ],
    "direction_used": "negative",
-   "train_rank_ic": -0.043849,
+   "train_rank_ic": -0.058635,
    "direction_declared": "positive",
-   "rank_ic_mean": 0.068545,
-   "rank_ic_t": 7.462432,
-   "net_annualized": -0.04984,
+   "rank_ic_mean": 0.094613,
+   "rank_ic_t": 10.431116,
+   "net_annualized": -0.040977,
    "style_r2": 0.634158,
-   "retention": 0.466945,
+   "retention": 0.468627,
    "coverage": 0.994643
   }
  }
