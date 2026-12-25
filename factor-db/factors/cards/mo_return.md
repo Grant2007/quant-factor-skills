@@ -1,7 +1,7 @@
 ## mo_return
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`0aa80ca3cd24981e` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`0aa80ca3cd24981e` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **重复关系**：与 `reversal_1m` 八门指标向量逐位同值（batch_run_32：rank_ic 0.010181 / t 1.444099 / net -0.177973）→ 本行只是留档副本，不入策略池。
@@ -35,7 +35,7 @@
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_return.json` ｜ **记录 sha**：`c6776c0637a7a6ee`
+**冻结文件**：`factors/mo_return.json` ｜ **记录 sha**：`b9b6dc7442cafd38`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对

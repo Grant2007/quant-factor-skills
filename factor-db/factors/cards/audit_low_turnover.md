@@ -1,7 +1,7 @@
 ## audit_low_turnover
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`7627f523cb9a203b` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`7627f523cb9a203b` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：85.0
 
 **投资逻辑**：低换手：越大代表当前换手越低。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
@@ -33,7 +33,7 @@ LOWTO = -turnover_t
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_low_turnover.json` ｜ **记录 sha**：`cf04e2e90f0e7646`
+**冻结文件**：`factors/audit_low_turnover.json` ｜ **记录 sha**：`62325444e4adc918`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR

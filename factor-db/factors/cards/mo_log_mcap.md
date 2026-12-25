@@ -1,7 +1,7 @@
 ## mo_log_mcap
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`695de54769a32a37` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`695de54769a32a37` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Size 组：SHAP 第2（16.4%），小市值效应。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -33,7 +33,7 @@ log(总市值)
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_log_mcap.json` ｜ **记录 sha**：`b242088e6933785f`
+**冻结文件**：`factors/mo_log_mcap.json` ｜ **记录 sha**：`dd6efb447e1b2291`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对

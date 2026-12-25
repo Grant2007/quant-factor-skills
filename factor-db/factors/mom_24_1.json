@@ -3,9 +3,9 @@
   "factor_name": "mom_24_1",
   "slug": "mom_24_1",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-25T01:46:43Z",
+  "frozen_at": "2026-12-25T08:12:13Z",
   "fingerprint": "d4eb2c00663700d5",
-  "record_sha256": "42d6f777084a3fd1",
+  "record_sha256": "40c36f3656d89961",
   "frozen_file": "factors/mom_24_1.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -103,7 +103,7 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",

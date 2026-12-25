@@ -3,9 +3,9 @@
   "factor_name": "lex_price_volume_confirmation",
   "slug": "lex_price_volume_confirmation",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-25T01:46:43Z",
+  "frozen_at": "2026-12-25T08:12:13Z",
   "fingerprint": "53bad80929f378a9",
-  "record_sha256": "afb02258f6717fc7",
+  "record_sha256": "e5ee14173715b281",
   "frozen_file": "factors/lex_price_volume_confirmation.json",
   "lineage": {
    "source_type": "高校论文",
@@ -127,7 +127,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "cost_adjusted_return"

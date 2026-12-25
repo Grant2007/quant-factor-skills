@@ -3,9 +3,9 @@
   "factor_name": "mo_mom_12m",
   "slug": "mo_mom_12m",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-25T01:46:43Z",
+  "frozen_at": "2026-12-25T08:12:13Z",
   "fingerprint": "d8407ab23976e4fd",
-  "record_sha256": "7d16b2e67984f4bd",
+  "record_sha256": "0c9b469f0645cc4d",
   "frozen_file": "factors/mo_mom_12m.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,7 +121,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",

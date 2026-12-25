@@ -28,7 +28,8 @@ DEFAULT_BATCH = Path(r"C:\QuantResearch\am-upstream\runtime\l2\batch_run_13\batc
 # 结果目录与配置名成对出现：48 条主批走 validation_gates_h20.yaml（train_start 2020-01-02），
 # 6 条 Alpha101/24 月动量走 validation_gates_h20_wq.yaml（train_start 2020-01-06，否则窗口不够）。
 # 10 日口径的目录/批次保留，可追溯、可切回（见 docs/HOLDING_PERIOD_20D_TRIAL.md）。
-OFFICIAL_CONFIGS = ("validation_gates_h20.yaml", "validation_gates_h20_wq.yaml")
+OFFICIAL_CONFIGS = ("validation_gates_h20.yaml", "validation_gates_h20_wq.yaml",
+                    "validation_gates_h20_rpv.yaml")
 RUNS = Path(r"C:\QuantResearch\am-upstream\data\factor_lab\validation_runs_h20")
 
 

@@ -3,9 +3,9 @@
   "factor_name": "lex_volume_variability",
   "slug": "lex_volume_variability",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-25T01:46:43Z",
+  "frozen_at": "2026-12-25T08:12:13Z",
   "fingerprint": "a7156ef9250c2a7f",
-  "record_sha256": "55fe9ade48916c38",
+  "record_sha256": "05adb9d0f1e42fbe",
   "frozen_file": "factors/lex_volume_variability.json",
   "lineage": {
    "source_type": "高校论文",
@@ -122,7 +122,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"

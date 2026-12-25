@@ -3,9 +3,9 @@
   "factor_name": "dw_rpv",
   "slug": "dw_rpv",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-22T10:01:13Z",
+  "frozen_at": "2026-12-25T08:12:13Z",
   "fingerprint": "660c11de53a4ff37",
-  "record_sha256": "0a508debc4b04813",
+  "record_sha256": "bdcddb623a4f947d",
   "frozen_file": "factors/dw_rpv.json",
   "lineage": {
    "source_type": "券商研报",
@@ -98,7 +98,10 @@
    "需按本地面板落实现（原文口径变量与本地字段映射）"
   ],
   "open_issues": [
-   "公式已从 PDF 正文补齐；尚需按本地面板落实现（集合竞价换手率字段）"
+   "已按本地面板落实现并跑完 20 日八门（batch_run_33_rpv，2026-12-25）：7/8 过，只卡 cost_adjusted_return（净年化 −5.52%），rank_ic 0.0213 / t=5.03 / 剔风格留存 91%",
+   "降级一：面板无 call_auction_turnover 列 → intraday_turnover 直接取 turnover_rate（集合竞价部分按 0）",
+   "降级二：外层 neutralize_mv 未做（面板无行业列，与 dw_gtr / dw_utd 同处理）",
+   "train_start 改为 2020-02-03（20 日滚动相关最早只能从此日起算），配置 validation_gates_h20_rpv.yaml"
   ],
   "_fingerprint": "660c11de53a4ff37",
   "evidence_tier": "single_factor_metric",
@@ -132,6 +135,21 @@
   "std_status": "partial",
   "hit_type": "factor_mining",
   "hit_type_reason": "title:因子",
-  "is_factor_research": true
+  "is_factor_research": true,
+  "gate_validation": {
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "rejected",
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.022345,
+   "rank_ic_mean": 0.021332,
+   "rank_ic_t": 5.034069,
+   "net_annualized": -0.055189,
+   "style_r2": 0.060686,
+   "retention": 0.912847,
+   "coverage": 0.994643
+  }
  }
 }

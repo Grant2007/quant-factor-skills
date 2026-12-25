@@ -3,9 +3,9 @@
   "factor_name": "wq_alpha15",
   "slug": "wq_alpha15",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-25T01:46:43Z",
+  "frozen_at": "2026-12-25T08:12:13Z",
   "fingerprint": "71cff9b86cf7f39b",
-  "record_sha256": "fc186bff79e05dab",
+  "record_sha256": "df3445b9df183058",
   "frozen_file": "factors/wq_alpha15.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -108,7 +108,7 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",

@@ -6,7 +6,7 @@
 ## amihud_20
 
 - **分类**：流动性因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`b696b3e0c87144ff` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`b696b3e0c87144ff` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：单位成交额能推动多少价格变化：非流动性越高越难交易。catalog 口径：过去20日 mean(|日收益|/日成交额)。
@@ -39,7 +39,7 @@ MEAN(ABS(daily_return) / total_turnover, 20)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/amihud_20.json` ｜ **记录 sha**：`d11115b5fbffc9ea`
+**冻结文件**：`factors/amihud_20.json` ｜ **记录 sha**：`721bdaf93fff1272`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -50,7 +50,7 @@ MEAN(ABS(daily_return) / total_turnover, 20)
 ## amplitude_20
 
 - **分类**：低波动因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`ec003f030915dbfb` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`ec003f030915dbfb` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：高低价振幅：日内最高最低区间相对昨收的宽度，振幅越大代表当日价格发现越剧烈。catalog 口径：过去20日 mean((high−low)/prev_close)。
@@ -84,7 +84,7 @@ MEAN((high - low) / prev_close, 20)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/amplitude_20.json` ｜ **记录 sha**：`a48a66314f2bfb82`
+**冻结文件**：`factors/amplitude_20.json` ｜ **记录 sha**：`1cb4e9b54dc9ae48`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -176,7 +176,7 @@ AT = 营业收入(TTM) / 平均总资产
 ## audit_book_to_price
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`eeb3ea32aeaea4f6` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`eeb3ea32aeaea4f6` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P3 ｜ **得分**：80.2
 
 **投资逻辑**：账面市值比，等权打分中越大代表越多账面价值。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
@@ -208,7 +208,7 @@ BP = 1 / PB（仅 PB>0）
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_book_to_price.json` ｜ **记录 sha**：`3a4f9f1b94ce30e4`
+**冻结文件**：`factors/audit_book_to_price.json` ｜ **记录 sha**：`3bfb057139815c2e`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -297,7 +297,7 @@ EP = 1 / PE_TTM（仅 PE≠0）
 ## audit_low_turnover
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`7627f523cb9a203b` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`7627f523cb9a203b` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：85.0
 
 **投资逻辑**：低换手：越大代表当前换手越低。 该文把 9 个特征转为月内分数秩（缺失记0.5），以等权 1/9 组合作 'Equal factor' 基准。
@@ -329,7 +329,7 @@ LOWTO = -turnover_t
 
 **血缘**：高校论文《From language-model stock rankings to testable economic rules: A computational audit》（Shuai Wu; Xue Li; Zhijun Wang; Bolun Liu; Weilin Cai，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2610.01213
 
-**冻结文件**：`factors/audit_low_turnover.json` ｜ **记录 sha**：`cf04e2e90f0e7646`
+**冻结文件**：`factors/audit_low_turnover.json` ｜ **记录 sha**：`62325444e4adc918`
 
 **待解决**：
 - 论文只报告等权组合层的绩效，未逐因子给出单因子IC/IR
@@ -767,7 +767,7 @@ LEV = 总负债 / 总资产
 ## delta_gross_margin
 
 - **分类**：成长因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：standard_definition_from_name ｜ **指纹**：`8087486c3366b101` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：standard_definition_from_name ｜ **指纹**：`8087486c3366b101` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：86.2
 
 **投资逻辑**：毛利率同比改善体现成本结构优化与竞争优势增强。
@@ -799,7 +799,7 @@ LEV = 总负债 / 总资产
 
 **血缘**：高校论文《Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage》（Junchi Shen，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2607.20168
 
-**冻结文件**：`factors/delta_gross_margin.json` ｜ **记录 sha**：`3abb56e8ea80725e`
+**冻结文件**：`factors/delta_gross_margin.json` ｜ **记录 sha**：`bce99fecb5c0d89b`
 
 **待解决**：
 - 论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径
@@ -889,7 +889,7 @@ DY = 近12个月现金分红总额 / 总市值（TTM 口径）
 ## dw_candle_five_price_proxy
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`2bb7ab00f03cdb0b` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`2bb7ab00f03cdb0b` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **重复关系**：与 `kplus_20` 八门指标向量逐位同值（batch_run_32：rank_ic 0.014274 / t 2.53725 / net -0.032754）→ 本行只是留档副本，不入策略池。
@@ -925,7 +925,7 @@ KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutra
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/5dd912d980863ef1d47028c8152240d5.html
 
-**冻结文件**：`factors/dw_candle_five_price_proxy.json` ｜ **记录 sha**：`17a1f765e14599ef`
+**冻结文件**：`factors/dw_candle_five_price_proxy.json` ｜ **记录 sha**：`8135a747ec772456`
 
 **待解决**：
 - 公式已从 PDF 正文补齐；原文样本截至 2024-12-31，需本地重跑到最新交易日
@@ -972,7 +972,7 @@ KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutra
 ## dw_gtr
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`92f36cf2a117f2e5` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`92f36cf2a117f2e5` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。
@@ -1005,7 +1005,7 @@ GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（月末计算
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html
 
-**冻结文件**：`factors/dw_gtr.json` ｜ **记录 sha**：`c1164db088b5cd33`
+**冻结文件**：`factors/dw_gtr.json` ｜ **记录 sha**：`fec564dd4a79a5df`
 
 **待解决**：
 - 公式已从 PDF 正文补齐；尚需按本地面板落实现
@@ -1055,7 +1055,7 @@ mom_1430_smart = z(day_smart) + z(night_1430); day_smart = z(am_tr_smart_am_ret)
 ## dw_rpv
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`660c11de53a4ff37` ｜ **冻结**：2026-12-22T10:01:13Z
+- **版本**：paper_definition ｜ **指纹**：`660c11de53a4ff37` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。
@@ -1089,10 +1089,13 @@ RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html
 
-**冻结文件**：`factors/dw_rpv.json` ｜ **记录 sha**：`0a508debc4b04813`
+**冻结文件**：`factors/dw_rpv.json` ｜ **记录 sha**：`bdcddb623a4f947d`
 
 **待解决**：
-- 公式已从 PDF 正文补齐；尚需按本地面板落实现（集合竞价换手率字段）
+- 已按本地面板落实现并跑完 20 日八门（batch_run_33_rpv，2026-12-25）：7/8 过，只卡 cost_adjusted_return（净年化 −5.52%），rank_ic 0.0213 / t=5.03 / 剔风格留存 91%
+- 降级一：面板无 call_auction_turnover 列 → intraday_turnover 直接取 turnover_rate（集合竞价部分按 0）
+- 降级二：外层 neutralize_mv 未做（面板无行业列，与 dw_gtr / dw_utd 同处理）
+- train_start 改为 2020-02-03（20 日滚动相关最早只能从此日起算），配置 validation_gates_h20_rpv.yaml
 
 ## dw_utd
 
@@ -2977,7 +2980,7 @@ z(book_to_price × sales_growth)
 ## inter_gm_turnover
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：standard_definition_from_name ｜ **指纹**：`b852424163e63b4b` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：standard_definition_from_name ｜ **指纹**：`b852424163e63b4b` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：86.2
 
 **投资逻辑**：Gross profitability (GP/A) — gm × 换手率 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Novy-Marx (2013)）。
@@ -3010,7 +3013,7 @@ z(gross_margin × turnover)
 
 **血缘**：高校论文《Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage》（Junchi Shen，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2607.20168
 
-**冻结文件**：`factors/inter_gm_turnover.json` ｜ **记录 sha**：`af107bff83369f94`
+**冻结文件**：`factors/inter_gm_turnover.json` ｜ **记录 sha**：`be551db48d6800e4`
 
 **待解决**：
 - 两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表
@@ -3018,7 +3021,7 @@ z(gross_margin × turnover)
 ## inter_max_strev
 
 - **分类**：特色因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`c5ef1332c50025e0` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`c5ef1332c50025e0` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：84.4
 
 **投资逻辑**：Lottery × short-term reversal 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Nartea et al. (2017); Bali et al. (2011)）。
@@ -3051,7 +3054,7 @@ z(lottery_max × reversal_1m)
 
 **血缘**：高校论文《Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage》（Junchi Shen，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2607.20168
 
-**冻结文件**：`factors/inter_max_strev.json` ｜ **记录 sha**：`07c26a06c0b2ffd7`
+**冻结文件**：`factors/inter_max_strev.json` ｜ **记录 sha**：`ba92bc002e7bfc8c`
 
 **待解决**：
 - 两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表
@@ -3137,7 +3140,7 @@ z(momentum_12_1 × analyst_revision)
 ## inter_mom_sue
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`feaecccec6ae34ed` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`feaecccec6ae34ed` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：84.4
 
 **投资逻辑**：Momentum × earnings surprise 交互项；Univariate IC 近零但可能被非线性模型捕获（文献：Chan et al. (1996)）。
@@ -3170,7 +3173,7 @@ z(momentum_12_1 × standardized_earnings_surprise)
 
 **血缘**：高校论文《Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage》（Junchi Shen，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2607.20168
 
-**冻结文件**：`factors/inter_mom_sue.json` ｜ **记录 sha**：`7e75a5c0675f8939`
+**冻结文件**：`factors/inter_mom_sue.json` ｜ **记录 sha**：`2ab685be8ddb1170`
 
 **待解决**：
 - 两成分的 z-score 在日报横截面上重做 winsorize(±3σ) 与标准化；论文未给出样本内 IC 表
@@ -3217,7 +3220,7 @@ z(standardized_earnings_surprise × earnings_variability)
 ## intraday_rev_20
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`f0660f6da00d72d2` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`f0660f6da00d72d2` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：日内收益（收盘/开盘−1）的后续反转，catalog 口径取 20 日均值并加负号。
@@ -3250,7 +3253,7 @@ z(standardized_earnings_surprise × earnings_variability)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/intraday_rev_20.json` ｜ **记录 sha**：`84251dc5aac9ec05`
+**冻结文件**：`factors/intraday_rev_20.json` ｜ **记录 sha**：`549a9f59df966cae`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -3262,7 +3265,7 @@ z(standardized_earnings_surprise × earnings_variability)
 ## ivol_60_mkt
 
 - **分类**：低波动因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`bc40bcbd821c8d70` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`bc40bcbd821c8d70` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：市场模型特质波动率：个股日收益对沪深300日收益回归，取过去60日 OLS 残差的标准差并年化（×√252）。残差波动越小时，个股特有风险越小。catalog 口径：std60(OLS残差: daily_return ~ index_return)×√252。
@@ -3295,7 +3298,7 @@ STD(RESIDUAL(daily_return, index_return, 60), 60) * 252 ^ 0.5
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/ivol_60_mkt.json` ｜ **记录 sha**：`82d3879786bf839f`
+**冻结文件**：`factors/ivol_60_mkt.json` ｜ **记录 sha**：`dd010492c50357ce`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -3306,7 +3309,7 @@ STD(RESIDUAL(daily_return, index_return, 60), 60) * 252 ^ 0.5
 ## kdj
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`70f1c309e16c72cc` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`70f1c309e16c72cc` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：86.0
 
 **投资逻辑**：随机指标：刻画收盘价在近期高低区间的位置以识别反转。 该文仅将其作为 Technical agent 的日度输入（原文只列名称，未给参数细节），需人工确认窗口口径。
@@ -3340,7 +3343,7 @@ RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1);
 
 **血缘**：高校论文《Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market》（Chujun He; Zhonghao Huang; Xiangguo Li; Ye Luo; Kewei Ma; Yuxuan Xiong (HKU); Xiaowei Zhang; Mingyang Zhao (HKUST)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2510.21147
 
-**冻结文件**：`factors/kdj.json` ｜ **记录 sha**：`e14073bc00d0dc23`
+**冻结文件**：`factors/kdj.json` ｜ **记录 sha**：`94f07ef4ff427ede`
 
 **待解决**：
 - 原文只列指标名称，参数（14日RSI / 9,12,26 MACD / 9,3,3 KDJ）为通用默认值，需人工确认
@@ -3348,7 +3351,7 @@ RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1);
 ## kplus_20
 
 - **分类**：技术/K线微结构 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`2bf7155e3ab36f01` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`2bf7155e3ab36f01` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：K 线复合因子 KPLUS = PLUS − NRet，同时刻画影线承接与隔夜跳空的相对强弱。catalog 口径：过去20日 mean((2·close−high−low)/prev_close − (open/prev_close−1))。
@@ -3384,7 +3387,7 @@ MEAN((2 * close - high - low) / prev_close - (open / prev_close - 1), 20)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/kplus_20.json` ｜ **记录 sha**：`d8c51250bdbc7029`
+**冻结文件**：`factors/kplus_20.json` ｜ **记录 sha**：`5a19346cb5e186d2`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -3434,7 +3437,7 @@ MEAN((2 * close - high - low) / prev_close - (open / prev_close - 1), 20)
 ## lex_momentum
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`9b33149b2a5bf15a` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`9b33149b2a5bf15a` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：h日动量：低状态=弱/负动量，高状态=强正动量；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3467,7 +3470,7 @@ ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_momentum.json` ｜ **记录 sha**：`d82d64f9bbb65bba`
+**冻结文件**：`factors/lex_momentum.json` ｜ **记录 sha**：`e404a49fc264ca47`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3475,7 +3478,7 @@ ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）
 ## lex_price_volume_confirmation
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`53bad80929f378a9` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`53bad80929f378a9` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：量价确认：低=量价背离，高=量价同向确认；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3509,7 +3512,7 @@ CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_price_volume_confirmation.json` ｜ **记录 sha**：`afb02258f6717fc7`
+**冻结文件**：`factors/lex_price_volume_confirmation.json` ｜ **记录 sha**：`e5ee14173715b281`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3517,7 +3520,7 @@ CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈
 ## lex_range_position
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`2ee42b61d116caab` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`2ee42b61d116caab` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：区间位置：接近近期区间底部=低，接近顶部=高；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3551,7 +3554,7 @@ RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_range_position.json` ｜ **记录 sha**：`d13bc36751e67a82`
+**冻结文件**：`factors/lex_range_position.json` ｜ **记录 sha**：`6a509f30275c43e1`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3559,7 +3562,7 @@ RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60
 ## lex_realized_vol
 
 - **分类**：低波动因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`ecb4ce414e22daa3` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`ecb4ce414e22daa3` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：已实现波动率：低状态=价格波动温和，高状态=波动放大；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3592,7 +3595,7 @@ STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_realized_vol.json` ｜ **记录 sha**：`36b86de34bbb0161`
+**冻结文件**：`factors/lex_realized_vol.json` ｜ **记录 sha**：`1a4825f75599f487`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3600,7 +3603,7 @@ STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）
 ## lex_relative_volume
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`3bbf7b1a4d1b19fe` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`3bbf7b1a4d1b19fe` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：相对成交量：低=当前量异常低，高=量能放大；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3633,7 +3636,7 @@ VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_relative_volume.json` ｜ **记录 sha**：`d73d6de3ecac8b9a`
+**冻结文件**：`factors/lex_relative_volume.json` ｜ **记录 sha**：`4ea60ca1b46e5ab8`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3641,7 +3644,7 @@ VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）
 ## lex_return_balance
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`f116e28677122419` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`f116e28677122419` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：涨跌幅度平衡：高=正向涨跌主导；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3674,7 +3677,7 @@ SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_return_balance.json` ｜ **记录 sha**：`ced8dc1c8cdc2da8`
+**冻结文件**：`factors/lex_return_balance.json` ｜ **记录 sha**：`a087154f27d268df`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3682,7 +3685,7 @@ SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）
 ## lex_trend_slope
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`230c6eed8edfa95d` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`230c6eed8edfa95d` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：价格线性趋势斜率，正=上升趋势；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3715,7 +3718,7 @@ BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_trend_slope.json` ｜ **记录 sha**：`936c0ba8827e15b6`
+**冻结文件**：`factors/lex_trend_slope.json` ｜ **记录 sha**：`7e991bf3127c07a5`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3723,7 +3726,7 @@ BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）
 ## lex_trend_strength
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`a9cb2414126073b0` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`a9cb2414126073b0` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：qualified_candidate ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：趋势强度（拟合R²），高=趋势稳定持续；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3756,7 +3759,7 @@ RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_trend_strength.json` ｜ **记录 sha**：`47cf5264bfac897e`
+**冻结文件**：`factors/lex_trend_strength.json` ｜ **记录 sha**：`59126c641a2b694b`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3764,7 +3767,7 @@ RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）
 ## lex_updown_balance
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`8d40a1e2ec508a35` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`8d40a1e2ec508a35` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：涨跌日平衡：高=上涨日多于下跌日；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3796,7 +3799,7 @@ CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_updown_balance.json` ｜ **记录 sha**：`badc639064ea6195`
+**冻结文件**：`factors/lex_updown_balance.json` ｜ **记录 sha**：`1a052a01b5648b3b`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3804,7 +3807,7 @@ CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）
 ## lex_volume_trend
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`931fd7bf97f91f9e` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`931fd7bf97f91f9e` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：成交量趋势：低=量能减弱，高=量能增强；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3837,7 +3840,7 @@ VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,2
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_volume_trend.json` ｜ **记录 sha**：`579c823855e97a86`
+**冻结文件**：`factors/lex_volume_trend.json` ｜ **记录 sha**：`d8aa898aeabfe321`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3845,7 +3848,7 @@ VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,2
 ## lex_volume_variability
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：跨市场含A股
-- **版本**：paper_definition ｜ **指纹**：`a7156ef9250c2a7f` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`a7156ef9250c2a7f` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：79.4
 
 **投资逻辑**：成交量波动率：低=量能稳定，高=量能剧烈波动；LEXICON 用该描述的横截面分位（θ=0.2）构造低/中/高三态自然语言锚，再经最优传输组合成因子。
@@ -3878,7 +3881,7 @@ VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）
 
 **血缘**：高校论文《LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction》（Namhyoung Kim; Jiwon Park; Yosep Na; Jae Wook Song (Hanyang University)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2612.23417
 
-**冻结文件**：`factors/lex_volume_variability.json` ｜ **记录 sha**：`55fe9ade48916c38`
+**冻结文件**：`factors/lex_volume_variability.json` ｜ **记录 sha**：`05adb9d0f1e42fbe`
 
 **待解决**：
 - 论文未报告单个描述符的单因子IC（Table 2 为 LEXICON 模型层）；本记录按 Table 5 的确定性可观测量 φ_f 记录，未含语言锚 embedding 部分
@@ -3886,7 +3889,7 @@ VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）
 ## lottery_max
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`82e71da463702fb9` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`82e71da463702fb9` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：84.4
 
 **投资逻辑**：博彩偏好：曾出现单日极端涨幅的股票被高估，未来收益下行。
@@ -3918,7 +3921,7 @@ MAX = max(r_d) 过去20个交易日（Bali 2011）
 
 **血缘**：高校论文《Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage》（Junchi Shen，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2607.20168
 
-**冻结文件**：`factors/lottery_max.json` ｜ **记录 sha**：`9d395ca076574409`
+**冻结文件**：`factors/lottery_max.json` ｜ **记录 sha**：`27c32620acf75056`
 
 **待解决**：
 - 论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径
@@ -3926,7 +3929,7 @@ MAX = max(r_d) 过去20个交易日（Bali 2011）
 ## macd
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`09b02706c0591bc1` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`09b02706c0591bc1` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：86.0
 
 **投资逻辑**：趋势跟踪：快慢指数均线差，捕捉中期动量转折。 该文仅将其作为 Technical agent 的日度输入（原文只列名称，未给参数细节），需人工确认窗口口径。
@@ -3958,7 +3961,7 @@ MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL
 
 **血缘**：高校论文《Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market》（Chujun He; Zhonghao Huang; Xiangguo Li; Ye Luo; Kewei Ma; Yuxuan Xiong (HKU); Xiaowei Zhang; Mingyang Zhao (HKUST)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2510.21147
 
-**冻结文件**：`factors/macd.json` ｜ **记录 sha**：`982e40ed8d4175de`
+**冻结文件**：`factors/macd.json` ｜ **记录 sha**：`906a435ad15cf2e4`
 
 **待解决**：
 - 原文只列指标名称，参数（14日RSI / 9,12,26 MACD / 9,3,3 KDJ）为通用默认值，需人工确认
@@ -4007,7 +4010,7 @@ BETA = Cov(r_i, r_m) / Var(r_m)（过去252日滚动）
 ## mo_log_mcap
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`695de54769a32a37` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`695de54769a32a37` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Size 组：SHAP 第2（16.4%），小市值效应。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4039,7 +4042,7 @@ log(总市值)
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_log_mcap.json` ｜ **记录 sha**：`b242088e6933785f`
+**冻结文件**：`factors/mo_log_mcap.json` ｜ **记录 sha**：`dd6efb447e1b2291`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4047,7 +4050,7 @@ log(总市值)
 ## mo_mom_12m
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`d8407ab23976e4fd` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`d8407ab23976e4fd` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Behavioral 组：长期动量（SHAP 第3, 11.4%）。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4079,7 +4082,7 @@ log(总市值)
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_mom_12m.json` ｜ **记录 sha**：`7d16b2e67984f4bd`
+**冻结文件**：`factors/mo_mom_12m.json` ｜ **记录 sha**：`0c9b469f0645cc4d`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4087,7 +4090,7 @@ log(总市值)
 ## mo_mom_3m
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`121f464dbb2ff8f1` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`121f464dbb2ff8f1` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Behavioral 组：中期动量。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4119,7 +4122,7 @@ log(总市值)
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_mom_3m.json` ｜ **记录 sha**：`eee8a6b5e8d95946`
+**冻结文件**：`factors/mo_mom_3m.json` ｜ **记录 sha**：`c57262faef6797d8`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4127,7 +4130,7 @@ log(总市值)
 ## mo_mom_6m
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`1085f26927adbc01` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`1085f26927adbc01` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Behavioral 组：中期动量。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4159,7 +4162,7 @@ log(总市值)
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_mom_6m.json` ｜ **记录 sha**：`c33359fbb5e9e1d1`
+**冻结文件**：`factors/mo_mom_6m.json` ｜ **记录 sha**：`8c70ab2c2181fb50`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4167,7 +4170,7 @@ log(总市值)
 ## mo_np_margin
 
 - **分类**：盈利质量因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`11e96037036f5c0c` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`11e96037036f5c0c` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Fundamental 组：净利率。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4199,7 +4202,7 @@ log(总市值)
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_np_margin.json` ｜ **记录 sha**：`0f2b37f2afa899f8`
+**冻结文件**：`factors/mo_np_margin.json` ｜ **记录 sha**：`18e606da958f2fae`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4207,7 +4210,7 @@ log(总市值)
 ## mo_pb
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`3c386d3532543e1a` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`3c386d3532543e1a` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Valuation 组：低 P/B 价值溢价。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4239,7 +4242,7 @@ P/B 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_pb.json` ｜ **记录 sha**：`a587519eefc797b4`
+**冻结文件**：`factors/mo_pb.json` ｜ **记录 sha**：`7a05b398eaa9d294`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4247,7 +4250,7 @@ P/B 月度均值
 ## mo_pcf
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`5493f0a9f045cd9e` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`5493f0a9f045cd9e` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Valuation 组：低 P/CF 现金流估值。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4279,7 +4282,7 @@ P/CF 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_pcf.json` ｜ **记录 sha**：`1dcbb9e5479c87be`
+**冻结文件**：`factors/mo_pcf.json` ｜ **记录 sha**：`ebd03f43decfe321`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4288,7 +4291,7 @@ P/CF 月度均值
 ## mo_pe
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`8e6ae37557bfa5cb` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`8e6ae37557bfa5cb` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Valuation 组：低 P/E 长期跑赢（价值溢价）。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4320,7 +4323,7 @@ P/E 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_pe.json` ｜ **记录 sha**：`e25e34424fcc5b8f`
+**冻结文件**：`factors/mo_pe.json` ｜ **记录 sha**：`ea7e16642cf5c900`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4329,7 +4332,7 @@ P/E 月度均值
 ## mo_ps
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`4b41570e188b3758` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`4b41570e188b3758` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Valuation 组：低 P/S 收入估值。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4361,7 +4364,7 @@ P/S 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_ps.json` ｜ **记录 sha**：`dd93c1e48c241852`
+**冻结文件**：`factors/mo_ps.json` ｜ **记录 sha**：`2b13fa542a426d8d`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4370,7 +4373,7 @@ P/S 月度均值
 ## mo_return
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`0aa80ca3cd24981e` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`0aa80ca3cd24981e` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **重复关系**：与 `reversal_1m` 八门指标向量逐位同值（batch_run_32：rank_ic 0.010181 / t 1.444099 / net -0.177973）→ 本行只是留档副本，不入策略池。
@@ -4404,7 +4407,7 @@ P/S 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_return.json` ｜ **记录 sha**：`c6776c0637a7a6ee`
+**冻结文件**：`factors/mo_return.json` ｜ **记录 sha**：`b9b6dc7442cafd38`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4412,7 +4415,7 @@ P/S 月度均值
 ## mo_roe
 
 - **分类**：盈利质量因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`fda92245f68937b6` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`fda92245f68937b6` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Fundamental 组：盈利能力。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4444,7 +4447,7 @@ P/S 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_roe.json` ｜ **记录 sha**：`9dcfcba1d0f75538`
+**冻结文件**：`factors/mo_roe.json` ｜ **记录 sha**：`3ea2d5edd0008ebb`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4452,7 +4455,7 @@ P/S 月度均值
 ## mo_turnover
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`bb63e6a8d83d2ecc` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`bb63e6a8d83d2ecc` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：reference_only ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **重复关系**：与 `turnover_20` 八门指标向量逐位同值（batch_run_32：rank_ic 0.061566 / t 6.553527 / net -0.088098）→ 本行只是留档副本，不入策略池。
@@ -4486,7 +4489,7 @@ P/S 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_turnover.json` ｜ **记录 sha**：`374baa4becb2c475`
+**冻结文件**：`factors/mo_turnover.json` ｜ **记录 sha**：`90fed517572e9a33`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4494,7 +4497,7 @@ P/S 月度均值
 ## mo_volatility
 
 - **分类**：低波动因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`eec58f81e5c39b50` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`eec58f81e5c39b50` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Behavioral 组：高波动负向预测。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -4526,7 +4529,7 @@ P/S 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_volatility.json` ｜ **记录 sha**：`240d0634397047b4`
+**冻结文件**：`factors/mo_volatility.json` ｜ **记录 sha**：`8273d100526cd407`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对
@@ -4534,7 +4537,7 @@ P/S 月度均值
 ## mom_24_1
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`d4eb2c00663700d5` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`d4eb2c00663700d5` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：24 个月长期动量、跳过最近 1 个月：close(t−21)/close(t−504)−1，长期趋势延续。
@@ -4566,7 +4569,7 @@ DELAY(CLOSE, 21) / DELAY(CLOSE, 504) - 1
 
 **血缘**：公开因子库《华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991》（华泰证券 / WorldQuant (Kakushadze 2016)，metadata） ← `add_dict_factors.py` ｜ https://arxiv.org/pdf/1601.00991
 
-**冻结文件**：`factors/mom_24_1.json` ｜ **记录 sha**：`42d6f777084a3fd1`
+**冻结文件**：`factors/mom_24_1.json` ｜ **记录 sha**：`40c36f3656d89961`
 
 **待解决**：
 - 我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同
@@ -4576,7 +4579,7 @@ DELAY(CLOSE, 21) / DELAY(CLOSE, 504) - 1
 ## momentum_12_1
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`1f770f8b80355e7a` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`1f770f8b80355e7a` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：84.4
 
 **投资逻辑**：剔除最近1个月的中期动量，跨期动量溢价。
@@ -4608,7 +4611,7 @@ MOM12_1 = 股价_{t-21} / 股价_{t-252} - 1
 
 **血缘**：高校论文《Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage》（Junchi Shen，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2607.20168
 
-**冻结文件**：`factors/momentum_12_1.json` ｜ **记录 sha**：`635226d6ec9b811c`
+**冻结文件**：`factors/momentum_12_1.json` ｜ **记录 sha**：`924d269f18d7d13b`
 
 **待解决**：
 - 论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径
@@ -4657,7 +4660,7 @@ NM = 净利润(TTM) / 营业收入(TTM)
 ## nret_20
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`f08af5b84a05ad35` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`f08af5b84a05ad35` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：隔夜收益（开盘/昨收−1）的信息含量，catalog 称 NRet20 呈动量特征且与 PLUS20 近零相关。
@@ -4690,7 +4693,7 @@ MEAN(open / prev_close - 1, 20)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/nret_20.json` ｜ **记录 sha**：`8ac3ae90f00b1b02`
+**冻结文件**：`factors/nret_20.json` ｜ **记录 sha**：`3aaab911202194a1`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -4741,7 +4744,7 @@ PACC = (NI_t - CFO_t) / |NI_t|
 ## plus_20
 
 - **分类**：技术/K线微结构 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`50813253ecfd7caa` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`50813253ecfd7caa` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：影线差 PLUS：下影线减上影线（以今收为参照），衡量下影线代表的承接强度。catalog 口径：过去20日 mean((2·close−high−low)/prev_close)。
@@ -4776,7 +4779,7 @@ MEAN((2 * close - high - low) / prev_close, 20)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/plus_20.json` ｜ **记录 sha**：`ff99b1c12d5e6277`
+**冻结文件**：`factors/plus_20.json` ｜ **记录 sha**：`b76e52efbac766d6`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -4909,7 +4912,7 @@ RTP = 应收账款 / 净利润
 ## reversal_1m
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`ffd8c5a70f5caeb5` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：paper_definition ｜ **指纹**：`ffd8c5a70f5caeb5` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P2 ｜ **得分**：84.4
 
 **投资逻辑**：最近1个月涨跌的短期反转，流动性冲击与过度反应修正。
@@ -4941,7 +4944,7 @@ REV1M = -(股价_t / 股价_{t-21} - 1)
 
 **血缘**：高校论文《Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage》（Junchi Shen，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2607.20168
 
-**冻结文件**：`factors/reversal_1m.json` ｜ **记录 sha**：`acd9ad4d367e0f9f`
+**冻结文件**：`factors/reversal_1m.json` ｜ **记录 sha**：`ee02701fa6a2b4c2`
 
 **待解决**：
 - 论文仅列示特征名（Table 1），未给逐条原始公式；normalized_formula 为按名称转写的标准定义，需人工复核口径
@@ -5150,7 +5153,7 @@ S/P = 主营业务收入(TTM) / 流通市值
 ## shadow_ratio_20
 
 - **分类**：技术/收盘位置 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`df72649d6ee2e729` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`df72649d6ee2e729` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：收盘价在当日区间中的位置，越靠近最高说明买盘越强。catalog 口径：过去20日 mean((close−low)/(high−low))。
@@ -5184,7 +5187,7 @@ MEAN((close - low) / (high - low), 20)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/shadow_ratio_20.json` ｜ **记录 sha**：`e061b488c087aa0c`
+**冻结文件**：`factors/shadow_ratio_20.json` ｜ **记录 sha**：`f574fc16093f144d`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -5234,7 +5237,7 @@ SUE = (EPS_t - EPS_{t-4}) / σ(EPS_t - EPS_{t-4})
 ## turnover_20
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`52e30528a4c420d2` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`52e30528a4c420d2` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：换手率越高说明交易活跃/拥挤。catalog 口径：过去20个交易日每日换手率均值。
@@ -5266,7 +5269,7 @@ MEAN(turnover_rate, 20)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/turnover_20.json` ｜ **记录 sha**：`f15164f7a27cea9e`
+**冻结文件**：`factors/turnover_20.json` ｜ **记录 sha**：`5762a6e43ce0465e`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -5278,7 +5281,7 @@ MEAN(turnover_rate, 20)
 ## turnover_change
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`821dd2943cfaa95c` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`821dd2943cfaa95c` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：短期换手相对长期换手的抬升，代理交易活跃度/情绪变化。catalog 口径：20日均换手 / 252日均换手 − 1。
@@ -5310,7 +5313,7 @@ MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/turnover_change.json` ｜ **记录 sha**：`64f83e1df4877b78`
+**冻结文件**：`factors/turnover_change.json` ｜ **记录 sha**：`417c27074a84ed74`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -5321,7 +5324,7 @@ MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1
 ## turnover_vol_60
 
 - **分类**：流动性因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`461a616c92e0ea03` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`461a616c92e0ea03` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：换手率的波动性（活跃度稳定性）。catalog 口径：60日换手率标准差 / 均值。
@@ -5353,7 +5356,7 @@ STD(turnover_rate, 60) / MEAN(turnover_rate, 60)
 
 **血缘**：公开因子库《A股中低频因子库（Hanming-C/factor-catalog）》（Hanming-C (GitHub factor-catalog)，metadata） ← `add_dict_factors.py` ｜ https://github.com/Hanming-C/factor-catalog
 
-**冻结文件**：`factors/turnover_vol_60.json` ｜ **记录 sha**：`a75fea2e580aea0b`
+**冻结文件**：`factors/turnover_vol_60.json` ｜ **记录 sha**：`e5895d9557481007`
 
 **待解决**：
 - 我方尚未自算：本条 IC/ICIR/t 为 catalog 自报复现值（is_author_claimed=true），需本地 8 门重算后以门结论为准
@@ -5406,7 +5409,7 @@ WCS = (流动资产 - 流动负债) / 营业收入
 ## wq_alpha13
 
 - **分类**：技术/价量相关性 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`49484f4c4f98e8c3` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`49484f4c4f98e8c3` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：收盘价秩与成交量秩的 5 日滚动协方差取负：价格分位与成交分位共同走高（放量上涨）的股票被看低。
@@ -5439,7 +5442,7 @@ WCS = (流动资产 - 流动负债) / 营业收入
 
 **血缘**：公开因子库《华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991》（华泰证券 / WorldQuant (Kakushadze 2016)，metadata） ← `add_dict_factors.py` ｜ https://arxiv.org/pdf/1601.00991
 
-**冻结文件**：`factors/wq_alpha13.json` ｜ **记录 sha**：`71ce200a1b564bc5`
+**冻结文件**：`factors/wq_alpha13.json` ｜ **记录 sha**：`02fb48272947ba5e`
 
 **待解决**：
 - 我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同
@@ -5449,7 +5452,7 @@ WCS = (流动资产 - 流动负债) / 营业收入
 ## wq_alpha15
 
 - **分类**：技术/价量相关性 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`71cff9b86cf7f39b` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`71cff9b86cf7f39b` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：最高价秩与成交量秩的 3 日相关系数取横截面秩后再 3 日求和并取负：短窗口量价共振越强的股票越弱。
@@ -5482,7 +5485,7 @@ WCS = (流动资产 - 流动负债) / 营业收入
 
 **血缘**：公开因子库《华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991》（华泰证券 / WorldQuant (Kakushadze 2016)，metadata） ← `add_dict_factors.py` ｜ https://arxiv.org/pdf/1601.00991
 
-**冻结文件**：`factors/wq_alpha15.json` ｜ **记录 sha**：`fc186bff79e05dab`
+**冻结文件**：`factors/wq_alpha15.json` ｜ **记录 sha**：`df3445b9df183058`
 
 **待解决**：
 - 我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同
@@ -5492,7 +5495,7 @@ WCS = (流动资产 - 流动负债) / 营业收入
 ## wq_alpha16
 
 - **分类**：技术/价量相关性 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`2c766d68a67b0c1f` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`2c766d68a67b0c1f` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：最高价秩与成交量秩的 5 日滚动协方差取负：日内高点与放量同步的股票次月偏弱。
@@ -5525,7 +5528,7 @@ WCS = (流动资产 - 流动负债) / 营业收入
 
 **血缘**：公开因子库《华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991》（华泰证券 / WorldQuant (Kakushadze 2016)，metadata） ← `add_dict_factors.py` ｜ https://arxiv.org/pdf/1601.00991
 
-**冻结文件**：`factors/wq_alpha16.json` ｜ **记录 sha**：`1a934977a538634b`
+**冻结文件**：`factors/wq_alpha16.json` ｜ **记录 sha**：`1d67622bfd08c7f4`
 
 **待解决**：
 - 我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同
@@ -5535,7 +5538,7 @@ WCS = (流动资产 - 流动负债) / 营业收入
 ## wq_alpha3
 
 - **分类**：技术/价量相关性 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`d390c6f119b0a422` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`d390c6f119b0a422` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：开盘价与成交量的横截面秩相关性取负：开盘相对全市场的强弱与成交活跃度越同向，未来收益越低。
@@ -5568,7 +5571,7 @@ WCS = (流动资产 - 流动负债) / 营业收入
 
 **血缘**：公开因子库《华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991》（华泰证券 / WorldQuant (Kakushadze 2016)，metadata） ← `add_dict_factors.py` ｜ https://arxiv.org/pdf/1601.00991
 
-**冻结文件**：`factors/wq_alpha3.json` ｜ **记录 sha**：`2babb9540167be41`
+**冻结文件**：`factors/wq_alpha3.json` ｜ **记录 sha**：`0b5f06dbc61386e2`
 
 **待解决**：
 - 我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同
@@ -5578,7 +5581,7 @@ WCS = (流动资产 - 流动负债) / 营业收入
 ## wq_alpha44
 
 - **分类**：技术/价量相关性 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：catalog_definition ｜ **指纹**：`797c22584721d91f` ｜ **冻结**：2026-12-25T01:46:43Z
+- **版本**：catalog_definition ｜ **指纹**：`797c22584721d91f` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：qualified_candidate ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：最高价与成交量秩的 5 日滚动相关系数取负：量价同向（价升量增）的股票被看低。
@@ -5611,7 +5614,7 @@ WCS = (流动资产 - 流动负债) / 营业收入
 
 **血缘**：公开因子库《华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991》（华泰证券 / WorldQuant (Kakushadze 2016)，metadata） ← `add_dict_factors.py` ｜ https://arxiv.org/pdf/1601.00991
 
-**冻结文件**：`factors/wq_alpha44.json` ｜ **记录 sha**：`bba1e44de1b9bd9b`
+**冻结文件**：`factors/wq_alpha44.json` ｜ **记录 sha**：`e59368b966b80229`
 
 **待解决**：
 - 我方尚未自算：IC/IC_IR 为华泰研报披露值（is_author_claimed=true，2010–2019 全A、T=20 月频、未中性化），口径与本地面板（2020–2026、483,903 行）不同

@@ -1,7 +1,7 @@
 ## dw_rpv
 
 - **分类**：动量与反转因子 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`660c11de53a4ff37` ｜ **冻结**：2026-12-22T10:01:13Z
+- **版本**：paper_definition ｜ **指纹**：`660c11de53a4ff37` ｜ **冻结**：2026-12-25T08:12:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：87.4
 
 **投资逻辑**：东吴量化价量类选股因子月度更新：2026 上半年多数价量因子回撤，下半年已收复失地，多空对冲净值创新高；RPV、GTR、UTD 三个价量因子几乎未发生回撤。本期更新 STR、TPS 等因子。
@@ -35,8 +35,11 @@ RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_
 
 **血缘**：券商研报《东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高》（东吴证券 高子剑，full_text） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html
 
-**冻结文件**：`factors/dw_rpv.json` ｜ **记录 sha**：`0a508debc4b04813`
+**冻结文件**：`factors/dw_rpv.json` ｜ **记录 sha**：`bdcddb623a4f947d`
 
 **待解决**：
-- 公式已从 PDF 正文补齐；尚需按本地面板落实现（集合竞价换手率字段）
+- 已按本地面板落实现并跑完 20 日八门（batch_run_33_rpv，2026-12-25）：7/8 过，只卡 cost_adjusted_return（净年化 −5.52%），rank_ic 0.0213 / t=5.03 / 剔风格留存 91%
+- 降级一：面板无 call_auction_turnover 列 → intraday_turnover 直接取 turnover_rate（集合竞价部分按 0）
+- 降级二：外层 neutralize_mv 未做（面板无行业列，与 dw_gtr / dw_utd 同处理）
+- train_start 改为 2020-02-03（20 日滚动相关最早只能从此日起算），配置 validation_gates_h20_rpv.yaml
 

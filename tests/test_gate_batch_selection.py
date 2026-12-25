@@ -12,9 +12,12 @@
 2026-12-25 廿四期：正式口径**就是 20 日**了，但官方口径是**两批**（48 条主批走 h20、
 6 条 Alpha101/24 月动量走 h20_wq，因为窗口/预热要挪 2 天）。只取一批会漏 6 条因子。
 
+2026-12-25 三十一期：`dw_rpv` 补跑（`validation_gates_h20_rpv.yaml`，train_start 挪到
+2020-02-03，因为 20 日滚动相关最早只能从这天起算）→ 正式口径变成**三批**，54 → 55 条。
+
 这 3 条测试锁住：
-  1) 默认批次都在正式口径白名单里（h20 / h20_wq），不是 10 日批、也不是别的试验批；
-  2) `_official_batches()` 恰好返回两批，且能覆盖 54 条因子（48 + 6 不重不漏）；
+  1) 默认批次都在正式口径白名单里（h20 / h20_wq / h20_rpv），不是 10 日批、也不是别的试验批；
+  2) `_official_batches()` 恰好返回三批，且能覆盖 48 + 6 + 1 = 55 条（不重不漏）；
   3) 选出来的批次确实有 batch_summary.csv 且有因子行。
 """
 import csv
@@ -57,13 +60,13 @@ def test_default_batches_use_official_config(agr):
 
 
 def test_official_batches_merge_all_gated_factors(agr):
-    """两批合并必须覆盖 48 + 6 = 54 条，不重不漏。"""
+    """三批合并必须覆盖 48 + 6 + 1 = 55 条，不重不漏。"""
     merged = {}
     for batch in agr._official_batches():
         with Path(batch).open(encoding="utf-8-sig") as fh:
             for row in csv.DictReader(fh):
                 merged[row["factor_id"]] = row
-    assert len(merged) == 54, f"合并后只有 {len(merged)} 条（应 54 = 48 主批 + 6 新因子）"
+    assert len(merged) == 55, f"合并后只有 {len(merged)} 条（应 55 = 48 主批 + 6 新因子 + 1 dw_rpv）"
     # 6 条需挪 train_start 的新因子必须在内，否则说明只取了主批
     for fid in ("wq_alpha44", "mom_24_1"):
         assert fid in merged, f"{fid} 不在合并结果里（漏了 h20_wq 那批）"

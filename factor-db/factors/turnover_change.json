@@ -3,9 +3,9 @@
   "factor_name": "turnover_change",
   "slug": "turnover_change",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-25T01:46:43Z",
+  "frozen_at": "2026-12-25T08:12:13Z",
   "fingerprint": "821dd2943cfaa95c",
-  "record_sha256": "64f83e1df4877b78",
+  "record_sha256": "417c27074a84ed74",
   "frozen_file": "factors/turnover_change.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -122,7 +122,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",
