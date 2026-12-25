@@ -48,10 +48,29 @@ def _latest_batch() -> Path:
 
     2026-12-22 六期 A: 原来写死 batch_run_13 会让新批次（14 条，含 inter_max_strev）
     的结果永远写不进字典；改成取最新批次，旧批次目录仍然保留可追溯。
+
+    2026-12-25 廿三期: 新增「口径试验批」之后（validation_gates_h20*.yaml，只换持有期/
+    日期起点、门槛不动），最新批可能不是正式口径。若照旧取最新，试验标签会覆盖字典里
+    正式（10 日）口径的结果。所以默认只认 `batch_manifest.json` 里 `configuration_file`
+    == `validation_gates.yaml` 的批次；试验批要写进字典必须显式传 `--batch`。
+    没有 manifest 的老批次按原样保留（不让历史批次失效）。
     """
     root = DEFAULT_BATCH.parents[1]
     cands = sorted(root.glob("batch_run*/batch_summary.csv"), key=lambda p: p.stat().st_mtime)
-    return cands[-1] if cands else DEFAULT_BATCH
+    official = []
+    for p in cands:
+        manifest = p.parent / "batch_manifest.json"
+        if not manifest.is_file():
+            official.append(p)
+            continue
+        try:
+            cfg = json.loads(manifest.read_text(encoding="utf-8")).get("configuration_file")
+        except (ValueError, OSError):
+            official.append(p)
+            continue
+        if cfg in (None, "", "validation_gates.yaml"):
+            official.append(p)
+    return official[-1] if official else (cands[-1] if cands else DEFAULT_BATCH)
 
 GATE_KEYS = {
     "status": "status",
