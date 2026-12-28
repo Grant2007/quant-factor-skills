@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "factor_name": "a158_klen",
+  "slug": "a158_klen",
+  "frozen_version": "alpha158",
+  "frozen_at": "2026-12-28T08:04:03Z",
+  "fingerprint": "85cb09031bd66fc3",
+  "record_sha256": "6c0aa0121bcaeb3a",
+  "frozen_file": "factors/a158_klen.json",
+  "lineage": {
+   "source_type": "公开因子库",
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib",
+   "authors_institution": "microsoft/qlib",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "formula_page": "因子清单（a158_klen）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "85cb09031bd66fc3"
+  }
+ },
+ "record": {
+  "factor_name": "a158_klen",
+  "category": "技术/K 线形态",
+  "hypothesis_tag": "公开因子库-Alpha158",
+  "source_type": "公开因子库",
+  "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+  "authors_institution": "microsoft/qlib",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "当日振幅（最高价-最低价）除以开盘价：日内波动幅度越大的股票，未来 20 日越弱。",
+  "definition": "(HIGH - LOW) / OPEN",
+  "calc_expr": "(HIGH - LOW) / OPEN",
+  "direction": "negative",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "alpha158",
+    "raw_formula": "(HIGH - LOW) / OPEN",
+    "normalized_formula": "(HIGH - LOW) / OPEN",
+    "source_page_table": "因子清单（a158_klen）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "HIGH",
+    "meaning": "最高价"
+   },
+   {
+    "symbol": "LOW",
+    "meaning": "最低价"
+   },
+   {
+    "symbol": "OPEN",
+    "meaning": "开盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.08827004401,
+   "rank_ic_mean": 0.08827004401,
+   "icir": null,
+   "t_stat": 12.66884427,
+   "long_short_annual_return": null,
+   "net_annual": 0.06879837489,
+   "coverage": 1.0,
+   "source_quote": "batch_run_36_libs（20 日口径，本地独立重算）: rank_ic=0.088270, t=12.6688, net_annual=0.068798, coverage=1.000000"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "八门 rejected，失败门：residual_ic"
+  ],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式逐位对账（秩相关 0.999~1.000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "85cb09031bd66fc3",
+  "abstract": "当日振幅（最高价-最低价）除以开盘价：日内波动幅度越大的股票，未来 20 日越弱。 公式：(HIGH - LOW) / OPEN",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "(HIGH - LOW) / OPEN",
+  "std_fields": [
+   "open",
+   "high",
+   "low"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "rejected",
+   "failed_gates": [
+    "residual_ic"
+   ],
+   "direction_used": "negative",
+   "train_rank_ic": -0.054882,
+   "rank_ic_mean": 0.08827,
+   "rank_ic_t": 12.668844,
+   "net_annualized": 0.068798,
+   "style_r2": 0.295805,
+   "retention": 0.25483,
+   "coverage": 1.0
+  },
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "factor_name": "a158_cord60",
+  "slug": "a158_cord60",
+  "frozen_version": "alpha158",
+  "frozen_at": "2026-12-28T08:04:03Z",
+  "fingerprint": "4460ab4ae075c4f6",
+  "record_sha256": "60200f27469c45a9",
+  "frozen_file": "factors/a158_cord60.json",
+  "lineage": {
+   "source_type": "公开因子库",
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib",
+   "authors_institution": "microsoft/qlib",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "formula_page": "因子清单（a158_cord60）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "4460ab4ae075c4f6"
+  }
+ },
+ "record": {
+  "factor_name": "a158_cord60",
+  "category": "技术/量价相关性",
+  "hypothesis_tag": "公开因子库-Alpha158",
+  "source_type": "公开因子库",
+  "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+  "authors_institution": "microsoft/qlib",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "收盘价日涨幅与成交量放大倍数的 60 日相关系数取负：涨时放量越同步的股票，未来 20 日越弱（量价背离更优）。",
+  "definition": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
+  "calc_expr": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
+  "direction": "negative",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "alpha158",
+    "raw_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
+    "normalized_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
+    "source_page_table": "因子清单（a158_cord60）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   },
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.07362227024,
+   "rank_ic_mean": 0.07362227024,
+   "icir": null,
+   "t_stat": 11.66596957,
+   "long_short_annual_return": null,
+   "net_annual": 0.09981329206,
+   "coverage": 0.9845276631,
+   "source_quote": "batch_run_36_libs（20 日口径，本地独立重算）: rank_ic=0.073622, t=11.6660, net_annual=0.099813, coverage=0.984528"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式逐位对账（秩相关 0.999~1.000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "4460ab4ae075c4f6",
+  "abstract": "收盘价日涨幅与成交量放大倍数的 60 日相关系数取负：涨时放量越同步的股票，未来 20 日越弱（量价背离更优）。 公式：CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
+  "std_fields": [
+   "close",
+   "volume"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "validated",
+   "failed_gates": [],
+   "direction_used": "negative",
+   "train_rank_ic": -0.063629,
+   "rank_ic_mean": 0.073622,
+   "rank_ic_t": 11.66597,
+   "net_annualized": 0.099813,
+   "style_r2": 0.115159,
+   "retention": 0.741448,
+   "coverage": 0.984528
+  },
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1"
+ }
+}

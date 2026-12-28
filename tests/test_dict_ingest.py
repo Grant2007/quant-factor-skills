@@ -55,7 +55,7 @@ def test_dictionary_invariants():
     """字典本体的一致性：无重复、分级与状态对得上、指纹可复算。"""
     d = json.loads(DICT.read_text(encoding="utf-8"))
     # 2026-12-28 廿八期: +4 条 GTJA191 → 147
-    assert len(d) == 151, f"字典条数变了: {len(d)}"
+    assert len(d) == 157, f"字典条数变了: {len(d)}"
     # 143 = 141 + 2 条 weekly intake 新入库（2026-12-28 08:59 factor_intake_weekly.py 首跑成功：
     #        hibor_5009ec05 / hibor_28b302d8，均为「待公式」占位，hit_type 已补判）
     # 141 = 135 + 6 条「抓新因子补位」（2026-12-24 廿二期 round6_wq_records.py --apply：

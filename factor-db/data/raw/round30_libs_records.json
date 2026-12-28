@@ -1,0 +1,470 @@
+[
+ {
+  "factor_name": "a158_cord60",
+  "category": "技术/量价相关性",
+  "hypothesis_tag": "公开因子库-Alpha158",
+  "source_type": "公开因子库",
+  "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+  "authors_institution": "microsoft/qlib",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "收盘价日涨幅与成交量放大倍数的 60 日相关系数取负：涨时放量越同步的股票，未来 20 日越弱（量价背离更优）。",
+  "definition": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
+  "calc_expr": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
+  "direction": "negative",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "alpha158",
+    "raw_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
+    "normalized_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
+    "source_page_table": "因子清单（a158_cord60）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   },
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.07362227024,
+   "rank_ic_mean": 0.07362227024,
+   "icir": null,
+   "t_stat": 11.66596957,
+   "long_short_annual_return": null,
+   "net_annual": 0.09981329206,
+   "coverage": 0.9845276631,
+   "source_quote": "batch_run_36_libs（20 日口径，本地独立重算）: rank_ic=0.073622, t=11.6660, net_annual=0.099813, coverage=0.984528"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式逐位对账（秩相关 0.999~1.000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "4460ab4ae075c4f6",
+  "abstract": "收盘价日涨幅与成交量放大倍数的 60 日相关系数取负：涨时放量越同步的股票，未来 20 日越弱（量价背离更优）。 公式：CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)"
+ },
+ {
+  "factor_name": "a158_klen",
+  "category": "技术/K 线形态",
+  "hypothesis_tag": "公开因子库-Alpha158",
+  "source_type": "公开因子库",
+  "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+  "authors_institution": "microsoft/qlib",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "当日振幅（最高价-最低价）除以开盘价：日内波动幅度越大的股票，未来 20 日越弱。",
+  "definition": "(HIGH - LOW) / OPEN",
+  "calc_expr": "(HIGH - LOW) / OPEN",
+  "direction": "negative",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "alpha158",
+    "raw_formula": "(HIGH - LOW) / OPEN",
+    "normalized_formula": "(HIGH - LOW) / OPEN",
+    "source_page_table": "因子清单（a158_klen）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "HIGH",
+    "meaning": "最高价"
+   },
+   {
+    "symbol": "LOW",
+    "meaning": "最低价"
+   },
+   {
+    "symbol": "OPEN",
+    "meaning": "开盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.08827004401,
+   "rank_ic_mean": 0.08827004401,
+   "icir": null,
+   "t_stat": 12.66884427,
+   "long_short_annual_return": null,
+   "net_annual": 0.06879837489,
+   "coverage": 1.0,
+   "source_quote": "batch_run_36_libs（20 日口径，本地独立重算）: rank_ic=0.088270, t=12.6688, net_annual=0.068798, coverage=1.000000"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "八门 rejected，失败门：residual_ic"
+  ],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式逐位对账（秩相关 0.999~1.000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "85cb09031bd66fc3",
+  "abstract": "当日振幅（最高价-最低价）除以开盘价：日内波动幅度越大的股票，未来 20 日越弱。 公式：(HIGH - LOW) / OPEN"
+ },
+ {
+  "factor_name": "a158_std5",
+  "category": "技术/波动率",
+  "hypothesis_tag": "公开因子库-Alpha158",
+  "source_type": "公开因子库",
+  "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+  "authors_institution": "microsoft/qlib",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "5 日收盘价标准差除以收盘价：短期波动率越高的股票，未来 20 日越弱。",
+  "definition": "STD(CLOSE, 5) / CLOSE",
+  "calc_expr": "STD(CLOSE, 5) / CLOSE",
+  "direction": "negative",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "alpha158",
+    "raw_formula": "STD(CLOSE, 5) / CLOSE",
+    "normalized_formula": "STD(CLOSE, 5) / CLOSE",
+    "source_page_table": "因子清单（a158_std5）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.08191309145,
+   "rank_ic_mean": 0.08191309145,
+   "icir": null,
+   "t_stat": 11.84422369,
+   "long_short_annual_return": null,
+   "net_annual": 0.03869873763,
+   "coverage": 0.9989665988,
+   "source_quote": "batch_run_36_libs（20 日口径，本地独立重算）: rank_ic=0.081913, t=11.8442, net_annual=0.038699, coverage=0.998967"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "八门 rejected，失败门：residual_ic"
+  ],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式逐位对账（秩相关 0.999~1.000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "e080b9fb3a31c119",
+  "abstract": "5 日收盘价标准差除以收盘价：短期波动率越高的股票，未来 20 日越弱。 公式：STD(CLOSE, 5) / CLOSE"
+ },
+ {
+  "factor_name": "q33_max_ret_1m",
+  "category": "技术/极端收益",
+  "hypothesis_tag": "公开因子库-quant_api_33",
+  "source_type": "公开因子库",
+  "source_title": "公开量化 API 因子清单 quant_api_33 / 本地实现 libraries/quant_api_33",
+  "authors_institution": "公开量化 API 因子清单",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "近 21 个交易日里最大的单日涨幅：近一月出过极端大涨的股票（彩票效应），未来 20 日偏弱。",
+  "definition": "MAX(CLOSE / DELAY(CLOSE, 1) - 1, 21)",
+  "calc_expr": "MAX(CLOSE / DELAY(CLOSE, 1) - 1, 21)",
+  "direction": "negative",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "quant_api_33",
+    "raw_formula": "MAX(CLOSE / DELAY(CLOSE, 1) - 1, 21)",
+    "normalized_formula": "MAX(CLOSE / DELAY(CLOSE, 1) - 1, 21)",
+    "source_page_table": "因子清单（q33_max_ret_1m）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.09497425987,
+   "rank_ic_mean": 0.09497425987,
+   "icir": null,
+   "t_stat": 12.30747063,
+   "long_short_annual_return": null,
+   "net_annual": 0.1033437952,
+   "coverage": 0.9943816542,
+   "source_quote": "batch_run_36_libs（20 日口径，本地独立重算）: rank_ic=0.094974, t=12.3075, net_annual=0.103344, coverage=0.994382"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "八门 rejected，失败门：residual_ic"
+  ],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式逐位对账（秩相关 0.999~1.000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "4312ab404d0076b2",
+  "abstract": "近 21 个交易日里最大的单日涨幅：近一月出过极端大涨的股票（彩票效应），未来 20 日偏弱。 公式：MAX(CLOSE / DELAY(CLOSE, 1) - 1, 21)"
+ },
+ {
+  "factor_name": "a158_min30",
+  "category": "技术/价格位置",
+  "hypothesis_tag": "公开因子库-Alpha158",
+  "source_type": "公开因子库",
+  "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+  "authors_institution": "microsoft/qlib",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "30 日最低价与当前收盘价之比（越低说明离近期底部越远）：离底部越近的股票未来 20 反而更强。",
+  "definition": "MIN(LOW, 30) / CLOSE",
+  "calc_expr": "MIN(LOW, 30) / CLOSE",
+  "direction": "positive",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "alpha158",
+    "raw_formula": "MIN(LOW, 30) / CLOSE",
+    "normalized_formula": "MIN(LOW, 30) / CLOSE",
+    "source_page_table": "因子清单（a158_min30）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "LOW",
+    "meaning": "最低价"
+   },
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.0717938576,
+   "rank_ic_mean": 0.0717938576,
+   "icir": null,
+   "t_stat": 10.8047054,
+   "long_short_annual_return": null,
+   "net_annual": 0.03055012057,
+   "coverage": 0.9922217484,
+   "source_quote": "batch_run_36_libs（20 日口径，本地独立重算）: rank_ic=0.071794, t=10.8047, net_annual=0.030550, coverage=0.992222"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "八门 rejected，失败门：residual_ic"
+  ],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式逐位对账（秩相关 0.999~1.000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "571b8d4520ad06ec",
+  "abstract": "30 日最低价与当前收盘价之比（越低说明离近期底部越远）：离底部越近的股票未来 20 反而更强。 公式：MIN(LOW, 30) / CLOSE"
+ },
+ {
+  "factor_name": "a158_max20",
+  "category": "技术/价格位置",
+  "hypothesis_tag": "公开因子库-Alpha158",
+  "source_type": "公开因子库",
+  "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+  "authors_institution": "microsoft/qlib",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "20 日最高价与当前收盘价之比：刚从高位回落的股票未来 20 日表现更好（短期反转）。",
+  "definition": "MAX(HIGH, 20) / CLOSE",
+  "calc_expr": "MAX(HIGH, 20) / CLOSE",
+  "direction": "positive",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "alpha158",
+    "raw_formula": "MAX(HIGH, 20) / CLOSE",
+    "normalized_formula": "MAX(HIGH, 20) / CLOSE",
+    "source_page_table": "因子清单（a158_max20）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "HIGH",
+    "meaning": "最高价"
+   },
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.0484523823,
+   "rank_ic_mean": 0.0484523823,
+   "icir": null,
+   "t_stat": 6.436926777,
+   "long_short_annual_return": null,
+   "net_annual": 0.1347165957,
+   "coverage": 0.9949105306,
+   "source_quote": "batch_run_36_libs（20 日口径，本地独立重算）: rank_ic=0.048452, t=6.4369, net_annual=0.134717, coverage=0.994911"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "八门 rejected，失败门：residual_ic"
+  ],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式逐位对账（秩相关 0.999~1.000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "c5d64401f9e5e98f",
+  "abstract": "20 日最高价与当前收盘价之比：刚从高位回落的股票未来 20 日表现更好（短期反转）。 公式：MAX(HIGH, 20) / CLOSE"
+ }
+]

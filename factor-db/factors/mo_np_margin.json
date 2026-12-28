@@ -3,9 +3,9 @@
   "factor_name": "mo_np_margin",
   "slug": "mo_np_margin",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-28T07:24:13Z",
+  "frozen_at": "2026-12-28T08:04:03Z",
   "fingerprint": "11e96037036f5c0c",
-  "record_sha256": "72b62605b7a82159",
+  "record_sha256": "638527819e957aa3",
   "frozen_file": "factors/mo_np_margin.json",
   "lineage": {
    "source_type": "高校论文",
@@ -121,7 +121,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",
