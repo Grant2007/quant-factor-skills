@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "factor_name": "a158_beta60",
+  "slug": "a158_beta60",
+  "frozen_version": "alpha158",
+  "frozen_at": "2026-12-28T09:22:24Z",
+  "fingerprint": "5936036638c8b1ca",
+  "record_sha256": "babaea43f1c19633",
+  "frozen_file": "factors/a158_beta60.json",
+  "lineage": {
+   "source_type": "公开因子库",
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib",
+   "authors_institution": "microsoft/qlib",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "formula_page": "因子清单（a158_beta60）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "5936036638c8b1ca"
+  }
+ },
+ "record": {
+  "factor_name": "a158_beta60",
+  "category": "技术/趋势强度",
+  "hypothesis_tag": "公开因子库-Alpha158",
+  "source_type": "公开因子库",
+  "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+  "authors_institution": "microsoft/qlib",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "近 60 日收盘价对时间回归斜率再除以收盘价：趋势斜率相对价格的「陡度」，斜率越陡未来 20 日越强（与 RSQR30 测的是 R²、BETA60 测的是斜率幅度，不同）。",
+  "definition": "TS_SLOPE(CLOSE, 60) / CLOSE",
+  "calc_expr": "TS_SLOPE(CLOSE, 60) / CLOSE",
+  "direction": "positive",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "alpha158",
+    "raw_formula": "TS_SLOPE(CLOSE, 60) / CLOSE",
+    "normalized_formula": "TS_SLOPE(CLOSE, 60) / CLOSE",
+    "source_page_table": "因子清单（a158_beta60）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-07 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.03445928049,
+   "rank_ic_mean": 0.03445928049,
+   "icir": null,
+   "t_stat": 4.615906441,
+   "long_short_annual_return": null,
+   "net_annual": 0.03638870479,
+   "coverage": 0.9847541263,
+   "source_quote": "batch_run_38_libs3（20 日口径，本地独立重算）: rank_ic=0.034459, t=4.6159, net_annual=0.036389, coverage=0.984754, style_r2=0.338932, retention=0.730072"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式对账（a158_cord30 ρ=0.9984；a158_beta60 98.2% 行完全一致，余 1.8% 为库内允许窗口含空值、编译器要求整窗非空）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "5936036638c8b1ca",
+  "abstract": "近 60 日收盘价对时间回归斜率再除以收盘价：趋势斜率相对价格的「陡度」，斜率越陡未来 20 日越强（与 RSQR30 测的是 R²、BETA60 测的是斜率幅度，不同）。 公式：TS_SLOPE(CLOSE, 60) / CLOSE",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "TS_SLOPE(CLOSE, 60) / CLOSE",
+  "std_fields": [
+   "close"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "validated",
+   "failed_gates": [],
+   "direction_used": "negative",
+   "train_rank_ic": -0.05412,
+   "direction_declared": "positive",
+   "rank_ic_mean": 0.034459,
+   "rank_ic_t": 4.615906,
+   "net_annualized": 0.036389,
+   "style_r2": 0.338932,
+   "retention": 0.730072,
+   "coverage": 0.984754
+  },
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1"
+ }
+}

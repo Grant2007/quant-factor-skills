@@ -3,9 +3,9 @@
   "factor_name": "wq_alpha50",
   "slug": "wq_alpha50",
   "frozen_version": "alpha101",
-  "frozen_at": "2026-12-28T08:52:03Z",
+  "frozen_at": "2026-12-28T09:22:24Z",
   "fingerprint": "de7a8ea278d73d77",
-  "record_sha256": "8fa3b5b51800858f",
+  "record_sha256": "8562ba3918396be9",
   "frozen_file": "factors/wq_alpha50.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -106,7 +106,7 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "coverage",

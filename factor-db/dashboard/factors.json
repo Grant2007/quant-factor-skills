@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28 08:52 UTC",
+ "generated_at": "2026-12-28 09:22 UTC",
  "dictionary": {
-  "total": 163,
+  "total": 165,
   "categories": {
    "估值因子": 18,
    "盈利质量因子": 17,
@@ -13,7 +13,7 @@
    "技术/收盘位置": 1,
    "技术/K线微结构": 2,
    "技术/价量相关性": 5,
-   "技术/量价相关性": 9,
+   "技术/量价相关性": 10,
    "技术/波动与价格": 1,
    "技术/均价偏离": 1,
    "技术/波动与量价相关": 1,
@@ -22,42 +22,42 @@
    "技术/波动率": 1,
    "技术/极端收益": 1,
    "技术/价格位置": 2,
-   "技术/趋势强度": 1,
+   "技术/趋势强度": 2,
    "技术/成交量结构": 1
   },
   "statuses": {
    "rejected": 85,
    "needs_human_review": 67,
-   "qualified_candidate": 8,
+   "qualified_candidate": 10,
    "reference_only": 3
   },
   "dict_tiers": {
    "dictionary_only": 85,
-   "candidate": 78
+   "candidate": 80
   },
   "evidence_tiers": {
    "model_level_only": 83,
-   "single_factor_metric": 75,
+   "single_factor_metric": 77,
    "single_factor_portfolio": 5
   },
   "frequencies": {
-   "日频": 140,
+   "日频": 142,
    "月频": 22,
    "高频/逐笔(不适用中低频)": 1
   },
   "markets": {
-   "A股": 152,
+   "A股": 154,
    "跨市场含A股": 11
   },
   "evidence_levels": {
    "full_text": 85,
    "prose_archive": 41,
-   "metadata": 37
+   "metadata": 39
   },
   "source_types": {
    "高校论文": 75,
    "券商研报": 51,
-   "公开因子库": 37
+   "公开因子库": 39
   },
   "hit_types": {
    "factor_repro": 40,
@@ -67,7 +67,7 @@
    "market_view": 8,
    "factor_watch": 7,
    "other": 6,
-   "-": 20
+   "-": 22
   },
   "factor_research": 109
  },
@@ -1274,8 +1274,8 @@
    ],
    "std_formula": "ΔGM = gross_margin_t - gross_margin_{t-4}",
    "frozen_version": "standard_definition_from_name",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "42a7ec1274fe7bc2",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "0ae6455c7ad5e90c",
    "frozen_file": "factors/delta_gross_margin.json",
    "duplicate_of": null,
    "gate": {
@@ -1294,7 +1294,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.013949,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -1706,8 +1706,8 @@
    ],
    "std_formula": "MOM12_1 = close_{t-21} / close_{t-252} - 1",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "b1f15a76be092c22",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "27559dafeaff191d",
    "frozen_file": "factors/momentum_12_1.json",
    "duplicate_of": null,
    "gate": {
@@ -1726,7 +1726,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.003941,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -1789,8 +1789,8 @@
    ],
    "std_formula": "REV1M = -(close_t / close_{t-21} - 1)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "4238055f75e41e1a",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "74c9bf314b6043d3",
    "frozen_file": "factors/reversal_1m.json",
    "duplicate_of": null,
    "gate": {
@@ -1809,7 +1809,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.044866,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -2006,8 +2006,8 @@
    ],
    "std_formula": "MAX = max(r_d) past_20d（Bali 2011）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "6706375620c1f66f",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "b0469a5398220ba3",
    "frozen_file": "factors/lottery_max.json",
    "duplicate_of": null,
    "gate": {
@@ -2025,7 +2025,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.051167,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -2296,8 +2296,8 @@
    ],
    "std_formula": "z(gross_margin × turnover)",
    "frozen_version": "standard_definition_from_name",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "fab11f5a9b6119f6",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "7abdd4753dbbba42",
    "frozen_file": "factors/inter_gm_turnover.json",
    "duplicate_of": null,
    "gate": {
@@ -2316,7 +2316,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.051881,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -2520,8 +2520,8 @@
    ],
    "std_formula": "z(momentum_12_1 × standardized_earnings_surprise)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "35e676f7f38b5688",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "ebad12eb2f32582a",
    "frozen_file": "factors/inter_mom_sue.json",
    "duplicate_of": null,
    "gate": {
@@ -2539,7 +2539,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.003396,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -2607,8 +2607,8 @@
    ],
    "std_formula": "z(lottery_max × reversal_1m)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "7620ad396e9604c1",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "f65b696e931ca75f",
    "frozen_file": "factors/inter_max_strev.json",
    "duplicate_of": null,
    "gate": {
@@ -2627,7 +2627,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.046386,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -2966,8 +2966,8 @@
    ],
    "std_formula": "ROC_h = Ref(close,h)/close - 1  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "7ad6a43fab337830",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "a95c9e37e32e1c1a",
    "frozen_file": "factors/lex_momentum.json",
    "duplicate_of": null,
    "gate": {
@@ -2985,7 +2985,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.041991,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3052,8 +3052,8 @@
    ],
    "std_formula": "STD_h = std(close,h)/close  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "245592257fd210ae",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "9c88eabdda1976e7",
    "frozen_file": "factors/lex_realized_vol.json",
    "duplicate_of": null,
    "gate": {
@@ -3071,7 +3071,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.025284,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3138,8 +3138,8 @@
    ],
    "std_formula": "BETA_h = slope(close_t ~ t, h)/close  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "e07345809393392e",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "540d131130ce2975",
    "frozen_file": "factors/lex_trend_slope.json",
    "duplicate_of": null,
    "gate": {
@@ -3158,7 +3158,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.035731,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3223,8 +3223,8 @@
    ],
    "std_formula": "RSQR_h = R²(close ~ t) over h  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "9fcfd1e39d8d43e7",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "e4a0ff00aa21b626",
    "frozen_file": "factors/lex_trend_strength.json",
    "duplicate_of": null,
    "gate": {
@@ -3239,7 +3239,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.008336,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3312,8 +3312,8 @@
    ],
    "std_formula": "RSV_h = (close - min(low,h)) / (max(high,h) - min(low,h))  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "bef62120f50163bc",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "e0a486d677beb130",
    "frozen_file": "factors/lex_range_position.json",
    "duplicate_of": null,
    "gate": {
@@ -3332,7 +3332,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.000255,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3395,8 +3395,8 @@
    ],
    "std_formula": "CNTD_h = mean(up_day) - mean(down_day) over h  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "4be1f78c0f17883f",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "1e96c3c1be1fef34",
    "frozen_file": "factors/lex_updown_balance.json",
    "duplicate_of": null,
    "gate": {
@@ -3414,7 +3414,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.02557,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3481,8 +3481,8 @@
    ],
    "std_formula": "SUMD_h = (sum(gains) - sum(losses)) / sum(|Δclose|)  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "c7f20e1c93d65560",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "5828d4dea391c2b2",
    "frozen_file": "factors/lex_return_balance.json",
    "duplicate_of": null,
    "gate": {
@@ -3502,7 +3502,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.033339,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3569,8 +3569,8 @@
    ],
    "std_formula": "VMA_h = mean(volume,h)/volume  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "cd64fb5ab43a068d",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "22a8737a5765def9",
    "frozen_file": "factors/lex_relative_volume.json",
    "duplicate_of": null,
    "gate": {
@@ -3588,7 +3588,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.005885,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3655,8 +3655,8 @@
    ],
    "std_formula": "VSTD_h = std(volume,h)/volume  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "7a698c7bd33812fa",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "09df9fc46544cc2f",
    "frozen_file": "factors/lex_volume_variability.json",
    "duplicate_of": null,
    "gate": {
@@ -3673,7 +3673,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.017212,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3740,8 +3740,8 @@
    ],
    "std_formula": "VSUMD_h = (sum(Δv gains) - sum(Δv losses)) / sum(|Δv|) over h  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "a17f5032729a5608",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "699d7271f42e20c4",
    "frozen_file": "factors/lex_volume_trend.json",
    "duplicate_of": null,
    "gate": {
@@ -3760,7 +3760,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.000448,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3832,8 +3832,8 @@
    ],
    "std_formula": "CORD_h = corr(close_t/close_{t-1}, log(1+volume_t/volume_{t-1})) over h  （h∈{5,10,20,30,60}）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "9a68b0777801425d",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "ba83ea9a3c733a1b",
    "frozen_file": "factors/lex_price_volume_confirmation.json",
    "duplicate_of": null,
    "gate": {
@@ -3850,7 +3850,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.053389,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -3914,8 +3914,8 @@
    ],
    "std_formula": "BP = 1 / PB（only_if PB>0）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "7a56a4f19698b2e3",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "152877ba523220d7",
    "frozen_file": "factors/audit_book_to_price.json",
    "duplicate_of": null,
    "gate": {
@@ -3932,7 +3932,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.01585,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -4461,8 +4461,8 @@
    ],
    "std_formula": "LOWTO = -turnover_t",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "6845f281564f84e7",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "a114984676c58de1",
    "frozen_file": "factors/audit_low_turnover.json",
    "duplicate_of": null,
    "gate": {
@@ -4480,7 +4480,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.065397,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -4544,8 +4544,8 @@
    ],
    "std_formula": "P/E monthly_mean",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "9e003b8c3f6fab81",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "8c7ffe535af8fe8d",
    "frozen_file": "factors/mo_pe.json",
    "duplicate_of": null,
    "gate": {
@@ -4563,7 +4563,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.022984,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -4626,8 +4626,8 @@
    ],
    "std_formula": "P/B monthly_mean",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "c4c258575e10473a",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "1a66dd1bb6174d1f",
    "frozen_file": "factors/mo_pb.json",
    "duplicate_of": null,
    "gate": {
@@ -4644,7 +4644,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.024576,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -4708,8 +4708,8 @@
    ],
    "std_formula": "P/S monthly_mean",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "44cd88feb7b34e29",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "ad0700ca08ca2b4f",
    "frozen_file": "factors/mo_ps.json",
    "duplicate_of": null,
    "gate": {
@@ -4726,7 +4726,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.015426,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -4790,8 +4790,8 @@
    ],
    "std_formula": "P/CF monthly_mean",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "69d08d1e7ccad657",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "cb9a26fca99fea81",
    "frozen_file": "factors/mo_pcf.json",
    "duplicate_of": null,
    "gate": {
@@ -4810,7 +4810,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.002401,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -4874,8 +4874,8 @@
    ],
    "std_formula": "monthly_cum_return(drop months with <10 trading days)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "32e27e10de9e1d45",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "cf8e247ffef430af",
    "frozen_file": "factors/mo_return.json",
    "duplicate_of": "reversal_1m",
    "gate": {
@@ -4894,7 +4894,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.044866,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -4958,8 +4958,8 @@
    ],
    "std_formula": "monthly_meanturnover_rate",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "5460ef0fc54aa99e",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "0c8c8be1b31df013",
    "frozen_file": "factors/mo_turnover.json",
    "duplicate_of": "turnover_20",
    "gate": {
@@ -4977,7 +4977,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.08005,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -5040,8 +5040,8 @@
    ],
    "std_formula": "monthly_daily_ret_std",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "7c9be4dd57837f8a",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "6caadeec46675e14",
    "frozen_file": "factors/mo_volatility.json",
    "duplicate_of": null,
    "gate": {
@@ -5059,7 +5059,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.048864,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -5122,8 +5122,8 @@
    ],
    "std_formula": "past_3mcum_return",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "e52945c2a8afdc13",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "cef9272fead0f908",
    "frozen_file": "factors/mo_mom_3m.json",
    "duplicate_of": null,
    "gate": {
@@ -5142,7 +5142,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.046153,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -5205,8 +5205,8 @@
    ],
    "std_formula": "past_6mcum_return",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "126486c189961738",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "15dba4287c438380",
    "frozen_file": "factors/mo_mom_6m.json",
    "duplicate_of": null,
    "gate": {
@@ -5225,7 +5225,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.024195,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -5288,8 +5288,8 @@
    ],
    "std_formula": "past_12mcum_return",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "b2eeccdba97e9a4e",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "5c1710f0d483eb1b",
    "frozen_file": "factors/mo_mom_12m.json",
    "duplicate_of": null,
    "gate": {
@@ -5309,7 +5309,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.019071,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -5372,8 +5372,8 @@
    ],
    "std_formula": "roe，lag_1q_ffill",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "22d3b40b8e17f081",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "c0b7bcbd49ab6f4c",
    "frozen_file": "factors/mo_roe.json",
    "duplicate_of": null,
    "gate": {
@@ -5390,7 +5390,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.016383,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -5453,8 +5453,8 @@
    ],
    "std_formula": "np_margin，lag_1q_ffill",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "7a1a8890931e0ae1",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "fac2c4d3c81d87b6",
    "frozen_file": "factors/mo_np_margin.json",
    "duplicate_of": null,
    "gate": {
@@ -5472,7 +5472,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.010725,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -5535,8 +5535,8 @@
    ],
    "std_formula": "log(mkt_cap)",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "9034f8f310ef028f",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "dc6ab4bfdce0bc69",
    "frozen_file": "factors/mo_log_mcap.json",
    "duplicate_of": null,
    "gate": {
@@ -5553,7 +5553,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.01854,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -5616,8 +5616,8 @@
    ],
    "std_formula": "MACD = EMA_12(close) - EMA_26(close); SIGNAL = EMA_9(MACD); HIST = MACD - SIGNAL",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "5d3cdfc47d22e6fe",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "dab2301140f9be11",
    "frozen_file": "factors/macd.json",
    "duplicate_of": null,
    "gate": {
@@ -5634,7 +5634,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.014583,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -5771,8 +5771,8 @@
    ],
    "std_formula": "RSV = (close - LLV(low,n)) / (HHV(high,n) - LLV(low,n)) * 100; K = SMA(RSV,3,1); D = SMA(K,3,1); J = 3K - 2D",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "058150f862547eef",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "08b61f16f7a07add",
    "frozen_file": "factors/kdj.json",
    "duplicate_of": null,
    "gate": {
@@ -5789,7 +5789,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.009356,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -6022,8 +6022,8 @@
    ],
    "std_formula": "RPV = neutralize_mv( z(CCOIV) - z(COV) ); CCOIV = corr_20d(close-open, intraday_turnover); COV = corr_20d(open-prev_close, prev_turnover); intraday_turnover = turnover - call_auction_turnover（月末横截面计算）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "a2cf4f9479dab67b",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "9d5b3663f4846bf0",
    "frozen_file": "factors/dw_rpv.json",
    "duplicate_of": null,
    "gate": {
@@ -6040,7 +6040,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.022345,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -6108,8 +6108,8 @@
    ],
    "std_formula": "GTR = neutralize_mv( std_20d( turnover_t / turnover_{t-1} - 1 ) )（month_end，cs_industry_mv_neutralize）",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "3cb30165193a99f6",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "5fc03d6d33500977",
    "frozen_file": "factors/dw_gtr.json",
    "duplicate_of": null,
    "gate": {
@@ -6127,7 +6127,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.009174,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -6352,8 +6352,8 @@
    ],
    "std_formula": "KPLUS = [(2*C_t - H_t - L_t) - (O_t - C_{t-1})] / C_{t-1}; 月度因子 = neutralize_mv( mean_20d(KPLUS) )",
    "frozen_version": "paper_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "e7454ab691ab0dab",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "678d43b969348c39",
    "frozen_file": "factors/dw_candle_five_price_proxy.json",
    "duplicate_of": "kplus_20",
    "gate": {
@@ -6371,7 +6371,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.019707,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -9266,8 +9266,8 @@
    ],
    "std_formula": "MEAN(ABS(daily_return) / total_turnover, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "0749c9b2959d5b33",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "231c8f6f9bc5ca5c",
    "frozen_file": "factors/amihud_20.json",
    "duplicate_of": null,
    "gate": {
@@ -9284,7 +9284,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.015937,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -9351,8 +9351,8 @@
    ],
    "std_formula": "MEAN(turnover_rate, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "667961d976f22321",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "d51765094ef10df9",
    "frozen_file": "factors/turnover_20.json",
    "duplicate_of": null,
    "gate": {
@@ -9370,7 +9370,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.08005,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -9436,8 +9436,8 @@
    ],
    "std_formula": "MEAN(turnover_rate, 20) / MEAN(turnover_rate, 252) - 1",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "c1cad26767655de5",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "bb4c95151b39ac59",
    "frozen_file": "factors/turnover_change.json",
    "duplicate_of": null,
    "gate": {
@@ -9456,7 +9456,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.063531,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -9522,8 +9522,8 @@
    ],
    "std_formula": "STD(turnover_rate, 60) / MEAN(turnover_rate, 60)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "f03771f5a229d09c",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "3118cd469fcfa330",
    "frozen_file": "factors/turnover_vol_60.json",
    "duplicate_of": null,
    "gate": {
@@ -9540,7 +9540,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.039713,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -9612,8 +9612,8 @@
    ],
    "std_formula": "MEAN(open / prev_close - 1, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "cc55e81eae02a66b",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "f8e44ec9e64938ba",
    "frozen_file": "factors/nret_20.json",
    "duplicate_of": null,
    "gate": {
@@ -9631,7 +9631,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.003677,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -9703,8 +9703,8 @@
    ],
    "std_formula": "-MEAN(close / open - 1, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "7d037c5513655d8f",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "4937699fb972864e",
    "frozen_file": "factors/intraday_rev_20.json",
    "duplicate_of": null,
    "gate": {
@@ -9722,7 +9722,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.042372,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -9798,8 +9798,8 @@
    ],
    "std_formula": "MEAN((high - low) / prev_close, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "d7140960473de3f1",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "90eed7b055f44701",
    "frozen_file": "factors/amplitude_20.json",
    "duplicate_of": null,
    "gate": {
@@ -9817,7 +9817,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.058635,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -9893,8 +9893,8 @@
    ],
    "std_formula": "MEAN((close - low) / (high - low), 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "5edd8d912119c037",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "195d90b758ba3d07",
    "frozen_file": "factors/shadow_ratio_20.json",
    "duplicate_of": null,
    "gate": {
@@ -9912,7 +9912,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.010525,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -9993,8 +9993,8 @@
    ],
    "std_formula": "MEAN((2 * close - high - low) / prev_close, 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "ad961ff81e4304a3",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "69265d4e75fe9955",
    "frozen_file": "factors/plus_20.json",
    "duplicate_of": null,
    "gate": {
@@ -10012,7 +10012,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.025408,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -10098,8 +10098,8 @@
    ],
    "std_formula": "MEAN((2 * close - high - low) / prev_close - (open / prev_close - 1), 20)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "15f122ad4399598e",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "9af0b4f5e25ca2c4",
    "frozen_file": "factors/kplus_20.json",
    "duplicate_of": null,
    "gate": {
@@ -10117,7 +10117,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.019707,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -10187,8 +10187,8 @@
    ],
    "std_formula": "STD(RESIDUAL(daily_return, index_return, 60), 60) * 252 ^ 0.5",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "d938392b172e3b04",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "ab38965ec0c00b43",
    "frozen_file": "factors/ivol_60_mkt.json",
    "duplicate_of": null,
    "gate": {
@@ -10206,7 +10206,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.071001,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -10276,8 +10276,8 @@
    ],
    "std_formula": "-1 * RANK(CORR(RANK(OPEN), RANK(VOLUME), 10))",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "c333721783a3392e",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "6e5da635889e693b",
    "frozen_file": "factors/wq_alpha3.json",
    "duplicate_of": null,
    "gate": {
@@ -10294,7 +10294,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.032549,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -10364,8 +10364,8 @@
    ],
    "std_formula": "-1 * RANK(COV(RANK(CLOSE), RANK(VOLUME), 5))",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "d7d90fb4953c74ff",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "13bd6f7589e2494a",
    "frozen_file": "factors/wq_alpha13.json",
    "duplicate_of": null,
    "gate": {
@@ -10382,7 +10382,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.02808,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -10452,8 +10452,8 @@
    ],
    "std_formula": "-1 * RANK(COV(RANK(HIGH), RANK(VOLUME), 5))",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "fd76d158eaebb879",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "d4cd51b3c0e1c5fb",
    "frozen_file": "factors/wq_alpha16.json",
    "duplicate_of": null,
    "gate": {
@@ -10471,7 +10471,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.032091,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -10539,8 +10539,8 @@
    ],
    "std_formula": "-1 * CORR(HIGH, RANK(VOLUME), 5)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "308475e3549eda21",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "a4a7790ffc361061",
    "frozen_file": "factors/wq_alpha44.json",
    "duplicate_of": null,
    "gate": {
@@ -10555,7 +10555,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.031574,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -10625,8 +10625,8 @@
    ],
    "std_formula": "-1 * SUM(RANK(CORR(RANK(HIGH), RANK(VOLUME), 3)), 3)",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "3c597f5ca923dcb0",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "00474cbcb7a0a9ca",
    "frozen_file": "factors/wq_alpha15.json",
    "duplicate_of": null,
    "gate": {
@@ -10647,7 +10647,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.016424,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -10712,8 +10712,8 @@
    ],
    "std_formula": "DELAY(CLOSE, 21) / DELAY(CLOSE, 504) - 1",
    "frozen_version": "catalog_definition",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "e92afd0d2dc8a8f8",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "d8251a3a17b6dcb1",
    "frozen_file": "factors/mom_24_1.json",
    "duplicate_of": null,
    "gate": {
@@ -10731,7 +10731,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.020073,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -10929,8 +10929,8 @@
    ],
    "std_formula": "-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
    "frozen_version": "gtja191_alpha",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "1015f73bf411d0e6",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "09f099f1df6e16a5",
    "frozen_file": "factors/gtja_alpha5.json",
    "duplicate_of": null,
    "gate": {
@@ -10947,7 +10947,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.047205,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11012,8 +11012,8 @@
    ],
    "std_formula": "RANK(MAX(IF(RETURN < 0, STD(RETURN, 20) * STD(RETURN, 20), CLOSE * CLOSE), 5))",
    "frozen_version": "gtja191_alpha",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "da3c531799492a29",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "75e1df1b4aed6b66",
    "frozen_file": "factors/gtja_alpha10.json",
    "duplicate_of": null,
    "gate": {
@@ -11028,7 +11028,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.011403,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11103,8 +11103,8 @@
    ],
    "std_formula": "RANK(OPEN - MEAN(TOTAL_TURNOVER / VOLUME, 10)) * (-1 * RANK(ABS(CLOSE - TOTAL_TURNOVER / VOLUME)))",
    "frozen_version": "gtja191_alpha",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "8ffd484bb6de8c48",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "71ae32ed48a912e6",
    "frozen_file": "factors/gtja_alpha12.json",
    "duplicate_of": null,
    "gate": {
@@ -11119,7 +11119,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.005258,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11186,8 +11186,8 @@
    ],
    "std_formula": "-1 * MAX(CORR(RANK(VOLUME), RANK(TOTAL_TURNOVER / VOLUME), 5), 5)",
    "frozen_version": "gtja191_alpha",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "a07f9d5ae180a9eb",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "9719937fb51f728a",
    "frozen_file": "factors/gtja_alpha16.json",
    "duplicate_of": null,
    "gate": {
@@ -11205,7 +11205,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.038465,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11271,8 +11271,8 @@
    ],
    "std_formula": "-1 * RANK(STD(HIGH, 10)) * CORR(HIGH, VOLUME, 10)",
    "frozen_version": "alpha101",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "f2f7f6af887e0fbb",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "bf1b56f6f17eb0e6",
    "frozen_file": "factors/wq_alpha40.json",
    "duplicate_of": null,
    "gate": {
@@ -11287,7 +11287,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.0709,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11350,8 +11350,8 @@
    ],
    "std_formula": "IF(SAFE_DIV(DELTA(MEAN(CLOSE, 100), 100), DELAY(CLOSE, 100)) <= 0.05, -(CLOSE - MIN(CLOSE, 100)), -DELTA(CLOSE, 3))",
    "frozen_version": "alpha101",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "a26e0b1f687acf8d",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "3515304e28466d6d",
    "frozen_file": "factors/wq_alpha24.json",
    "duplicate_of": null,
    "gate": {
@@ -11368,7 +11368,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.01941,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11435,8 +11435,8 @@
    ],
    "std_formula": "-1 * MAX(RANK(CORR(RANK(VOLUME), RANK(TOTAL_TURNOVER / VOLUME), 5)), 5)",
    "frozen_version": "alpha101",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "8fa3b5b51800858f",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "8562ba3918396be9",
    "frozen_file": "factors/wq_alpha50.json",
    "duplicate_of": null,
    "gate": {
@@ -11454,7 +11454,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.036171,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11520,8 +11520,8 @@
    ],
    "std_formula": "-1 * CORR(OPEN, VOLUME, 10)",
    "frozen_version": "alpha101",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "548ba2558e99abf1",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "8fe67c9b37e58b28",
    "frozen_file": "factors/wq_alpha6.json",
    "duplicate_of": null,
    "gate": {
@@ -11536,7 +11536,7 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.053825,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11602,8 +11602,8 @@
    ],
    "std_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 60)",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "68b9db2836a2fd3f",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "87f14ac50353ded7",
    "frozen_file": "factors/a158_cord60.json",
    "duplicate_of": null,
    "gate": {
@@ -11618,7 +11618,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.063629,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11691,8 +11691,8 @@
    ],
    "std_formula": "(HIGH - LOW) / OPEN",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "b79a1debbca59858",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "c64f010cd70e8c02",
    "frozen_file": "factors/a158_klen.json",
    "duplicate_of": null,
    "gate": {
@@ -11709,7 +11709,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.054882,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11772,8 +11772,8 @@
    ],
    "std_formula": "STD(CLOSE, 5) / CLOSE",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "78c165760cbc7f11",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "a03f51d185fbcbba",
    "frozen_file": "factors/a158_std5.json",
    "duplicate_of": null,
    "gate": {
@@ -11790,7 +11790,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.036682,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11853,8 +11853,8 @@
    ],
    "std_formula": "MAX(CLOSE / DELAY(CLOSE, 1) - 1, 21)",
    "frozen_version": "quant_api_33",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "2ccd311de122ccd5",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "12c6dd150f847e70",
    "frozen_file": "factors/q33_max_ret_1m.json",
    "duplicate_of": null,
    "gate": {
@@ -11871,7 +11871,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.077112,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -11939,8 +11939,8 @@
    ],
    "std_formula": "MIN(LOW, 30) / CLOSE",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "8fc72e7519f21101",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "45a888f3bad92073",
    "frozen_file": "factors/a158_min30.json",
    "duplicate_of": null,
    "gate": {
@@ -11957,7 +11957,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.058395,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -12025,8 +12025,8 @@
    ],
    "std_formula": "MAX(HIGH, 20) / CLOSE",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "f84919b0aebdcd2b",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "4d01edc9cf9705d8",
    "frozen_file": "factors/a158_max20.json",
    "duplicate_of": null,
    "gate": {
@@ -12043,7 +12043,7 @@
     "direction_used": "negative",
     "direction_declared": "positive",
     "train_rank_ic": -0.025532,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -12109,8 +12109,8 @@
    ],
    "std_formula": "CORR(CLOSE, LOG(1 + VOLUME), 30)",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "80244060c3773472",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "6ef918a323664252",
    "frozen_file": "factors/a158_corr30.json",
    "duplicate_of": null,
    "gate": {
@@ -12125,7 +12125,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.08049,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -12193,8 +12193,8 @@
    ],
    "std_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 20)",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "4e3e9eabf95c6470",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "af1b42073ec662bf",
    "frozen_file": "factors/a158_cord20.json",
    "duplicate_of": null,
    "gate": {
@@ -12211,7 +12211,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.069509,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -12279,8 +12279,8 @@
    ],
    "std_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 10)",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "e4d782460527c6ef",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "2c11f5497513e9ad",
    "frozen_file": "factors/a158_cord10.json",
    "duplicate_of": null,
    "gate": {
@@ -12297,7 +12297,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.033594,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -12365,8 +12365,8 @@
    ],
    "std_formula": "CORR(CLOSE, LOG(1 + VOLUME), 5)",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "68ae29d668cf9328",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "9e3b05f9717cde51",
    "frozen_file": "factors/a158_corr5.json",
    "duplicate_of": null,
    "gate": {
@@ -12383,7 +12383,7 @@
     "direction_used": "negative",
     "direction_declared": null,
     "train_rank_ic": -0.037531,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -12446,8 +12446,8 @@
    ],
    "std_formula": "TS_RSQ(CLOSE, 30)",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "d4e6d9c168e284dc",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "f6c3e7b55f217fcb",
    "frozen_file": "factors/a158_rsqr30.json",
    "duplicate_of": null,
    "gate": {
@@ -12464,7 +12464,7 @@
     "direction_used": "positive",
     "direction_declared": null,
     "train_rank_ic": 0.027839,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   },
   {
@@ -12527,8 +12527,8 @@
    ],
    "std_formula": "MEAN(VOLUME, 60) / VOLUME",
    "frozen_version": "alpha158",
-   "frozen_at": "2026-12-28T08:52:03Z",
-   "record_sha256": "45fdf58bf9ac01a7",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "5d83f14362ea2474",
    "frozen_file": "factors/a158_vma60.json",
    "duplicate_of": null,
    "gate": {
@@ -12545,7 +12545,166 @@
     "direction_used": "positive",
     "direction_declared": "negative",
     "train_rank_ic": 0.027453,
-    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
+   }
+  },
+  {
+   "id": 186,
+   "name": "a158_cord30",
+   "category": "技术/量价相关性",
+   "hypothesis_tag": "公开因子库-Alpha158",
+   "source_type": "公开因子库",
+   "hit_type": null,
+   "hit_type_reason": null,
+   "is_factor_research": null,
+   "direction": "negative",
+   "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+   "calc_expr": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)",
+   "raw_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)",
+   "normalized_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)",
+   "definition": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)",
+   "financial_logic": "日收益与成交量放大倍数的 30 日相关系数取负：涨时同步放量的股票未来 20 日偏弱。窗口比已入池的 CORD60 更短（信号更急），两版互相关 0.70。",
+   "variables": [
+    {
+     "symbol": "CLOSE",
+     "meaning": "收盘价"
+    },
+    {
+     "symbol": "VOLUME",
+     "meaning": "成交量"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "我方本地面板 2020-01-07 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib",
+   "authors_institution": "microsoft/qlib",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "screening_status": "qualified_candidate",
+   "dict_tier": "candidate",
+   "review_reasons": [],
+   "open_issues": [
+    "公式来源为公开因子集，本地实现已与编译器公式对账（a158_cord30 ρ=0.9984；a158_beta60 98.2% 行完全一致，余 1.8% 为库内允许窗口含空值、编译器要求整窗非空）"
+   ],
+   "metrics": {
+    "ic_mean": 0.05794027058,
+    "rank_ic_mean": 0.05794027058,
+    "icir": null,
+    "t_stat": 10.31351451,
+    "ls_return": null,
+    "quote": "batch_run_38_libs3（20 日口径，本地独立重算）: rank_ic=0.057940, t=10.3135, net_annual=0.036667, coverage=0.991950, style_r2=0.095890, retention=0.682051"
+   },
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.88,
+   "review_priority": "P1",
+   "std_status": "ok",
+   "std_in_panel": true,
+   "std_fields": [
+    "close",
+    "volume"
+   ],
+   "std_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)",
+   "frozen_version": "alpha158",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "cac07c39dfa104ac",
+   "frozen_file": "factors/a158_cord30.json",
+   "duplicate_of": null,
+   "gate": {
+    "status": "validated",
+    "failed_gates": [],
+    "rank_ic_mean": 0.05794,
+    "rank_ic_t": 10.313515,
+    "net_annualized": 0.036667,
+    "style_r2": 0.09589,
+    "retention": 0.682051,
+    "coverage": 0.99195,
+    "direction_used": "negative",
+    "direction_declared": null,
+    "train_rank_ic": -0.085184,
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
+   }
+  },
+  {
+   "id": 187,
+   "name": "a158_beta60",
+   "category": "技术/趋势强度",
+   "hypothesis_tag": "公开因子库-Alpha158",
+   "source_type": "公开因子库",
+   "hit_type": null,
+   "hit_type_reason": null,
+   "is_factor_research": null,
+   "direction": "positive",
+   "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+   "calc_expr": "TS_SLOPE(CLOSE, 60) / CLOSE",
+   "raw_formula": "TS_SLOPE(CLOSE, 60) / CLOSE",
+   "normalized_formula": "TS_SLOPE(CLOSE, 60) / CLOSE",
+   "definition": "TS_SLOPE(CLOSE, 60) / CLOSE",
+   "financial_logic": "近 60 日收盘价对时间回归斜率再除以收盘价：趋势斜率相对价格的「陡度」，斜率越陡未来 20 日越强（与 RSQR30 测的是 R²、BETA60 测的是斜率幅度，不同）。",
+   "variables": [
+    {
+     "symbol": "CLOSE",
+     "meaning": "收盘价"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "我方本地面板 2020-01-07 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib",
+   "authors_institution": "microsoft/qlib",
+   "evidence_tier": "single_factor_metric",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "screening_status": "qualified_candidate",
+   "dict_tier": "candidate",
+   "review_reasons": [],
+   "open_issues": [
+    "公式来源为公开因子集，本地实现已与编译器公式对账（a158_cord30 ρ=0.9984；a158_beta60 98.2% 行完全一致，余 1.8% 为库内允许窗口含空值、编译器要求整窗非空）"
+   ],
+   "metrics": {
+    "ic_mean": 0.03445928049,
+    "rank_ic_mean": 0.03445928049,
+    "icir": null,
+    "t_stat": 4.615906441,
+    "ls_return": null,
+    "quote": "batch_run_38_libs3（20 日口径，本地独立重算）: rank_ic=0.034459, t=4.6159, net_annual=0.036389, coverage=0.984754, style_r2=0.338932, retention=0.730072"
+   },
+   "reproducibility": 90.0,
+   "research_quality": 75.0,
+   "score_grade": "A",
+   "score_final": 91.0,
+   "score_completeness": 0.88,
+   "review_priority": "P1",
+   "std_status": "ok",
+   "std_in_panel": true,
+   "std_fields": [
+    "close"
+   ],
+   "std_formula": "TS_SLOPE(CLOSE, 60) / CLOSE",
+   "frozen_version": "alpha158",
+   "frozen_at": "2026-12-28T09:22:24Z",
+   "record_sha256": "babaea43f1c19633",
+   "frozen_file": "factors/a158_beta60.json",
+   "duplicate_of": null,
+   "gate": {
+    "status": "validated",
+    "failed_gates": [],
+    "rank_ic_mean": 0.034459,
+    "rank_ic_t": 4.615906,
+    "net_annualized": 0.036389,
+    "style_r2": 0.338932,
+    "retention": 0.730072,
+    "coverage": 0.984754,
+    "direction_used": "negative",
+    "direction_declared": "positive",
+    "train_rank_ic": -0.05412,
+    "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
    }
   }
  ],
@@ -12592,17 +12751,17 @@
   }
  ],
  "stats": {
-  "n_factors": 163,
+  "n_factors": 165,
   "n_categories": 21,
   "n_sources": 57,
   "n_review_open": 46,
   "n_runs": 4
  },
  "gates": {
-  "n_gated": 75,
-  "n_validated": 8,
+  "n_gated": 77,
+  "n_validated": 10,
   "n_rejected": 67,
-  "n_in_panel": 78,
+  "n_in_panel": 80,
   "n_pending": 3,
   "pending_names": [
    "dw_utd",
@@ -12639,12 +12798,12 @@
    "parameter_perturbation": 2
   },
   "sources": [
-   "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)"
+   "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)"
   ]
  },
  "pool": {
   "rule": "八门（8 道验证关）全部通过 = status validated；指标全部由我们用面板真数据重算",
-  "n": 8,
+  "n": 10,
   "entries": [
    {
     "name": "a158_cord60",
@@ -12666,7 +12825,7 @@
     "train_rank_ic": -0.063629,
     "failed_gates": [],
     "frozen_version": "alpha158",
-    "record_sha256": "68b9db2836a2fd3f",
+    "record_sha256": "87f14ac50353ded7",
     "frozen_file": "factors/a158_cord60.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -12692,11 +12851,37 @@
     "train_rank_ic": 0.0709,
     "failed_gates": [],
     "frozen_version": "alpha101",
-    "record_sha256": "f2f7f6af887e0fbb",
+    "record_sha256": "bf1b56f6f17eb0e6",
     "frozen_file": "factors/wq_alpha40.json",
     "score_final": 91.0,
     "source_title": "Kakushadze (2016)《101 Formulaic Alphas》/ 本地实现 libraries/alpha101",
     "source_url": "https://arxiv.org/abs/1601.00991"
+   },
+   {
+    "name": "a158_cord30",
+    "category": "技术/量价相关性",
+    "frequency": "日频",
+    "std_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)",
+    "std_fields": [
+     "close",
+     "volume"
+    ],
+    "direction_used": "negative",
+    "direction_declared": null,
+    "rank_ic_mean": 0.05794,
+    "rank_ic_t": 10.313515,
+    "net_annualized": 0.036667,
+    "style_r2": 0.09589,
+    "retention": 0.682051,
+    "coverage": 0.99195,
+    "train_rank_ic": -0.085184,
+    "failed_gates": [],
+    "frozen_version": "alpha158",
+    "record_sha256": "cac07c39dfa104ac",
+    "frozen_file": "factors/a158_cord30.json",
+    "score_final": 91.0,
+    "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+    "source_url": "https://github.com/microsoft/qlib"
    },
    {
     "name": "gtja_alpha12",
@@ -12719,7 +12904,7 @@
     "train_rank_ic": 0.005258,
     "failed_gates": [],
     "frozen_version": "gtja191_alpha",
-    "record_sha256": "8ffd484bb6de8c48",
+    "record_sha256": "71ae32ed48a912e6",
     "frozen_file": "factors/gtja_alpha12.json",
     "score_final": 91.0,
     "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
@@ -12744,7 +12929,7 @@
     "train_rank_ic": -0.011403,
     "failed_gates": [],
     "frozen_version": "gtja191_alpha",
-    "record_sha256": "da3c531799492a29",
+    "record_sha256": "75e1df1b4aed6b66",
     "frozen_file": "factors/gtja_alpha10.json",
     "score_final": 91.0,
     "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
@@ -12770,7 +12955,7 @@
     "train_rank_ic": 0.031574,
     "failed_gates": [],
     "frozen_version": "catalog_definition",
-    "record_sha256": "308475e3549eda21",
+    "record_sha256": "a4a7790ffc361061",
     "frozen_file": "factors/wq_alpha44.json",
     "score_final": 91.0,
     "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
@@ -12796,7 +12981,7 @@
     "train_rank_ic": 0.053825,
     "failed_gates": [],
     "frozen_version": "alpha101",
-    "record_sha256": "548ba2558e99abf1",
+    "record_sha256": "8fe67c9b37e58b28",
     "frozen_file": "factors/wq_alpha6.json",
     "score_final": 91.0,
     "source_title": "Kakushadze (2016)《101 Formulaic Alphas》/ 本地实现 libraries/alpha101",
@@ -12822,8 +13007,33 @@
     "train_rank_ic": -0.08049,
     "failed_gates": [],
     "frozen_version": "alpha158",
-    "record_sha256": "80244060c3773472",
+    "record_sha256": "6ef918a323664252",
     "frozen_file": "factors/a158_corr30.json",
+    "score_final": 91.0,
+    "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+    "source_url": "https://github.com/microsoft/qlib"
+   },
+   {
+    "name": "a158_beta60",
+    "category": "技术/趋势强度",
+    "frequency": "日频",
+    "std_formula": "TS_SLOPE(CLOSE, 60) / CLOSE",
+    "std_fields": [
+     "close"
+    ],
+    "direction_used": "negative",
+    "direction_declared": "positive",
+    "rank_ic_mean": 0.034459,
+    "rank_ic_t": 4.615906,
+    "net_annualized": 0.036389,
+    "style_r2": 0.338932,
+    "retention": 0.730072,
+    "coverage": 0.984754,
+    "train_rank_ic": -0.05412,
+    "failed_gates": [],
+    "frozen_version": "alpha158",
+    "record_sha256": "babaea43f1c19633",
+    "frozen_file": "factors/a158_beta60.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
     "source_url": "https://github.com/microsoft/qlib"
@@ -12847,7 +13057,7 @@
     "train_rank_ic": 0.008336,
     "failed_gates": [],
     "frozen_version": "paper_definition",
-    "record_sha256": "9fcfd1e39d8d43e7",
+    "record_sha256": "e4a0ff00aa21b626",
     "frozen_file": "factors/lex_trend_strength.json",
     "score_final": 79.4,
     "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
@@ -12878,7 +13088,7 @@
      "residual_ic"
     ],
     "frozen_version": "alpha158",
-    "record_sha256": "b79a1debbca59858",
+    "record_sha256": "c64f010cd70e8c02",
     "frozen_file": "factors/a158_klen.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -12905,7 +13115,7 @@
      "residual_ic"
     ],
     "frozen_version": "quant_api_33",
-    "record_sha256": "2ccd311de122ccd5",
+    "record_sha256": "12c6dd150f847e70",
     "frozen_file": "factors/q33_max_ret_1m.json",
     "score_final": 91.0,
     "source_title": "公开量化 API 因子清单 quant_api_33 / 本地实现 libraries/quant_api_33",
@@ -12932,7 +13142,7 @@
      "residual_ic"
     ],
     "frozen_version": "alpha158",
-    "record_sha256": "78c165760cbc7f11",
+    "record_sha256": "a03f51d185fbcbba",
     "frozen_file": "factors/a158_std5.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -12960,7 +13170,7 @@
      "residual_ic"
     ],
     "frozen_version": "alpha158",
-    "record_sha256": "8fc72e7519f21101",
+    "record_sha256": "45a888f3bad92073",
     "frozen_file": "factors/a158_min30.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -12987,7 +13197,7 @@
      "residual_ic"
     ],
     "frozen_version": "alpha101",
-    "record_sha256": "a26e0b1f687acf8d",
+    "record_sha256": "3515304e28466d6d",
     "frozen_file": "factors/wq_alpha24.json",
     "score_final": 91.0,
     "source_title": "Kakushadze (2016)《101 Formulaic Alphas》/ 本地实现 libraries/alpha101",
@@ -13014,7 +13224,7 @@
      "residual_ic"
     ],
     "frozen_version": "paper_definition",
-    "record_sha256": "7a56a4f19698b2e3",
+    "record_sha256": "152877ba523220d7",
     "frozen_file": "factors/audit_book_to_price.json",
     "score_final": 80.2,
     "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
@@ -13042,7 +13252,7 @@
      "cost_adjusted_return"
     ],
     "frozen_version": "alpha158",
-    "record_sha256": "4e3e9eabf95c6470",
+    "record_sha256": "af1b42073ec662bf",
     "frozen_file": "factors/a158_cord20.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -13069,7 +13279,7 @@
      "residual_ic"
     ],
     "frozen_version": "paper_definition",
-    "record_sha256": "c4c258575e10473a",
+    "record_sha256": "1a66dd1bb6174d1f",
     "frozen_file": "factors/mo_pb.json",
     "score_final": 85.4,
     "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
@@ -13097,7 +13307,7 @@
      "coverage"
     ],
     "frozen_version": "gtja191_alpha",
-    "record_sha256": "1015f73bf411d0e6",
+    "record_sha256": "09f099f1df6e16a5",
     "frozen_file": "factors/gtja_alpha5.json",
     "score_final": 91.0,
     "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
@@ -13125,7 +13335,7 @@
      "cost_adjusted_return"
     ],
     "frozen_version": "alpha158",
-    "record_sha256": "68ae29d668cf9328",
+    "record_sha256": "9e3b05f9717cde51",
     "frozen_file": "factors/a158_corr5.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -13152,7 +13362,7 @@
      "residual_ic"
     ],
     "frozen_version": "paper_definition",
-    "record_sha256": "9034f8f310ef028f",
+    "record_sha256": "dc6ab4bfdce0bc69",
     "frozen_file": "factors/mo_log_mcap.json",
     "score_final": 85.4,
     "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
@@ -13180,7 +13390,7 @@
      "cost_adjusted_return"
     ],
     "frozen_version": "alpha158",
-    "record_sha256": "e4d782460527c6ef",
+    "record_sha256": "2c11f5497513e9ad",
     "frozen_file": "factors/a158_cord10.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -13208,7 +13418,7 @@
      "cost_adjusted_return"
     ],
     "frozen_version": "catalog_definition",
-    "record_sha256": "d7d90fb4953c74ff",
+    "record_sha256": "13bd6f7589e2494a",
     "frozen_file": "factors/wq_alpha13.json",
     "score_final": 91.0,
     "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
@@ -13235,7 +13445,7 @@
      "residual_ic"
     ],
     "frozen_version": "paper_definition",
-    "record_sha256": "44cd88feb7b34e29",
+    "record_sha256": "ad0700ca08ca2b4f",
     "frozen_file": "factors/mo_ps.json",
     "score_final": 85.4,
     "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
@@ -13263,7 +13473,7 @@
      "residual_ic"
     ],
     "frozen_version": "alpha158",
-    "record_sha256": "f84919b0aebdcd2b",
+    "record_sha256": "4d01edc9cf9705d8",
     "frozen_file": "factors/a158_max20.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -13291,7 +13501,7 @@
      "cost_adjusted_return"
     ],
     "frozen_version": "paper_definition",
-    "record_sha256": "9a68b0777801425d",
+    "record_sha256": "ba83ea9a3c733a1b",
     "frozen_file": "factors/lex_price_volume_confirmation.json",
     "score_final": 79.4,
     "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
@@ -13318,7 +13528,7 @@
      "residual_ic"
     ],
     "frozen_version": "paper_definition",
-    "record_sha256": "7a698c7bd33812fa",
+    "record_sha256": "09df9fc46544cc2f",
     "frozen_file": "factors/lex_volume_variability.json",
     "score_final": 79.4,
     "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
@@ -13345,7 +13555,7 @@
      "residual_ic"
     ],
     "frozen_version": "catalog_definition",
-    "record_sha256": "f03771f5a229d09c",
+    "record_sha256": "3118cd469fcfa330",
     "frozen_file": "factors/turnover_vol_60.json",
     "score_final": 91.0,
     "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
@@ -13375,7 +13585,7 @@
      "cost_adjusted_return"
     ],
     "frozen_version": "paper_definition",
-    "record_sha256": "a2cf4f9479dab67b",
+    "record_sha256": "9d5b3663f4846bf0",
     "frozen_file": "factors/dw_rpv.json",
     "score_final": 87.4,
     "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
@@ -13402,7 +13612,7 @@
      "residual_ic"
     ],
     "frozen_version": "alpha158",
-    "record_sha256": "d4e6d9c168e284dc",
+    "record_sha256": "f6c3e7b55f217fcb",
     "frozen_file": "factors/a158_rsqr30.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -13430,7 +13640,7 @@
      "cost_adjusted_return"
     ],
     "frozen_version": "catalog_definition",
-    "record_sha256": "c333721783a3392e",
+    "record_sha256": "6e5da635889e693b",
     "frozen_file": "factors/wq_alpha3.json",
     "score_final": 91.0,
     "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
@@ -13457,7 +13667,7 @@
      "residual_ic"
     ],
     "frozen_version": "paper_definition",
-    "record_sha256": "22d3b40b8e17f081",
+    "record_sha256": "c0b7bcbd49ab6f4c",
     "frozen_file": "factors/mo_roe.json",
     "score_final": 81.8,
     "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
@@ -13484,7 +13694,7 @@
      "cost_adjusted_return"
     ],
     "frozen_version": "alpha158",
-    "record_sha256": "45fdf58bf9ac01a7",
+    "record_sha256": "5d83f14362ea2474",
     "frozen_file": "factors/a158_vma60.json",
     "score_final": 91.0,
     "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -13513,7 +13723,7 @@
      "residual_ic"
     ],
     "frozen_version": "paper_definition",
-    "record_sha256": "058150f862547eef",
+    "record_sha256": "08b61f16f7a07add",
     "frozen_file": "factors/kdj.json",
     "score_final": 86.0,
     "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
@@ -13540,7 +13750,7 @@
      "rank_ic"
     ],
     "frozen_version": "paper_definition",
-    "record_sha256": "5d3cdfc47d22e6fe",
+    "record_sha256": "dab2301140f9be11",
     "frozen_file": "factors/macd.json",
     "score_final": 86.0,
     "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
@@ -13568,7 +13778,7 @@
      "cost_adjusted_return"
     ],
     "frozen_version": "catalog_definition",
-    "record_sha256": "0749c9b2959d5b33",
+    "record_sha256": "231c8f6f9bc5ca5c",
     "frozen_file": "factors/amihud_20.json",
     "score_final": 91.0,
     "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",

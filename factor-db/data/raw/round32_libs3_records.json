@@ -1,0 +1,152 @@
+[
+ {
+  "factor_name": "a158_cord30",
+  "category": "技术/量价相关性",
+  "hypothesis_tag": "公开因子库-Alpha158",
+  "source_type": "公开因子库",
+  "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+  "authors_institution": "microsoft/qlib",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "日收益与成交量放大倍数的 30 日相关系数取负：涨时同步放量的股票未来 20 日偏弱。窗口比已入池的 CORD60 更短（信号更急），两版互相关 0.70。",
+  "definition": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)",
+  "calc_expr": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)",
+  "direction": "negative",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "alpha158",
+    "raw_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)",
+    "normalized_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)",
+    "source_page_table": "因子清单（a158_cord30）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   },
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-07 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.05794027058,
+   "rank_ic_mean": 0.05794027058,
+   "icir": null,
+   "t_stat": 10.31351451,
+   "long_short_annual_return": null,
+   "net_annual": 0.03666689893,
+   "coverage": 0.9919503533,
+   "source_quote": "batch_run_38_libs3（20 日口径，本地独立重算）: rank_ic=0.057940, t=10.3135, net_annual=0.036667, coverage=0.991950, style_r2=0.095890, retention=0.682051"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式对账（a158_cord30 ρ=0.9984；a158_beta60 98.2% 行完全一致，余 1.8% 为库内允许窗口含空值、编译器要求整窗非空）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "b121615918a1f584",
+  "abstract": "日收益与成交量放大倍数的 30 日相关系数取负：涨时同步放量的股票未来 20 日偏弱。窗口比已入池的 CORD60 更短（信号更急），两版互相关 0.70。 公式：CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 30)"
+ },
+ {
+  "factor_name": "a158_beta60",
+  "category": "技术/趋势强度",
+  "hypothesis_tag": "公开因子库-Alpha158",
+  "source_type": "公开因子库",
+  "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+  "authors_institution": "microsoft/qlib",
+  "source_url": "https://github.com/microsoft/qlib",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "近 60 日收盘价对时间回归斜率再除以收盘价：趋势斜率相对价格的「陡度」，斜率越陡未来 20 日越强（与 RSQR30 测的是 R²、BETA60 测的是斜率幅度，不同）。",
+  "definition": "TS_SLOPE(CLOSE, 60) / CLOSE",
+  "calc_expr": "TS_SLOPE(CLOSE, 60) / CLOSE",
+  "direction": "positive",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "alpha158",
+    "raw_formula": "TS_SLOPE(CLOSE, 60) / CLOSE",
+    "normalized_formula": "TS_SLOPE(CLOSE, 60) / CLOSE",
+    "source_page_table": "因子清单（a158_beta60）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-07 ~ 2026-08-31（493 只），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.03445928049,
+   "rank_ic_mean": 0.03445928049,
+   "icir": null,
+   "t_stat": 4.615906441,
+   "long_short_annual_return": null,
+   "net_annual": 0.03638870479,
+   "coverage": 0.9847541263,
+   "source_quote": "batch_run_38_libs3（20 日口径，本地独立重算）: rank_ic=0.034459, t=4.6159, net_annual=0.036389, coverage=0.984754, style_r2=0.338932, retention=0.730072"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
+  "open_issues": [
+   "公式来源为公开因子集，本地实现已与编译器公式对账（a158_cord30 ρ=0.9984；a158_beta60 98.2% 行完全一致，余 1.8% 为库内允许窗口含空值、编译器要求整窗非空）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "5936036638c8b1ca",
+  "abstract": "近 60 日收盘价对时间回归斜率再除以收盘价：趋势斜率相对价格的「陡度」，斜率越陡未来 20 日越强（与 RSQR30 测的是 R²、BETA60 测的是斜率幅度，不同）。 公式：TS_SLOPE(CLOSE, 60) / CLOSE"
+ }
+]

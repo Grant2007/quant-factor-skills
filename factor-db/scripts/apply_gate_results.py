@@ -33,7 +33,8 @@ DEFAULT_BATCH = Path(r"C:\QuantResearch\am-upstream\runtime\l2\batch_run_13\batc
 OFFICIAL_CONFIGS = ("validation_gates_h20.yaml", "validation_gates_h20_wq.yaml",
                     "validation_gates_h20_rpv.yaml", "validation_gates_h20_utd.yaml",
                     "validation_gates_h20_gtja.yaml", "validation_gates_h20_a101.yaml",
-                    "validation_gates_h20_libs.yaml", "validation_gates_h20_libs2.yaml")
+                    "validation_gates_h20_libs.yaml", "validation_gates_h20_libs2.yaml",
+                    "validation_gates_h20_libs3.yaml")
 RUNS = Path(r"C:\QuantResearch\am-upstream\data\factor_lab\validation_runs_h20")
 
 

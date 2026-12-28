@@ -1,7 +1,7 @@
 ## wq_alpha50
 
 - **分类**：技术/量价相关性 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：alpha101 ｜ **指纹**：`de7a8ea278d73d77` ｜ **冻结**：2026-12-28T08:52:03Z
+- **版本**：alpha101 ｜ **指纹**：`de7a8ea278d73d77` ｜ **冻结**：2026-12-28T09:22:24Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：成交量截面秩与均价（成交额/成交量）截面秩的 5 日相关系数排序，取 5 日最大值取负：放量与均价走高的同步性越强，未来越弱。
@@ -34,7 +34,7 @@
 
 **血缘**：公开因子库《Kakushadze (2016)《101 Formulaic Alphas》/ 本地实现 libraries/alpha101》（Kakushadze (arXiv:1601.00991)，metadata） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/1601.00991
 
-**冻结文件**：`factors/wq_alpha50.json` ｜ **记录 sha**：`8fa3b5b51800858f`
+**冻结文件**：`factors/wq_alpha50.json` ｜ **记录 sha**：`8562ba3918396be9`
 
 **待解决**：
 - 公式来源为 Alpha101 公开论文，本地实现已与编译器公式逐位核对（秩相关 1.0000）
