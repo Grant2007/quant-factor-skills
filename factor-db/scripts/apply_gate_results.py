@@ -32,7 +32,7 @@ DEFAULT_BATCH = Path(r"C:\QuantResearch\am-upstream\runtime\l2\batch_run_13\batc
 # 注意 test_gate_batch_selection 里硬编码的 55 → 已同步改为 59。
 OFFICIAL_CONFIGS = ("validation_gates_h20.yaml", "validation_gates_h20_wq.yaml",
                     "validation_gates_h20_rpv.yaml", "validation_gates_h20_utd.yaml",
-                    "validation_gates_h20_gtja.yaml")
+                    "validation_gates_h20_gtja.yaml", "validation_gates_h20_a101.yaml")
 RUNS = Path(r"C:\QuantResearch\am-upstream\data\factor_lab\validation_runs_h20")
 
 

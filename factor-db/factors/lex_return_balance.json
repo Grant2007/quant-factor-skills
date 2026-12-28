@@ -3,9 +3,9 @@
   "factor_name": "lex_return_balance",
   "slug": "lex_return_balance",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-28T05:51:11Z",
+  "frozen_at": "2026-12-28T07:24:13Z",
   "fingerprint": "f116e28677122419",
-  "record_sha256": "8d90d83b8b89fe0b",
+  "record_sha256": "dbe35230a7bc85d2",
   "frozen_file": "factors/lex_return_balance.json",
   "lineage": {
    "source_type": "高校论文",
@@ -122,7 +122,7 @@
   "hit_type_reason": "title:factor",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "rank_ic",

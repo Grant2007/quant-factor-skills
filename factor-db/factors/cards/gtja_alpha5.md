@@ -1,7 +1,7 @@
 ## gtja_alpha5
 
 - **分类**：技术/量价相关性 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：gtja191_alpha ｜ **指纹**：`60a934cc997fd668` ｜ **冻结**：2026-12-28T05:51:11Z
+- **版本**：gtja191_alpha ｜ **指纹**：`60a934cc997fd668` ｜ **冻结**：2026-12-28T07:24:13Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：成交量 5 日时序秩与最高价 5 日时序秩的 5 日相关系数，取 3 日最大值再取负：量价短期同向共振越强的股票，未来 20 日越弱。
@@ -34,7 +34,7 @@
 
 **血缘**：公开因子库《国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191》（国泰君安证券金融工程团队，metadata） ← `add_dict_factors.py` ｜ https://github.com/wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191
 
-**冻结文件**：`factors/gtja_alpha5.json` ｜ **记录 sha**：`3bfefa895d61266c`
+**冻结文件**：`factors/gtja_alpha5.json` ｜ **记录 sha**：`835fb27243bbee54`
 
 **待解决**：
 - 公式来源为国泰君安 Alpha191 公开研报，本地按公开开源实现复现（秩相关核对 1.0000）

@@ -3,9 +3,9 @@
   "factor_name": "gtja_alpha10",
   "slug": "gtja_alpha10",
   "frozen_version": "gtja191_alpha",
-  "frozen_at": "2026-12-28T05:51:11Z",
+  "frozen_at": "2026-12-28T07:24:13Z",
   "fingerprint": "d40537efd9547742",
-  "record_sha256": "f36cc7b990478e89",
+  "record_sha256": "f7f0fcdf0306dce0",
   "frozen_file": "factors/gtja_alpha10.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -104,7 +104,7 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "validated",
    "failed_gates": [],
    "direction_used": "negative",

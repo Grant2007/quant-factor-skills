@@ -97,7 +97,7 @@ def test_scoring_is_idempotent(sd, records):
 
 def test_dict_has_scores_after_bridge(records):
     """已回写的字典：130 条都带 grade，且两维度分不为 null。"""
-    assert len(records) == 147   # 143 + 4 条 GTJA191（2026-12-28 廿八期）
+    assert len(records) == 151   # 147 + 4 条 Alpha101（2026-12-28 廿八期二批）
     assert all(r.get("score_grade") for r in records)
     assert all(r["reproducibility_eval"]["score_100"] is not None for r in records)
     assert all(r["research_quality_eval"]["score_100"] is not None for r in records)
