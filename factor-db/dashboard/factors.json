@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-25 08:12 UTC",
+ "generated_at": "2026-12-28 00:59 UTC",
  "dictionary": {
-  "total": 141,
+  "total": 143,
   "categories": {
    "估值因子": 18,
    "盈利质量因子": 17,
    "成长因子": 6,
    "低波动因子": 8,
    "动量与反转因子": 27,
-   "特色因子": 47,
+   "特色因子": 49,
    "流动性因子": 10,
    "技术/收盘位置": 1,
    "技术/K线微结构": 2,
    "技术/价量相关性": 5
   },
   "statuses": {
-   "rejected": 83,
+   "rejected": 85,
    "needs_human_review": 53,
    "qualified_candidate": 2,
    "reference_only": 3
   },
   "dict_tiers": {
-   "dictionary_only": 83,
+   "dictionary_only": 85,
    "candidate": 58
   },
   "evidence_tiers": {
-   "model_level_only": 81,
+   "model_level_only": 83,
    "single_factor_metric": 55,
    "single_factor_portfolio": 5
   },
   "frequencies": {
-   "日频": 118,
+   "日频": 120,
    "月频": 22,
    "高频/逐笔(不适用中低频)": 1
   },
   "markets": {
-   "A股": 130,
+   "A股": 132,
    "跨市场含A股": 11
   },
   "evidence_levels": {
    "full_text": 85,
-   "prose_archive": 39,
+   "prose_archive": 41,
    "metadata": 17
   },
   "source_types": {
    "高校论文": 75,
-   "券商研报": 49,
+   "券商研报": 51,
    "公开因子库": 17
   },
   "hit_types": {
@@ -55,7 +55,8 @@
    "strategy": 14,
    "market_view": 8,
    "factor_watch": 7,
-   "other": 6
+   "other": 6,
+   "-": 2
   },
   "factor_research": 109
  },
@@ -10721,6 +10722,136 @@
     "train_rank_ic": -0.020073,
     "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv/batch_summary.csv (8 gates, primary_horizon=20)"
    }
+  },
+  {
+   "id": 164,
+   "name": "hibor_5009ec05",
+   "category": "特色因子",
+   "hypothesis_tag": "券商研报-特色",
+   "source_type": "券商研报",
+   "hit_type": null,
+   "hit_type_reason": null,
+   "is_factor_research": null,
+   "direction": "positive",
+   "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+   "calc_expr": "待公式：开源证券-三维定舵双轮增强：全天候策略的本土化构建——大类资产配置研究系列（20）（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "raw_formula": "摘要未给出算式（原文：开源证券-三维定舵双轮增强：全天候策略的本土化构建——大类资产配置研究系列（20），需取 PDF 正文）",
+   "normalized_formula": "待公式：hibor_5009ec05（摘要仅给方向性结论）",
+   "definition": "中国全天候策略需要进行本土化改进 经典全天候策略以增长和通胀组织宏观风险。将其应用于中国市场，需要结合本土资产工具、权益结构和融资条件调整配置。本文构建“三维定舵、双轮增强...",
+   "financial_logic": "中国全天候策略需要进行本土化改进 经典全天候策略以增长和通胀组织宏观风险。将其应用于中国市场，需要结合本土资产工具、权益结构和融资条件调整配置。本文构建“三维定舵、双轮增强...",
+   "variables": [
+    {
+     "symbol": "N/A",
+     "meaning": "摘要未给变量表，需查原文"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "摘要未披露（需查原文）",
+   "source_title": "开源证券-三维定舵双轮增强：全天候策略的本土化构建——大类资产配置研究系列（20）",
+   "source_url": "https://www.hibor.com.cn/data/2cbb0fa286d341c59070f5d12d6ad434.html",
+   "authors_institution": "开源证券 魏建榕，傅开波",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
+   "review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "open_issues": [
+    "公式/变量表需原文确认（慧博 PDF 需登录）"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": null
+   },
+   "reproducibility": 82.0,
+   "research_quality": 75.79,
+   "score_grade": "A",
+   "score_final": 86.52,
+   "score_completeness": 0.65,
+   "review_priority": "P4",
+   "std_status": "placeholder",
+   "std_in_panel": false,
+   "std_fields": [],
+   "std_formula": "待公式：开源证券-三维定舵双轮增强：全天候策略的本土化构建——大类资产配置研究系列（20）（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-28T00:59:42Z",
+   "record_sha256": "3869c5676c430435",
+   "frozen_file": "factors/hibor_5009ec05.json",
+   "duplicate_of": null,
+   "gate": null
+  },
+  {
+   "id": 165,
+   "name": "hibor_28b302d8",
+   "category": "特色因子",
+   "hypothesis_tag": "券商研报-特色",
+   "source_type": "券商研报",
+   "hit_type": null,
+   "hit_type_reason": null,
+   "is_factor_research": null,
+   "direction": "positive",
+   "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+   "calc_expr": "待公式：华西证券-大模型生成式技术形态选股组合（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "raw_formula": "摘要未给出算式（原文：华西证券-大模型生成式技术形态选股组合，需取 PDF 正文）",
+   "normalized_formula": "待公式：hibor_28b302d8（摘要仅给方向性结论）",
+   "definition": "选股方法 我们使用大语言模型生成交易规则+人工可解释组合的选股组合构造方式。首先通过大模型生成数百条有效的选股技术形态，作为交易规则。再按照行为学分类选出历史风险调整收益最...",
+   "financial_logic": "选股方法 我们使用大语言模型生成交易规则+人工可解释组合的选股组合构造方式。首先通过大模型生成数百条有效的选股技术形态，作为交易规则。再按照行为学分类选出历史风险调整收益最...",
+   "variables": [
+    {
+     "symbol": "N/A",
+     "meaning": "摘要未给变量表，需查原文"
+    }
+   ],
+   "frequency": "日频",
+   "market": "A股",
+   "sample_period": "摘要未披露（需查原文）",
+   "source_title": "华西证券-大模型生成式技术形态选股组合",
+   "source_url": "https://www.hibor.com.cn/data/7c210e5c8ea38729749714dcf3e6051c.html",
+   "authors_institution": "华西证券 张立宁，杨国平",
+   "evidence_tier": "model_level_only",
+   "evidence_level": "prose_archive",
+   "access_status": "public_prose_archive",
+   "screening_status": "rejected",
+   "dict_tier": "dictionary_only",
+   "review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "open_issues": [
+    "公式/变量表需原文确认（慧博 PDF 需登录）"
+   ],
+   "metrics": {
+    "ic_mean": null,
+    "rank_ic_mean": null,
+    "icir": null,
+    "t_stat": null,
+    "ls_return": null,
+    "quote": null
+   },
+   "reproducibility": 82.0,
+   "research_quality": 70.0,
+   "score_grade": "A",
+   "score_final": 84.2,
+   "score_completeness": 0.59,
+   "review_priority": "P4",
+   "std_status": "placeholder",
+   "std_in_panel": false,
+   "std_fields": [],
+   "std_formula": "待公式：华西证券-大模型生成式技术形态选股组合（慧博公开摘要未给完整算式，需 PDF 原文）",
+   "frozen_version": "broker_public_abstract",
+   "frozen_at": "2026-12-28T00:59:42Z",
+   "record_sha256": "fb2644b64f3f0e56",
+   "frozen_file": "factors/hibor_28b302d8.json",
+   "duplicate_of": null,
+   "gate": null
   }
  ],
  "papers": [
@@ -10766,10 +10897,10 @@
   }
  ],
  "stats": {
-  "n_factors": 141,
+  "n_factors": 143,
   "n_categories": 10,
-  "n_sources": 51,
-  "n_review_open": 28,
+  "n_sources": 53,
+  "n_review_open": 32,
   "n_runs": 4
  },
  "gates": {
@@ -29493,6 +29624,87 @@
  },
  "tracking": [
   {
+   "date": "2026-12-27",
+   "org": "东吴证券",
+   "title": "东吴证券-风格轮动周报：大盘价值逆势上涨，组合月内收益转正",
+   "report_type": "周报",
+   "pages": 12,
+   "url": "https://www.hibor.com.cn/data/3ad21eb869655b4515c0d43da51f8e8e.html",
+   "factor_vocab": [
+    "成长",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "本周成长普遍回落，大盘价值成为主要的正收益来源。12月21日至25日，14只指数中仅6只收涨，其中4只属于大盘价值。与上周成长在五组配对指数中全面领先不同，本周五组价值指数均跑..."
+  },
+  {
+   "date": "2026-12-26",
+   "org": "国信证券",
+   "title": "国信证券-多因子选股周报：低波因子表现出色，中证A500增强本周超额2.48%",
+   "report_type": "周报",
+   "pages": 18,
+   "url": "https://www.hibor.com.cn/data/47f071148e92a3c5f85e96c1779d0056.html",
+   "factor_vocab": [
+    "低波"
+   ],
+   "metric_quotes": [
+    "本周超额2.48%  核心观点",
+    "本周超额收益0.08%",
+    "超额收益7.90%",
+    "本周超额收益-1.52%"
+   ],
+   "abstract": "核心观点 国信金工指数增强组合表现跟踪 沪深300指数增强组合本周超额收益0.08%，本年超额收益7.90%。 中证500指数增强组合本周超额收益-1.52%，本年..."
+  },
+  {
+   "date": "2026-12-26",
+   "org": "国信证券",
+   "title": "国信证券-主动量化策略周报：成长大幅回调，超预期精选组合本周相对股基指数超额1.20%",
+   "report_type": "周报",
+   "pages": 17,
+   "url": "https://www.hibor.com.cn/data/a9d41e423db75163d53f1638db41b743.html",
+   "factor_vocab": [
+    "动量",
+    "成长",
+    "预期",
+    "超预期"
+   ],
+   "metric_quotes": [
+    "本周相对股基指数超额1.20%  国信金工主",
+    "超额收益-4.58%"
+   ],
+   "abstract": "国信金工主动量化策略表现跟踪： 本周，优秀基金业绩增强组合绝对收益-7.41%，相对偏股混合型基金指数超额收益-4.58%。本年，优秀基金业绩增强组合绝对收益-12.53%..."
+  },
+  {
+   "date": "2026-12-23",
+   "org": "国信证券",
+   "title": "国信证券-金融工程日报：沪指延续下行，红利风格持续活跃",
+   "report_type": "日报",
+   "pages": 16,
+   "url": "https://www.hibor.com.cn/data/b9906650b02cc46e50a30b2f9fc5a95d.html",
+   "factor_vocab": [
+    "规模",
+    "红利",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "核心观点 市场表现：20261223大部分指数处于下跌状态，规模指数中上证50指数表现较好，板块指数中上证综指表现较好，风格指数中沪深300价值指数表现较好。银行、石油石化..."
+  },
+  {
+   "date": "2026-12-23",
+   "org": "华宝证券",
+   "title": "华宝证券-市场环境因子跟踪周报：市场缩量震荡，风格表现均衡",
+   "report_type": "周报",
+   "pages": 7,
+   "url": "https://www.hibor.com.cn/data/3d909b6906cee9cfb7220b27091b9fc2.html",
+   "factor_vocab": [
+    "风格"
+   ],
+   "metric_quotes": [],
+   "abstract": "投资要点 本报告统计时间为2026.12.14-2026.12.18。 A股缩量震荡：沪指周二至周四连续回落，周五小幅回升，收于3619.74点，全周下跌0.26%。沪..."
+  },
+  {
    "date": "2026-12-22",
    "org": "财信证券",
    "title": "财信证券-行业轮动模型跟踪周报：政策导向下的信安、汽车、地产等行业机会",
@@ -29505,6 +29717,22 @@
    ],
    "metric_quotes": [],
    "abstract": "行业短期资金投资阶段：根据申万一级行业成交集中度分析，当前市场行业状态呈现结构化特征。截至2026年12月18日，高拥挤区（风险提示）：家用电器、计算机、汽车、通信、机械设备处..."
+  },
+  {
+   "date": "2026-12-22",
+   "org": "国信证券",
+   "title": "国信证券-金融工程日报：沪指放量下行，红利风格走强",
+   "report_type": "日报",
+   "pages": 16,
+   "url": "https://www.hibor.com.cn/data/31fe5db281222405ad7ff8f2a8ab87b0.html",
+   "factor_vocab": [
+    "规模",
+    "红利",
+    "风格",
+    "价值"
+   ],
+   "metric_quotes": [],
+   "abstract": "市场表现：20261222大部分指数处于下跌状态，规模指数中上证50指数表现较好，板块指数中上证综指表现较好，风格指数中沪深300价值指数表现较好。食品饮料、银行、交通运输、煤..."
   },
   {
    "date": "2026-12-21",

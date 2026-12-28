@@ -1,6 +1,6 @@
 {
  "generated_from": "factor_dict.json",
- "n_factors": 141,
+ "n_factors": 143,
  "note": "由 factor-db/scripts/freeze_factors.py 生成；factor_dict.json 是唯一真源，此处只登记不编辑",
  "entries": [
   {
@@ -809,6 +809,29 @@
    "duplicate_of": null
   },
   {
+   "slug": "hibor_28b302d8",
+   "factor_name": "hibor_28b302d8",
+   "family": "hibor_28b302d8",
+   "frozen_version": "broker_public_abstract",
+   "fingerprint": "5dac0c5e3655d180",
+   "record_sha256": "fb2644b64f3f0e56",
+   "frozen_file": "factors/hibor_28b302d8.json",
+   "card_file": "factors/cards/hibor_28b302d8.md",
+   "frozen_at": "2026-12-28T00:59:42Z",
+   "lineage": {
+    "source_type": "券商研报",
+    "source_title": "华西证券-大模型生成式技术形态选股组合",
+    "source_url": "https://www.hibor.com.cn/data/7c210e5c8ea38729749714dcf3e6051c.html",
+    "authors_institution": "华西证券 张立宁，杨国平",
+    "evidence_level": "prose_archive",
+    "access_status": "public_prose_archive",
+    "formula_page": "慧博摘要（2026-12-23，7页）",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "5dac0c5e3655d180"
+   },
+   "duplicate_of": null
+  },
+  {
    "slug": "hibor_2ac8fb20",
    "factor_name": "hibor_2ac8fb20",
    "family": "hibor_2ac8fb20",
@@ -966,6 +989,29 @@
     "formula_page": "慧博摘要（2026-11-16，15页）",
     "added_by": "add_dict_factors.py",
     "fingerprint": "5cb03b8b7243d1c6"
+   },
+   "duplicate_of": null
+  },
+  {
+   "slug": "hibor_5009ec05",
+   "factor_name": "hibor_5009ec05",
+   "family": "hibor_5009ec05",
+   "frozen_version": "broker_public_abstract",
+   "fingerprint": "2a4769975f935604",
+   "record_sha256": "3869c5676c430435",
+   "frozen_file": "factors/hibor_5009ec05.json",
+   "card_file": "factors/cards/hibor_5009ec05.md",
+   "frozen_at": "2026-12-28T00:59:42Z",
+   "lineage": {
+    "source_type": "券商研报",
+    "source_title": "开源证券-三维定舵双轮增强：全天候策略的本土化构建——大类资产配置研究系列（20）",
+    "source_url": "https://www.hibor.com.cn/data/2cbb0fa286d341c59070f5d12d6ad434.html",
+    "authors_institution": "开源证券 魏建榕，傅开波",
+    "evidence_level": "prose_archive",
+    "access_status": "public_prose_archive",
+    "formula_page": "慧博摘要（2026-12-25，17页）",
+    "added_by": "add_dict_factors.py",
+    "fingerprint": "2a4769975f935604"
    },
    "duplicate_of": null
   },

@@ -15687,5 +15687,209 @@
   "score_final": 91.0,
   "score_evidence_completeness": 0.73,
   "review_priority": "P1"
+ },
+ {
+  "factor_name": "hibor_5009ec05",
+  "category": "特色因子",
+  "hypothesis_tag": "券商研报-特色",
+  "source_type": "券商研报",
+  "source_title": "开源证券-三维定舵双轮增强：全天候策略的本土化构建——大类资产配置研究系列（20）",
+  "authors_institution": "开源证券 魏建榕，傅开波",
+  "source_url": "https://www.hibor.com.cn/data/2cbb0fa286d341c59070f5d12d6ad434.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "中国全天候策略需要进行本土化改进 经典全天候策略以增长和通胀组织宏观风险。将其应用于中国市场，需要结合本土资产工具、权益结构和融资条件调整配置。本文构建“三维定舵、双轮增强...",
+  "definition": "中国全天候策略需要进行本土化改进 经典全天候策略以增长和通胀组织宏观风险。将其应用于中国市场，需要结合本土资产工具、权益结构和融资条件调整配置。本文构建“三维定舵、双轮增强...",
+  "calc_expr": "待公式：开源证券-三维定舵双轮增强：全天候策略的本土化构建——大类资产配置研究系列（20）（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：开源证券-三维定舵双轮增强：全天候策略的本土化构建——大类资产配置研究系列（20），需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_5009ec05（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-25，17页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.79,
+   "summary": "factor_scorer v2.3 打分：75.79（缺失项：['periodicity_and_stability', 'bias_and_rigor_control']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "2a4769975f935604",
+  "evidence_tier": "model_level_only",
+  "abstract": "中国全天候策略需要进行本土化改进 经典全天候策略以增长和通胀组织宏观风险。将其应用于中国市场，需要结合本土资产工具、权益结构和融资条件调整配置。本文构建“三维定舵、双轮增强...",
+  "validator_report": {
+   "factor_name": "hibor_5009ec05",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P4"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "std_formula": "待公式：开源证券-三维定舵双轮增强：全天候策略的本土化构建——大类资产配置研究系列（20）（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "placeholder",
+  "score_grade": "A",
+  "score_final": 86.52,
+  "score_evidence_completeness": 0.65,
+  "review_priority": "P4",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:资产配置",
+  "is_factor_research": false
+ },
+ {
+  "factor_name": "hibor_28b302d8",
+  "category": "特色因子",
+  "hypothesis_tag": "券商研报-特色",
+  "source_type": "券商研报",
+  "source_title": "华西证券-大模型生成式技术形态选股组合",
+  "authors_institution": "华西证券 张立宁，杨国平",
+  "source_url": "https://www.hibor.com.cn/data/7c210e5c8ea38729749714dcf3e6051c.html",
+  "access_status": "public_prose_archive",
+  "evidence_level": "prose_archive",
+  "financial_logic": "选股方法 我们使用大语言模型生成交易规则+人工可解释组合的选股组合构造方式。首先通过大模型生成数百条有效的选股技术形态，作为交易规则。再按照行为学分类选出历史风险调整收益最...",
+  "definition": "选股方法 我们使用大语言模型生成交易规则+人工可解释组合的选股组合构造方式。首先通过大模型生成数百条有效的选股技术形态，作为交易规则。再按照行为学分类选出历史风险调整收益最...",
+  "calc_expr": "待公式：华西证券-大模型生成式技术形态选股组合（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "direction": "positive",
+  "direction_basis": "慧博公开摘要未给方向表述；positive 为 schema 默认值，待 PDF 正文核实",
+  "formula_versions": [
+   {
+    "version_label": "broker_public_abstract",
+    "raw_formula": "摘要未给出算式（原文：华西证券-大模型生成式技术形态选股组合，需取 PDF 正文）",
+    "normalized_formula": "待公式：hibor_28b302d8（摘要仅给方向性结论）",
+    "source_page_table": "慧博摘要（2026-12-23，7页）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "N/A",
+    "meaning": "摘要未给变量表，需查原文"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频行情（开高低收/成交量/换手率/流通市值）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地库可得"
+   },
+   {
+    "field": "季度财报（按公告日 PIT 合并）",
+    "data_category": "财务基本面",
+    "availability": "常规公开/本地库可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "摘要未披露（需查原文）",
+  "reported_metrics": {
+   "is_author_claimed": true,
+   "metric_scope": "model_level",
+   "source_evidence": "abstract"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：券商公开摘要未给公式，需原文确认计算口径",
+   "periodicity_and_stability": "待人工评估：摘要仅当期绩效，无子期间 IC 序列",
+   "capacity_and_tradability": "待人工评估：摘要未披露换手/容量"
+  },
+  "reproducibility_eval": {
+   "score_100": 82.0,
+   "summary": "factor_scorer v2.3 打分：82.0（缺失项：['verifiable_metrics']）"
+  },
+  "research_quality_eval": {
+   "score_100": 70.0,
+   "summary": "factor_scorer v2.3 打分：70.0（缺失项：['periodicity_and_stability', 'bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "rejected",
+  "needs_human_review_reasons": [
+   "公开摘要无完整公式",
+   "证据为 prose 级（慧博公开摘要/详情页）"
+  ],
+  "open_issues": [
+   "公式/变量表需原文确认（慧博 PDF 需登录）"
+  ],
+  "_fingerprint": "5dac0c5e3655d180",
+  "evidence_tier": "model_level_only",
+  "abstract": "选股方法 我们使用大语言模型生成交易规则+人工可解释组合的选股组合构造方式。首先通过大模型生成数百条有效的选股技术形态，作为交易规则。再按照行为学分类选出历史风险调整收益最...",
+  "validator_report": {
+   "factor_name": "hibor_28b302d8",
+   "passed_schema": true,
+   "schema_errors": [],
+   "hard_reject_reasons": [
+    "公式为占位符或未明确定义 (broker_public_abstract)",
+    "缺少可核对的实证评价指标（IC / Rank IC / ICIR / 分层收益）"
+   ],
+   "needs_human_review_reasons": [
+    "公开摘要无完整公式",
+    "证据为 prose 级（慧博公开摘要/详情页）"
+   ],
+   "recommended_status": "rejected",
+   "review_priority": "P4"
+  },
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "dictionary_only",
+  "std_formula": "待公式：华西证券-大模型生成式技术形态选股组合（慧博公开摘要未给完整算式，需 PDF 原文）",
+  "std_fields": [],
+  "std_in_panel": false,
+  "std_status": "placeholder",
+  "score_grade": "A",
+  "score_final": 84.2,
+  "score_evidence_completeness": 0.59,
+  "review_priority": "P4",
+  "hit_type": "method",
+  "hit_type_reason": "title:大模型",
+  "is_factor_research": false
  }
 ]
