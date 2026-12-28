@@ -3,9 +3,9 @@
   "factor_name": "dw_gtr",
   "slug": "dw_gtr",
   "frozen_version": "paper_definition",
-  "frozen_at": "2026-12-28T09:22:24Z",
+  "frozen_at": "2026-12-28T15:51:44Z",
   "fingerprint": "92f36cf2a117f2e5",
-  "record_sha256": "5fc03d6d33500977",
+  "record_sha256": "af5122e33c61ca79",
   "frozen_file": "factors/dw_gtr.json",
   "lineage": {
    "source_type": "券商研报",
@@ -127,7 +127,7 @@
   "hit_type_reason": "title:因子",
   "is_factor_research": true,
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2 + batch_run_38_libs3 + batch_run_39_libs4/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",

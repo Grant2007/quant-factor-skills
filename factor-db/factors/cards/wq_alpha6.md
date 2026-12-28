@@ -1,7 +1,7 @@
 ## wq_alpha6
 
 - **分类**：技术/量价相关性 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：alpha101 ｜ **指纹**：`efd9abbc84fae620` ｜ **冻结**：2026-12-28T09:22:24Z
+- **版本**：alpha101 ｜ **指纹**：`efd9abbc84fae620` ｜ **冻结**：2026-12-28T15:51:44Z
 - **状态**：qualified_candidate ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：开盘价与成交量的 10 日相关系数取负：开盘价随放量同步抬升的股票，未来 20 日偏弱。
@@ -34,7 +34,7 @@
 
 **血缘**：公开因子库《Kakushadze (2016)《101 Formulaic Alphas》/ 本地实现 libraries/alpha101》（Kakushadze (arXiv:1601.00991)，metadata） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/1601.00991
 
-**冻结文件**：`factors/wq_alpha6.json` ｜ **记录 sha**：`8fe67c9b37e58b28`
+**冻结文件**：`factors/wq_alpha6.json` ｜ **记录 sha**：`a8e307877bc4f341`
 
 **待解决**：
 - 公式来源为 Alpha101 公开论文，本地实现已与编译器公式逐位核对（秩相关 1.0000）

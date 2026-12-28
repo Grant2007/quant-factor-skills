@@ -1,7 +1,7 @@
 ## a158_klen
 
 - **分类**：技术/K 线形态 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：alpha158 ｜ **指纹**：`85cb09031bd66fc3` ｜ **冻结**：2026-12-28T09:22:24Z
+- **版本**：alpha158 ｜ **指纹**：`85cb09031bd66fc3` ｜ **冻结**：2026-12-28T15:51:44Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：当日振幅（最高价-最低价）除以开盘价：日内波动幅度越大的股票，未来 20 日越弱。
@@ -35,7 +35,7 @@
 
 **血缘**：公开因子库《微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158》（microsoft/qlib，metadata） ← `add_dict_factors.py` ｜ https://github.com/microsoft/qlib
 
-**冻结文件**：`factors/a158_klen.json` ｜ **记录 sha**：`c64f010cd70e8c02`
+**冻结文件**：`factors/a158_klen.json` ｜ **记录 sha**：`70a09b3be5039e7c`
 
 **待解决**：
 - 公式来源为公开因子集，本地实现已与编译器公式逐位对账（秩相关 0.999~1.000）

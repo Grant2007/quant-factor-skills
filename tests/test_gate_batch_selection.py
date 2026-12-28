@@ -72,7 +72,7 @@ def test_official_batches_merge_all_gated_factors(agr):
             for row in csv.DictReader(fh):
                 merged[row["factor_id"]] = row
     # 2026-12-28 廿八期: +4 条 GTJA191（alpha5/10/12/16，走 h20_gtja 批）→ 59
-    assert len(merged) == 77, f"合并后只有 {len(merged)} 条（应 77 = 48 主批 + 6 新因子 + 1 dw_rpv + 4 gtja + 4 a101 + 6 libs + 6 libs2 + 2 libs3）"
+    assert len(merged) == 78, f"合并后只有 {len(merged)} 条（应 78 = 48 主批 + 6 新因子 + 1 dw_rpv + 4 gtja + 4 a101 + 6 libs + 6 libs2 + 2 libs3 + 1 libs4）"
     # 6 条需挪 train_start 的新因子必须在内，否则说明只取了主批
     for fid in ("wq_alpha44", "mom_24_1"):
         assert fid in merged, f"{fid} 不在合并结果里（漏了 h20_wq 那批）"
