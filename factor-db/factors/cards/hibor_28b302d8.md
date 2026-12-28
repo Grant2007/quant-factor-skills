@@ -1,7 +1,7 @@
 ## hibor_28b302d8
 
 - **分类**：特色因子 ｜ **方向**：positive ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：broker_public_abstract ｜ **指纹**：`5dac0c5e3655d180` ｜ **冻结**：2026-12-28T00:59:42Z
+- **版本**：broker_public_abstract ｜ **指纹**：`5dac0c5e3655d180` ｜ **冻结**：2026-12-28T05:51:11Z
 - **状态**：rejected ｜ **dict_tier**：dictionary_only ｜ **复核优先级**：P4 ｜ **得分**：84.2
 
 **投资逻辑**：选股方法 我们使用大语言模型生成交易规则+人工可解释组合的选股组合构造方式。首先通过大模型生成数百条有效的选股技术形态，作为交易规则。再按照行为学分类选出历史风险调整收益最...
@@ -29,7 +29,7 @@
 
 **血缘**：券商研报《华西证券-大模型生成式技术形态选股组合》（华西证券 张立宁，杨国平，prose_archive） ← `add_dict_factors.py` ｜ https://www.hibor.com.cn/data/7c210e5c8ea38729749714dcf3e6051c.html
 
-**冻结文件**：`factors/hibor_28b302d8.json` ｜ **记录 sha**：`fb2644b64f3f0e56`
+**冻结文件**：`factors/hibor_28b302d8.json` ｜ **记录 sha**：`06afda01a2c7df8e`
 
 **待解决**：
 - 公式/变量表需原文确认（慧博 PDF 需登录）

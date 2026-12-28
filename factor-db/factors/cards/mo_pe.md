@@ -1,7 +1,7 @@
 ## mo_pe
 
 - **分类**：估值因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`8e6ae37557bfa5cb` ｜ **冻结**：2026-12-25T08:12:13Z
+- **版本**：paper_definition ｜ **指纹**：`8e6ae37557bfa5cb` ｜ **冻结**：2026-12-28T05:51:11Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：85.4
 
 **投资逻辑**：Valuation 组：低 P/E 长期跑赢（价值溢价）。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -33,7 +33,7 @@ P/E 月度均值
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_pe.json` ｜ **记录 sha**：`ea7e16642cf5c900`
+**冻结文件**：`factors/mo_pe.json` ｜ **记录 sha**：`45f2894bdeff6ad7`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对

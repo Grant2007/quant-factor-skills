@@ -1,0 +1,322 @@
+[
+ {
+  "factor_name": "gtja_alpha5",
+  "category": "技术/量价相关性",
+  "hypothesis_tag": "公开因子库-国泰君安Alpha191",
+  "source_type": "公开因子库",
+  "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+  "authors_institution": "国泰君安证券金融工程团队",
+  "source_url": "https://github.com/wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "成交量 5 日时序秩与最高价 5 日时序秩的 5 日相关系数，取 3 日最大值再取负：量价短期同向共振越强的股票，未来 20 日越弱。",
+  "definition": "-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
+  "calc_expr": "-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
+  "direction": "positive",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "gtja191_alpha",
+    "raw_formula": "-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
+    "normalized_formula": "-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
+    "source_page_table": "Alpha191 公式表（alpha5）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   },
+   {
+    "symbol": "HIGH",
+    "meaning": "最高价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只、483,903 行），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.03578003719,
+   "rank_ic_mean": 0.03578003719,
+   "icir": null,
+   "t_stat": 8.128658645,
+   "long_short_annual_return": null,
+   "net_annual": 0.06963035619,
+   "coverage": 0.898235263496,
+   "source_quote": "batch_run_34_gtja（20 日口径，本地独立重算）: rank_ic=0.035780, t=8.1287, net_annual=0.069630, coverage=0.898235"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "八门 rejected，失败门：coverage"
+  ],
+  "open_issues": [
+   "公式来源为国泰君安 Alpha191 公开研报，本地按公开开源实现复现（秩相关核对 1.0000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "60a934cc997fd668",
+  "abstract": "成交量 5 日时序秩与最高价 5 日时序秩的 5 日相关系数，取 3 日最大值再取负：量价短期同向共振越强的股票，未来 20 日越弱。 公式：-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)"
+ },
+ {
+  "factor_name": "gtja_alpha10",
+  "category": "技术/波动与价格",
+  "hypothesis_tag": "公开因子库-国泰君安Alpha191",
+  "source_type": "公开因子库",
+  "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+  "authors_institution": "国泰君安证券金融工程团队",
+  "source_url": "https://github.com/wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "当日收益为负时用 20 日收益波动率的平方、为正时用收盘价平方，取 5 日最大值后横截面排序：近期下跌且波动大的股票被排在高位（本身为负向因子）。",
+  "definition": "RANK(MAX(IF(RETURN < 0, STD(RETURN, 20) * STD(RETURN, 20), CLOSE * CLOSE), 5))",
+  "calc_expr": "RANK(MAX(IF(RETURN < 0, STD(RETURN, 20) * STD(RETURN, 20), CLOSE * CLOSE), 5))",
+  "direction": "negative",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "gtja191_alpha",
+    "raw_formula": "RANK(MAX(IF(RETURN < 0, STD(RETURN, 20) * STD(RETURN, 20), CLOSE * CLOSE), 5))",
+    "normalized_formula": "RANK(MAX(IF(RETURN < 0, STD(RETURN, 20) * STD(RETURN, 20), CLOSE * CLOSE), 5))",
+    "source_page_table": "Alpha191 公式表（alpha10）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "RETURN",
+    "meaning": "日收益"
+   },
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只、483,903 行），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.04537679205,
+   "rank_ic_mean": 0.04537679205,
+   "icir": null,
+   "t_stat": 8.358326715,
+   "long_short_annual_return": null,
+   "net_annual": 0.02194237685,
+   "coverage": 0.9938950959,
+   "source_quote": "batch_run_34_gtja（20 日口径，本地独立重算）: rank_ic=0.045377, t=8.3583, net_annual=0.021942, coverage=0.993895"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
+  "open_issues": [
+   "公式来源为国泰君安 Alpha191 公开研报，本地按公开开源实现复现（秩相关核对 1.0000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "d40537efd9547742",
+  "abstract": "当日收益为负时用 20 日收益波动率的平方、为正时用收盘价平方，取 5 日最大值后横截面排序：近期下跌且波动大的股票被排在高位（本身为负向因子）。 公式：RANK(MAX(IF(RETURN < 0, STD(RETURN, 20) * STD(RETURN, 20), CLOSE * CLOSE), 5))"
+ },
+ {
+  "factor_name": "gtja_alpha12",
+  "category": "技术/均价偏离",
+  "hypothesis_tag": "公开因子库-国泰君安Alpha191",
+  "source_type": "公开因子库",
+  "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+  "authors_institution": "国泰君安证券金融工程团队",
+  "source_url": "https://github.com/wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "开盘价相对 10 日均价的偏离度排序，乘以收盘价与当日均价（VWAP）距离排序的负值：开盘偏离大、且收盘贴近均价的股票更优。",
+  "definition": "RANK(OPEN - MEAN(TOTAL_TURNOVER / VOLUME, 10)) * (-1 * RANK(ABS(CLOSE - TOTAL_TURNOVER / VOLUME)))",
+  "calc_expr": "RANK(OPEN - MEAN(TOTAL_TURNOVER / VOLUME, 10)) * (-1 * RANK(ABS(CLOSE - TOTAL_TURNOVER / VOLUME)))",
+  "direction": "positive",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "gtja191_alpha",
+    "raw_formula": "RANK(OPEN - MEAN(TOTAL_TURNOVER / VOLUME, 10)) * (-1 * RANK(ABS(CLOSE - TOTAL_TURNOVER / VOLUME)))",
+    "normalized_formula": "RANK(OPEN - MEAN(TOTAL_TURNOVER / VOLUME, 10)) * (-1 * RANK(ABS(CLOSE - TOTAL_TURNOVER / VOLUME)))",
+    "source_page_table": "Alpha191 公式表（alpha12）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "OPEN",
+    "meaning": "开盘价"
+   },
+   {
+    "symbol": "CLOSE",
+    "meaning": "收盘价"
+   },
+   {
+    "symbol": "TOTAL_TURNOVER",
+    "meaning": "成交额"
+   },
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只、483,903 行），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.04978699887,
+   "rank_ic_mean": 0.04978699887,
+   "icir": null,
+   "t_stat": 8.675993538,
+   "long_short_annual_return": null,
+   "net_annual": 0.03689164172,
+   "coverage": 0.9976195943,
+   "source_quote": "batch_run_34_gtja（20 日口径，本地独立重算）: rank_ic=0.049787, t=8.6760, net_annual=0.036892, coverage=0.997620"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "qualified_candidate",
+  "needs_human_review_reasons": [],
+  "open_issues": [
+   "公式来源为国泰君安 Alpha191 公开研报，本地按公开开源实现复现（秩相关核对 1.0000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "c3a44c0fae34c33c",
+  "abstract": "开盘价相对 10 日均价的偏离度排序，乘以收盘价与当日均价（VWAP）距离排序的负值：开盘偏离大、且收盘贴近均价的股票更优。 公式：RANK(OPEN - MEAN(TOTAL_TURNOVER / VOLUME, 10)) * (-1 * RANK(ABS(CLOSE - TOTAL_TURNOVER / VOLUME)))"
+ },
+ {
+  "factor_name": "gtja_alpha16",
+  "category": "技术/量价相关性",
+  "hypothesis_tag": "公开因子库-国泰君安Alpha191",
+  "source_type": "公开因子库",
+  "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+  "authors_institution": "国泰君安证券金融工程团队",
+  "source_url": "https://github.com/wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "成交量横截面秩与均价（成交额/成交量）横截面秩的 5 日相关系数，取 5 日最大值取负：放量与均价走高的同步性越强，未来越弱。",
+  "definition": "-1 * MAX(CORR(RANK(VOLUME), RANK(TOTAL_TURNOVER / VOLUME), 5), 5)",
+  "calc_expr": "-1 * MAX(CORR(RANK(VOLUME), RANK(TOTAL_TURNOVER / VOLUME), 5), 5)",
+  "direction": "positive",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "gtja191_alpha",
+    "raw_formula": "-1 * MAX(CORR(RANK(VOLUME), RANK(TOTAL_TURNOVER / VOLUME), 5), 5)",
+    "normalized_formula": "-1 * MAX(CORR(RANK(VOLUME), RANK(TOTAL_TURNOVER / VOLUME), 5), 5)",
+    "source_page_table": "Alpha191 公式表（alpha16）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   },
+   {
+    "symbol": "TOTAL_TURNOVER",
+    "meaning": "成交额"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只、483,903 行），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.02718669021,
+   "rank_ic_mean": 0.02718669021,
+   "icir": null,
+   "t_stat": 8.220076342,
+   "long_short_annual_return": null,
+   "net_annual": 0.009645556371,
+   "coverage": 0.90882517738,
+   "source_quote": "batch_run_34_gtja（20 日口径，本地独立重算）: rank_ic=0.027187, t=8.2201, net_annual=0.009646, coverage=0.908825"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "research_quality_eval": {
+   "score_100": null,
+   "summary": "待 factor_scorer 打分（本轮以 validator 达标为准）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "八门 rejected，失败门：coverage;residual_ic"
+  ],
+  "open_issues": [
+   "公式来源为国泰君安 Alpha191 公开研报，本地按公开开源实现复现（秩相关核对 1.0000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "31fe92571c766443",
+  "abstract": "成交量横截面秩与均价（成交额/成交量）横截面秩的 5 日相关系数，取 5 日最大值取负：放量与均价走高的同步性越强，未来越弱。 公式：-1 * MAX(CORR(RANK(VOLUME), RANK(TOTAL_TURNOVER / VOLUME), 5), 5)"
+ }
+]

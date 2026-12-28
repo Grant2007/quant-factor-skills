@@ -3,9 +3,9 @@
   "factor_name": "hibor_28b302d8",
   "slug": "hibor_28b302d8",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-28T00:59:42Z",
+  "frozen_at": "2026-12-28T05:51:11Z",
   "fingerprint": "5dac0c5e3655d180",
-  "record_sha256": "fb2644b64f3f0e56",
+  "record_sha256": "06afda01a2c7df8e",
   "frozen_file": "factors/hibor_28b302d8.json",
   "lineage": {
    "source_type": "券商研报",
@@ -116,6 +116,9 @@
   "score_grade": "A",
   "score_final": 84.2,
   "score_evidence_completeness": 0.59,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "method",
+  "hit_type_reason": "title:大模型",
+  "is_factor_research": false
  }
 }

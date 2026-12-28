@@ -3,9 +3,9 @@
   "factor_name": "hibor_5009ec05",
   "slug": "hibor_5009ec05",
   "frozen_version": "broker_public_abstract",
-  "frozen_at": "2026-12-28T00:59:42Z",
+  "frozen_at": "2026-12-28T05:51:11Z",
   "fingerprint": "2a4769975f935604",
-  "record_sha256": "3869c5676c430435",
+  "record_sha256": "961f29977d21617f",
   "frozen_file": "factors/hibor_5009ec05.json",
   "lineage": {
    "source_type": "券商研报",
@@ -116,6 +116,9 @@
   "score_grade": "A",
   "score_final": 86.52,
   "score_evidence_completeness": 0.65,
-  "review_priority": "P4"
+  "review_priority": "P4",
+  "hit_type": "strategy",
+  "hit_type_reason": "title:资产配置",
+  "is_factor_research": false
  }
 }

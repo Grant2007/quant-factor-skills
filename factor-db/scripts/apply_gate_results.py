@@ -28,8 +28,11 @@ DEFAULT_BATCH = Path(r"C:\QuantResearch\am-upstream\runtime\l2\batch_run_13\batc
 # 结果目录与配置名成对出现：48 条主批走 validation_gates_h20.yaml（train_start 2020-01-02），
 # 6 条 Alpha101/24 月动量走 validation_gates_h20_wq.yaml（train_start 2020-01-06，否则窗口不够）。
 # 10 日口径的目录/批次保留，可追溯、可切回（见 docs/HOLDING_PERIOD_20D_TRIAL.md）。
+# 2026-12-28 廿八期: 加 h20_gtja（GTJA191 alpha5/10/12/16，train_start 挪到 2020-01-07）。
+# 注意 test_gate_batch_selection 里硬编码的 55 → 已同步改为 59。
 OFFICIAL_CONFIGS = ("validation_gates_h20.yaml", "validation_gates_h20_wq.yaml",
-                    "validation_gates_h20_rpv.yaml", "validation_gates_h20_utd.yaml")
+                    "validation_gates_h20_rpv.yaml", "validation_gates_h20_utd.yaml",
+                    "validation_gates_h20_gtja.yaml")
 RUNS = Path(r"C:\QuantResearch\am-upstream\data\factor_lab\validation_runs_h20")
 
 

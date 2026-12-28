@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "factor_name": "gtja_alpha5",
+  "slug": "gtja_alpha5",
+  "frozen_version": "gtja191_alpha",
+  "frozen_at": "2026-12-28T05:51:11Z",
+  "fingerprint": "60a934cc997fd668",
+  "record_sha256": "3bfefa895d61266c",
+  "frozen_file": "factors/gtja_alpha5.json",
+  "lineage": {
+   "source_type": "公开因子库",
+   "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+   "source_url": "https://github.com/wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+   "authors_institution": "国泰君安证券金融工程团队",
+   "evidence_level": "metadata",
+   "access_status": "public_prose_archive",
+   "formula_page": "Alpha191 公式表（alpha5）",
+   "added_by": "add_dict_factors.py",
+   "fingerprint": "60a934cc997fd668"
+  }
+ },
+ "record": {
+  "factor_name": "gtja_alpha5",
+  "category": "技术/量价相关性",
+  "hypothesis_tag": "公开因子库-国泰君安Alpha191",
+  "source_type": "公开因子库",
+  "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+  "authors_institution": "国泰君安证券金融工程团队",
+  "source_url": "https://github.com/wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
+  "access_status": "public_prose_archive",
+  "evidence_level": "metadata",
+  "financial_logic": "成交量 5 日时序秩与最高价 5 日时序秩的 5 日相关系数，取 3 日最大值再取负：量价短期同向共振越强的股票，未来 20 日越弱。",
+  "definition": "-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
+  "calc_expr": "-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
+  "direction": "positive",
+  "direction_basis": "八门按训练段 IC 符号自动定方向（direction_used），本字段与之一致",
+  "formula_versions": [
+   {
+    "version_label": "gtja191_alpha",
+    "raw_formula": "-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
+    "normalized_formula": "-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
+    "source_page_table": "Alpha191 公式表（alpha5）"
+   }
+  ],
+  "variables": [
+   {
+    "symbol": "VOLUME",
+    "meaning": "成交量"
+   },
+   {
+    "symbol": "HIGH",
+    "meaning": "最高价"
+   }
+  ],
+  "required_data": [
+   {
+    "field": "A股日频价量（开高低收/成交量/成交额）",
+    "data_category": "行情量价",
+    "availability": "常规公开/本地 32 列面板可得"
+   }
+  ],
+  "frequency": "日频",
+  "market": "A股",
+  "sample_period": "我方本地面板 2020-01-02 ~ 2026-08-31（493 只、483,903 行），按 20 日持有期逐日重算",
+  "reported_metrics": {
+   "is_author_claimed": false,
+   "metric_scope": "single_factor",
+   "ic_mean": 0.03578003719,
+   "rank_ic_mean": 0.03578003719,
+   "icir": null,
+   "t_stat": 8.128658645,
+   "long_short_annual_return": null,
+   "net_annual": 0.06963035619,
+   "coverage": 0.898235263496,
+   "source_quote": "batch_run_34_gtja（20 日口径，本地独立重算）: rank_ic=0.035780, t=8.1287, net_annual=0.069630, coverage=0.898235"
+  },
+  "factor_intrinsic_eval": {
+   "reusability": "待人工评估：公式/口径见 definition，需按本地数据映射确认后再打分",
+   "periodicity_and_stability": "待人工评估：论文样本期与周期稳定性见 sample_period，未报告子期间IC",
+   "capacity_and_tradability": "待人工评估：未见换手率/容量披露，需人工核查交易成本敏感性"
+  },
+  "reproducibility_eval": {
+   "score_100": 90.0,
+   "summary": "factor_scorer v2.3 打分：90.0（缺失项：无）"
+  },
+  "research_quality_eval": {
+   "score_100": 75.0,
+   "summary": "factor_scorer v2.3 打分：75.0（缺失项：['bias_and_rigor_control', 'institution_ecosystem']）"
+  },
+  "screening_status": "needs_human_review",
+  "needs_human_review_reasons": [
+   "八门 rejected，失败门：coverage"
+  ],
+  "open_issues": [
+   "公式来源为国泰君安 Alpha191 公开研报，本地按公开开源实现复现（秩相关核对 1.0000）"
+  ],
+  "evidence_tier": "single_factor_metric",
+  "_fingerprint": "60a934cc997fd668",
+  "abstract": "成交量 5 日时序秩与最高价 5 日时序秩的 5 日相关系数，取 3 日最大值再取负：量价短期同向共振越强的股票，未来 20 日越弱。 公式：-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
+  "added_by": "add_dict_factors.py",
+  "dict_tier": "candidate",
+  "std_formula": "-1 * MAX(CORR(TS_RANK(VOLUME, 5), TS_RANK(HIGH, 5), 5), 3)",
+  "std_fields": [
+   "high",
+   "volume"
+  ],
+  "std_in_panel": true,
+  "std_status": "ok",
+  "gate_validation": {
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja/batch_summary.csv (8 gates, primary_horizon=20)",
+   "status": "rejected",
+   "failed_gates": [
+    "coverage"
+   ],
+   "direction_used": "positive",
+   "train_rank_ic": 0.047205,
+   "rank_ic_mean": 0.03578,
+   "rank_ic_t": 8.128659,
+   "net_annualized": 0.06963,
+   "style_r2": 0.054022,
+   "retention": 0.541584,
+   "coverage": 0.898235
+  },
+  "score_grade": "A",
+  "score_final": 91.0,
+  "score_evidence_completeness": 0.88,
+  "review_priority": "P1"
+ }
+}
