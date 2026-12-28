@@ -33,7 +33,7 @@ ROOT = Path(__file__).resolve().parents[1]
 QFS = ROOT.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from apply_gate_results import _latest_batch  # noqa: E402
+from apply_gate_results import _official_batches  # noqa: E402
 
 DICT = QFS / "factor_dict.json"
 OUT = ROOT / "data" / "raw" / "gate_duplicate_scan.md"
@@ -60,7 +60,7 @@ def _pick_primary(names, by):
     return sorted(names, key=key)[0]
 
 
-def apply_duplicates(clusters, by, batch) -> int:
+def apply_duplicates(clusters, by, batch_label: str) -> int:
     """副本写 duplicate_of + screening_status=reference_only（留档不入策略池）。
 
     幂等：已是同一正本的 reference_only 直接跳过。
@@ -77,7 +77,7 @@ def apply_duplicates(clusters, by, batch) -> int:
                 continue
             if (r.get("duplicate_of") == prim and r.get("screening_status") == "reference_only"
                     and isinstance(r.get("duplicate_of_evidence"), dict)
-                    and r["duplicate_of_evidence"].get("batch") == Path(batch).parent.name
+                    and r["duplicate_of_evidence"].get("batch") == batch_label
                     and r["duplicate_of_evidence"].get("rank_ic") is not None):
                 continue
             g = r.get("gate_validation") or {}
@@ -85,7 +85,7 @@ def apply_duplicates(clusters, by, batch) -> int:
             r["duplicate_of_evidence"] = {
                 "basis": "八门指标向量逐位同值（同面板/同参数/同构造）",
                 "script": "factor-db/scripts/gate_duplicate_scan.py",
-                "batch": Path(batch).parent.name,
+                "batch": batch_label,
                 "rank_ic": g.get("rank_ic_mean"),
                 "rank_ic_t": g.get("rank_ic_t"),
                 "net_annualized": g.get("net_annualized"),
@@ -109,8 +109,10 @@ def main() -> int:
                     help="把副本写进字典：duplicate_of + screening_status=reference_only")
     args = ap.parse_args()
 
-    batch = _latest_batch()
-    rows = list(csv.DictReader(batch.open(encoding="utf-8-sig")))
+    batches = _official_batches()
+    rows: list[dict] = []
+    for batch in batches:
+        rows += list(csv.DictReader(batch.open(encoding="utf-8-sig")))
     recs = json.loads(DICT.read_text(encoding="utf-8"))
     by = {r["factor_name"]: r for r in recs}
 
@@ -124,7 +126,7 @@ def main() -> int:
     L = [
         "# 八门实测重复扫描（验证器确认的等价因子）",
         "",
-        f"数据源：`{batch}`（{len(rows)} 条）只读，不改任何库/字典。",
+        f"数据源：{'、'.join(f'`{b.parent.name}`' for b in batches)}（{len(rows)} 条）只读，不改任何库/字典。",
         "判据：指标向量逐位同值（同一面板 / 同一参数 / 同一构造）⇒ 在这份数据上是同一个信号。",
         "**只证明「我们数据上等价」，不证明原文公式等价** —— 请照 calc_expr 人工确认。",
         "",
@@ -183,13 +185,13 @@ def main() -> int:
 
     changed = 0
     if args.apply and clusters:
-        changed = apply_duplicates(clusters, by, batch)
+        changed = apply_duplicates(clusters, by, "+".join(b.parent.name for b in batches))
         if changed:
             with DICT.open("w", encoding="utf-8", newline="\n") as fh:
                 fh.write(json.dumps(recs, ensure_ascii=False, indent=1) + "\n")
 
     print(json.dumps({
-        "batch": str(batch), "n": len(rows), "clusters": len(clusters),
+        "batch": "+".join(b.parent.name for b in batches), "n": len(rows), "clusters": len(clusters),
         "dup_factors": len(dup_names), "md": str(OUT),
         "applied": changed,
     }, ensure_ascii=False))
