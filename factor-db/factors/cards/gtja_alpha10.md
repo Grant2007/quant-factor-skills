@@ -1,7 +1,7 @@
 ## gtja_alpha10
 
 - **分类**：技术/波动与价格 ｜ **方向**：negative ｜ **频率**：日频 ｜ **市场**：A股
-- **版本**：gtja191_alpha ｜ **指纹**：`d40537efd9547742` ｜ **冻结**：2026-12-28T08:04:03Z
+- **版本**：gtja191_alpha ｜ **指纹**：`d40537efd9547742` ｜ **冻结**：2026-12-28T08:52:03Z
 - **状态**：qualified_candidate ｜ **dict_tier**：candidate ｜ **复核优先级**：P1 ｜ **得分**：91.0
 
 **投资逻辑**：当日收益为负时用 20 日收益波动率的平方、为正时用收盘价平方，取 5 日最大值后横截面排序：近期下跌且波动大的股票被排在高位（本身为负向因子）。
@@ -34,7 +34,7 @@ RANK(MAX(IF(RETURN < 0, STD(RETURN, 20) * STD(RETURN, 20), CLOSE * CLOSE), 5))
 
 **血缘**：公开因子库《国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191》（国泰君安证券金融工程团队，metadata） ← `add_dict_factors.py` ｜ https://github.com/wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191
 
-**冻结文件**：`factors/gtja_alpha10.json` ｜ **记录 sha**：`a0b29fc6c85f82b4`
+**冻结文件**：`factors/gtja_alpha10.json` ｜ **记录 sha**：`da3c531799492a29`
 
 **待解决**：
 - 公式来源为国泰君安 Alpha191 公开研报，本地按公开开源实现复现（秩相关核对 1.0000）

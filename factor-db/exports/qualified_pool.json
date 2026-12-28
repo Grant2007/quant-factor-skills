@@ -1,6 +1,6 @@
 {
  "rule": "八门（8 道验证关）全部通过 = status validated；指标全部由我们用面板真数据重算",
- "n": 7,
+ "n": 8,
  "entries": [
   {
    "name": "a158_cord60",
@@ -22,7 +22,7 @@
    "train_rank_ic": -0.063629,
    "failed_gates": [],
    "frozen_version": "alpha158",
-   "record_sha256": "60200f27469c45a9",
+   "record_sha256": "68b9db2836a2fd3f",
    "frozen_file": "factors/a158_cord60.json",
    "score_final": 91.0,
    "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -48,7 +48,7 @@
    "train_rank_ic": 0.0709,
    "failed_gates": [],
    "frozen_version": "alpha101",
-   "record_sha256": "7de17bd90e7db3b0",
+   "record_sha256": "f2f7f6af887e0fbb",
    "frozen_file": "factors/wq_alpha40.json",
    "score_final": 91.0,
    "source_title": "Kakushadze (2016)《101 Formulaic Alphas》/ 本地实现 libraries/alpha101",
@@ -75,7 +75,7 @@
    "train_rank_ic": 0.005258,
    "failed_gates": [],
    "frozen_version": "gtja191_alpha",
-   "record_sha256": "ca74dc329ed3e046",
+   "record_sha256": "8ffd484bb6de8c48",
    "frozen_file": "factors/gtja_alpha12.json",
    "score_final": 91.0,
    "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
@@ -100,7 +100,7 @@
    "train_rank_ic": -0.011403,
    "failed_gates": [],
    "frozen_version": "gtja191_alpha",
-   "record_sha256": "a0b29fc6c85f82b4",
+   "record_sha256": "da3c531799492a29",
    "frozen_file": "factors/gtja_alpha10.json",
    "score_final": 91.0,
    "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
@@ -126,7 +126,7 @@
    "train_rank_ic": 0.031574,
    "failed_gates": [],
    "frozen_version": "catalog_definition",
-   "record_sha256": "146cfb2ab511c1be",
+   "record_sha256": "308475e3549eda21",
    "frozen_file": "factors/wq_alpha44.json",
    "score_final": 91.0,
    "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
@@ -152,11 +152,37 @@
    "train_rank_ic": 0.053825,
    "failed_gates": [],
    "frozen_version": "alpha101",
-   "record_sha256": "9f807b96b3c99beb",
+   "record_sha256": "548ba2558e99abf1",
    "frozen_file": "factors/wq_alpha6.json",
    "score_final": 91.0,
    "source_title": "Kakushadze (2016)《101 Formulaic Alphas》/ 本地实现 libraries/alpha101",
    "source_url": "https://arxiv.org/abs/1601.00991"
+  },
+  {
+   "name": "a158_corr30",
+   "category": "技术/量价相关性",
+   "frequency": "日频",
+   "std_formula": "CORR(CLOSE, LOG(1 + VOLUME), 30)",
+   "std_fields": [
+    "close",
+    "volume"
+   ],
+   "direction_used": "negative",
+   "direction_declared": null,
+   "rank_ic_mean": 0.034622,
+   "rank_ic_t": 5.774782,
+   "net_annualized": 0.003647,
+   "style_r2": 0.110781,
+   "retention": 0.629397,
+   "coverage": 0.992222,
+   "train_rank_ic": -0.08049,
+   "failed_gates": [],
+   "frozen_version": "alpha158",
+   "record_sha256": "80244060c3773472",
+   "frozen_file": "factors/a158_corr30.json",
+   "score_final": 91.0,
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib"
   },
   {
    "name": "lex_trend_strength",
@@ -177,7 +203,7 @@
    "train_rank_ic": 0.008336,
    "failed_gates": [],
    "frozen_version": "paper_definition",
-   "record_sha256": "0e227891d386befb",
+   "record_sha256": "9fcfd1e39d8d43e7",
    "frozen_file": "factors/lex_trend_strength.json",
    "score_final": 79.4,
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
@@ -208,7 +234,7 @@
     "residual_ic"
    ],
    "frozen_version": "alpha158",
-   "record_sha256": "6c0aa0121bcaeb3a",
+   "record_sha256": "b79a1debbca59858",
    "frozen_file": "factors/a158_klen.json",
    "score_final": 91.0,
    "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -235,7 +261,7 @@
     "residual_ic"
    ],
    "frozen_version": "quant_api_33",
-   "record_sha256": "00e70c51cf8dbdb7",
+   "record_sha256": "2ccd311de122ccd5",
    "frozen_file": "factors/q33_max_ret_1m.json",
    "score_final": 91.0,
    "source_title": "公开量化 API 因子清单 quant_api_33 / 本地实现 libraries/quant_api_33",
@@ -262,7 +288,7 @@
     "residual_ic"
    ],
    "frozen_version": "alpha158",
-   "record_sha256": "c471e4c74880a6ed",
+   "record_sha256": "78c165760cbc7f11",
    "frozen_file": "factors/a158_std5.json",
    "score_final": 91.0,
    "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -290,7 +316,7 @@
     "residual_ic"
    ],
    "frozen_version": "alpha158",
-   "record_sha256": "935168bfdb2a4e35",
+   "record_sha256": "8fc72e7519f21101",
    "frozen_file": "factors/a158_min30.json",
    "score_final": 91.0,
    "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -317,7 +343,7 @@
     "residual_ic"
    ],
    "frozen_version": "alpha101",
-   "record_sha256": "83d910061e4d4b7d",
+   "record_sha256": "a26e0b1f687acf8d",
    "frozen_file": "factors/wq_alpha24.json",
    "score_final": 91.0,
    "source_title": "Kakushadze (2016)《101 Formulaic Alphas》/ 本地实现 libraries/alpha101",
@@ -344,11 +370,39 @@
     "residual_ic"
    ],
    "frozen_version": "paper_definition",
-   "record_sha256": "480067499526e5fd",
+   "record_sha256": "7a56a4f19698b2e3",
    "frozen_file": "factors/audit_book_to_price.json",
    "score_final": 80.2,
    "source_title": "From language-model stock rankings to testable economic rules: A computational audit",
    "source_url": "https://arxiv.org/abs/2610.01213"
+  },
+  {
+   "name": "a158_cord20",
+   "category": "技术/量价相关性",
+   "frequency": "日频",
+   "std_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 20)",
+   "std_fields": [
+    "close",
+    "volume"
+   ],
+   "direction_used": "negative",
+   "direction_declared": null,
+   "rank_ic_mean": 0.046849,
+   "rank_ic_t": 9.008206,
+   "net_annualized": -0.042169,
+   "style_r2": 0.087653,
+   "retention": 0.659389,
+   "coverage": 0.994643,
+   "train_rank_ic": -0.069509,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "alpha158",
+   "record_sha256": "4e3e9eabf95c6470",
+   "frozen_file": "factors/a158_cord20.json",
+   "score_final": 91.0,
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib"
   },
   {
    "name": "mo_pb",
@@ -371,7 +425,7 @@
     "residual_ic"
    ],
    "frozen_version": "paper_definition",
-   "record_sha256": "6483392bb899de15",
+   "record_sha256": "c4c258575e10473a",
    "frozen_file": "factors/mo_pb.json",
    "score_final": 85.4,
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
@@ -399,11 +453,39 @@
     "coverage"
    ],
    "frozen_version": "gtja191_alpha",
-   "record_sha256": "9950919bf7128a93",
+   "record_sha256": "1015f73bf411d0e6",
    "frozen_file": "factors/gtja_alpha5.json",
    "score_final": 91.0,
    "source_title": "国泰君安《Alpha191：短周期价量特征 191 个选股因子》/ 开源复现 wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191",
    "source_url": "https://github.com/wpwpwpwpwpwpwpwpwp/Alpha-101-GTJA-191"
+  },
+  {
+   "name": "a158_corr5",
+   "category": "技术/量价相关性",
+   "frequency": "日频",
+   "std_formula": "CORR(CLOSE, LOG(1 + VOLUME), 5)",
+   "std_fields": [
+    "close",
+    "volume"
+   ],
+   "direction_used": "negative",
+   "direction_declared": null,
+   "rank_ic_mean": 0.033312,
+   "rank_ic_t": 7.088248,
+   "net_annualized": -0.00842,
+   "style_r2": 0.058868,
+   "retention": 0.67483,
+   "coverage": 0.998955,
+   "train_rank_ic": -0.037531,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "alpha158",
+   "record_sha256": "68ae29d668cf9328",
+   "frozen_file": "factors/a158_corr5.json",
+   "score_final": 91.0,
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib"
   },
   {
    "name": "mo_log_mcap",
@@ -426,11 +508,39 @@
     "residual_ic"
    ],
    "frozen_version": "paper_definition",
-   "record_sha256": "eee9b92c10806ff9",
+   "record_sha256": "9034f8f310ef028f",
    "frozen_file": "factors/mo_log_mcap.json",
    "score_final": 85.4,
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843"
+  },
+  {
+   "name": "a158_cord10",
+   "category": "技术/量价相关性",
+   "frequency": "日频",
+   "std_formula": "CORR(CLOSE / DELAY(CLOSE, 1), LOG(1 + VOLUME / DELAY(VOLUME, 1)), 10)",
+   "std_fields": [
+    "close",
+    "volume"
+   ],
+   "direction_used": "negative",
+   "direction_declared": null,
+   "rank_ic_mean": 0.034475,
+   "rank_ic_t": 6.743209,
+   "net_annualized": -0.02413,
+   "style_r2": 0.072803,
+   "retention": 0.682568,
+   "coverage": 0.997348,
+   "train_rank_ic": -0.033594,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "alpha158",
+   "record_sha256": "e4d782460527c6ef",
+   "frozen_file": "factors/a158_cord10.json",
+   "score_final": 91.0,
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib"
   },
   {
    "name": "wq_alpha13",
@@ -454,7 +564,7 @@
     "cost_adjusted_return"
    ],
    "frozen_version": "catalog_definition",
-   "record_sha256": "2bcbe684cec1c6a5",
+   "record_sha256": "d7d90fb4953c74ff",
    "frozen_file": "factors/wq_alpha13.json",
    "score_final": 91.0,
    "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
@@ -481,7 +591,7 @@
     "residual_ic"
    ],
    "frozen_version": "paper_definition",
-   "record_sha256": "694614f2fd7869b5",
+   "record_sha256": "44cd88feb7b34e29",
    "frozen_file": "factors/mo_ps.json",
    "score_final": 85.4,
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
@@ -509,7 +619,7 @@
     "residual_ic"
    ],
    "frozen_version": "alpha158",
-   "record_sha256": "0b7b5d2879d0992f",
+   "record_sha256": "f84919b0aebdcd2b",
    "frozen_file": "factors/a158_max20.json",
    "score_final": 91.0,
    "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
@@ -537,7 +647,7 @@
     "cost_adjusted_return"
    ],
    "frozen_version": "paper_definition",
-   "record_sha256": "cb00844c85d182ca",
+   "record_sha256": "9a68b0777801425d",
    "frozen_file": "factors/lex_price_volume_confirmation.json",
    "score_final": 79.4,
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
@@ -564,7 +674,7 @@
     "residual_ic"
    ],
    "frozen_version": "paper_definition",
-   "record_sha256": "c9caac9deb944d78",
+   "record_sha256": "7a698c7bd33812fa",
    "frozen_file": "factors/lex_volume_variability.json",
    "score_final": 79.4,
    "source_title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
@@ -591,7 +701,7 @@
     "residual_ic"
    ],
    "frozen_version": "catalog_definition",
-   "record_sha256": "0d8ae32fcd4abded",
+   "record_sha256": "f03771f5a229d09c",
    "frozen_file": "factors/turnover_vol_60.json",
    "score_final": 91.0,
    "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
@@ -621,11 +731,38 @@
     "cost_adjusted_return"
    ],
    "frozen_version": "paper_definition",
-   "record_sha256": "71ed3acd01c54a5d",
+   "record_sha256": "a2cf4f9479dab67b",
    "frozen_file": "factors/dw_rpv.json",
    "score_final": 87.4,
    "source_title": "东吴证券-“技术分析拥抱选股因子”2026年10月更新：收复失地，再创新高",
    "source_url": "https://www.hibor.com.cn/data/6cd16d7a23cc3e03a933be55ef165534.html"
+  },
+  {
+   "name": "a158_rsqr30",
+   "category": "技术/趋势强度",
+   "frequency": "日频",
+   "std_formula": "TS_RSQ(CLOSE, 30)",
+   "std_fields": [
+    "close"
+   ],
+   "direction_used": "positive",
+   "direction_declared": null,
+   "rank_ic_mean": 0.017907,
+   "rank_ic_t": 5.007747,
+   "net_annualized": 0.01149,
+   "style_r2": 0.063053,
+   "retention": 0.463336,
+   "coverage": 0.992222,
+   "train_rank_ic": 0.027839,
+   "failed_gates": [
+    "residual_ic"
+   ],
+   "frozen_version": "alpha158",
+   "record_sha256": "d4e6d9c168e284dc",
+   "frozen_file": "factors/a158_rsqr30.json",
+   "score_final": 91.0,
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib"
   },
   {
    "name": "wq_alpha3",
@@ -649,7 +786,7 @@
     "cost_adjusted_return"
    ],
    "frozen_version": "catalog_definition",
-   "record_sha256": "b75688eebc50d73d",
+   "record_sha256": "c333721783a3392e",
    "frozen_file": "factors/wq_alpha3.json",
    "score_final": 91.0,
    "source_title": "华泰证券《华泰单因子测试之海量技术因子》（华泰多因子11）2019-05-21，林晓明、陈烨、李子钰 / Kakushadze (2016)《101 Formulaic Alphas》arXiv:1601.00991",
@@ -676,11 +813,38 @@
     "residual_ic"
    ],
    "frozen_version": "paper_definition",
-   "record_sha256": "0d9dbdc5d4a880df",
+   "record_sha256": "22d3b40b8e17f081",
    "frozen_file": "factors/mo_roe.json",
    "score_final": 81.8,
    "source_title": "Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market",
    "source_url": "https://arxiv.org/abs/2606.12843"
+  },
+  {
+   "name": "a158_vma60",
+   "category": "技术/成交量结构",
+   "frequency": "日频",
+   "std_formula": "MEAN(VOLUME, 60) / VOLUME",
+   "std_fields": [
+    "volume"
+   ],
+   "direction_used": "positive",
+   "direction_declared": "negative",
+   "rank_ic_mean": 0.019144,
+   "rank_ic_t": 4.20344,
+   "net_annualized": -0.04809,
+   "style_r2": 0.07675,
+   "retention": 1.135268,
+   "coverage": 0.984754,
+   "train_rank_ic": 0.027453,
+   "failed_gates": [
+    "cost_adjusted_return"
+   ],
+   "frozen_version": "alpha158",
+   "record_sha256": "45fdf58bf9ac01a7",
+   "frozen_file": "factors/a158_vma60.json",
+   "score_final": 91.0,
+   "source_title": "微软 Qlib 开源因子集 Alpha158 / 本地实现 libraries/alpha158",
+   "source_url": "https://github.com/microsoft/qlib"
   },
   {
    "name": "kdj",
@@ -705,7 +869,7 @@
     "residual_ic"
    ],
    "frozen_version": "paper_definition",
-   "record_sha256": "922754c1a46ea9d1",
+   "record_sha256": "058150f862547eef",
    "frozen_file": "factors/kdj.json",
    "score_final": 86.0,
    "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
@@ -732,7 +896,7 @@
     "rank_ic"
    ],
    "frozen_version": "paper_definition",
-   "record_sha256": "7b9c21f7ae64cb67",
+   "record_sha256": "5d3cdfc47d22e6fe",
    "frozen_file": "factors/macd.json",
    "score_final": 86.0,
    "source_title": "Hierarchical AI Multi-Agent Fundamental Investing: Evidence from China's A-Share Market",
@@ -760,12 +924,12 @@
     "cost_adjusted_return"
    ],
    "frozen_version": "catalog_definition",
-   "record_sha256": "786c6dc57533c677",
+   "record_sha256": "0749c9b2959d5b33",
    "frozen_file": "factors/amihud_20.json",
    "score_final": 91.0,
    "source_title": "A股中低频因子库（Hanming-C/factor-catalog）",
    "source_url": "https://github.com/Hanming-C/factor-catalog"
   }
  ],
- "n_near_pass": 21
+ "n_near_pass": 26
 }

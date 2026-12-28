@@ -81,7 +81,7 @@ def test_score_only_moves_review_priority(fv, schema, thresholds, records):
 
 def test_dict_records_all_have_review_priority(records):
     """130 条字典记录都带 review_priority，值域 P1..P4 或 None。"""
-    assert len(records) == 157   # 151 + 6 条 Alpha158/quant_api_33（2026-12-28 廿九期）
+    assert len(records) == 163   # 157 + 6 条 Alpha158（2026-12-28 三十期）
     vals = {r.get("review_priority") for r in records}
     assert vals <= {"P1", "P2", "P3", "P4", None}, vals
     assert all(r.get("review_priority") for r in records), "有记录没有 priority"

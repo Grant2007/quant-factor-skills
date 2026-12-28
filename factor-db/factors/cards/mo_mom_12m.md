@@ -1,7 +1,7 @@
 ## mo_mom_12m
 
 - **分类**：动量与反转因子 ｜ **方向**：positive ｜ **频率**：月频 ｜ **市场**：A股
-- **版本**：paper_definition ｜ **指纹**：`d8407ab23976e4fd` ｜ **冻结**：2026-12-28T08:04:03Z
+- **版本**：paper_definition ｜ **指纹**：`d8407ab23976e4fd` ｜ **冻结**：2026-12-28T08:52:03Z
 - **状态**：needs_human_review ｜ **dict_tier**：candidate ｜ **复核优先级**：P3 ｜ **得分**：81.8
 
 **投资逻辑**：Behavioral 组：长期动量（SHAP 第3, 11.4%）。 该文特征在月截面 1%/99% winsorize 后入 XGBoost，SHAP 给出重要性排序。
@@ -33,7 +33,7 @@
 
 **血缘**：高校论文《Interpretable Factor Decomposition for Decision Intelligence in Large-Scale Financial Markets: Evidence from China's A-Share Market》（Xiao Han (Emory); Yao Xiao (Georgia Tech); Zhen Zhang (UPenn); Moxuan Zheng (NYU)，full_text） ← `add_dict_factors.py` ｜ https://arxiv.org/abs/2606.12843
 
-**冻结文件**：`factors/mo_mom_12m.json` ｜ **记录 sha**：`b5a9cbf48788631d`
+**冻结文件**：`factors/mo_mom_12m.json` ｜ **记录 sha**：`b2eeccdba97e9a4e`
 
 **待解决**：
 - rank_ic/icir/t 为 XGBoost 全模型值，非该单特征值；Table IV 的单变量系数需人工核对

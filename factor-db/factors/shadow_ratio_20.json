@@ -3,9 +3,9 @@
   "factor_name": "shadow_ratio_20",
   "slug": "shadow_ratio_20",
   "frozen_version": "catalog_definition",
-  "frozen_at": "2026-12-28T08:04:03Z",
+  "frozen_at": "2026-12-28T08:52:03Z",
   "fingerprint": "df72649d6ee2e729",
-  "record_sha256": "998ddcb56325a024",
+  "record_sha256": "5edd8d912119c037",
   "frozen_file": "factors/shadow_ratio_20.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -134,7 +134,7 @@
   "score_evidence_completeness": 0.88,
   "review_priority": "P1",
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic",

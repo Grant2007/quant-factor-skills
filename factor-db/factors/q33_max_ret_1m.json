@@ -3,9 +3,9 @@
   "factor_name": "q33_max_ret_1m",
   "slug": "q33_max_ret_1m",
   "frozen_version": "quant_api_33",
-  "frozen_at": "2026-12-28T08:04:03Z",
+  "frozen_at": "2026-12-28T08:52:03Z",
   "fingerprint": "4312ab404d0076b2",
-  "record_sha256": "00e70c51cf8dbdb7",
+  "record_sha256": "2ccd311de122ccd5",
   "frozen_file": "factors/q33_max_ret_1m.json",
   "lineage": {
    "source_type": "公开因子库",
@@ -102,7 +102,7 @@
   "std_in_panel": true,
   "std_status": "ok",
   "gate_validation": {
-   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs/batch_summary.csv (8 gates, primary_horizon=20)",
+   "source": "am-upstream batch_run_32 + batch_run_31 + batch_run_33_rpv + batch_run_34_gtja + batch_run_35_a101 + batch_run_36_libs + batch_run_37_libs2/batch_summary.csv (8 gates, primary_horizon=20)",
    "status": "rejected",
    "failed_gates": [
     "residual_ic"
